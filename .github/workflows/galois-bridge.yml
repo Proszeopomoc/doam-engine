@@ -52,6 +52,7 @@ jobs:
           grep -F 'DOAMGalois.hard_no_nonintegral_cyclotomic_relation' galois.check.log
           grep -F 'DOAMGalois.hard_no_nonintegral_without_embedding' galois.check.log
           grep -F 'DOAMGalois.hard_mahler_power' galois.check.log
+          grep -F 'DOAMGalois.hard_no_nonintegral_intrinsic' galois.check.log
       - name: Archive Lean output
         if: always()
         uses: actions/upload-artifact@v4
