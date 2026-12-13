@@ -27,7 +27,7 @@ jobs:
         run: |
           set -o pipefail
           lean --version
-          for f in CertificateCore.lean LiftingCore.lean GeometryCore.lean research/global_separation/CriticalAxisCore.lean research/global_separation/ExpandingAxisCore.lean; do
+          for f in CertificateCore.lean LiftingCore.lean GeometryCore.lean research/global_separation/CriticalAxisCore.lean research/global_separation/ExpandingAxisCore.lean research/global_separation/Circle360Core.lean; do
             lean "$f" | tee "$f.log"
             if grep -F 'sorryAx' "$f.log"; then exit 1; fi
           done
@@ -36,7 +36,7 @@ jobs:
         run: |
           set -euo pipefail
           export LEAN_PATH="$PWD"
-          for f in GlobalSeparation UpperRoutesCore ConditionalUpperCore EffectiveABCOrbitCore HardABCBridge JointAxisCore NeighborAxisCore GeneralNeighborCore; do
+          for f in GlobalSeparation UpperRoutesCore ConditionalUpperCore EffectiveABCOrbitCore HardABCBridge JointAxisCore NeighborAxisCore GeneralNeighborCore RationalCircleCore; do
             lean -o "$f.olean" "$f.lean" | tee "$f.log"
             if grep -F sorryAx "$f.log"; then exit 1; fi
           done

@@ -1,0 +1,9 @@
+{
+  "scope": "rational relative rotation, fixed target chord lower bound; no full nonvanishing proof",
+  "indices": 1000,
+  "target_count": 6,
+  "exact_chord_checks": 6000,
+  "coordinate_bit_length_at_n1000": 2322,
+  "denominator_bit_length_at_n1000": 2322,
+  "seconds": 0.054832300171256065
+}
