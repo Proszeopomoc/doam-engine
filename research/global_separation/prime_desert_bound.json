@@ -1,0 +1,6 @@
+{
+  "lower_bound_digits": 5475,
+  "excluded_prime_distance": 3017,
+  "prime_proximity_bound_digits": 5474,
+  "status": "NECESSARY_PRIME_DESERT_ONLY"
+}

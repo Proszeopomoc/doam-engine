@@ -1,0 +1,18 @@
+{
+  "scope": "tests supporting mathematical lemmas, not global solution",
+  "modular_witness_tests": 680,
+  "full_closure_exhaustive_tests": 400,
+  "dominant_norm_tests": 101,
+  "dominant_prefix_0_to_7": [
+    76,
+    498,
+    4132,
+    37390,
+    228716,
+    1799538,
+    15923972,
+    84752270
+  ],
+  "prime_offset_identity_tests": 656,
+  "seconds": 0.8545398996211588
+}
