@@ -1,0 +1,42 @@
+{
+  "status": "NUMERICAL_DIAGNOSTIC_ONLY",
+  "indices": 1000000,
+  "first_freeze_indices": [
+    532,
+    1108,
+    1684,
+    2260,
+    2836,
+    3412,
+    3988,
+    6244,
+    6820,
+    7396
+  ],
+  "freeze_fraction": 0.06307967209505558,
+  "arc_degrees": 22.70868195422001,
+  "duration_index_units": 0.42741649174413227,
+  "relative_phase_change_rad": -0.0020560816472598004,
+  "shift_576_X_deg": -2.938955993840578,
+  "shift_576_Y_deg": -69.04221007128464,
+  "groups": {
+    "freeze": {
+      "count": 63080,
+      "near_001": 215,
+      "near_0001": 19,
+      "min_distance": 6.248162240974437e-06,
+      "min_index": 32465572,
+      "refined_distance": "0.0000062496528576708800396116592591672692534270834978456172829631180703690505394118258",
+      "log10_required_distance_upper": -29428628.518837545
+    },
+    "outside": {
+      "count": 936920,
+      "near_001": 2970,
+      "near_0001": 321,
+      "min_distance": 2.5757625779528253e-06,
+      "min_index": 6913108,
+      "refined_distance": "0.0000025761748659362101189357609838505571560358347112872124251597628452945397312375830",
+      "log10_required_distance_upper": -6266427.550219398
+    }
+  }
+}

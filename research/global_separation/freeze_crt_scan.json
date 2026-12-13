@@ -1,0 +1,27 @@
+{
+  "status": "NUMERICAL_DIAGNOSTIC_ONLY",
+  "indices": 1000000,
+  "residue_digits": 424,
+  "modulus_digits": 424,
+  "phase_reduction_decimal_precision": 524,
+  "initial_X_deg": 125.17007896630778,
+  "initial_Y_deg": 78.5484620127444,
+  "step_X_deg": 18.28669326446129,
+  "step_Y_deg": 346.29024465568347,
+  "groups": {
+    "freeze": {
+      "count": 63080,
+      "near_001": 200,
+      "near_0001": 19,
+      "min_distance": 3.959472762653661e-06,
+      "min_k": 932845
+    },
+    "outside": {
+      "count": 936920,
+      "near_001": 2991,
+      "near_0001": 298,
+      "min_distance": 9.084381550478155e-07,
+      "min_k": 394846
+    }
+  }
+}
