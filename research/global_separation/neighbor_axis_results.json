@@ -1,0 +1,52 @@
+{
+  "scope": "exact lower-digit recurrence and bounded jump scan, not global separation",
+  "all_even_n_2_to_10000": {
+    "pairs": 4999,
+    "max_linear_circle_jump": {
+      "from_n": 6780,
+      "to_n": 6782,
+      "approx": 0.9961151204730877
+    },
+    "max_shortest_circle_jump": {
+      "from_n": 8718,
+      "to_n": 8720,
+      "approx": 0.49996594734998834
+    },
+    "max_radius_normalized_jump": {
+      "from_n": 9998,
+      "to_n": 10000,
+      "numerator_digits": 18129,
+      "denominator_digits": 9065
+    },
+    "abs_circle_coordinate_increases": 2498,
+    "abs_circle_coordinate_decreases": 2501
+  },
+  "gate_n_4_mod48": {
+    "pairs": 208,
+    "max_linear_circle_jump": {
+      "from_n": 7636,
+      "to_n": 7684,
+      "approx": 0.8998435386580129
+    },
+    "max_shortest_circle_jump": {
+      "from_n": 868,
+      "to_n": 916,
+      "approx": 0.49737827242041355
+    },
+    "max_radius_normalized_jump": {
+      "from_n": 9940,
+      "to_n": 9988,
+      "numerator_digits": 18107,
+      "denominator_digits": 9054
+    },
+    "abs_circle_coordinate_increases": 99,
+    "abs_circle_coordinate_decreases": 109
+  },
+  "fourth_order_recurrence_checks": 4996,
+  "twin_checks": 2500,
+  "twin_value_order_at_500_indices": {
+    "increasing": 248,
+    "decreasing": 252
+  },
+  "seconds": 98.8006118000485
+}
