@@ -37,7 +37,7 @@ jobs:
           set -euo pipefail
           export LEAN_PATH="$PWD:$PWD/../.."
           (cd ../.. && lean -o LiftingCore.olean LiftingCore.lean)
-          for f in GlobalSeparation UpperRoutesCore ConditionalUpperCore EffectiveABCOrbitCore HardABCBridge JointAxisCore NeighborAxisCore GeneralNeighborCore RationalCircleCore VectorCore ProjectiveSquareCore UpperTightCore GaussianUpperCore ExceptionalCore FinitePrefixCore PrimeLiftCore ArchiveCRTCore FastModCore; do
+          for f in GlobalSeparation UpperRoutesCore ConditionalUpperCore EffectiveABCOrbitCore HardABCBridge JointAxisCore NeighborAxisCore GeneralNeighborCore RationalCircleCore VectorCore ProjectiveSquareCore UpperTightCore GaussianUpperCore ExceptionalCore FinitePrefixCore PrimeLiftCore ArchiveCRTCore FastModCore ArchiveBoundCore ConcreteBridgeCore; do
             lean -o "$f.olean" "$f.lean" | tee "$f.log"
             if grep -F sorryAx "$f.log"; then exit 1; fi
           done
@@ -45,3 +45,12 @@ jobs:
           if grep -F sorryAx JointAxisExamples.log; then exit 1; fi
           grep -F 'DOAMJointAxis.hard_nonzero_of_axis' JointAxisCore.log
           for n in 4 52 100; do grep -F "DOAMJointAxis.certificate_$n" JointAxisExamples.log; done
+
+      - name: Replay concrete archive (compiler-trusted native_decide)
+        working-directory: research/global_separation
+        run: |
+          set -euo pipefail
+          export LEAN_PATH="$PWD:$PWD/../.."
+          lean ConcreteArchiveNative.lean | tee ConcreteArchiveNative.log
+          if grep -F sorryAx ConcreteArchiveNative.log; then exit 1; fi
+          grep -F 'DOAMConcreteArchive.no_zero_below' ConcreteArchiveNative.log
