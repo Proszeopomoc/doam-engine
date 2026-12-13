@@ -425,7 +425,7 @@ theorem interp_int
     have hn : f x ≠ 0 := by
       intro h
       rw [h,mul_zero] at H
-      exact zero_ne_one H
+      exact one_ne_zero H
     calc
       f (-x) = f (-x) * (f x * (f x)⁻¹) := by rw [mul_inv_cancel₀ hn,mul_one]
       _ = (f x)⁻¹ := by rw [← mul_assoc,← H,one_mul]
@@ -444,8 +444,12 @@ theorem hard_rational_index
   have hBq : (B:ℚ_[7]) ≠ 0 := by exact_mod_cast hB.ne'
   have H := (eq_div_iff hBq).mp h
   apply Subtype.coe_injective
-  push_cast
-  linear_combination H
+  simp only [PadicInt.coe_add, PadicInt.coe_mul, PadicInt.coe_natCast,
+    PadicInt.coe_intCast, Nat.cast_mul, Nat.cast_ofNat]
+  calc
+    (4:ℚ_[7]) * (B:ℚ_[7]) + (48:ℚ_[7]) * (B:ℚ_[7]) * (α:ℚ_[7]) =
+        (4 + 48*(α:ℚ_[7]))*(B:ℚ_[7]) := by ring
+    _ = (A:ℚ_[7]) := H
 
 -- The exact identity needed by the already verified Galois obstruction.
 theorem hard_interp_power
