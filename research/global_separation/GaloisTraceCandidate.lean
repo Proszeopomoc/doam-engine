@@ -2,6 +2,7 @@ import Mathlib.RingTheory.Trace.Basic
 import Mathlib.Analysis.Complex.Basic
 import Mathlib.NumberTheory.Padics.PadicVal.Basic
 import Mathlib.Tactic
+import Mathlib.NumberTheory.Cyclotomic.Basic
 
 /-! Galois bridge for the rational-zero obstruction.
 The cyclotomic-field instantiation and p-adic interpolation remain separate. -/
@@ -181,3 +182,87 @@ theorem no_nonintegral_radical_relation
 
 end DOAMGalois
 #print axioms DOAMGalois.no_nonintegral_radical_relation
+
+
+namespace DOAMGalois
+
+-- The actual four roots and coefficients of the hard order-six recurrence.
+def hardLambda {K : Type*} [Field K] (i : K) : Fin 4 → K :=
+  ![8+i, 8-i, -4+7*i, -4-7*i]
+
+def hardCoeff {K : Type*} [Field K] (i : K) : Fin 4 → K :=
+  ![34, 34, 4+i, 4-i]
+
+theorem hard_lambda_norm {K : Type*} [Field K] [Algebra ℚ K]
+    (emb : K →+* ℂ) (c : K ≃ₐ[ℚ] K)
+    (hc : ∀ t, emb (c t) = conj (emb t)) (i : K)
+    (hi : emb i = Complex.I) (j : Fin 4) :
+    hardLambda i j * c (hardLambda i j) = algebraMap ℚ K 65 := by
+  have hiSq : i^2 = -1 := by
+    apply emb.injective
+    rw [map_pow,hi,Complex.I_sq,map_neg,map_one]
+  have hiConj : c i = -i := by
+    apply emb.injective
+    simp [hc,hi]
+  fin_cases j <;> simp [hardLambda,hiConj] <;>
+    first
+    | linear_combination -hiSq
+    | linear_combination -49 * hiSq
+
+-- Every mth root of unity in any extension lies in a cyclotomic base.
+theorem cyclotomic_roots_in_range
+    {K E : Type*} [Field K] [Algebra ℚ K] [Field E] [Algebra K E]
+    (m : ℕ) (hm : 0 < m) [IsCyclotomicExtension {m} ℚ K] :
+    ∀ z : E, z^m = 1 → z ∈ Set.range (algebraMap K E) := by
+  letI : NeZero m := ⟨hm.ne'⟩
+  obtain ⟨ζ,hζ⟩ := IsCyclotomicExtension.exists_isPrimitiveRoot ℚ K
+    (show m ∈ ({m} : Set ℕ) by simp) hm.ne'
+  intro z hz
+  obtain ⟨k, _, hk⟩ := (hζ.map_of_injective (algebraMap K E).injective).eq_pow_of_pow_eq_one hz
+  exact ⟨ζ^k, by rw [map_pow]; first | exact hk | exact hk.symm⟩
+
+-- Specialization: the actual coefficients, the rational linear term,
+-- the common norm, and all roots of unity are now tied to the recurrence.
+-- Remaining inputs are a cyclotomic base with its conjugate embedding
+-- and algebraic interpolation values satisfying the power identities.
+theorem hard_no_nonintegral_cyclotomic_relation
+    {K E : Type*} [Field K] [Algebra ℚ K] [CharZero K]
+    [FiniteDimensional ℚ K] [Field E] [Algebra K E]
+    [FiniteDimensional K E] [IsGalois K E]
+    (A : ℤ) (B : ℕ) (hB : 0 < B) (hdiv : ¬ (B:ℤ) ∣ A)
+    [IsCyclotomicExtension {48*B} ℚ K]
+    (emb : K →+* ℂ) (c : K ≃ₐ[ℚ] K)
+    (hc : ∀ t, emb (c t) = conj (emb t))
+    (i : K) (hi : emb i = Complex.I) (x : Fin 4 → E)
+    (hx : ∀ j, x j ≠ 0)
+    (hpow : ∀ j, (x j)^(48*B) =
+      algebraMap K E ((hardLambda i j)^(48*A))) :
+    algebraMap K E (algebraMap ℚ K ((A:ℚ)/(B:ℚ))) +
+      ∑ j, algebraMap K E (hardCoeff i j) * x j ≠ 0 := by
+  letI : IsGalois ℚ K := IsCyclotomicExtension.isGalois {48*B} ℚ K
+  letI : IsMulCommutative (K ≃ₐ[ℚ] K) :=
+    IsCyclotomicExtension.isMulCommutative {48*B} ℚ K
+  have hcomm (σ : K ≃ₐ[ℚ] K) (t : K) : σ (c t) = c (σ t) := by
+    exact congrArg (fun f : K ≃ₐ[ℚ] K => f t) (mul_comm σ c)
+  have hA : A ≠ 0 := by
+    intro h
+    apply hdiv
+    rw [h]
+    exact dvd_zero _
+  have hAq : (A:ℚ) ≠ 0 := by exact_mod_cast hA
+  have hBq : (B:ℚ) ≠ 0 := by exact_mod_cast hB.ne'
+  have ha : algebraMap ℚ K ((A:ℚ)/(B:ℚ)) ≠ 0 :=
+    by
+      intro hz
+      apply div_ne_zero hAq hBq
+      apply (algebraMap ℚ K).injective
+      simpa only [map_zero] using hz
+  exact no_nonintegral_radical_relation emb c hc hcomm A B hB hdiv
+    _ ha (hardCoeff i) (hardLambda i) x hx
+    (hard_lambda_norm emb c hc i hi) hpow
+    (cyclotomic_roots_in_range (48*B) (Nat.mul_pos (by decide) hB))
+
+end DOAMGalois
+#print axioms DOAMGalois.hard_lambda_norm
+#print axioms DOAMGalois.cyclotomic_roots_in_range
+#print axioms DOAMGalois.hard_no_nonintegral_cyclotomic_relation
