@@ -1,0 +1,104 @@
+{
+  "scope": "exact necessary axis residue test, not a global proof; bounded diagnostics only",
+  "hard": {
+    "tested": 209,
+    "axis_excluded": 208,
+    "unique": 208,
+    "zeros": 0
+  },
+  "hard_surviving_indices": [
+    4
+  ],
+  "unresolved_input_count": 2270,
+  "dataset_even_n_2_to_128": {
+    "tested": 145280,
+    "axis_excluded": 136389,
+    "unique": 139172,
+    "zeros": 0,
+    "unique_survivor": 2783
+  },
+  "by_root_pair": {
+    "((-8, 1), (-7, 4))": {
+      "tested": 12160,
+      "axis_excluded": 11400,
+      "unique": 11590,
+      "zeros": 0,
+      "unique_survivor": 190
+    },
+    "((-9, 2), (-7, 6))": {
+      "tested": 16000,
+      "axis_excluded": 15000,
+      "unique": 15500,
+      "zeros": 0,
+      "unique_survivor": 500
+    },
+    "((-12, 1), (-9, 8))": {
+      "tested": 12736,
+      "axis_excluded": 12338,
+      "unique": 12537,
+      "zeros": 0,
+      "unique_survivor": 199
+    },
+    "((-13, 4), (-11, 8))": {
+      "tested": 11712,
+      "axis_excluded": 11346,
+      "unique": 11529,
+      "zeros": 0,
+      "unique_survivor": 183
+    },
+    "((-14, 3), (-13, 6))": {
+      "tested": 13056,
+      "axis_excluded": 12648,
+      "unique": 12852,
+      "zeros": 0,
+      "unique_survivor": 204
+    },
+    "((-14, 5), (-11, 10))": {
+      "tested": 13568,
+      "axis_excluded": 10388,
+      "unique": 11236,
+      "zeros": 0,
+      "unique_survivor": 848
+    },
+    "((-16, 3), (-12, 11))": {
+      "tested": 14208,
+      "axis_excluded": 13986,
+      "unique": 13986,
+      "zeros": 0,
+      "unique_survivor": 0
+    },
+    "((-17, 4), (-16, 7))": {
+      "tested": 12672,
+      "axis_excluded": 12474,
+      "unique": 12474,
+      "zeros": 0,
+      "unique_survivor": 0
+    },
+    "((-18, 1), (-17, 6))": {
+      "tested": 14720,
+      "axis_excluded": 13340,
+      "unique": 13800,
+      "zeros": 0,
+      "unique_survivor": 460
+    },
+    "((-19, 2), (-14, 13))": {
+      "tested": 11712,
+      "axis_excluded": 11529,
+      "unique": 11529,
+      "zeros": 0,
+      "unique_survivor": 0
+    },
+    "((-19, 4), (-16, 11))": {
+      "tested": 12736,
+      "axis_excluded": 11940,
+      "unique": 12139,
+      "zeros": 0,
+      "unique_survivor": 199
+    }
+  },
+  "zero_controls": {
+    "n0": 363,
+    "positive_zero_retained": 3
+  },
+  "seconds": 11.890380499884486
+}
