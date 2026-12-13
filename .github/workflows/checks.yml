@@ -36,7 +36,7 @@ jobs:
         run: |
           set -euo pipefail
           export LEAN_PATH="$PWD"
-          for f in GlobalSeparation UpperRoutesCore ConditionalUpperCore EffectiveABCOrbitCore HardABCBridge JointAxisCore NeighborAxisCore GeneralNeighborCore RationalCircleCore VectorCore ProjectiveSquareCore UpperTightCore GaussianUpperCore; do
+          for f in GlobalSeparation UpperRoutesCore ConditionalUpperCore EffectiveABCOrbitCore HardABCBridge JointAxisCore NeighborAxisCore GeneralNeighborCore RationalCircleCore VectorCore ProjectiveSquareCore UpperTightCore GaussianUpperCore ExceptionalCore; do
             lean -o "$f.olean" "$f.lean" | tee "$f.log"
             if grep -F sorryAx "$f.log"; then exit 1; fi
           done
