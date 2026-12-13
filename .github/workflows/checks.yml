@@ -35,8 +35,9 @@ jobs:
         working-directory: research/global_separation
         run: |
           set -euo pipefail
-          export LEAN_PATH="$PWD"
-          for f in GlobalSeparation UpperRoutesCore ConditionalUpperCore EffectiveABCOrbitCore HardABCBridge JointAxisCore NeighborAxisCore GeneralNeighborCore RationalCircleCore VectorCore ProjectiveSquareCore UpperTightCore GaussianUpperCore ExceptionalCore FinitePrefixCore; do
+          export LEAN_PATH="$PWD:$PWD/../.."
+          lean -o ../../LiftingCore.olean ../../LiftingCore.lean
+          for f in GlobalSeparation UpperRoutesCore ConditionalUpperCore EffectiveABCOrbitCore HardABCBridge JointAxisCore NeighborAxisCore GeneralNeighborCore RationalCircleCore VectorCore ProjectiveSquareCore UpperTightCore GaussianUpperCore ExceptionalCore FinitePrefixCore PrimeLiftCore ArchiveCRTCore FastModCore; do
             lean -o "$f.olean" "$f.lean" | tee "$f.log"
             if grep -F sorryAx "$f.log"; then exit 1; fi
           done
