@@ -204,7 +204,13 @@ theorem hard_lambda_norm {K : Type*} [Field K] [Algebra ℚ K]
   have hiConj : c i = -i := by
     apply emb.injective
     simp [hc,hi]
-  fin_cases j <;> simp [hardLambda,hiConj] <;>
+  have hc4 : c (4 : K) = 4 := by
+    exact map_ofNat c 4
+  have hc7 : c (7 : K) = 7 := by
+    exact map_ofNat c 7
+  have hc8 : c (8 : K) = 8 := by
+    exact map_ofNat c 8
+  fin_cases j <;> simp [hardLambda,hiConj,hc4,hc7,hc8] <;>
     first
     | linear_combination -hiSq
     | linear_combination -49 * hiSq
