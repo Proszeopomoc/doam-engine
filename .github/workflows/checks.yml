@@ -31,3 +31,16 @@ jobs:
             lean "$f" | tee "$f.log"
             if grep -F 'sorryAx' "$f.log"; then exit 1; fi
           done
+      - name: Check linked joint-axis theorem and examples
+        working-directory: research/global_separation
+        run: |
+          set -euo pipefail
+          export LEAN_PATH="$PWD"
+          for f in GlobalSeparation UpperRoutesCore ConditionalUpperCore EffectiveABCOrbitCore HardABCBridge JointAxisCore; do
+            lean -o "$f.olean" "$f.lean" | tee "$f.log"
+            if grep -F sorryAx "$f.log"; then exit 1; fi
+          done
+          lean JointAxisExamples.lean | tee JointAxisExamples.log
+          if grep -F sorryAx JointAxisExamples.log; then exit 1; fi
+          grep -F 'DOAMJointAxis.hard_nonzero_of_axis' JointAxisCore.log
+          for n in 4 52 100; do grep -F "DOAMJointAxis.certificate_$n" JointAxisExamples.log; done
