@@ -27,7 +27,7 @@ jobs:
         run: |
           set -o pipefail
           lean --version
-          for f in CertificateCore.lean LiftingCore.lean GeometryCore.lean research/global_separation/CriticalAxisCore.lean; do
+          for f in CertificateCore.lean LiftingCore.lean GeometryCore.lean research/global_separation/CriticalAxisCore.lean research/global_separation/ExpandingAxisCore.lean; do
             lean "$f" | tee "$f.log"
             if grep -F 'sorryAx' "$f.log"; then exit 1; fi
           done

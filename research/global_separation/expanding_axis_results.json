@@ -1,0 +1,21 @@
+{
+  "scope": "two-prime affine axis residue, exact finite tests only",
+  "hard": {
+    "tested": 209,
+    "old_excluded": 208,
+    "new_excluded": 209,
+    "unique": 209,
+    "zero": 0
+  },
+  "hard_surviving_indices": [],
+  "dataset": {
+    "tested": 145280,
+    "old_excluded": 136389,
+    "new_excluded": 145018,
+    "unique": 145280,
+    "zero": 0
+  },
+  "unresolved_sequences": 2270,
+  "positive_zero_controls": 3,
+  "seconds": 24.97680770000443
+}
