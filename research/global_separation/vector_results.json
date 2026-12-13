@@ -1,0 +1,31 @@
+{
+  "scope": "exact vector square obstruction on finite indices; no newly solved entire sequences",
+  "hard": {
+    "tested": 209,
+    "first": 209,
+    "second": 209,
+    "union": 209,
+    "negative": 209,
+    "zero": 0
+  },
+  "dataset": {
+    "tested": 145280,
+    "first": 145237,
+    "second": 145254,
+    "union": 145279,
+    "negative": 92404,
+    "axis": 145018,
+    "combined": 145279,
+    "extra": 261,
+    "zero": 0
+  },
+  "unresolved_sequences": 2270,
+  "remaining_sample_indices": [
+    [
+      800,
+      2
+    ]
+  ],
+  "positive_zero_controls": 3,
+  "seconds": 10.008517200127244
+}
