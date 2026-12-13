@@ -1,0 +1,11 @@
+DOAM Engine 1.0.0, 2026-12-13
+DESKTOP-688UDEC; Python 3.12.10; Windows 11
+python -m unittest -v: 11 tests, 2.278 s, OK, TEST_EXIT=0
+benchmark.py: 4851 records; 1758 CERTIFIED_BY_CRITERION; 366 ZERO; 2727 UNKNOWN
+Runtime 13.038037699647248 s, BENCH_EXIT=0
+Lean version 4.35.0, eb6cafb7290e8bd5f2937522d8d804f58f02bafc
+'DOAM.finite_tail' depends on axioms: [propext, Quot.sound]
+'DOAM.local_separator' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DOAM.no_zero_from_gate' depends on axioms: [propext, Quot.sound]
+LEAN_EXIT=0
+General Gaussian lifting theorem and Python certificate translation remain unverified in Lean.

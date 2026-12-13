@@ -1,0 +1,14 @@
+name: DOAM checks
+on: [push, pull_request]
+jobs:
+  python:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python -m unittest -v
+      - run: python cli.py solve eq13 --output eq13_certificate.json
+      - run: python cli.py verify eq13 eq13_certificate.json
+      - run: python -c "import json;from doam import discover,EQ13,HARD;assert discover(EQ13)['status']=='CERTIFIED_BY_CRITERION';assert discover(HARD)['status']=='UNKNOWN'"
