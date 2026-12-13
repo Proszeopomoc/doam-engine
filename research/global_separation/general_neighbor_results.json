@@ -1,0 +1,18 @@
+{
+  "scope": "exact finite hypotheses for generic theorem; CRT bound itself is the existing Python certificate, not a fully Lean-reflected CRT proof",
+  "source": "factor_structure.json",
+  "candidate_step_digits": 5479,
+  "half_step_digits": 5478,
+  "v5_half_step": 3,
+  "half_step_mod_625": 250,
+  "lambda_mod_625": 159,
+  "lambda_power_mod_625": 1,
+  "bracket_mod_625": 375,
+  "k0_over_h_approx": 0.47718329135727616,
+  "first_pair_start_0_based": 4,
+  "first_pair_start_1_based": 5,
+  "growth_condition": "h=25*t, t>=32, k>=110*t",
+  "all_growth_hypotheses_verified_by_exact_integer_arithmetic": true,
+  "chord_exact_checks": 56,
+  "seconds": 0.022983700037002563
+}
