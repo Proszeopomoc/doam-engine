@@ -1,0 +1,58 @@
+name: Galois rational-zero bridge
+on:
+  workflow_dispatch:
+  push:
+    branches: ['research/global-separation']
+    paths:
+      - 'research/global_separation/GaloisTraceCandidate.lean'
+      - '.github/workflows/galois-bridge.yml'
+permissions:
+  contents: read
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - name: Fetch pinned Lean
+        run: |
+          set -euxo pipefail
+          curl --fail --location --retry 3 https://github.com/leanprover/lean4/releases/download/v4.34.1/lean-4.34.1-linux.tar.zst -o "$RUNNER_TEMP/lean.tar.zst"
+          tar --zstd -xf "$RUNNER_TEMP/lean.tar.zst" -C "$RUNNER_TEMP"
+          echo "$RUNNER_TEMP/lean-4.34.1-linux/bin" >> "$GITHUB_PATH"
+      - name: Prepare Mathlib project
+        run: |
+          set -euxo pipefail
+          mkdir "$RUNNER_TEMP/galois"
+          cd "$RUNNER_TEMP/galois"
+          cat > lakefile.toml <<'EOF'
+          name = "DOAMGalois"
+          version = "0.1.0"
+          [[require]]
+          name = "mathlib"
+          git = "https://github.com/leanprover-community/mathlib4.git"
+          rev = "d13f23b723b8a846827a245b89c10fc7d3f11612"
+          EOF
+          printf '%s\n' 'leanprover/lean4:v4.34.1' > lean-toolchain
+          cp "$GITHUB_WORKSPACE/research/global_separation/GaloisTraceCandidate.lean" .
+          lake update
+          test "$(git -C .lake/packages/mathlib rev-parse HEAD)" = d13f23b723b8a846827a245b89c10fc7d3f11612
+      - name: Fetch required Mathlib cache
+        working-directory: ${{ runner.temp }}/galois
+        run: |
+          lake exe cache get Mathlib.RingTheory.Trace.Basic Mathlib.Analysis.Complex.Basic Mathlib.NumberTheory.Padics.PadicVal.Basic Mathlib.Tactic
+      - name: Check Galois lemmas and axioms
+        working-directory: ${{ runner.temp }}/galois
+        run: |
+          set -euo pipefail
+          lake env lean GaloisTraceCandidate.lean | tee galois.check.log
+          if grep -F sorryAx galois.check.log; then exit 1; fi
+          grep -F 'DOAMGalois.abelian_norm_denominator' galois.check.log
+          grep -F 'DOAMGalois.no_base_cancellation' galois.check.log
+      - name: Archive Lean output
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: galois-check
+          path: ${{ runner.temp }}/galois/galois.check.log
+          if-no-files-found: ignore
