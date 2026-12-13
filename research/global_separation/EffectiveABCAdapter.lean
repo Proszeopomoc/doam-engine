@@ -13,8 +13,7 @@ abbrev abcRad := OAI.NumberTheory.ABC.radical
 
 private theorem rad_eq (n : Nat) :
     abcRad n = UniqueFactorizationMonoid.radical n := by
-  rw [Nat.radical_eq_prod_primeFactors]
-  rfl
+  exact (Nat.radical_eq_prod_primeFactors (n := n)).symm
 
 theorem actualRadicalLaws : RadicalLaws abcRad := by
   constructor
