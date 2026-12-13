@@ -1,0 +1,41 @@
+{
+  "scope": "exact quarter-turn charts, half-exponent quadratic form, self-index modulus; finite candidate tests only",
+  "small": {
+    "checked": 1000,
+    "eligible": 954,
+    "first": 439,
+    "second": 470,
+    "union": 647
+  },
+  "huge_candidates": [
+    {
+      "j": 0,
+      "index_digits": 5478,
+      "modulus_bits": 18196,
+      "modulus_sha256": "26e7b99cfb1d5169b18119e06ab210a09f8e68a661955706dcd280916543c988",
+      "norm1_residue_sha256": "1661058949cd23ded0680f87388fb68cede978fe7ded9236e2b7c71a13706c3b",
+      "norm2_residue_sha256": "04a3623e556ef039cc18902f85425d8f70e68a9a498989837ca314e53425a45f",
+      "jacobi1": -1,
+      "jacobi2": 1,
+      "jacobi_excluded": true,
+      "direct_modulus_excluded": true,
+      "direct_residue_sha256": "d537ed082f8f90495de9fa695ffc672004e5b48bbb7b976d6e7d80ae85932e2b",
+      "seconds": 68.97438070038334
+    },
+    {
+      "j": 1,
+      "index_digits": 5479,
+      "modulus_bits": 18197,
+      "modulus_sha256": "483431484c9bb7819fbc387e3623d3f94ec9f39cdfd36aa2ef56bd58766b79cc",
+      "norm1_residue_sha256": "85b347c85fcc3a27742b6b1df9a1e064d7efa3605cf4f23f09b46752145581e6",
+      "norm2_residue_sha256": "2dc3474cff608f5f644ab99e9d846159f58aa719221e6a948766262b73f3980c",
+      "jacobi1": -1,
+      "jacobi2": -1,
+      "jacobi_excluded": true,
+      "direct_modulus_excluded": true,
+      "direct_residue_sha256": "46e024c31d972900c3cf9bb4d3f943999e2405dbb53abf47c5a82af0dc0496db",
+      "seconds": 68.67513370001689
+    }
+  ],
+  "seconds": 137.80550789972767
+}
