@@ -60,7 +60,7 @@ jobs:
         run: |
           set -euo pipefail
           export LEAN_PATH="$PWD:$PWD/../.."
-          for f in ClosingCore NormClosingCore VojtaOrbitCore; do
+          for f in ClosingCore NormClosingCore VojtaOrbitCore GeometryLocalCore; do
             lean -o "$f.olean" "$f.lean" | tee "$f.log"
             if grep -F sorryAx "$f.log"; then exit 1; fi
           done

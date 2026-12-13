@@ -8,6 +8,7 @@ on:
       - 'research/global_separation/VojtaInputCandidate.lean'
       - 'research/global_separation/VojtaProbe.lean'
       - 'research/global_separation/VojtaPlaceBridge.lean'
+      - 'research/global_separation/VojtaTwoChartCandidate.lean'
       - '.github/workflows/effective-vojta.yml'
 permissions:
   contents: read
@@ -32,7 +33,7 @@ jobs:
           git -C "$RUNNER_TEMP/vojta-source" update-ref HEAD FETCH_HEAD
           python research/global_separation/prepare_vojta.py "$RUNNER_TEMP/vojta-source" "$RUNNER_TEMP/vojta-build"
           python -c "import json; d=json.load(open('$RUNNER_TEMP/vojta-build/source_manifest.json')); assert d['module_count']==1327"
-          cp research/global_separation/{VojtaInputCandidate,VojtaProbe,VojtaPlaceBridge}.lean "$RUNNER_TEMP/vojta-build/"
+          cp research/global_separation/{VojtaInputCandidate,VojtaProbe,VojtaPlaceBridge,VojtaTwoChartCandidate}.lean "$RUNNER_TEMP/vojta-build/"
       - name: Resolve pinned Mathlib
         working-directory: ${{ runner.temp }}/vojta-build
         run: |
@@ -79,6 +80,14 @@ jobs:
           lake build OAI.NumberTheory.EffectiveVojta.Contact.CountingFunction
           lake env lean VojtaPlaceBridge.lean | tee place.check.log
           if grep -F sorryAx place.check.log; then exit 1; fi
+      - name: Attempt two-chart scheme interface
+        if: always() && steps.vojta-cache.outcome == 'success'
+        working-directory: ${{ runner.temp }}/vojta-build
+        run: |
+          set -euxo pipefail
+          lake build OAI.NumberTheory.Transcendence.Deep.ProjectiveLine.Line OAI.NumberTheory.EffectiveVojta.ProjectiveSetup
+          lake env bash -c 'export LEAN_PATH="$LEAN_PATH:$PWD"; lean VojtaTwoChartCandidate.lean' | tee two-chart.check.log
+          if grep -F sorryAx two-chart.check.log; then exit 1; fi
       - name: Preserve verification logs
         if: always()
         uses: actions/upload-artifact@v4
