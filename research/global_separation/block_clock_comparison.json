@@ -1,0 +1,18 @@
+[
+  {
+    "target_exponent": 32,
+    "block_steps": 5,
+    "single_steps": 31,
+    "block_seconds": 0.08109440002590418,
+    "single_seconds": 0.38595449971035123,
+    "same_residue_and_modulus": true
+  },
+  {
+    "target_exponent": 64,
+    "block_steps": 6,
+    "single_steps": 63,
+    "block_seconds": 0.13661229982972145,
+    "single_seconds": 1.1087627997621894,
+    "same_residue_and_modulus": true
+  }
+]
