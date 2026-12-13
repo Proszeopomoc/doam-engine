@@ -40,7 +40,7 @@ jobs:
       - name: Fetch required Mathlib cache
         working-directory: ${{ runner.temp }}/galois
         run: |
-          lake exe cache get Mathlib.RingTheory.Trace.Basic Mathlib.Analysis.Complex.Basic Mathlib.NumberTheory.Padics.PadicVal.Basic Mathlib.Tactic
+          lake exe cache get Mathlib.RingTheory.Trace.Basic Mathlib.Analysis.Complex.Basic Mathlib.NumberTheory.Padics.PadicVal.Basic Mathlib.Tactic Mathlib.NumberTheory.Cyclotomic.Basic
       - name: Check Galois lemmas and axioms
         working-directory: ${{ runner.temp }}/galois
         run: |
@@ -49,6 +49,7 @@ jobs:
           if grep -F sorryAx galois.check.log; then exit 1; fi
           grep -F 'DOAMGalois.abelian_norm_denominator' galois.check.log
           grep -F 'DOAMGalois.no_base_cancellation' galois.check.log
+          grep -F 'DOAMGalois.hard_no_nonintegral_cyclotomic_relation' galois.check.log
       - name: Archive Lean output
         if: always()
         uses: actions/upload-artifact@v4
