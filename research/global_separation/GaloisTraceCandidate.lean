@@ -4,6 +4,7 @@ import Mathlib.NumberTheory.Padics.PadicVal.Basic
 import Mathlib.Tactic
 import Mathlib.NumberTheory.Cyclotomic.Basic
 import Mathlib.Analysis.Complex.Polynomial.Basic
+import Mathlib.NumberTheory.Padics.MahlerBasis
 
 /-! Galois bridge for the rational-zero obstruction.
 The cyclotomic-field instantiation and p-adic interpolation remain separate. -/
@@ -353,3 +354,139 @@ end DOAMGalois
 #print axioms DOAMGalois.exists_complex_conjugation
 #print axioms DOAMGalois.exists_hard_cyclotomic_embedding
 #print axioms DOAMGalois.hard_no_nonintegral_without_embedding
+
+
+namespace DOAMGalois
+
+open Filter Topology
+local instance : Fact (Nat.Prime 7) := ⟨by decide⟩
+
+-- Mahler binomial interpolation of a principal unit, in any complete
+-- nonarchimedean normed field over the 7-adic integers.
+noncomputable def principalInterp
+    {L : Type*} [NormedField L] [Algebra ℤ_[7] L]
+    [IsBoundedSMul ℤ_[7] L] (q : L) : C(ℤ_[7], L) :=
+  PadicInt.mahlerSeries (fun n : ℕ => (q-1)^n)
+
+theorem principalInterp_nat
+    {L : Type*} [NormedField L] [Algebra ℤ_[7] L]
+    [IsBoundedSMul ℤ_[7] L] [IsUltrametricDist L] [CompleteSpace L]
+    (q : L) (hq : ‖q-1‖ < 1) (n : ℕ) :
+    principalInterp q (n : ℤ_[7]) = q^n := by
+  have ht : Tendsto (fun k : ℕ => (q-1)^k) atTop (𝓝 0) :=
+    tendsto_pow_atTop_nhds_zero_of_norm_lt_one hq
+  rw [principalInterp, PadicInt.mahlerSeries_apply_nat ht (le_refl n)]
+  calc
+    (∑ k ∈ Finset.range (n+1), n.choose k • (q-1)^k) =
+        (q-1+1)^n := by
+      rw [add_pow]
+      apply Finset.sum_congr rfl
+      intro k hk
+      simp [nsmul_eq_mul, mul_comm]
+    _ = q^n := by rw [sub_add_cancel]
+
+-- Dense natural numbers uniquely determine the continuous multiplicative
+-- interpolation. No p-adic logarithm or exponential identity is assumed.
+theorem interp_add
+    {L : Type*} [NormedField L]
+    (q : L) (f : C(ℤ_[7], L))
+    (hf : ∀ n : ℕ, f (n : ℤ_[7]) = q^n) (x y : ℤ_[7]) :
+    f (x+y) = f x * f y := by
+  refine PadicInt.denseRange_natCast.induction_on x ?_ ?_
+  · exact isClosed_eq (f.continuous.comp (continuous_id.add continuous_const))
+      (f.continuous.mul continuous_const)
+  · intro n
+    refine PadicInt.denseRange_natCast.induction_on y ?_ ?_
+    · exact isClosed_eq (f.continuous.comp (continuous_const.add continuous_id))
+        (continuous_const.mul f.continuous)
+    · intro m
+      rw [← Nat.cast_add, hf, hf, hf, pow_add]
+
+theorem interp_mul_nat
+    {L : Type*} [NormedField L]
+    (q : L) (f : C(ℤ_[7], L))
+    (hf : ∀ n : ℕ, f (n : ℤ_[7]) = q^n) (n : ℕ) (x : ℤ_[7]) :
+    f ((n : ℤ_[7])*x) = (f x)^n := by
+  induction n with
+  | zero =>
+    simpa using hf 0
+  | succ n ih =>
+    rw [Nat.cast_succ,add_mul,one_mul,interp_add q f hf,ih,pow_succ]
+
+theorem interp_int
+    {L : Type*} [NormedField L]
+    (q : L) (f : C(ℤ_[7], L))
+    (hf : ∀ n : ℕ, f (n : ℤ_[7]) = q^n) (A : ℤ) :
+    f (A : ℤ_[7]) = q^A := by
+  have h0 : f 0 = 1 := by simpa using hf 0
+  have hneg (x : ℤ_[7]) : f (-x) = (f x)⁻¹ := by
+    have H := interp_add q f hf (-x) x
+    rw [neg_add_cancel,h0] at H
+    have hn : f x ≠ 0 := by
+      intro h
+      rw [h,mul_zero] at H
+      exact zero_ne_one H
+    calc
+      f (-x) = f (-x) * (f x * (f x)⁻¹) := by rw [mul_inv_cancel₀ hn,mul_one]
+      _ = (f x)⁻¹ := by rw [← mul_assoc,← H,one_mul]
+  cases A with
+  | ofNat n => simpa using hf n
+  | negSucc n =>
+    change f (-(↑(n+1) : ℤ_[7])) = q^(-((n+1:ℕ):ℤ))
+    rw [hneg,hf,zpow_neg,zpow_natCast]
+
+-- If x = 4+48*alpha is the rational number A/B, clear the denominator
+-- in the actual 7-adic integers, not merely in a formal exponent ring.
+theorem hard_rational_index
+    (α : ℤ_[7]) (A : ℤ) (B : ℕ) (hB : 0 < B)
+    (h : (4:ℚ_[7]) + 48*(α:ℚ_[7]) = (A:ℚ_[7])/(B:ℚ_[7])) :
+    ((4*B : ℕ) : ℤ_[7]) + ((48*B : ℕ) : ℤ_[7])*α = (A:ℤ_[7]) := by
+  have hBq : (B:ℚ_[7]) ≠ 0 := by exact_mod_cast hB.ne'
+  have H := (eq_div_iff hBq).mp h
+  apply Subtype.coe_injective
+  push_cast
+  linear_combination H
+
+-- The exact identity needed by the already verified Galois obstruction.
+theorem hard_interp_power
+    {L : Type*} [NormedField L] (lam : L)
+    (f : C(ℤ_[7], L))
+    (hf : ∀ n : ℕ, f (n : ℤ_[7]) = (lam^48)^n)
+    (α : ℤ_[7]) (A : ℤ) (B : ℕ)
+    (hidx : ((4*B : ℕ) : ℤ_[7]) + ((48*B : ℕ) : ℤ_[7])*α = (A:ℤ_[7])) :
+    (lam^4 * f α)^(48*B) = lam^(48*A) := by
+  calc
+    _ = (lam^48)^(4*B) * (f α)^(48*B) := by
+      rw [mul_pow]
+      have hp : (lam^4)^(48*B) = (lam^48)^(4*B) := by
+        rw [← pow_mul,← pow_mul]
+        congr 1
+        omega
+      rw [hp]
+    _ = f ((4*B : ℕ) : ℤ_[7]) * f (((48*B : ℕ) : ℤ_[7])*α) := by
+      rw [hf,interp_mul_nat (lam^48) f hf]
+    _ = f (((4*B : ℕ) : ℤ_[7]) + ((48*B : ℕ) : ℤ_[7])*α) :=
+      (interp_add (lam^48) f hf _ _).symm
+    _ = (lam^48)^A := by rw [hidx,interp_int (lam^48) f hf]
+    _ = lam^(48*A) := by
+      rw [show lam^ (48:ℕ) = lam^(48:ℤ) by norm_num,← zpow_mul]
+
+-- End-to-end identity for the Mahler interpolant at a rational index.
+theorem hard_mahler_power
+    {L : Type*} [NormedField L] [Algebra ℤ_[7] L]
+    [IsBoundedSMul ℤ_[7] L] [IsUltrametricDist L] [CompleteSpace L]
+    (lam : L) (hunit : ‖lam^48-1‖ < 1)
+    (α : ℤ_[7]) (A : ℤ) (B : ℕ) (hB : 0 < B)
+    (h : (4:ℚ_[7]) + 48*(α:ℚ_[7]) = (A:ℚ_[7])/(B:ℚ_[7])) :
+    (lam^4 * principalInterp (lam^48) α)^(48*B) = lam^(48*A) :=
+  hard_interp_power lam _ (principalInterp_nat _ hunit) α A B
+    (hard_rational_index α A B hB h)
+
+end DOAMGalois
+#print axioms DOAMGalois.principalInterp_nat
+#print axioms DOAMGalois.interp_add
+#print axioms DOAMGalois.interp_mul_nat
+#print axioms DOAMGalois.interp_int
+#print axioms DOAMGalois.hard_rational_index
+#print axioms DOAMGalois.hard_interp_power
+#print axioms DOAMGalois.hard_mahler_power
