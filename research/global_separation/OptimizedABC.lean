@@ -56,8 +56,8 @@ theorem sharper_triple (k : Nat) (hk : 1024 ≤ k) (hz : hard (2*k)=0) :
   exact ⟨a,b,c,ha,hb,hab,hcop,height_at_zero k c Hheight,Hheight,Hrad⟩
 
 -- Exact integer certificate for the tiny but positive exponential margin.
-theorem numeric_margin : 2*5^5000 < (65:Nat)^1928 := by
-  norm_num
+set_option exponentiation.threshold 6000 in
+theorem numeric_margin : 2*5^5000 < (65:Nat)^1928 := by decide
 
 theorem log_margin : (1/4:ℝ) < 964*Real.log 65-2500*Real.log 5 := by
   have h : (2:ℝ)*5^5000 < 65^1928 := by exact_mod_cast numeric_margin
