@@ -1,0 +1,79 @@
+name: EffectiveVojta bounded probe (research)
+on:
+  workflow_dispatch:
+  push:
+    branches: ['research/global-separation']
+    paths:
+      - 'research/global_separation/prepare_vojta.py'
+      - 'research/global_separation/VojtaInputCandidate.lean'
+      - 'research/global_separation/VojtaProbe.lean'
+      - '.github/workflows/effective-vojta.yml'
+permissions:
+  contents: read
+concurrency:
+  group: effective-vojta-${{ github.ref }}
+  cancel-in-progress: false
+jobs:
+  probe:
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    steps:
+      - uses: actions/checkout@v4
+      - name: Fetch pinned Lean and sources
+        shell: bash
+        run: |
+          set -euxo pipefail
+          curl --fail --location --retry 3 https://github.com/leanprover/lean4/releases/download/v4.34.1/lean-4.34.1-linux.tar.zst -o "$RUNNER_TEMP/lean.tar.zst"
+          tar --zstd -xf "$RUNNER_TEMP/lean.tar.zst" -C "$RUNNER_TEMP"
+          echo "$RUNNER_TEMP/lean-4.34.1-linux/bin" >> "$GITHUB_PATH"
+          git init "$RUNNER_TEMP/vojta-source"
+          git -C "$RUNNER_TEMP/vojta-source" fetch --depth=1 https://github.com/openai/math.git 0a7d702ba75db81ba09de7600adeefcd637588c1
+          git -C "$RUNNER_TEMP/vojta-source" update-ref HEAD FETCH_HEAD
+          python research/global_separation/prepare_vojta.py "$RUNNER_TEMP/vojta-source" "$RUNNER_TEMP/vojta-build"
+          python -c "import json; d=json.load(open('$RUNNER_TEMP/vojta-build/source_manifest.json')); assert d['module_count']==1327"
+          cp research/global_separation/{VojtaInputCandidate,VojtaProbe}.lean "$RUNNER_TEMP/vojta-build/"
+      - name: Resolve pinned Mathlib
+        working-directory: ${{ runner.temp }}/vojta-build
+        run: |
+          set -euxo pipefail
+          lake update
+          test "$(git -C .lake/packages/mathlib rev-parse HEAD)" = d13f23b723b8a846827a245b89c10fc7d3f11612
+          lake exe cache get
+      - name: Restore compiled Vojta dependencies
+        id: vojta-cache
+        uses: actions/cache/restore@v4
+        with:
+          path: ${{ runner.temp }}/vojta-build/.lake/build
+          key: effective-vojta-linux-v4341-0a7d702-d13f23b-v1
+      - name: Build and type-check actual finite payload
+        working-directory: ${{ runner.temp }}/vojta-build
+        run: |
+          set -euxo pipefail
+          lake build OAI.NumberTheory.EffectiveVojta.Problem
+          lake env lean -o VojtaInputCandidate.olean VojtaInputCandidate.lean | tee input.check.log
+          if grep -F sorryAx input.check.log; then exit 1; fi
+      - name: Build actual solver
+        working-directory: ${{ runner.temp }}/vojta-build
+        run: |
+          set -euxo pipefail
+          lake build OAI.NumberTheory.EffectiveVojta.Main
+      - name: Save compiled Vojta dependencies
+        if: steps.vojta-cache.outputs.cache-hit != 'true'
+        uses: actions/cache/save@v4
+        with:
+          path: ${{ runner.temp }}/vojta-build/.lake/build
+          key: effective-vojta-linux-v4341-0a7d702-d13f23b-v1
+      - name: Attempt bounded solver probe (not a geometric certificate)
+        working-directory: ${{ runner.temp }}/vojta-build
+        run: |
+          set -euxo pipefail
+          lake env bash -c 'export LEAN_PATH="$LEAN_PATH:$PWD"; timeout 180 lean VojtaProbe.lean' | tee probe.check.log
+          if grep -F sorryAx probe.check.log; then exit 1; fi
+          grep -E 'NO_CANDIDATE_IN_16_STEPS|CANDIDATE_CUT at step' probe.check.log
+      - name: Preserve verification logs
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: vojta-probe-logs
+          path: ${{ runner.temp }}/vojta-build/*.check.log
+          if-no-files-found: ignore

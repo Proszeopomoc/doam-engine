@@ -51,6 +51,16 @@ jobs:
         run: |
           set -euo pipefail
           export LEAN_PATH="$PWD:$PWD/../.."
-          lean ConcreteArchiveNative.lean | tee ConcreteArchiveNative.log
+          lean -o ConcreteArchiveNative.olean ConcreteArchiveNative.lean | tee ConcreteArchiveNative.log
           if grep -F sorryAx ConcreteArchiveNative.log; then exit 1; fi
           grep -F 'DOAMConcreteArchive.no_zero_below' ConcreteArchiveNative.log
+
+      - name: Verify Step 7 conditional closure
+        working-directory: research/global_separation
+        run: |
+          set -euo pipefail
+          export LEAN_PATH="$PWD:$PWD/../.."
+          for f in ClosingCore NormClosingCore; do
+            lean -o "$f.olean" "$f.lean" | tee "$f.log"
+            if grep -F sorryAx "$f.log"; then exit 1; fi
+          done
