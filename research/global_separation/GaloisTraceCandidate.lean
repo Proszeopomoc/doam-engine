@@ -246,10 +246,11 @@ theorem hard_no_nonintegral_cyclotomic_relation
     algebraMap K E (algebraMap ℚ K ((A:ℚ)/(B:ℚ))) +
       ∑ j, algebraMap K E (hardCoeff i j) * x j ≠ 0 := by
   letI : IsGalois ℚ K := IsCyclotomicExtension.isGalois {48*B} ℚ K
-  letI : IsMulCommutative (K ≃ₐ[ℚ] K) :=
-    IsCyclotomicExtension.isMulCommutative {48*B} ℚ K
   have hcomm (σ : K ≃ₐ[ℚ] K) (t : K) : σ (c t) = c (σ t) := by
-    exact congrArg (fun f : K ≃ₐ[ℚ] K => f t) (mul_comm σ c)
+    have hmul : σ * c = c * σ := by
+      obtain ⟨⟨h⟩⟩ := IsCyclotomicExtension.isMulCommutative {48*B} ℚ K
+      exact h σ c
+    exact congrArg (fun f : K ≃ₐ[ℚ] K => f t) hmul
   have hA : A ≠ 0 := by
     intro h
     apply hdiv
