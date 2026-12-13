@@ -129,3 +129,40 @@ end DOAMGalois
 #print axioms DOAMGalois.val65
 #print axioms DOAMGalois.rational_norm_denominator
 #print axioms DOAMGalois.abelian_norm_denominator
+
+namespace DOAMGalois
+
+-- Both components in a single theorem. K is the cyclotomic base,
+-- E the splitting field. The power and roots-of-unity assumptions
+-- express precisely the remaining interpolation/cyclotomic interface.
+theorem no_nonintegral_radical_relation
+    {K E : Type*} [Field K] [Algebra ℚ K] [CharZero K]
+    [FiniteDimensional ℚ K] [IsGalois ℚ K]
+    [Field E] [Algebra K E] [FiniteDimensional K E] [IsGalois K E]
+    (emb : K →+* ℂ) (c : K ≃ₐ[ℚ] K)
+    (hc : ∀ x, emb (c x)=conj (emb x))
+    (hcomm : ∀ (σ : K ≃ₐ[ℚ] K) x, σ (c x)=c (σ x))
+    (A : ℤ) (B : ℕ) (hB : 0<B) (hdiv : ¬ (B:ℤ) ∣ A)
+    {ι : Type*} [Fintype ι]
+    (a : K) (ha : a ≠ 0) (coeff lam : ι → K) (x : ι → E)
+    (hx : ∀ i, x i ≠ 0)
+    (hnorm : ∀ i, lam i * c (lam i) = algebraMap ℚ K 65)
+    (hpow : ∀ i, (x i)^(48*B)=algebraMap K E ((lam i)^(48*A)))
+    (hroots : ∀ z : E, z^(48*B)=1 → z ∈ Set.range (algebraMap K E)) :
+    algebraMap K E a + ∑ i, algebraMap K E (coeff i)*x i ≠ 0 := by
+  apply no_base_cancellation a ha coeff x
+  intro i
+  apply trace_zero_of_radical (x i) (hx i) (48*B) ((lam i)^(48*A)) (hpow i) hroots
+  intro hmem
+  obtain ⟨r,hr⟩ := hmem
+  have H : r^(48*B)=(lam i)^(48*A) := by
+    apply (algebraMap K E).injective
+    rw [map_pow,hr,hpow]
+  have Hc := congrArg c H
+  rw [map_pow,map_zpow] at Hc
+  have Hn : (r*c r)^(48*B) = algebraMap ℚ K ((65:ℚ)^(48*A)) := by
+    rw [mul_pow,H,Hc,← mul_zpow,hnorm,map_zpow]
+  exact hdiv (abelian_norm_denominator emb c hc hcomm r A B hB Hn)
+
+end DOAMGalois
+#print axioms DOAMGalois.no_nonintegral_radical_relation
