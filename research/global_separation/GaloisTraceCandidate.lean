@@ -162,10 +162,21 @@ theorem no_nonintegral_radical_relation
   have H : r^(48*B)=(lam i)^(48*A) := by
     apply (algebraMap K E).injective
     rw [map_pow,hr,hpow]
+  have Hc0 : (c r)^(48*B)=c ((lam i)^(48*A)) := by
+    simpa only [map_pow] using congrArg (fun y : K => c y) H
   have Hc : (c r)^(48*B)=(c (lam i))^(48*A) := by
-    simpa only [map_pow,map_zpow] using congrArg (fun y : K => c y) H
+    calc
+      (c r)^(48*B) = c ((lam i)^(48*A)) := Hc0
+      _ = (c (lam i))^(48*A) := by
+        first
+        | exact map_zpow₀ c (lam i) (48*A)
+        | exact map_zpow₀ c.toRingEquiv.toRingHom (lam i) (48*A)
+        | exact map_zpow c.toRingEquiv.toRingHom (lam i) (48*A)
   have Hn : (r*c r)^(48*B) = algebraMap ℚ K ((65:ℚ)^(48*A)) := by
-    rw [mul_pow,H,Hc,← mul_zpow,hnorm,map_zpow]
+    rw [mul_pow,H,Hc,← mul_zpow,hnorm]
+    first
+    | exact (map_zpow₀ (algebraMap ℚ K) (65:ℚ) (48*A)).symm
+    | exact (map_zpow (algebraMap ℚ K) (65:ℚ) (48*A)).symm
   exact hdiv (abelian_norm_denominator emb c hc hcomm r A B hB Hn)
 
 end DOAMGalois
