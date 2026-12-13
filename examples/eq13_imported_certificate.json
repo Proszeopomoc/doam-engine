@@ -1,0 +1,39 @@
+{
+  "engine": "1.1.0",
+  "status": "CERTIFIED_BY_CRITERION",
+  "certificate": {
+    "modulus": 2640,
+    "start": 64,
+    "period": 10560,
+    "primes": [
+      23
+    ],
+    "sequence_sha256": "3a38b0220f5c0f45159e6b422103ff2b540a8e39f6a05be22fb2d5e9a1e27623"
+  },
+  "covered_tail_residues": 4,
+  "generalized_lean": "UNVERIFIED",
+  "work_units": 20216,
+  "mode": "gaussian_decomposition",
+  "terms": [
+    [
+      [
+        2,
+        0
+      ],
+      [
+        -4,
+        7
+      ]
+    ],
+    [
+      [
+        4,
+        0
+      ],
+      [
+        8,
+        1
+      ]
+    ]
+  ]
+}

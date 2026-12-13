@@ -1,0 +1,134 @@
+{
+  "status": "NO_CONCLUSION",
+  "rows": [
+    {
+      "modulus": 5,
+      "prefix": 0,
+      "period": 5,
+      "survivors": 2,
+      "tested": 5,
+      "eliminated": 3
+    },
+    {
+      "modulus": 7,
+      "prefix": 0,
+      "period": 7,
+      "survivors": 4,
+      "tested": 7,
+      "eliminated": 3
+    },
+    {
+      "modulus": 8,
+      "prefix": 0,
+      "period": 1,
+      "survivors": 1,
+      "tested": 1,
+      "eliminated": 0
+    },
+    {
+      "modulus": 11,
+      "prefix": 0,
+      "period": 55,
+      "survivors": 35,
+      "tested": 55,
+      "eliminated": 20
+    },
+    {
+      "modulus": 13,
+      "prefix": 0,
+      "period": 13,
+      "survivors": 13,
+      "tested": 13,
+      "eliminated": 0
+    },
+    {
+      "modulus": 16,
+      "prefix": 0,
+      "period": 2,
+      "survivors": 2,
+      "tested": 2,
+      "eliminated": 0
+    },
+    {
+      "modulus": 17,
+      "prefix": 0,
+      "period": 17,
+      "survivors": 17,
+      "tested": 17,
+      "eliminated": 0
+    },
+    {
+      "modulus": 19,
+      "prefix": 0,
+      "period": 285,
+      "survivors": 159,
+      "tested": 285,
+      "eliminated": 126
+    },
+    {
+      "modulus": 23,
+      "prefix": 0,
+      "period": 253,
+      "survivors": 143,
+      "tested": 253,
+      "eliminated": 110
+    },
+    {
+      "modulus": 25,
+      "prefix": 0,
+      "period": 25,
+      "survivors": 10,
+      "tested": 25,
+      "eliminated": 15
+    },
+    {
+      "modulus": 29,
+      "prefix": 0,
+      "period": 203,
+      "survivors": 117,
+      "tested": 203,
+      "eliminated": 86
+    },
+    {
+      "modulus": 31,
+      "prefix": 0,
+      "period": 620,
+      "survivors": 340,
+      "tested": 620,
+      "eliminated": 280
+    },
+    {
+      "modulus": 37,
+      "prefix": 0,
+      "period": 111,
+      "survivors": 55,
+      "tested": 111,
+      "eliminated": 56
+    },
+    {
+      "modulus": 41,
+      "prefix": 0,
+      "period": 205,
+      "survivors": 123,
+      "tested": 205,
+      "eliminated": 82
+    },
+    {
+      "modulus": 43,
+      "prefix": 0,
+      "period": 3311,
+      "survivors": 1729,
+      "tested": 3311,
+      "eliminated": 1582
+    },
+    {
+      "modulus": 47,
+      "prefix": 0,
+      "period": 2162,
+      "survivors": 1104,
+      "tested": 2162,
+      "eliminated": 1058
+    }
+  ],
+  "work_units": 7275
+}

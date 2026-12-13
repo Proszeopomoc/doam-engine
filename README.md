@@ -1,9 +1,13 @@
-# DOAM Engine 1.0.0 (research release)
+# DOAM Engine 1.1.0 (research release)
 
 Private, reproducible discrete orbital analysis engine. Author: Michal Machura.
 This release is a working solver for a restricted family of integer linear
 recurrences, not a general Skolem decision procedure or a general reachability
 solver. No external Python dependencies.
+
+## Version 1.1.0
+
+See [RELEASE_V11.md](RELEASE_V11.md) for the new general Lean lifting and geometry lemmas, recurrence importer, optional multi-anchor search, and exact benchmark. Full end-to-end certificate reflection and split-prime Hensel construction are still pending.
 
 ## Input and commands
 
@@ -44,12 +48,12 @@ the search. No floating-point angles or approximate cancellations are used.
 
 * ZERO: exact witness index where u(n)=0.
 * CERTIFIED_BY_CRITERION: checked all finite premises of the exact mathematical
-  criterion (see METHOD.md); the generalized lifting theorem and Python-to-Lean
+  criterion (see METHOD.md); the full generalized certificate implication and Python-to-Lean
   certificate translation are not yet machine-checked in Lean.
 * UNKNOWN: bounded search failed or the supplied certificate failed verification.
   Never means zero-free.
 
-The solver searches one anchor prime at a time; the verifier supports a
+By default the solver searches one anchor prime at a time; optional --multi searches pairs. The verifier supports a
 certificate covering residues with up to four anchor primes. It also checks
 pure modular exclusion certificates with no anchor prime. It shares root
 trajectories and phase patterns across batches. The budget counts scanned
@@ -59,7 +63,7 @@ The search deliberately does not implement full cyclotomic cancellation,
 general characteristic-root decomposition, nonlinear systems, physical orbital
 mechanics or Keplerian reachability.
 
-## Verified baseline (2026-12-13)
+## Historical v1.0.0 baseline (2026-12-13)
 
 On DESKTOP-688UDEC, Python 3.12.10:
 - 11/11 unit tests, exit 0.

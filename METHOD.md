@@ -46,3 +46,7 @@ The Frobenius/Hensel/binomial argument above and correspondence from the
 Python verifier to all premises are mathematical arguments, not fully
 formalized in Lean in this release. The Python certificate verifier is not
 a trusted Lean kernel; tests are not a substitute for that missing work.
+
+## Version 1.1 formalization update
+
+LiftingCore.lean now proves the general Gaussian lifting, periodic phase alignment under explicit hypotheses and exact group cancellation. GeometryCore.lean proves the square obstruction. Split-prime Hensel construction and Python-to-Lean end-to-end reflection remain open. See RELEASE_V11.md.

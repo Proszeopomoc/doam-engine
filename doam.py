@@ -4,7 +4,7 @@ from dataclasses import dataclass, asdict
 from functools import lru_cache
 from math import gcd, isqrt, lcm
 import hashlib, json
-VERSION = "1.0.0"
+VERSION = "1.1.0"
 G = tuple[int, int]
 Term = tuple[G, G]
 UNITS = ((1,0),(0,1),(-1,0),(0,-1))
