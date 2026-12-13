@@ -36,7 +36,7 @@ jobs:
         run: |
           set -euo pipefail
           export LEAN_PATH="$PWD:$PWD/../.."
-          lean -o ../../LiftingCore.olean ../../LiftingCore.lean
+          (cd ../.. && lean -o LiftingCore.olean LiftingCore.lean)
           for f in GlobalSeparation UpperRoutesCore ConditionalUpperCore EffectiveABCOrbitCore HardABCBridge JointAxisCore NeighborAxisCore GeneralNeighborCore RationalCircleCore VectorCore ProjectiveSquareCore UpperTightCore GaussianUpperCore ExceptionalCore FinitePrefixCore PrimeLiftCore ArchiveCRTCore FastModCore; do
             lean -o "$f.olean" "$f.lean" | tee "$f.log"
             if grep -F sorryAx "$f.log"; then exit 1; fi
