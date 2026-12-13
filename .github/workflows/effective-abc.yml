@@ -5,6 +5,7 @@ on:
     paths:
       - 'research/global_separation/EffectiveABCAdapter.lean'
       - 'research/global_separation/OptimizedABC.lean'
+      - 'research/global_separation/UpperTightCore.lean'
       - 'research/global_separation/prepare_abc.py'
       - 'research/global_separation/HardABCBridge.lean'
       - '.github/workflows/effective-abc.yml'
@@ -33,7 +34,7 @@ jobs:
           python research/global_separation/prepare_abc.py "$RUNNER_TEMP/abc-source" "$RUNNER_TEMP/abc-build"
           python -c "import json; d=json.load(open('$RUNNER_TEMP/abc-build/source_manifest.json')); assert d['module_count']==569"
           mkdir "$RUNNER_TEMP/doam-bridge"
-          cp research/global_separation/{GlobalSeparation,UpperRoutesCore,ConditionalUpperCore,EffectiveABCOrbitCore,HardABCBridge,EffectiveABCAdapter,OptimizedABC}.lean "$RUNNER_TEMP/doam-bridge/"
+          cp research/global_separation/{GlobalSeparation,UpperRoutesCore,ConditionalUpperCore,EffectiveABCOrbitCore,HardABCBridge,UpperTightCore,EffectiveABCAdapter,OptimizedABC}.lean "$RUNNER_TEMP/doam-bridge/"
       - name: Resolve pinned Mathlib
         working-directory: ${{ runner.temp }}/abc-build
         run: |
@@ -79,7 +80,7 @@ jobs:
             set -euo pipefail
             cd "$RUNNER_TEMP/doam-bridge"
             export LEAN_PATH="$LEAN_PATH:$PWD"
-            for f in GlobalSeparation UpperRoutesCore ConditionalUpperCore EffectiveABCOrbitCore HardABCBridge; do
+            for f in GlobalSeparation UpperRoutesCore ConditionalUpperCore EffectiveABCOrbitCore HardABCBridge UpperTightCore; do
               lean -o "$f.olean" "$f.lean" | tee "$f.check.log"
               if grep -F sorryAx "$f.check.log"; then exit 1; fi
             done
@@ -107,6 +108,7 @@ jobs:
             lean OptimizedABC.lean | tee optimized.check.log
             if grep -F sorryAx optimized.check.log; then exit 1; fi
             grep -F "DOAMOptimizedABC.hard_optimized_upper" optimized.check.log
+            grep -F "DOAMOptimizedABC.hard_tight_upper" optimized.check.log
           '
       - name: Preserve verification logs
         if: always()

@@ -1,4 +1,5 @@
 import EffectiveABCAdapter
+import UpperTightCore
 
 set_option maxHeartbeats 10000000
 set_option maxRecDepth 20000
@@ -161,3 +162,48 @@ end DOAMOptimizedABC
 #print axioms DOAMOptimizedABC.numeric_margin
 #print axioms DOAMOptimizedABC.improved_log_gap
 #print axioms DOAMOptimizedABC.hard_optimized_upper
+
+namespace DOAMOptimizedABC
+open GlobalSeparation DOAMEffectiveABC
+
+noncomputable def Htight : Nat :=
+  OAI.NumberTheory.ABC.Effective.heightThreshold (80/699:ℝ)
+
+theorem integerThresholdTight (a b c : Nat) (ha : 0<a) (hb : 0<b)
+    (hadd : a+b=c) (hcop : a.gcd b=1) (hh : 4^Htight≤c) :
+    c^619 < (abcRad (a*b*c))^699 := by
+  have hc : 0<(c:ℝ) := by exact_mod_cast (show 0<c by omega)
+  have hr : 0<(abcRad (a*b*c):ℝ) := by
+    rw [show abcRad (a*b*c) = UniqueFactorizationMonoid.radical (a*b*c) by
+      exact (Nat.radical_eq_prod_primeFactors (n := a*b*c)).symm]
+    exact_mod_cast Nat.radical_pos (a*b*c)
+  have hp : (4:ℝ)^Htight≤(c:ℝ) := by exact_mod_cast hh
+  have h4 : 1≤Real.log 4 := by
+    rw [show (4:ℝ)=2^2 by norm_num,Real.log_pow]
+    have h2 := Real.log_two_gt_d9
+    norm_num at *
+    linarith
+  have hlog : (Htight:ℝ)≤Real.log c := by
+    calc
+      _ ≤ (Htight:ℝ)*Real.log 4 := by
+        simpa using mul_le_mul_of_nonneg_left h4 (Nat.cast_nonneg Htight : (0:ℝ)≤Htight)
+      _ = Real.log ((4:ℝ)^Htight) := by rw [Real.log_pow]
+      _ ≤ _ := Real.log_le_log (by positivity) hp
+  have habc := OAI.NumberTheory.ABC.Effective.log_radical_bound
+    (80/699:ℝ) (by norm_num) (by norm_num) a b c ha hb hadd hcop hlog
+  by_contra hn
+  have hle : (abcRad (a*b*c):ℝ)^699 ≤ (c:ℝ)^619 := by
+    exact_mod_cast (Nat.le_of_not_gt hn)
+  have hlogs := Real.log_le_log (pow_pos hr _) hle
+  rw [Real.log_pow,Real.log_pow] at hlogs
+  norm_num at habc hlogs
+  linarith
+
+theorem hard_tight_upper (n : Nat) (hn : max 2147483648 Htight≤n) :
+    hard n ≠ 0 :=
+  DOAMUpperTight.hard_upper_from_tight_abc abcRad actualRadicalLaws Htight
+    integerThresholdTight n hn
+
+end DOAMOptimizedABC
+#print axioms DOAMOptimizedABC.integerThresholdTight
+#print axioms DOAMOptimizedABC.hard_tight_upper
