@@ -1,0 +1,44 @@
+{
+  "scope": "application of externally verified EffectiveABC theorem; local arithmetic only",
+  "source": "https://math.mit.edu/~drew/abc/",
+  "source_commit": "0a7d702ba75d",
+  "eta": "1/10",
+  "upper_bound_exclusive_symbolic": "2^(2^(3*2^32000000))",
+  "lower_bound_digits": 5478,
+  "lower_bound_bit_length": 18198,
+  "interval_closed": false,
+  "phase_diagnostics": [
+    {
+      "n": 52,
+      "actual_distance_log10": 0.29947665962184544,
+      "zero_distance_log10": -46.917135912606085,
+      "ratio_log10": 47.21661257222793
+    },
+    {
+      "n": 100,
+      "actual_distance_log10": 0.28707739994528936,
+      "zero_distance_log10": -90.17015616377688,
+      "ratio_log10": 90.45723356372217
+    },
+    {
+      "n": 1000,
+      "actual_distance_log10": -0.35213911625771743,
+      "zero_distance_log10": -904.9346614511142,
+      "ratio_log10": 904.5825223348564
+    },
+    {
+      "n": 2048,
+      "actual_distance_log10": 0.2778046516461927,
+      "zero_distance_log10": -1854.6584589688405,
+      "ratio_log10": 1854.9362636204867,
+      "hypothetical_zero_radical_gap": true
+    },
+    {
+      "n": 4096,
+      "actual_distance_log10": 0.25521710049588364,
+      "zero_distance_log10": -3710.7113075803786,
+      "ratio_log10": 3710.9665246808745,
+      "hypothetical_zero_radical_gap": true
+    }
+  ]
+}
