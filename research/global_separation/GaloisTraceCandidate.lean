@@ -79,8 +79,10 @@ theorem norm_rational_of_pow
     rw [← map_pow,hp,σ.commutes]
   have hpos : emb (x*c x) = ((‖emb x‖^2 : ℝ) : ℂ) := by
     rw [map_mul,hc,Complex.mul_conj']
+    exact (Complex.ofReal_pow _ _).symm
   have hposσ : emb (σ (x*c x)) = ((‖emb (σ x)‖^2 : ℝ) : ℂ) := by
     rw [map_mul,hcomm,map_mul,hc,Complex.mul_conj']
+    exact (Complex.ofReal_pow _ _).symm
   have H := congrArg emb (hσ.trans hp.symm)
   simp only [map_pow,hpos,hposσ] at H
   have Hreal : (‖emb (σ x)‖^2)^m=(‖emb x‖^2)^m := by exact_mod_cast H
@@ -94,8 +96,10 @@ theorem val65 : padicValRat 5 (65:ℚ)=1 := by
   have h13 : padicValRat 5 (13:ℚ)=0 := by
     rw [show (13:ℚ)=(13:ℕ) by norm_num,padicValRat.of_nat]
     exact_mod_cast (padicValNat.eq_zero_of_not_dvd (p:=5) (n:=13) (by decide))
+  have h5 : padicValRat 5 (5:ℚ)=1 := by
+    simpa only [Nat.cast_ofNat] using (padicValRat.self (p:=5) (by decide))
   rw [show (65:ℚ)=5*13 by norm_num,padicValRat.mul (by norm_num) (by norm_num),
-    padicValRat.self (by decide),h13,add_zero]
+    h5,h13,add_zero]
 
 -- Apply the 5-adic valuation to the rational norm. The extra 48
 -- from the interpolation cancels, including signed exponents A.
@@ -158,8 +162,8 @@ theorem no_nonintegral_radical_relation
   have H : r^(48*B)=(lam i)^(48*A) := by
     apply (algebraMap K E).injective
     rw [map_pow,hr,hpow]
-  have Hc := congrArg c H
-  rw [map_pow,map_zpow] at Hc
+  have Hc : (c r)^(48*B)=(c (lam i))^(48*A) := by
+    simpa only [map_pow,map_zpow] using congrArg (fun y : K => c y) H
   have Hn : (r*c r)^(48*B) = algebraMap ℚ K ((65:ℚ)^(48*A)) := by
     rw [mul_pow,H,Hc,← mul_zpow,hnorm,map_zpow]
   exact hdiv (abelian_norm_denominator emb c hc hcomm r A B hB Hn)
