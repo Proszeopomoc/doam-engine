@@ -3,6 +3,7 @@ import Mathlib.Analysis.Complex.Basic
 import Mathlib.NumberTheory.Padics.PadicVal.Basic
 import Mathlib.Tactic
 import Mathlib.NumberTheory.Cyclotomic.Basic
+import Mathlib.Analysis.Complex.Polynomial.Basic
 
 /-! Galois bridge for the rational-zero obstruction.
 The cyclotomic-field instantiation and p-adic interpolation remain separate. -/
@@ -273,3 +274,82 @@ end DOAMGalois
 #print axioms DOAMGalois.hard_lambda_norm
 #print axioms DOAMGalois.cyclotomic_roots_in_range
 #print axioms DOAMGalois.hard_no_nonintegral_cyclotomic_relation
+
+
+namespace DOAMGalois
+
+-- Construct the conjugation automorphism from normality and a complex embedding.
+theorem exists_complex_conjugation
+    {K : Type*} [Field K] [Algebra ℚ K] [FiniteDimensional ℚ K]
+    [IsGalois ℚ K] :
+    ∃ (emb : K →+* ℂ) (c : K ≃ₐ[ℚ] K),
+      ∀ t, emb (c t) = conj (emb t) := by
+  let f : K →ₐ[ℚ] ℂ := IsAlgClosed.lift
+  letI : Algebra K ℂ := f.toRingHom.toAlgebra
+  letI : IsScalarTower ℚ K ℂ := IsScalarTower.of_algebraMap_eq
+    (fun q => (f.commutes q).symm)
+  let g : ℂ ≃ₐ[ℚ] ℂ := Complex.conjAe.restrictScalars ℚ
+  let c : K ≃ₐ[ℚ] K := g.restrictNormal K
+  refine ⟨f.toRingHom, c, ?_⟩
+  intro t
+  exact g.restrictNormal_commutes K t
+
+-- The cyclotomic base contains a preimage of the imaginary unit
+-- because 4 divides 48B.
+theorem exists_hard_cyclotomic_embedding
+    {K : Type*} [Field K] [Algebra ℚ K] [FiniteDimensional ℚ K]
+    (B : ℕ) (hB : 0 < B) [IsCyclotomicExtension {48*B} ℚ K] :
+    ∃ (emb : K →+* ℂ) (c : K ≃ₐ[ℚ] K) (i : K),
+      (∀ t, emb (c t) = conj (emb t)) ∧ emb i = Complex.I := by
+  letI : IsGalois ℚ K := IsCyclotomicExtension.isGalois {48*B} ℚ K
+  obtain ⟨emb, c, hc⟩ := exists_complex_conjugation (K:=K)
+  letI : Algebra K ℂ := emb.toAlgebra
+  have h4 : Complex.I ^ 4 = 1 := by
+    rw [show (4:ℕ) = 2*2 by decide, pow_mul, Complex.I_sq]
+    norm_num
+  have hp : Complex.I ^ (48*B) = 1 := by
+    rw [show 48*B = 4*(12*B) by omega, pow_mul, h4, one_pow]
+  obtain ⟨i,hi⟩ := cyclotomic_roots_in_range (K:=K) (E:=ℂ)
+    (48*B) (Nat.mul_pos (by decide) hB) Complex.I hp
+  exact ⟨emb,c,i,hc,hi⟩
+
+-- Either choice of square root of -1 can be sent to Complex.I.
+-- Hence the obstruction is independent of the chosen Gaussian orientation.
+theorem hard_no_nonintegral_without_embedding
+    {K E : Type*} [Field K] [Algebra ℚ K] [CharZero K]
+    [FiniteDimensional ℚ K] [Field E] [Algebra K E]
+    [FiniteDimensional K E] [IsGalois K E]
+    (A : ℤ) (B : ℕ) (hB : 0 < B) (hdiv : ¬ (B:ℤ) ∣ A)
+    [IsCyclotomicExtension {48*B} ℚ K]
+    (i : K) (hi : i^2 = -1) (x : Fin 4 → E)
+    (hx : ∀ j, x j ≠ 0)
+    (hpow : ∀ j, (x j)^(48*B) =
+      algebraMap K E ((hardLambda i j)^(48*A))) :
+    algebraMap K E (algebraMap ℚ K ((A:ℚ)/(B:ℚ))) +
+      ∑ j, algebraMap K E (hardCoeff i j) * x j ≠ 0 := by
+  letI : IsGalois ℚ K := IsCyclotomicExtension.isGalois {48*B} ℚ K
+  obtain ⟨emb,c,hc⟩ := exists_complex_conjugation (K:=K)
+  have he : (emb i)^2 = -1 := by
+    rw [← map_pow,hi,map_neg,map_one]
+  have hz : (emb i - Complex.I)*(emb i + Complex.I) = 0 := by
+    calc
+      _ = (emb i)^2 - Complex.I^2 := by ring
+      _ = 0 := by rw [he,Complex.I_sq,sub_self]
+  rcases mul_eq_zero.mp hz with h | h
+  · exact hard_no_nonintegral_cyclotomic_relation A B hB hdiv
+      emb c hc i (sub_eq_zero.mp h) x hx hpow
+  · have hn : emb i = -Complex.I := eq_neg_of_add_eq_zero_left h
+    let emb' : K →+* ℂ := (starRingEnd ℂ).comp emb
+    have hc' (t : K) : emb' (c t) = conj (emb' t) := by
+      change conj (emb (c t)) = conj (conj (emb t))
+      rw [hc]
+    have hi' : emb' i = Complex.I := by
+      change conj (emb i) = Complex.I
+      simp [hn]
+    exact hard_no_nonintegral_cyclotomic_relation A B hB hdiv
+      emb' c hc' i hi' x hx hpow
+
+end DOAMGalois
+#print axioms DOAMGalois.exists_complex_conjugation
+#print axioms DOAMGalois.exists_hard_cyclotomic_embedding
+#print axioms DOAMGalois.hard_no_nonintegral_without_embedding
