@@ -583,3 +583,67 @@ already-planned S-part adapter. The next genuinely new
 ingredient must control the full three-term contact
 with an effective bound, rather than a pairwise form or
 an artificially dominant term with the zero case removed.
+
+
+## Effective matching audit — actual cross-pair cofactors
+
+CI 49314496335 (job 151740675208): EXPLICIT AXIOM AUDIT
+138/138 PASS; contact13_from_half_Spart uses only standard axioms.
+Verified baseline blob e826aa1f8b32f158b1f5409b602f5991f132320b.
+
+Read Bajpai--Bennett, Effective S-unit equations beyond three terms:
+Newman's conjecture, Acta Arithmetica 214 (2024), 421--458,
+DOI 10.4064/aa230725-14-9, arXiv:2308.05162, pp.2 and 7,
+Theorems 1 and 6. The latter accommodates moving coefficients of
+polynomial size in logarithmic height, so the coefficient n itself
+is not the decisive obstruction. But S in their theorem contains
+at most three places; our Gaussian field needs one complex and
+four distinct finite places (over 5 and 13). Conjugation cannot
+identify these places for the product formula. The theorem does
+not apply directly.
+
+More specifically, their matching step needs a pair whose sum
+can be rescaled by an S-unit to give a coefficient of small height.
+At n=4 mod240 (necessary at a zero by the already verified
+mod48 and mod5 gates), write
+  D_U=34 U^n+(4-i)conj(U)^n,
+  D_V=34 conj(V)^n+(4-i)V^n.
+Define a=N(D_U), b=N(D_V)/5.
+Exact modular computation gives
+  a=133 mod325,
+  N(D_V)=190 mod325,
+  b=38 mod65.
+Hence gcd(a,65)=gcd(b,65)=1, and
+  a>=841*5^n,  5*b>=841*13^n.
+The Gaussian norm of a cross-pair grouped along V is 13^n*a;
+along U it is 5^(n+1)*b. Conjugate pairs have the same norms.
+For any Gaussian S-unit used to rescale either of these cross
+pair sums, its rational norm has prime support only {5,13}.
+The numerator of the reduced rational norm of the resulting
+coefficient is therefore divisible by a or b respectively.
+By h(N(c))<=2h(c), the logarithmic height of that coefficient
+is at least (log a)/2 or (log b)/2, growing linearly in n.
+This rules out small-height matching of THESE FOUR cross pairs
+even if an arbitrary S-unit (not merely one original power) is
+used. No claim about all conceivable nonlinear transformations.
+
+This is a stronger obstruction than the previous one moving-base
+height test, but NOT an effective upper bound for the recurrence.
+The local dominant profiles also explain why the matching
+pigeonhole is not automatic: at each of the four finite places
+two exponential terms and the unit coefficient n are large;
+at the complex place all four exponentials are large. There
+are five places and distinct profiles. Need a genuinely different
+argument for an effective bound on the actual three-term contact.
+Do not add an ineffective theorem as a global axiom.
+
+Added three candidate Lean lemmas to the existing file:
+match_phase_mod, match_den_norm_mod, match_cross_cofactors.
+Commit 00aedc854afe3f0f6b2f6a02c26e82f32e1e9302,
+blob 150c77a80fec55437da8a7e22d409f63b7dd8789.
+They prove the exact arithmetic and lower bounds, NOT the
+general height inequalities or the published S-unit theorem.
+Independent modular computation checked n=4,244,484 mod325;
+all phase and norm residues agree. Await strict CI result
+before accepting the three new lemmas.
+No effective tail cutoff, no global nonvanishing proof found.
