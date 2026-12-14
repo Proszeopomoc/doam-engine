@@ -1477,3 +1477,20 @@ is a direct match and promises effective constants; no numerical
 constant or external theorem formalized here. Both constants
 <=2^37750 would suffice against archive. Next task explicit
 Vojta encoding/height bound. No claim of global proof.
+
+
+## Classical toric slope and external dependency risk audit
+
+See TORIC_SLOPE_RISK_AUDIT.md. Goel version Dec14 uses
+OpenAI Vojta Theorem A; Alpoege statements-only Dec7 not
+accepted. No effective numerical constant for our pair.
+Brownawell-Masser on the 5 function-field S-units gives
+curve deg(x)+deg(y)<=36*(2g-2+s) off exceptional rulings.
+Classical slope candidate 1/72; precise Lean geometry still
+open. Conditional arithmetic endgame requires one additive
+constant C<=2^37761 including normalization offsets. Then
+n/36<=log n+2+C contradicts archive. No actual C obtained.
+Finite 10-partition checks PASS. ToricSlopeArithmetic 3
+candidate lemmas, CI 49382757847 pending; prior six-lemma
+toric-height CI 49378129425 not yet completed. No new axioms,
+no global nonvanishing claim. No new prime search.
