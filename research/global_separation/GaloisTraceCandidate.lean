@@ -1610,7 +1610,12 @@ theorem hard_generator_order
     apply orderOf_eq_of_pow_and_pow_div_prime (by decide) hη
     intro p hp hd
     have hp48 : p ≤ 48 := Nat.le_of_dvd (by decide) hd
-    interval_cases p <;> first | exact h24 | exact h16 | norm_num at hp hd
+    have hprime48 : ∀ k : Fin 49, k.val.Prime → k.val ∣ 48 →
+        k.val = 2 ∨ k.val = 3 := by decide +kernel
+    have hp23 : p = 2 ∨ p = 3 := hprime48 ⟨p,by omega⟩ hp hd
+    rcases hp23 with rfl | rfl
+    · exact h24
+    · exact h16
   refine ⟨hη,?_⟩
   intro k hk
   rw [← hord]
