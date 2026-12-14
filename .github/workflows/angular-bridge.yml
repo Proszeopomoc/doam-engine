@@ -15,6 +15,7 @@ on:
       - 'research/global_separation/EffectiveABCOrbitCore.lean'
       - 'research/global_separation/HardABCBridge.lean'
       - 'research/global_separation/FinitePrefixCore.lean'
+      - 'research/global_separation/FastModCore.lean'
       - 'research/global_separation/JointAxisCore.lean'
       - 'research/global_separation/NeighborAxisCore.lean'
 permissions:
@@ -36,10 +37,10 @@ jobs:
           set -euo pipefail
           mkdir "$RUNNER_TEMP/bridge"
           cp LiftingCore.lean "$RUNNER_TEMP/bridge/"
-          cp research/global_separation/{GlobalSeparation,UpperRoutesCore,ConditionalUpperCore,EffectiveABCOrbitCore,HardABCBridge,FinitePrefixCore,PrimeLiftCore,JointAxisCore,NeighborAxisCore,ArchiveCRTCore,AngularFermatBridge}.lean "$RUNNER_TEMP/bridge/"
+          cp research/global_separation/{GlobalSeparation,UpperRoutesCore,ConditionalUpperCore,EffectiveABCOrbitCore,HardABCBridge,FinitePrefixCore,FastModCore,PrimeLiftCore,JointAxisCore,NeighborAxisCore,ArchiveCRTCore,AngularFermatBridge}.lean "$RUNNER_TEMP/bridge/"
           cd "$RUNNER_TEMP/bridge"
           export LEAN_PATH=.
-          for m in LiftingCore GlobalSeparation UpperRoutesCore ConditionalUpperCore EffectiveABCOrbitCore HardABCBridge FinitePrefixCore PrimeLiftCore JointAxisCore NeighborAxisCore ArchiveCRTCore; do
+          for m in LiftingCore GlobalSeparation UpperRoutesCore ConditionalUpperCore EffectiveABCOrbitCore HardABCBridge FinitePrefixCore FastModCore PrimeLiftCore JointAxisCore NeighborAxisCore ArchiveCRTCore; do
             lean -o "$m.olean" "$m.lean" | tee "$m.log"
             if grep -F sorryAx "$m.log"; then exit 1; fi
           done

@@ -1,4 +1,5 @@
 import ArchiveCRTCore
+import FastModCore
 
 /-! Finite angular-scale bridge for the actual New Hard recurrence.
 Uses the previously proved Gaussian lifting and exact original readout.
@@ -244,6 +245,59 @@ theorem hard_angular_exact_depth
   exact ⟨r,hr,hd,hf,scaled_fermat_exact_depth p e (j:Int)
     (correction (4+48*r)) hj' hn' hunit hf⟩
 
+
+-- Coprimality removes the p-power from the exponent. It does NOT
+-- imply that the remaining cofactor is divisible or not divisible by d.
+theorem order_cancel_prime_power (p d t e : Nat)
+    (hc : Nat.Coprime d p) : d ∣ p^e*t ↔ d ∣ t := by
+  induction e with
+  | zero => simp
+  | succ e ih =>
+    rw [Nat.pow_succ, show p^e*p*t=p*(p^e*t) by ac_rfl]
+    constructor
+    • intro h
+      exact ih.mp (hc.dvd_of_dvd_mul_left h)
+    • intro h
+      obtain ⟨k,hk⟩ := ih.mpr h
+      exact ⟨p*k,by rw [hk]; ac_rfl⟩
+
+def orderAuditReadout (q : Int) (n : Nat) : Int :=
+  ((n:Int)+68*(DOAMFastMod.fastG q ⟨8,1⟩ n).re+
+    2*(GlobalSeparation.mul ⟨4,1⟩ (DOAMFastMod.fastG q ⟨-4,7⟩ n)).re)%q
+
+theorem order_audit_readout_correct (q : Int) (n : Nat) :
+    orderAuditReadout q n=GlobalSeparation.hard n%q := by
+  rw [← DOAMFinitePrefix.mhard_correct]
+  simp only [orderAuditReadout,DOAMFinitePrefix.mhard,DOAMFastMod.fastG_correct,
+    DOAMFinitePrefix.mgp_correct]
+
+-- The counterexample concerns LOCAL congruences, NOT an actual zero.
+-- p=10007, theta=(-5+12*i)/13 represented by (5388,3080).
+theorem order_suggestion_local_witness :
+    let j : Nat := 11426053302681203335
+    j%10007=0 ∧ j%100140049=93095121 ∧
+    j%1300=435 ∧ j%7=2 ∧ j%17=12 ∧
+    GlobalSeparation.hard (4+48*j)%100140049=0 ∧
+    DOAMFastMod.fastG 10007 ⟨5388,3080⟩ (48*j)=⟨3992,7851⟩ := by
+  dsimp only
+  rw [← order_audit_readout_correct]
+  decide +kernel
+
+theorem order_suggestion_theta_coordinates :
+    (13*5388:Int)%10007=(-5:Int)%10007 ∧
+    (13*3080:Int)%10007=(12:Int)%10007 ∧
+    (5388^2+3080^2:Int)%10007=1 ∧
+    DOAMFastMod.fastG 10007 ⟨5388,3080⟩ 139=⟨1,0⟩ ∧
+    (⟨5388,3080⟩:GlobalSeparation.G)≠⟨1,0⟩ := by decide +kernel
+
+-- Elementary trial-division certificates for the two primes used.
+-- This statement checks all divisors through floor(sqrt(p)).
+theorem order_suggestion_trial_division :
+    (List.range 101).all (fun n => decide (n<2 ∨ 10007%n≠0))=true ∧
+    (List.range 12).all (fun n => decide (n<2 ∨ 139%n≠0))=true ∧
+    (100:Nat)^2<10007 ∧ 10007<101^2 ∧
+    (11:Nat)^2<139 ∧ 139<12^2 := by decide +kernel
+
 end DOAMAngularBridge
 
 #print axioms DOAMAngularBridge.hard_correction
@@ -258,3 +312,9 @@ end DOAMAngularBridge
 #print axioms DOAMAngularBridge.scaled_fermat_exact_depth
 #print axioms DOAMAngularBridge.hard_angular_small_representative
 #print axioms DOAMAngularBridge.hard_angular_exact_depth
+
+#print axioms DOAMAngularBridge.order_cancel_prime_power
+#print axioms DOAMAngularBridge.order_audit_readout_correct
+#print axioms DOAMAngularBridge.order_suggestion_local_witness
+#print axioms DOAMAngularBridge.order_suggestion_theta_coordinates
+#print axioms DOAMAngularBridge.order_suggestion_trial_division
