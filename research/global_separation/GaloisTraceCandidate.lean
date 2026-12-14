@@ -1765,3 +1765,161 @@ theorem hard_twist_gauss48_period :
 end DOAMGalois
 #print axioms DOAMGalois.hard_twist_const48_table
 #print axioms DOAMGalois.hard_twist_gauss48_period
+
+
+namespace DOAMGalois
+open Polynomial
+local instance : Fact (Nat.Prime 7) := ⟨by decide⟩
+
+-- Use the integral cyclotomic order, not a homomorphism from a field
+-- of characteristic zero to a ring of characteristic 48.
+def hardPhi24 (R : Type*) [CommRing R] : R[X] := X^8-X^4+1
+
+theorem hard_phi24_eq_cyclotomic :
+    hardPhi24 ℤ = cyclotomic 24 ℤ := by
+  have H := cyclotomic_expand_eq_cyclotomic (p := 2) (n := 6)
+    (by decide : Nat.Prime 2) (by decide : 2 ∣ 6) ℤ
+  have H' := cyclotomic_expand_eq_cyclotomic (p := 2) (n := 12)
+    (by decide : Nat.Prime 2) (by decide : 2 ∣ 12) ℤ
+  change expand ℤ 2 (cyclotomic 6 ℤ) = cyclotomic 12 ℤ at H
+  change expand ℤ 2 (cyclotomic 12 ℤ) = cyclotomic 24 ℤ at H'
+  rw [← H',← H,cyclotomic_six]
+  simp [hardPhi24,map_sub,map_add,map_pow,expand_X]
+  ring
+
+theorem hard_phi24_monic (R : Type*) [CommRing R] [Nontrivial R] :
+    (hardPhi24 R).Monic := by
+  unfold hardPhi24
+  have h : (X^8-(X^4-1) : R[X]).Monic := by
+    apply (monic_X_pow 8).sub_of_left
+    calc
+      degree (X^4-1 : R[X]) ≤ max (degree (X^4 : R[X])) (degree (1:R[X])) := degree_sub_le _ _
+      _ < degree (X^8 : R[X]) := by simp
+  convert h using 1 <;> ring
+
+-- An exact algebraic zero vanishes already in the integral cyclotomic order.
+-- The evaluation is injective because Phi_24 is the minimal polynomial.
+theorem hard_order_eval_injective
+    {L : Type*} [Field L] [CharZero L] (z : L) (hz : IsPrimitiveRoot z 24)
+    (hroot : (hardPhi24 ℤ).eval₂ (Int.castRingHom L) z = 0) :
+    Function.Injective (AdjoinRoot.lift (Int.castRingHom L) z hroot) := by
+  let f := AdjoinRoot.lift (Int.castRingHom L) z hroot
+  have hk (x : AdjoinRoot (hardPhi24 ℤ)) (hx : f x = 0) : x = 0 := by
+    obtain ⟨p,rfl⟩ := AdjoinRoot.mk_surjective x
+    have he : p.aeval z = 0 := by
+      change f (AdjoinRoot.mk (hardPhi24 ℤ) p) = 0 at hx
+      rw [show f (AdjoinRoot.mk (hardPhi24 ℤ) p) =
+        p.eval₂ (Int.castRingHom L) z by exact AdjoinRoot.lift_mk hroot p] at hx
+      simpa [aeval_def] using hx
+    apply AdjoinRoot.mk_eq_zero.mpr
+    have hd := minpoly.isIntegrallyClosed_dvd (hz.isIntegral (by decide : 0 < 24)) he
+    rw [hard_phi24_eq_cyclotomic,cyclotomic_eq_minpoly hz (by decide)] 
+    exact hd
+  intro a b hab
+  have H : f (a-b) = 0 := by rw [map_sub,hab,sub_self]
+  exact sub_eq_zero.mp (hk _ H)
+
+-- The canonical coefficient reduction is a ring homomorphism on the order.
+noncomputable def hardOrderReduce48 :
+    AdjoinRoot (hardPhi24 ℤ) →+* AdjoinRoot (hardPhi24 (ZMod 48)) :=
+  AdjoinRoot.map (Int.castRingHom (ZMod 48)) _ _ (by
+    rw [show (hardPhi24 ℤ).map (Int.castRingHom (ZMod 48)) =
+      hardPhi24 (ZMod 48) by simp [hardPhi24]]
+    exact dvd_rfl)
+
+-- Replace a negative phase exponent by its canonical natural representative.
+theorem hard_phase24_eq
+    {L : Type*} [Field L] (z : L) (hz : IsPrimitiveRoot z 24) (k n : ℕ) :
+    (z^k)^(4-(n:ℤ)) = z^(twistPhase24 k n) := by
+  have hzn : z ≠ 0 := by
+    intro h
+    have H := hz.pow_eq_one
+    rw [h] at H
+    norm_num at H
+  have hmul : (z^k)^(4-(n:ℤ)) = z^((k:ℤ)*(4-(n:ℤ))) := by
+    rw [← zpow_natCast,← zpow_mul]
+  rw [hmul,← zpow_natCast]
+  apply (orderOf_dvd_sub_iff_zpow_eq_zpow).mp
+  rw [← hz.eq_orderOf]
+  unfold twistPhase24
+  have hmod : (n%48:ℕ) ≤ 47 := by omega
+  have he : ((52-n%48:ℕ):ℤ) = 52-((n%48:ℕ):ℤ) := by
+    exact Int.ofNat_sub (by omega)
+  rw [Int.natCast_mod,Int.natCast_mul,he]
+  have H : (24:ℤ) ∣ (4-(n:ℤ))-(52-(n:ℤ)%48) := by omega
+  obtain ⟨a,ha⟩ := H
+  have H' : (24:ℤ) ∣ (k:ℤ)*(4-(n:ℤ))-(k:ℤ)*(52-(n:ℤ)%48) := by
+    refine ⟨(k:ℤ)*a,?_⟩
+    linear_combination (k:ℤ)*ha
+  have H'' : (24:ℤ) ∣ (k:ℤ)*(52-(n:ℤ)%48) -
+      ((k:ℤ)*(52-(n:ℤ)%48))%24 := by omega
+  have HH := dvd_add H' H''
+  convert HH using 1 <;> ring
+
+-- Ordinary nonnegative powers only; valid over every commutative ring.
+def hardRingLambda {R : Type*} [CommRing R] (i : R) : Fin 4 → R :=
+  ![8+i,8-i,-4+7*i,-4-7*i]
+
+def hardRingCoeff {R : Type*} [CommRing R] (i : R) : Fin 4 → R :=
+  ![34,34,4+i,4-i]
+
+def hardTwistRelation {R : Type*} [CommRing R] (z : R) (n : ℕ) : R :=
+  (n:R) + ∑ j : Fin 4, hardRingCoeff (-z^6) j *
+    ((hardRingLambda (-z^6) j)^n * z^(twistPhase24 (hardTwistExponent24 j) n))
+
+theorem map_hardTwistRelation
+    {R S : Type*} [CommRing R] [CommRing S] (f : R →+* S) (z : R) (n : ℕ) :
+    f (hardTwistRelation z n) = hardTwistRelation (f z) n := by
+  unfold hardTwistRelation
+  rw [map_add,map_natCast,map_sum]
+  congr 1
+  apply Finset.sum_congr rfl
+  intro j _
+  fin_cases j <;> simp [hardRingLambda,hardRingCoeff]
+
+-- This is the actual bridge from the zero equation to the finite order.
+theorem hard_twist_zero_reduces48
+    {L : Type*} [Field L] [CharZero L] (z : L) (hz : IsPrimitiveRoot z 24)
+    (n : ℕ) (hzero : hardTwistRelation z n = 0) :
+    hardTwistRelation (AdjoinRoot.root (hardPhi24 (ZMod 48))) n = 0 := by
+  have hr : (hardPhi24 ℤ).eval₂ (Int.castRingHom L) z = 0 := by
+    simpa [hardPhi24,eval₂_sub,eval₂_add,eval₂_X_pow] using hard_twist24_polynomial z hz
+  let f := AdjoinRoot.lift (Int.castRingHom L) z hr
+  have hf : f (AdjoinRoot.root (hardPhi24 ℤ)) = z := AdjoinRoot.lift_root hr
+  have H : hardTwistRelation (AdjoinRoot.root (hardPhi24 ℤ)) n = 0 := by
+    apply hard_order_eval_injective z hz hr
+    change f (hardTwistRelation (AdjoinRoot.root (hardPhi24 ℤ)) n) = f 0
+    rw [map_hardTwistRelation,hf,hzero,map_zero]
+  have H' := congrArg (fun x => hardOrderReduce48 x) H
+  rw [map_hardTwistRelation,map_zero] at H'
+  simpa [hardOrderReduce48] using H'
+
+theorem hard_mahler_zero_reduces48
+    {L : Type*} [NormedField L] [CharZero L] [NormedAlgebra ℚ_[7] L]
+    [Algebra ℤ_[7] L] [IsBoundedSMul ℤ_[7] L]
+    [IsUltrametricDist L] [CompleteSpace L]
+    (i : L) (hi : i^2 = -1) (α : ℤ_[7]) (n : ℕ)
+    (h : (4:ℚ_[7]) + 48*(α:ℚ_[7]) = (n:ℚ_[7]))
+    (hz : hardMahlerF i α = 0) :
+    hardTwistRelation (AdjoinRoot.root (hardPhi24 (ZMod 48))) n = 0 := by
+  obtain ⟨z,hz24,hzi,H⟩ := hard_mahler_primitive_twist24 i hi α n h
+  apply hard_twist_zero_reduces48 z hz24
+  rw [H] at hz
+  have hi' : i = -z^6 := by rw [hzi,neg_neg]
+  rw [hi'] at hz
+  unfold hardTwistRelation
+  rw [← hz]
+  congr 1
+  apply Finset.sum_congr rfl
+  intro j _
+  rw [hard_phase24_eq z hz24]
+  fin_cases j <;> rfl
+
+end DOAMGalois
+#print axioms DOAMGalois.hard_phi24_eq_cyclotomic
+#print axioms DOAMGalois.hard_phi24_monic
+#print axioms DOAMGalois.hard_order_eval_injective
+#print axioms DOAMGalois.hard_phase24_eq
+#print axioms DOAMGalois.map_hardTwistRelation
+#print axioms DOAMGalois.hard_twist_zero_reduces48
+#print axioms DOAMGalois.hard_mahler_zero_reduces48
