@@ -720,3 +720,77 @@ The complete pair matching audit is finished mathematically;
 do not continue trying different pairs. The remaining problem
 is a genuinely joint restriction on the three-term local
 contact, not rearrangement of the same terms.
+
+
+## Literature formalization checkpoint: quantitative cutoff and simultaneous systems
+
+CI 49327314499, job 151786588809, EXPLICIT AXIOM AUDIT 143/143
+PASS. Only propext, Classical.choice, Quot.sound. Verified source
+blob 35f830f8baa92910e342550d86e2dfd88ad63d48.
+
+Reopened original publications (not summaries):
+Bugeaud--Evertse, Mathematika 63 (2017), 840--851, Theorem 1.1,
+PDF p.3, Theorem 3.1 p.7:
+https://pub.math.leidenuniv.nl/~evertsejh/16-LinRecBuEv.pdf
+Bajpai--Bennett, Acta Arithmetica 214 (2024), 421--458,
+Theorem 6 and section 3, pp.7--9 in arXiv:2308.05162v1:
+https://arxiv.org/pdf/2308.05162
+Section 3 uses simultaneous linear S-unit equations, full rank
+of every m-column restriction, and matching criterion (11)
+(N-m-1)*|S| < 2*N. It also explicitly warns that rank can be
+lost after matching, so counting alone is not enough.
+
+1. Stronger concrete adapter for the known asymptotic S-part theorem.
+With epsilon=3/5 (delta=0), its local conclusion is exactly
+  13^(5*v13(a_k)) <= a_k^3
+where a_k=N(contactS13(k)), n=2*k.
+At a hypothetical zero this contradicts the integer inequality
+  (1521*65^n)^3 < 13^(5*n).
+The latter starts at n=73 (fails at 72) and holds thereafter,
+since 13^5=371293 > 65^3=274625; even n>=74 suffices.
+No real-power approximations are needed. On the gate n=4+48*j
+the adapter applies for j>=2. A prefix certificate through
+4+48*K and this bound for all j>=K, K>=2, together imply global
+nonvanishing. The external S-part theorem gives an existential
+K, not its effective numerical value. The arithmetic 74 is NOT
+an unconditional cutoff for zeros.
+
+2. Apply section 3 to the actual normalized polynomial equation
+  F=34XY+(4+i)X+(4-i)Y+34+nZ=0,
+X=U^n/conj(U)^n, Y=V^n/conj(V)^n, Z=1/(conj(U)^n*conj(V)^n).
+Multiplication by X^a Y^b, 0<=a,b<=d, produces (d+1)^2
+rows and (d+2)^2+(d+1)^2 distinct formal monomials (the Z layer
+is separate). With five places (one complex, four split-prime
+places), criterion (11) fails for every d>=0:
+  2*N <= 5*(N-m-1).
+This is a finite-dimensional combinatorial obstruction, not
+a global impossibility of simultaneous-equation approaches.
+
+More generally, if N>=m+5 and the row space of a proposed lifted
+matrix contains a nonzero combination supported on <=5 columns,
+then at least m columns are zero for that combination. Choosing
+those columns exhibits a nontrivial left-kernel vector, violating
+the full-column-rank requirement. This argument is invariant
+under invertible row operations. It rules out invoking that
+specific rank criterion merely by adding monomial multiples
+of the original sparse five-term equation with such a gap.
+It does NOT exclude arbitrary nonlinear transformations, nor
+all alternative hypotheses of the literature.
+
+Added five candidate Lean statements in commit
+f494a6680e48025e94e6ca9f4c22264e1762ec67:
+literature_three_fifths_margin,
+literature_three_fifths_excludes_zero,
+literature_cutoff_closes,
+literature_sparse_row_obstruction,
+literature_xy_shift_grid_fails.
+Source blob 8891c5fb29f82f9d9ba801bd43401db7c743056c.
+Strict CI 49329403811 (148 theorems expected), pending.
+The full Bugeaud--Evertse and Bajpai--Bennett theorems have not
+been formally proved in Lean; the consequences and rank condition
+are explicit. No new axiom, no sorry, no global solution claimed.
+A fresh check of the announced Alpoge result finds statements
+without published proofs; not used as a theorem. Next useful
+route must supply additional independent constraints or an
+effective bound for the actual norm, not just enlarge a sparse
+system by multiplying its existing row.
