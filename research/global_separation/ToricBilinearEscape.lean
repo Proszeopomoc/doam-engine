@@ -118,7 +118,8 @@ theorem row_escape (a c x u : G) (hb : Bez x u) (hu : 0<N u)
     · have J := Nat.mul_le_mul_left (N u) (show 1≤N z by omega)
       simp only [Nat.mul_one] at J
       omega
-  have ha0 : a=zero := (N_zero a).mp (by omega)
+  have haN : N a=0 := by rw [H,hz0,Nat.mul_zero]
+  have ha0 : a=zero := (N_zero a).mp haN
   have hc0 : N c*N u=0 := by
     have H := congrArg N hz
     rw [ha0] at H
