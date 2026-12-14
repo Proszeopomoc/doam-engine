@@ -62,6 +62,26 @@ jobs:
           grep -F 'DOAMGalois.exists_generator_lift' galois.check.log
           grep -F 'DOAMGalois.hard_mahler_explicit_twists' galois.check.log
           grep -F 'DOAMGalois.hard_mahler_common_twist' galois.check.log
+          grep -F 'DOAMGalois.hard_generator_order' galois.check.log
+          grep -F 'DOAMGalois.hard_mahler_primitive_twist24' galois.check.log
+          grep -F 'DOAMGalois.hard_twist24_polynomial' galois.check.log
+          grep -F 'DOAMGalois.hard_twist_const48_table' galois.check.log
+          grep -F 'DOAMGalois.hard_twist_gauss48_period' galois.check.log
+          python3 - <<'PY'
+          import re
+          from pathlib import Path
+          source = Path("GaloisTraceCandidate.lean").read_text()
+          log = Path("galois.check.log").read_text()
+          declared = {"DOAMGalois." + x for x in re.findall(r"^theorem\s+(\w+)", source, re.M)}
+          requested = set(re.findall(r"^#print axioms\s+(\S+)", source, re.M))
+          reports = re.findall(r"'([^']+)' depends on axioms: \[([^\]]*)\]", log)
+          reported = {name for name, _ in reports}
+          assert declared == requested == reported, (declared-requested, requested-reported, reported-declared)
+          allowed = {"propext", "Classical.choice", "Quot.sound"}
+          for name, axioms in reports:
+              assert set(axioms.split(", ")) <= allowed, (name, axioms)
+          print(f"EXPLICIT AXIOM AUDIT: {len(declared)} / {len(declared)} PASS")
+          PY
       - name: Archive Lean output
         if: always()
         uses: actions/upload-artifact@v4
