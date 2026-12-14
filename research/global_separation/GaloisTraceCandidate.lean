@@ -547,7 +547,12 @@ theorem hard_no_nonintegral_in_algclosed
   apply hard_no_nonintegral_without_embedding A B hB hdiv i hi y hy hypow
   apply (algebraMap E L).injective
   simp only [map_add,map_sum,map_mul,map_zero,← IsScalarTower.algebraMap_apply]
-  exact hz
+  have hrat : algebraMap E L (algebraMap ℚ E ((A:ℚ)/(B:ℚ))) =
+      algebraMap K L (algebraMap ℚ K ((A:ℚ)/(B:ℚ))) := by
+    simp only [map_div₀,map_intCast,map_natCast]
+  have hyMap (j : Fin 4) : algebraMap E L (y j) = x j := rfl
+  rw [hrat]
+  simpa only [hyMap] using hz
 
 -- Compatibility of the concrete roots and coefficients with field embeddings.
 theorem map_hardLambda {K L : Type*} [Field K] [Field L]
@@ -588,9 +593,11 @@ theorem hard_no_nonintegral_intrinsic
     rw [show 48*B = 4*(12*B) by omega,pow_mul,hi4,one_pow]
   let ii : K := ⟨i, IntermediateField.subset_adjoin ℚ _
     ⟨m, Set.mem_singleton m, hm.ne', him⟩⟩
+  have hiiMap : algebraMap K L ii = i := rfl
   have hii : ii^2 = -1 := by
     apply (algebraMap K L).injective
-    simpa only [map_pow,map_neg,map_one] using hi
+    rw [map_pow,map_neg,map_one,hiiMap]
+    exact hi
   have hpow' (j : Fin 4) : (x j)^(48*B) =
       algebraMap K L ((hardLambda ii j)^(48*A)) := by
     rw [map_zpow₀,map_hardLambda]
@@ -599,8 +606,8 @@ theorem hard_no_nonintegral_intrinsic
   intro hz
   apply H
   rw [← IsScalarTower.algebraMap_apply]
-  push_cast
-  simpa only [map_hardCoeff] using hz
+  simp only [map_div₀,map_intCast,map_natCast,map_hardCoeff,hiiMap]
+  exact hz
 
 end DOAMGalois
 #print axioms DOAMGalois.hard_no_nonintegral_in_algclosed
