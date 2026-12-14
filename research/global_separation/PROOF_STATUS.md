@@ -186,3 +186,49 @@ No new Lean theorem claimed; no change of research scope.
 Reference: Bacik et al., On the p-adic Skolem Problem, STACS 2026,
 DOI 10.4230/LIPIcs.STACS.2026.8, for distinction between p-adic
 zeros and integer zeros.
+
+
+## Bidirectional orbital reflection checkpoint (2026-12-14)
+
+User requested the same symmetry test in Lean, including inverse
+direction. GaloisTraceCandidate.lean (122/122 PASS) unchanged.
+Appended five candidate theorems to the existing OrbitalUpperProbe.lean,
+commit 668bc053f8b950b88a51730e02140ed3cd8cfad0,
+blob f05ddfe5f4378cdb6a3bbdbb9d23572761afba66.
+CI 49288912538 launched; new proof audit pending at this checkpoint.
+
+For n=2k write a=U^n, b=V^n, D(a)=34a+(4-i)conj(a).
+The two ways to group the full four exponential terms into conjugate
+pairs are W13=D(a)b and W5=a*conj(D(conj(b))).
+Both give u(n)=n+W+conj(W). Swapping the split axes preserves this
+FULL expression, not a single pair by itself.
+Allow independent conjugation of a and b and both choices of grouping
+(eight configurations). For each pair numerator W':
+  841*65^n <= N(W') <= 1521*65^n.
+If both exponents are reversed, the actual pair at -n has numerator
+W' and denominator 65^n, by z*conj(z)=N(z).
+Candidate no_same_index_isometric_transfer proves that for k>=1024
+no vector of the same norm as W' equals -n or +n*65^n.
+Thus an origin-centered isometry of one pair cannot turn the
+hypothetical full zero into a unit-part zero at the same or negative
+index. This does not exclude cancellation between both pairs or
+non-isometric or index-changing transforms.
+
+Independent exact arithmetic test: k=1,2,4,50,218,1024,1192,2048,
+all eight configurations. 64/64 annulus and target comparisons PASS,
+16/16 full decompositions PASS. These finite checks are not a Lean
+proof or an all-index zero exclusion.
+
+A stronger restriction already follows mathematically from the
+archived Lean theorem exact_norm_contacts: at a hypothetical even
+zero n, the 5-axis pair has squared norm 5^(n+1)*q, q=3 mod5.
+Its valuation is odd. A nonzero rational scale changes the valuation
+of squared norm by an even integer, and a rotation/reflection leaves
+norm unchanged. Hence even a rational similarity centered at zero
+cannot send this particular pair to a nonzero rational scalar at
+that index: the squared norm of such a scalar has even valuation.
+This deduction has not been separately formalized in the new module.
+It does not rule out a transformation using a different center,
+different index, or anisotropic map. No irrationality or upper
+bound proved. Do not equate any of these transfer obstructions with
+nonvanishing of the original full four-term sum.
