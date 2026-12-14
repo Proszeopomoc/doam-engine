@@ -1190,3 +1190,48 @@ Next work (in order):
 4. Formalize the full local Teichmuller expansion and norm
    divisibility construction. The current norm adapter is conditional
    on explicit norm inequalities. Global irrationality remains open.
+
+
+## Joint prime-phase propagation: further exact restriction
+
+After the 997 phase-table checkpoint 2a1f17efe2b51562197716327af28bcf2091a0e9,
+use the actual index gates j=435 mod1300, j=2 mod7 and j=12 mod17.
+For a phase t=r mod Lp at a necessary divisibility p^k|j,
+the original parameter lies in j=p^k*r mod (p^k*Lp).
+Two residue classes are incompatible iff their difference is
+nonzero modulo the gcd of their moduli. Also, a residue
+class forcing q^(E_q+1)|j is impossible if E_q is the
+already-certified upper exponent. If it forces q^h|j
+for a distinct q, at least one surviving q^h phase must
+be CRT-compatible. Remove incompatible phases; when every
+phase for (p,k) is gone, lower the allowed exponent to k-1.
+Inductively an actual zero survives each elimination.
+This uses no assumption that all factors are <=997 for
+the individual prime exclusions.
+
+Two nonempty rounds: 869 and 2 phase removals, respectively.
+38 additional primes are entirely excluded; final classification
+among the 165 tested primes: 118 excluded, 46 exponent <=1,
+263 exponent <=2. 343 phase classes survive.
+The joint necessary conditions further lower the maximum
+index of any hypothetical 997-smooth parameter from 743 to
+433 bits. Thus no such zero under the prior archived lower
+certificate. This is not a bound for unrestricted supports.
+For 263^2|j the sole remaining necessary class is
+j=71313239 mod99672529. In particular no claim that an actual
+zero occurs in that class.
+
+The joint script pins the prior JSON SHA256, records every
+discarded phase and its obstruction witness, and stores the
+surviving classes and exact product upper bound. Repeated on
+owner PC with exact byte-identical result to independent run.
+Script SHA256: 92f0afdda65298a8508a2d1b1cc04f234768b72f9f00b9dcd0f3fc6e06012504
+JSON SHA256: 8923c4a9e35c66e1ab84c22855f27969e2409fb6493716491f0a1011eb6bb3fb
+Run python teich_joint_phase.py after the preceding phase audit.
+
+Lean formalization of this new joint propagation remains open.
+First complete the strict audit of 6032bcc (run 49341382431),
+then reuse the generic finite phase theorem plus elementary
+CRT/divisibility adapters. Next target is a constraint
+independent of a fixed prime limit, not mere larger tables.
+No global proof or new full Lean PASS claimed.
