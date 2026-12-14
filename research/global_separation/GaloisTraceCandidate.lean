@@ -4511,3 +4511,61 @@ end DOAMGalois
 
 #print axioms DOAMGalois.teich_no_cube_263
 #print axioms DOAMGalois.teich_263_cube_excluded
+
+
+namespace DOAMGalois
+
+-- Explicit arithmetic endpoint only. These factor lists encode the audited
+-- finite caps; this does not assert that every zero parameter divides them.
+def teichInitialProduct : ℕ :=
+  ([5, 19, 31, 43, 59, 67, 83, 103, 107, 127, 131, 139,
+  149, 151, 157, 163, 167, 179, 191, 199, 211, 223, 227, 239,
+  251, 263, 263, 271, 283, 307, 311, 331, 347, 359, 367, 379,
+  383, 419, 431, 439, 443, 461, 463, 467, 479, 487, 491, 499,
+  503, 523, 547, 563, 571, 587, 599, 607, 619, 631, 641, 643,
+  647, 659, 683, 691, 719, 739, 743, 751, 761, 773, 787, 811,
+  821, 823, 827, 839, 859, 863, 883, 887, 907, 919, 947, 953,
+  967, 983, 997] : List ℕ).prod
+
+def teichJointProduct : ℕ :=
+  ([5, 59, 107, 127, 149, 163, 167, 179, 227, 263, 263, 283,
+  331, 347, 359, 367, 383, 419, 439, 443, 463, 487, 499, 523,
+  563, 571, 587, 607, 619, 631, 643, 683, 691, 719, 739, 743,
+  773, 787, 823, 827, 839, 859, 863, 887, 907, 947, 967, 983,
+  997] : List ℕ).prod
+
+theorem teich_initial_bit_budget :
+    2^736 ≤ teichInitialProduct ∧ teichInitialProduct < 2^737 ∧
+    2^742 ≤ 4+48*teichInitialProduct ∧
+    4+48*teichInitialProduct < 2^743 := by decide +kernel
+
+theorem teich_joint_bit_budget :
+    2^427 ≤ teichJointProduct ∧ teichJointProduct < 2^428 ∧
+    2^432 ≤ 4+48*teichJointProduct ∧
+    4+48*teichJointProduct < 2^433 := by decide +kernel
+
+-- The divisibility hypotheses are explicit: formal derivation of the
+-- full prime-cap tables and joint propagation remains a separate task.
+theorem teich_initial_index_bound (j : ℕ)
+    (hdiv : j ∣ teichInitialProduct) : 4+48*j < 2^743 := by
+  have hj : j ≤ teichInitialProduct :=
+    Nat.le_of_dvd (by decide +kernel) hdiv
+  exact lt_of_le_of_lt (Nat.add_le_add_left (Nat.mul_le_mul_left 48 hj) 4)
+    teich_initial_bit_budget.2.2.2
+
+theorem teich_joint_index_bound (j : ℕ)
+    (hdiv : j ∣ teichJointProduct) : 4+48*j < 2^433 := by
+  have hj : j ≤ teichJointProduct :=
+    Nat.le_of_dvd (by decide +kernel) hdiv
+  exact lt_of_le_of_lt (Nat.add_le_add_left (Nat.mul_le_mul_left 48 hj) 4)
+    teich_joint_bit_budget.2.2.2
+
+theorem teich_263_phase_link : (263*1031 : ℕ)%1441=245 := by decide
+
+end DOAMGalois
+
+#print axioms DOAMGalois.teich_initial_bit_budget
+#print axioms DOAMGalois.teich_joint_bit_budget
+#print axioms DOAMGalois.teich_initial_index_bound
+#print axioms DOAMGalois.teich_joint_index_bound
+#print axioms DOAMGalois.teich_263_phase_link

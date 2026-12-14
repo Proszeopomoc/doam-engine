@@ -1259,3 +1259,15 @@ This supersedes the earlier complete baseline of 156/156.
 The two exceptional cube declarations on commit 399fadcb
 are in separate CI 49344227820, not yet accepted. No change
 to the open global proof obligation or analytic norm gap.
+
+
+## Publication-ready local obstruction and bit arithmetic
+
+See TEICH_PUBLICATION_NOTE.md. The p=263 square phase maps
+1031 to 245 via multiplication by 263 modulo 1441. Exact
+bit lengths: j 737 and n 743 initially, j 428 and n 433 jointly.
+New Lean candidates teich_initial_bit_budget, teich_joint_bit_budget,
+teich_initial_index_bound, teich_joint_index_bound, teich_263_phase_link.
+The product index adapters have explicit divisibility hypotheses;
+no full formal prime-cap or joint propagation theorem claimed.
+Preserve strict CI audit; do not infer global nonvanishing.

@@ -300,7 +300,7 @@ From research/global_separation, with Python 3.12:
 | [teich_joint_phase.py](teich_joint_phase.py) | 92f0afdda65298a8508a2d1b1cc04f234768b72f9f00b9dcd0f3fc6e06012504 |
 | [teich_joint_phase_results.json](teich_joint_phase_results.json) | 8923c4a9e35c66e1ab84c22855f27969e2409fb6493716491f0a1011eb6bb3fb |
 | [ConcreteArchiveNative.lean](ConcreteArchiveNative.lean) | 53868a483dfb0319f41e67853e6c0263801429c1d17182a8f737025b3e48a084 |
-| [GaloisTraceCandidate.lean](GaloisTraceCandidate.lean) | ae3ca54cea2214facadd3a9b8b7c17814aa19cae58cc1e1269df3e77ea8d70a5 |
+| [GaloisTraceCandidate.lean](GaloisTraceCandidate.lean) | 70ded0b0e9891797528b6b77a635ac940a757fd2894d35a6e09e77f4b88087e0 |
 
 ## 8. Lean verification status at this checkpoint
 
@@ -321,3 +321,17 @@ From research/global_separation, with Python 3.12:
 - Neither full irrationality nor global nonvanishing has been proved.
 
 Workflow: [strict Galois audit](../../.github/workflows/galois-bridge.yml).
+
+
+## Publication example and explicit bit budgets
+
+See [TEICH_PUBLICATION_NOTE.md](TEICH_PUBLICATION_NOTE.md).
+The 1441 -> 4 -> 1 -> 0 count at p=263 is a sequence of
+local phase counts with changing coordinate t=j/263^k.
+The sole square phase 1031 maps to first-level phase 245.
+The exact bit lengths for j and n, respectively, are 737/743
+before propagation and 428/433 after propagation.
+Five new candidate Lean lemmas encode the explicit products,
+conditional index bounds and the phase coordinate link.
+Their complete formal audit is pending. The full formal
+derivation of j dividing the joint product remains open.
