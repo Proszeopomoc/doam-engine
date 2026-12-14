@@ -129,3 +129,60 @@ baseline and perform a strict axiom audit before claiming completion.
 No final contradiction has been obtained in A or B. Keep the 122
 theorems unchanged. This file records the precise distinction and
 the single open task, without adding another research branch.
+
+
+## Radix 12/60 and reflection test (2026-12-14)
+
+User requested the base-12/base-60 approach specifically for the
+remaining 7-adic zero. Keep the 122-theorem baseline unchanged.
+
+For b=10,12,60, gcd(b,7)=1. Each affine map x -> b*x+r is
+a bijection of Z_7, and a 7-adic isometry. Therefore every
+F(b*x+r) has one root (t7-r)/b. Rationality of each is equivalent
+to rationality of t7. Even if r ranges over ordinary base-b digits,
+these branches are not disjoint subsets of Z_7. Ordinary division
+into digits does not give a new exclusion of the natural root.
+The earlier 1/7 contraction is unaffected by this coordinate change.
+
+Exact diagnostic: independently lift t7 by testing all seven
+possible next digits of u(4+48*t) mod 7^k, k=1..128.
+Exactly one lift at each step. t7 mod 7^8 = 1004103.
+At precision 7^128, the least residue of t7 is
+1341981970697627608722221922731195923565733139060061055279811354635107551502977957653502986751511787288482138.
+All 10,12,60 affine branches respectively have a verified root
+modulo 7^128; all are distinct in their own transformed coordinates.
+
+A more meaningful radix change uses Q=b^ord_7(b)-1.
+For b=10,12,60 the orders are 6,6,3 and Q is respectively
+999999,2985983,215999, each of exact 7-adic valuation 1.
+Each Q is a local uniformizer, so the 7-adic root has a unique
+expansion in powers of Q with digits 0..6. Computing the first
+128 such digits by recursive division and reconstructing modulo
+7^128 gives exact agreement for all three choices.
+First 20 digits (least significant first):
+  base derived from 10: 26564621054603005314
+  base derived from 12: 22562520136326326350
+  base derived from 60: 26031663156346152414
+Nonzero digit counts: 104,103,111 respectively. These are finite
+diagnostics, not proofs of irrationality. In particular for Q>7
+a positive integer need not have a terminating restricted-digit
+Q expansion: 7 itself cannot be a finite sum of Q^j times digits
+0..6. Thus one cannot apply the ordinary base-7 termination
+criterion to these alternative digits.
+
+Joint reflection: exact arithmetic gives
+  Q12=12^12-1=8916100448255,
+  Q60=60*(60^12-1)=130606940159999999999940.
+Both have v_5=v_7=v_13=1. Hence one shared radix can organize
+the three local precisions (each power adds one digit in each field).
+But gamma5/gamma13 are distinct unit-part roots, not gamma7.
+There is no continuous unital ring map Z_5 -> Z_7 or Z_13 -> Z_7
+(since p^k tends to zero in Z_p and has 7-adic norm 1 for p=5,13).
+Finite joint congruences are compatible by CRT; at a true zero
+the split-prime contacts are finite, not equality of roots.
+A change of radix cannot turn those contacts into equality.
+No independent global separation or irrationality proof found.
+No new Lean theorem claimed; no change of research scope.
+Reference: Bacik et al., On the p-adic Skolem Problem, STACS 2026,
+DOI 10.4230/LIPIcs.STACS.2026.8, for distinction between p-adic
+zeros and integer zeros.
