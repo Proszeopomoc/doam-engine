@@ -500,3 +500,86 @@ The full Subspace Theorem and the Bugeaud--Evertse bound have
 not been formalized in this project. The only task that would
 close the gap is an effective estimate for this norm (with
 explicit usable threshold), or direct all-index exclusion.
+
+
+## Effective Baker--Yu applicability audit (2026-12-14)
+
+Verified CI 49307999293 (job 151717573189) from the fixed
+136-theorem revision: EXPLICIT AXIOM AUDIT 136/136 PASS, only
+propext, Classical.choice, Quot.sound. In CI 49308424370 the
+norm expansion contact13_norm_lrs_form separately passed the
+same axiom check. The S-part adapter failed due to a missing
+monotonicity side condition and rewriting both the norm and
+its valuation exponent. Repair commit
+d003de68ea2ea2aa62c8506577765790013ee692, blob
+e826aa1f8b32f158b1f5409b602f5991f132320b.
+CI 49314496335 launched; no new successful audit claimed yet.
+
+Literature independently rechecked:
+Bugeaud--Evertse, arXiv:1611.00485, pp.3--4, Theorems 1.1--1.4;
+the authors' revised PDF at
+https://pub.math.leidenuniv.nl/~evertsejh/16-LinRecBuEv.pdf,
+p.8, proof of Theorem 1.2 explicitly uses a NONZERO difference
+from the dominant term. Their Theorem 3.2 (Yu's p-adic
+logarithmic-form bound) includes height factors.
+Kwok Chi Chim, JNT 266 (2025), 295--349, DOI
+10.1016/j.jnt.2024.07.012, gives effective bounds for the
+difference of two powers, not this three-term cancellation.
+Bacik et al., STACS 2026, DOI 10.4230/LIPIcs.STACS.2026.8,
+does not provide an unconditional rationality decision.
+
+Concrete calculation at the split embedding i=5 mod13:
+A=8-i=3 mod13, B=-4+7i=5 mod13, c=4+i=9 mod13.
+On n=4 mod48, A^n=3 and B^n=1 mod13.
+At a hypothetical zero n=6 mod13, so the three residues of
+G13(n)=n+34*A^n+c*B^n are (6,11,9).
+The three pair sums are (4,2,7) modulo13, all nonzero.
+Thus at the required high contact none of the proper nonempty
+subsums is even divisible by 13. The small total sum cannot
+be identified with a small two-term subsum.
+
+A precise obstruction to the naive moving-base logarithmic
+form: for n>0 even write
+  A=conj(U)*conj(V), B=-U*conj(V),
+  M_n=1+(4+i)/34*(U/conj(U))^n.
+Then G13(n)/n = 1 + (34/n)*A^n*M_n.
+At the Gaussian prime conj(U)=2+i above 5 the two terms
+of M_n have valuations 0 and -n, because U and the
+coefficient (4+i)/34 are units there. Consequently
+  v_conj(U)(M_n)=-n,
+  h(M_n)>=(n/2)*log 5
+for the absolute logarithmic Weil height (degree 2).
+The latter follows directly from the contribution of the
+denominator ideal at that place. Although |M_n| in C is
+between 1-sqrt(17)/34 and 1+sqrt(17)/34, its height is
+linear, not logarithmic. Thus mere regrouping into a
+multiplicative logarithmic form with this moving base
+does not give a sublinear valuation bound by standard Yu
+estimates. This is a mathematical height calculation, not
+yet a separate Lean height theorem. It does NOT disprove
+all possible Baker--Yu strategies.
+
+Also test an apparent unique-dominant-root shortcut:
+  b_k = a_k - 68 Re((4+i)*(39-52i)^(2k))
+      = (2k)*u(2k) + 1173*4225^k.
+It has the unique dominant root 4225. If u(2k)=0 then
+b_k=1173*4225^k is supported on {3,5,13,17,23}.
+However the equality is EXACTLY equality to the dominant
+term, the case excluded at the logarithmic-form step in
+the proof of Bugeaud--Evertse Theorem 1.2. Using that proof
+to obtain an effective threshold for those exceptional
+equalities is circular: it assumes away the Skolem
+zeros of the residual sequence. The statement of the
+theorem alone must not be used to claim such a bound.
+No claim of a correction to the published theorem beyond
+identifying this limitation of its proof.
+
+Outcome: two natural reductions to available effective
+estimates do not supply a usable cutoff. Do not invent
+a constant, assume a small height of M_n, or add an
+external theorem as an axiom. Keep the 136-theorem
+verified baseline; the 138-theorem repair is solely the
+already-planned S-part adapter. The next genuinely new
+ingredient must control the full three-term contact
+with an effective bound, rather than a pairwise form or
+an artificially dominant term with the zero case removed.
