@@ -2999,3 +2999,233 @@ theorem normalized_moving_center_reflection (k q : ℕ) (swap : Bool)
 end DOAMGalois
 #print axioms DOAMGalois.normalized_contact_profile_compatible
 #print axioms DOAMGalois.normalized_moving_center_reflection
+
+
+namespace DOAMGalois
+open GlobalSeparation
+
+-- A discrete bridge using the actual Gaussian unit part, not an arbitrary
+-- contact profile. No rationality or separation hypothesis is inserted.
+def contactW13 (k : ℕ) : G :=
+  mul (den (gp U (2*k))) (gp V (2*k))
+
+def contactS13 (k : ℕ) : G :=
+  add ⟨2*(k:ℤ),0⟩ (GlobalSeparation.conj (contactW13 k))
+
+theorem contact13_norm_identity (k : ℕ) :
+    GlobalSeparation.norm (contactS13 k) =
+      2*(k:ℤ)*hard (2*k) + GlobalSeparation.norm (contactW13 k) := by
+  have H := hard_even k
+  change hard (2*k)=2*(k:ℤ)+2*(contactW13 k).re at H
+  rw [H]
+  simp only [contactS13,GlobalSeparation.norm,GlobalSeparation.conj,GlobalSeparation.add]
+  ring
+
+theorem contact13_W_norm (k : ℕ) :
+    GlobalSeparation.norm (contactW13 k) =
+      GlobalSeparation.norm (den (gp U (2*k)))*(13:ℤ)^(2*k) := by
+  unfold contactW13
+  rw [norm_mul,norm_gp]
+  rw [show GlobalSeparation.norm V=(13:ℤ) by decide]
+
+theorem contact13_W_bounds (k : ℕ) :
+    841*(65:ℤ)^(2*k) ≤ GlobalSeparation.norm (contactW13 k) ∧
+    GlobalSeparation.norm (contactW13 k) ≤ 1521*(65:ℤ)^(2*k) := by
+  have ha : GlobalSeparation.norm (gp U (2*k))=(5:ℤ)^(2*k) := by
+    rw [norm_gp,show GlobalSeparation.norm U=(5:ℤ) by decide]
+  have h13 : 0≤(13:ℤ)^(2*k) := by positivity
+  have lo := mul_le_mul_of_nonneg_right (norm_den_lower (gp U (2*k))) h13
+  have hi := mul_le_mul_of_nonneg_right (norm_den_upper (gp U (2*k))) h13
+  rw [ha] at lo hi
+  rw [contact13_W_norm]
+  have E : (5:ℤ)^(2*k)*(13:ℤ)^(2*k)=(65:ℤ)^(2*k) := by
+    rw [← mul_pow]
+    norm_num
+  constructor <;> nlinarith only [lo,hi,E]
+
+-- The factor n in the norm identity is absorbed by the same
+-- exponential margin; 26 is a deliberately conservative half-index.
+theorem contact13_arch_margin (k : ℕ) (hk : 26≤k) :
+    -(13:ℤ)^(2*k) < 2*(k:ℤ)*hard (2*k) ∧
+    2*(k:ℤ)*hard (2*k) < (13:ℤ)^(2*k) := by
+  let R : ℤ := (65:ℤ)^k
+  let x : ℤ := (contactW13 k).re
+  let y : ℤ := (contactW13 k).im
+  have hR : 0<R := by dsimp [R]; positivity
+  have H := (contact13_W_bounds k).2
+  rw [show (65:ℤ)^(2*k)=R*R by dsimp [R]; rw [show 2*k=k+k by omega,pow_add]] at H
+  change x*x+y*y≤1521*(R*R) at H
+  have hxhi : x≤39*R := by
+    by_contra h
+    have P := mul_pos (show 0<x-39*R by omega) (show 0<x+39*R by omega)
+    nlinarith only [P,H,sq_nonneg y]
+  have hxlo : -39*R≤x := by
+    by_contra h
+    have P := mul_pos (show 0< -x-39*R by omega) (show 0< -x+39*R by omega)
+    nlinarith only [P,H,sq_nonneg y]
+  have hkr : (k:ℤ)≤R := by
+    dsimp [R]
+    exact_mod_cast (Nat.le_of_lt (nat_lt_pow65 k))
+  have hk0 : 0≤(k:ℤ) := by positivity
+  have hread := hard_even k
+  change hard (2*k)=2*(k:ℤ)+2*x at hread
+  have hlow : -(80*R)≤hard (2*k) := by linarith
+  have hhigh : hard (2*k)≤80*R := by linarith
+  have L := mul_le_mul_of_nonneg_left hlow (show 0≤2*(k:ℤ) by positivity)
+  have U' := mul_le_mul_of_nonneg_left hhigh (show 0≤2*(k:ℤ) by positivity)
+  have hk2 : (k:ℤ)≤(2:ℤ)^k := by
+    exact_mod_cast (Nat.le_of_lt (nat_lt_pow2 k))
+  have hM : 2*(k:ℤ)*(80*R)≤160*(130:ℤ)^k := by
+    calc
+      _ = (k:ℤ)*(160*R) := by ring
+      _ ≤ (2:ℤ)^k*(160*R) := mul_le_mul_of_nonneg_right hk2 (by positivity)
+      _ = _ := by dsimp [R]; rw [show (130:ℤ)=2*65 by norm_num,mul_pow]; ring
+  have hg : 160*(130:ℤ)^k < (169:ℤ)^k := by
+    obtain ⟨j,hj⟩ : ∃ j : ℕ, k=26+j := ⟨k-26,by omega⟩
+    rw [hj]
+    induction j with
+    | zero => norm_num
+    | succ j ih =>
+      rw [show 26+(j+1)=26+j+1 by omega,pow_succ,pow_succ]
+      have hpos : 0<(130:ℤ)^(26+j) := by positivity
+      have P := mul_lt_mul_of_pos_right ih (show (0:ℤ)<169 by norm_num)
+      nlinarith only [P,hpos]
+  have he : (169:ℤ)^k=(13:ℤ)^(2*k) := by
+    rw [show (169:ℤ)=13^2 by norm_num,← pow_mul]
+  rw [he] at hg
+  constructor <;> nlinarith only [L,U',hM,hg]
+
+-- Exact finite certificate: divisibility of the norm by 13^n is
+-- equivalent to zero of the original recurrence, for every even n>=52.
+theorem contact13_norm_dvd_iff (k : ℕ) (hk : 26≤k) :
+    (13:ℤ)^(2*k) ∣ GlobalSeparation.norm (contactS13 k) ↔ hard (2*k)=0 := by
+  let D : ℤ := (13:ℤ)^(2*k)
+  have hD : 0<D := by dsimp [D]; positivity
+  have hW : D ∣ GlobalSeparation.norm (contactW13 k) := by
+    refine ⟨GlobalSeparation.norm (den (gp U (2*k))),?_⟩
+    rw [contact13_W_norm]
+    dsimp [D]
+    ring
+  change D ∣ GlobalSeparation.norm (contactS13 k) ↔ _
+  constructor
+  · intro h
+    have he := dvd_sub h hW
+    rw [contact13_norm_identity] at he
+    have hprod : D ∣ 2*(k:ℤ)*hard (2*k) := by
+      simpa only [add_sub_cancel_right] using he
+    obtain ⟨t,ht⟩ := hprod
+    obtain ⟨hl,hu⟩ := contact13_arch_margin k hk
+    change -D<2*(k:ℤ)*hard (2*k) at hl
+    change 2*(k:ℤ)*hard (2*k)<D at hu
+    rw [ht] at hl hu
+    have ht0 : t=0 := by
+      by_contra h
+      rcases lt_or_gt_of_ne h with hneg|hpos
+      · have P := mul_nonneg hD.le (show 0≤ -t-1 by omega)
+        nlinarith only [P,hl]
+      · have P := mul_nonneg hD.le (show 0≤t-1 by omega)
+        nlinarith only [P,hu]
+    rw [ht0,mul_zero] at ht
+    have hk' : (k:ℤ)≠0 := by omega
+    exact (mul_eq_zero.mp ht).resolve_left (mul_ne_zero (by norm_num) hk')
+  · intro hz
+    rw [contact13_norm_identity,hz,mul_zero,zero_add]
+    exact hW
+
+theorem contact13_norm_ne_zero (k : ℕ) (hk : 26≤k) :
+    GlobalSeparation.norm (contactS13 k)≠0 := by
+  intro h
+  have hz := (contact13_norm_dvd_iff k hk).mp (by rw [h]; exact dvd_zero _)
+  have H := contact13_norm_identity k
+  rw [h,hz,mul_zero,zero_add] at H
+  have L := (contact13_W_bounds k).1
+  have P : 0<841*(65:ℤ)^(2*k) := by positivity
+  linarith
+
+theorem contact13_finite_norm_iff (k : ℕ) (hk : 26≤k) :
+    padicValInt 13 (GlobalSeparation.norm (contactS13 k)) < 2*k ↔
+      hard (2*k)≠0 := by
+  letI : Fact (Nat.Prime 13) := ⟨by decide⟩
+  have H := padicValInt_dvd_iff (p:=13) (2*k) (GlobalSeparation.norm (contactS13 k))
+  have hz := contact13_norm_ne_zero k hk
+  rw [or_iff_right hz] at H
+  have E := (contact13_norm_dvd_iff k hk).symm.trans H
+  simpa only [not_le] using (not_congr E).symm
+
+-- Use the already verified full 7-adic interpolation. An infinite
+-- valuation is encoded as equality of the index to its unique root.
+-- This closes the DISCRETE norm-to-root bridge, not the independent
+-- analytic construction of the split-prime roots gamma5 and gamma13.
+theorem contact13_iff_exact7
+    {L : Type*} [NormedField L] [CharZero L] [NormedAlgebra ℚ_[7] L]
+    [Algebra ℤ_[7] L] [IsBoundedSMul ℤ_[7] L]
+    [IsUltrametricDist L] [CompleteSpace L]
+    (i : L) (hi : i^2 = -1) (α : ℤ_[7])
+    (hα : hardMahlerF i α=0) (j : ℕ) (hj : 1≤j) :
+    (13:ℤ)^(4+48*j) ∣ GlobalSeparation.norm (contactS13 (2+24*j)) ↔
+      α=(j:ℤ_[7]) := by
+  have hk : 26≤2+24*j := by omega
+  have E : 2*(2+24*j)=4+48*j := by omega
+  have H := contact13_norm_dvd_iff (2+24*j) hk
+  rw [E] at H
+  obtain ⟨a,ha,hu⟩ := hard_mahler_exists_unique_zero i hi
+  constructor
+  · intro h
+    have hz := (hard_mahler_nat_zero_iff i hi j).mpr (H.mp h)
+    exact (hu α hα).trans (hu (j:ℤ_[7]) hz).symm
+  · intro h
+    apply H.mpr
+    apply (hard_mahler_nat_zero_iff i hi j).mp
+    rwa [← h]
+
+theorem contact13_finite_iff_nonintegral7
+    {L : Type*} [NormedField L] [CharZero L] [NormedAlgebra ℚ_[7] L]
+    [Algebra ℤ_[7] L] [IsBoundedSMul ℤ_[7] L]
+    [IsUltrametricDist L] [CompleteSpace L]
+    (i : L) (hi : i^2 = -1) (α : ℤ_[7])
+    (hα : hardMahlerF i α=0) (j : ℕ) (hj : 1≤j) :
+    padicValInt 13 (GlobalSeparation.norm (contactS13 (2+24*j))) < 4+48*j ↔
+      α≠(j:ℤ_[7]) := by
+  letI : Fact (Nat.Prime 13) := ⟨by decide⟩
+  have hk : 26≤2+24*j := by omega
+  have E : 2*(2+24*j)=4+48*j := by omega
+  have H := padicValInt_dvd_iff (p:=13) (4+48*j)
+    (GlobalSeparation.norm (contactS13 (2+24*j)))
+  rw [or_iff_right (contact13_norm_ne_zero _ hk)] at H
+  have C := (contact13_iff_exact7 i hi α hα j hj).symm.trans H
+  simpa only [not_le] using (not_congr C).symm
+
+-- The only remaining inequality is explicitly a proposition, not an axiom.
+-- The finite exceptional index j=0 is checked at the actual initial term.
+theorem hard_nonzero_iff_discrete_contact13 :
+    (∀ n : ℕ, hard n≠0) ↔
+      ∀ j : ℕ, 1≤j →
+        padicValInt 13 (GlobalSeparation.norm (contactS13 (2+24*j))) < 4+48*j := by
+  constructor
+  · intro h j hj
+    have H := (contact13_finite_norm_iff (2+24*j) (by omega)).mpr (h _)
+    simpa only [show 2*(2+24*j)=4+48*j by omega] using H
+  · intro h n hz
+    have hg := hard_ordinary_zero_mod48 n hz
+    let j := n/48
+    have hn : n=4+48*j := by dsimp [j]; omega
+    by_cases hj : j=0
+    · have h4 : hard 4≠0 := by decide
+      apply h4
+      simpa [hn,hj] using hz
+    · have H := (contact13_finite_norm_iff (2+24*j) (by omega)).mp
+        (by simpa only [show 2*(2+24*j)=4+48*j by omega] using h j (by omega))
+      apply H
+      rwa [show 2*(2+24*j)=n by omega]
+
+end DOAMGalois
+#print axioms DOAMGalois.contact13_norm_identity
+#print axioms DOAMGalois.contact13_W_norm
+#print axioms DOAMGalois.contact13_W_bounds
+#print axioms DOAMGalois.contact13_arch_margin
+#print axioms DOAMGalois.contact13_norm_dvd_iff
+#print axioms DOAMGalois.contact13_norm_ne_zero
+#print axioms DOAMGalois.contact13_finite_norm_iff
+#print axioms DOAMGalois.contact13_iff_exact7
+#print axioms DOAMGalois.contact13_finite_iff_nonintegral7
+#print axioms DOAMGalois.hard_nonzero_iff_discrete_contact13
