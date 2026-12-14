@@ -5,6 +5,7 @@ import Mathlib.Tactic
 import Mathlib.NumberTheory.Cyclotomic.Basic
 import Mathlib.Analysis.Complex.Polynomial.Basic
 import Mathlib.NumberTheory.Padics.MahlerBasis
+import Mathlib.FieldTheory.AlgebraicClosure
 
 /-! Galois bridge for the rational-zero obstruction.
 The cyclotomic-field instantiation and p-adic interpolation remain separate. -/
@@ -795,3 +796,199 @@ end DOAMGalois
 #print axioms DOAMGalois.hard_principal_unit_norm
 #print axioms DOAMGalois.hard_mahler_no_nonintegral_zero
 #print axioms DOAMGalois.hard_mahler_nat
+
+
+namespace DOAMGalois
+open Polynomial
+local instance : Fact (Nat.Prime 7) := ⟨by decide⟩
+
+-- The integer case differs from ordinary integer exponentiation by
+-- a 48th root of unity for each exponential term.
+theorem hard_integer_twist
+    {L : Type*} [Field L] (lam x : L) (hlam : lam ≠ 0)
+    (n : ℤ) (hp : x^48 = lam^(48*n)) :
+    ∃ t : L, t^48 = 1 ∧ x = lam^n * t := by
+  have hln : lam^n ≠ 0 := zpow_ne_zero _ hlam
+  have hpow : (lam^n)^48 = lam^(48*n) := by
+    rw [← zpow_natCast,← zpow_mul]
+    congr 1
+    ring
+  refine ⟨x / lam^n, ?_, ?_⟩
+  · rw [div_pow,hp,hpow,div_self (zpow_ne_zero _ hlam)]
+  · field_simp
+
+-- The actual p-adic values satisfy this twist decomposition at
+-- every integral index, including negative indices.
+theorem hard_mahler_integer_twists
+    {L : Type*} [NormedField L] [CharZero L] [NormedAlgebra ℚ_[7] L]
+    [Algebra ℤ_[7] L] [IsBoundedSMul ℤ_[7] L]
+    [IsUltrametricDist L] [CompleteSpace L]
+    (i : L) (hi : i^2 = -1) (α : ℤ_[7]) (n : ℤ)
+    (h : (4:ℚ_[7]) + 48*(α:ℚ_[7]) = (n:ℚ_[7])) :
+    ∀ j : Fin 4, ∃ t : L, t^48 = 1 ∧
+      (hardLambda i j)^4 * principalInterp ((hardLambda i j)^48) α =
+        (hardLambda i j)^n * t := by
+  intro j
+  have hu := hard_principal_unit_norm i hi j
+  have hlam : hardLambda i j ≠ 0 := by
+    intro hz
+    rw [hz] at hu
+    norm_num at hu
+  have hp := hard_mahler_power (hardLambda i j) hu α n 1 (by decide)
+    (by simpa using h)
+  exact hard_integer_twist _ _ hlam n (by simpa using hp)
+
+-- Either square root of -1 in the complex field has the same
+-- Gaussian norms; the proof uses exact squares rather than square roots.
+theorem hard_complex_norms (i : ℂ) (hi : i^2 = -1) :
+    (∀ j : Fin 4, ‖hardLambda i j‖^2 = 65) ∧
+    ‖hardCoeff i 0‖ ≤ 34 ∧ ‖hardCoeff i 1‖ ≤ 34 ∧
+    ‖hardCoeff i 2‖ ≤ 5 ∧ ‖hardCoeff i 3‖ ≤ 5 := by
+  have H : (i-Complex.I)*(i+Complex.I) = 0 := by
+    calc
+      _ = i^2-Complex.I^2 := by ring
+      _ = 0 := by rw [hi,Complex.I_sq,sub_self]
+  have hi' : i = Complex.I ∨ i = -Complex.I := by
+    rcases mul_eq_zero.mp H with h|h
+    · exact Or.inl (sub_eq_zero.mp h)
+    · exact Or.inr (eq_neg_of_add_eq_zero_left h)
+  have hc2 : ‖hardCoeff i 2‖^2 = 17 := by
+    rcases hi' with h|h <;> rw [h,Complex.sq_norm] <;>
+      norm_num [hardCoeff,Complex.normSq_apply,Complex.mul_re,Complex.mul_im]
+  have hc3 : ‖hardCoeff i 3‖^2 = 17 := by
+    rcases hi' with h|h <;> rw [h,Complex.sq_norm] <;>
+      norm_num [hardCoeff,Complex.normSq_apply,Complex.mul_re,Complex.mul_im]
+  refine ⟨?_,?_,?_,?_,?_⟩
+  · intro j
+    fin_cases j <;> rcases hi' with h|h <;> rw [h,Complex.sq_norm] <;>
+      norm_num [hardLambda,Complex.normSq_apply,Complex.mul_re,Complex.mul_im]
+  · norm_num [hardCoeff]
+  · norm_num [hardCoeff]
+  · nlinarith [norm_nonneg (hardCoeff i 2)]
+  · nlinarith [norm_nonneg (hardCoeff i 3)]
+
+-- Any integer relation with these power identities is impossible
+-- for n <= -2: the total exponential contribution has norm <= 78/65.
+theorem hard_negative_complex_relation
+    (n : ℤ) (hn : n ≤ -2) (i : ℂ) (hi : i^2 = -1)
+    (x : Fin 4 → ℂ)
+    (hpow : ∀ j, (x j)^48 = (hardLambda i j)^(48*n)) :
+    (n:ℂ) + ∑ j, hardCoeff i j * x j ≠ 0 := by
+  obtain ⟨hl,hc0,hc1,hc2,hc3⟩ := hard_complex_norms i hi
+  have hnorm (j : Fin 4) : ‖x j‖ = ‖hardLambda i j‖^n := by
+    apply (pow_left_inj₀ (norm_nonneg _) (zpow_nonneg (norm_nonneg _) _)
+      (by decide : (48:ℕ) ≠ 0)).mp
+    have H := congrArg (fun z : ℂ => ‖z‖) (hpow j)
+    rw [norm_pow,norm_zpow] at H
+    calc
+      ‖x j‖^48 = ‖hardLambda i j‖^(48*n) := H
+      _ = (‖hardLambda i j‖^n)^48 := by
+        rw [← zpow_natCast,← zpow_mul]
+        congr 1
+        ring
+  have hx (j : Fin 4) : ‖x j‖ ≤ (1/65:ℝ) := by
+    have hge : 1 ≤ ‖hardLambda i j‖ := by
+      nlinarith [hl j,norm_nonneg (hardLambda i j)]
+    rw [hnorm j]
+    calc
+      _ ≤ ‖hardLambda i j‖^(-2:ℤ) := zpow_le_zpow_right₀ hge hn
+      _ = (1/65:ℝ) := by
+        rw [show (-2:ℤ) = -(2:ℤ) by decide,zpow_neg]
+        rw [show ‖hardLambda i j‖^(2:ℤ) = ‖hardLambda i j‖^(2:ℕ) by norm_num,hl j]
+        norm_num
+  have ht0 : ‖hardCoeff i 0 * x 0‖ ≤ (34/65:ℝ) := by
+    rw [norm_mul]
+    exact (mul_le_mul hc0 (hx 0) (norm_nonneg _) (by norm_num)).trans_eq (by ring)
+  have ht1 : ‖hardCoeff i 1 * x 1‖ ≤ (34/65:ℝ) := by
+    rw [norm_mul]
+    exact (mul_le_mul hc1 (hx 1) (norm_nonneg _) (by norm_num)).trans_eq (by ring)
+  have ht2 : ‖hardCoeff i 2 * x 2‖ ≤ (5/65:ℝ) := by
+    rw [norm_mul]
+    exact (mul_le_mul hc2 (hx 2) (norm_nonneg _) (by norm_num)).trans_eq (by ring)
+  have ht3 : ‖hardCoeff i 3 * x 3‖ ≤ (5/65:ℝ) := by
+    rw [norm_mul]
+    exact (mul_le_mul hc3 (hx 3) (norm_nonneg _) (by norm_num)).trans_eq (by ring)
+  have hs : ‖∑ j, hardCoeff i j * x j‖ ≤ (78/65:ℝ) := by
+    apply le_trans (norm_sum_le _ _)
+    rw [Fin.sum_univ_four]
+    linarith
+  have hnR : (n:ℝ) ≤ -2 := by exact_mod_cast hn
+  intro hz
+  have he : (∑ j, hardCoeff i j * x j) = -(n:ℂ) :=
+    eq_neg_of_add_eq_zero_right hz
+  rw [he,norm_neg,Complex.norm_intCast,abs_of_nonpos (by linarith : (n:ℝ) ≤ 0)] at hs
+  linarith
+
+-- Transport an algebraic integer-index relation to the complex field
+-- through the relative algebraic closure of Q inside the ambient field.
+-- This does not posit an embedding of the whole p-adic field into C.
+theorem hard_negative_relation
+    {L : Type*} [Field L] [CharZero L]
+    (n : ℤ) (hn : n ≤ -2) (i : L) (hi : i^2 = -1)
+    (x : Fin 4 → L)
+    (hpow : ∀ j, (x j)^48 = (hardLambda i j)^(48*n)) :
+    (n:L) + ∑ j, hardCoeff i j * x j ≠ 0 := by
+  let K := algebraicClosure ℚ L
+  have hiInt : IsIntegral ℚ i := by
+    refine ⟨X^2-C (-1),monic_X_pow_sub_C _ (by decide),?_⟩
+    simp [hi]
+  let ii : K := ⟨i,hiInt⟩
+  have hiMap : algebraMap K L ii = i := rfl
+  have hii : ii^2 = -1 := by
+    apply (algebraMap K L).injective
+    rw [map_pow,map_neg,map_one,hiMap]
+    exact hi
+  have hxInt (j : Fin 4) : IsIntegral K (x j) := by
+    refine ⟨X^48-C ((hardLambda ii j)^(48*n)),
+      monic_X_pow_sub_C _ (by decide),?_⟩
+    simp only [map_sub,map_pow,aeval_X,aeval_C,map_zpow₀,map_hardLambda,hiMap,hpow j,sub_self]
+  have hxQ (j : Fin 4) : IsIntegral ℚ (x j) :=
+    isIntegral_trans (x j) (hxInt j)
+  let y (j : Fin 4) : K := ⟨x j,hxQ j⟩
+  have hyMap (j : Fin 4) : algebraMap K L (y j) = x j := rfl
+  have hypow (j : Fin 4) : (y j)^48 = (hardLambda ii j)^(48*n) := by
+    apply (algebraMap K L).injective
+    rw [map_pow,map_zpow₀,map_hardLambda,hiMap,hyMap]
+    exact hpow j
+  intro hz
+  have hyz : (n:K) + ∑ j, hardCoeff ii j * y j = 0 := by
+    apply (algebraMap K L).injective
+    simpa only [map_add,map_intCast,map_sum,map_mul,map_hardCoeff,hiMap,hyMap,map_zero] using hz
+  let f : K →ₐ[ℚ] ℂ := IsAlgClosed.lift
+  have hfi : (f ii)^2 = -1 := by
+    rw [← map_pow,hii,map_neg,map_one]
+  have hfPow (j : Fin 4) : (f (y j))^48 = (hardLambda (f ii) j)^(48*n) := by
+    have H := congrArg (fun z : K => f.toRingHom z) (hypow j)
+    simpa only [map_pow,map_zpow₀,map_hardLambda] using H
+  apply hard_negative_complex_relation n hn (f ii) hfi (fun j => f (y j)) hfPow
+  have H := congrArg (fun z : K => f.toRingHom z) hyz
+  simpa only [map_add,map_intCast,map_sum,map_mul,map_hardCoeff,map_zero] using H
+
+-- The negative-index obstruction for the actual Mahler zero function.
+theorem hard_mahler_no_negative_two
+    {L : Type*} [NormedField L] [CharZero L] [NormedAlgebra ℚ_[7] L]
+    [Algebra ℤ_[7] L] [IsBoundedSMul ℤ_[7] L]
+    [IsUltrametricDist L] [CompleteSpace L]
+    (i : L) (hi : i^2 = -1) (α : ℤ_[7]) (n : ℤ)
+    (hn : n ≤ -2)
+    (h : (4:ℚ_[7]) + 48*(α:ℚ_[7]) = (n:ℚ_[7])) :
+    hardMahlerF i α ≠ 0 := by
+  let x (j : Fin 4) : L :=
+    (hardLambda i j)^4 * principalInterp ((hardLambda i j)^48) α
+  have hpow (j : Fin 4) : (x j)^48 = (hardLambda i j)^(48*n) := by
+    have H := hard_mahler_power (hardLambda i j)
+      (hard_principal_unit_norm i hi j) α n 1 (by decide) (by simpa using h)
+    simpa using H
+  intro hz
+  apply hard_negative_relation n hn i hi x hpow
+  unfold hardMahlerF at hz
+  rw [h,map_intCast] at hz
+  exact hz
+
+end DOAMGalois
+#print axioms DOAMGalois.hard_integer_twist
+#print axioms DOAMGalois.hard_mahler_integer_twists
+#print axioms DOAMGalois.hard_complex_norms
+#print axioms DOAMGalois.hard_negative_complex_relation
+#print axioms DOAMGalois.hard_negative_relation
+#print axioms DOAMGalois.hard_mahler_no_negative_two
