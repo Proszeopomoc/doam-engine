@@ -2967,7 +2967,7 @@ open GlobalSeparation
 -- The two axes group the same four terms differently.
 def normalizedReflectionPair (k : ℕ) (swap : Bool) : G :=
   if swap then
-    mul (gp U (2*k)) (conj (den (conj (gp V (2*k)))))
+    mul (gp U (2*k)) (GlobalSeparation.conj (den (GlobalSeparation.conj (gp V (2*k)))))
   else mul (den (gp U (2*k))) (gp V (2*k))
 
 -- After normalization, point reflection about -k/Q^(2k) and
@@ -2981,7 +2981,7 @@ theorem normalized_moving_center_reflection (k q : ℕ) (swap : Bool)
     2*c-x=x ↔ hard (2*k)=0 := by
   have hread : hard (2*k)=2*(k:ℤ)+2*(normalizedReflectionPair k swap).re := by
     rw [hard_even]
-    cases swap <;> simp [normalizedReflectionPair,mul,conj,den,add] <;> grind
+    cases swap <;> simp [normalizedReflectionPair,mul,GlobalSeparation.conj,den,add] <;> grind
   have hQ : (q:ℚ)^(2*k)≠0 := pow_ne_zero _ (by exact_mod_cast hq)
   have hc : (hard (2*k):ℚ)=2*(k:ℚ)+2*((normalizedReflectionPair k swap).re:ℚ) := by
     exact_mod_cast hread
