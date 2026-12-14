@@ -31,7 +31,7 @@ jobs:
           from pathlib import Path
           source=Path('ToricResultantBudget.lean').read_text()
           log=Path('toric-resultant.check.log').read_text()
-          declared={'DOAMToricResultantBudget.'+x for x in re.findall(r'^theorem\s+(\w+)',source,re.M)}
+          declared={'DOAMResultantBudget.'+x for x in re.findall(r'^theorem\s+(\w+)',source,re.M)}
           requested=set(re.findall(r'^#print axioms\s+(\S+)',source,re.M))
           reports=re.findall(r"'([^']+)' depends on axioms: \[([^\]]*)\]",log)
           free=set(re.findall(r"'([^']+)' does not depend on any axioms",log))
