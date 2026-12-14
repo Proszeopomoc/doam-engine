@@ -6,6 +6,7 @@ import Mathlib.NumberTheory.Cyclotomic.Basic
 import Mathlib.Analysis.Complex.Polynomial.Basic
 import Mathlib.NumberTheory.Padics.MahlerBasis
 import Mathlib.FieldTheory.AlgebraicClosure
+import FinitePrefixCore
 
 /-! Galois bridge for the rational-zero obstruction.
 The cyclotomic-field instantiation and p-adic interpolation remain separate. -/
@@ -2216,3 +2217,192 @@ end DOAMGalois
 #print axioms DOAMGalois.hard_const48_relation
 #print axioms DOAMGalois.hard_twist_const48_period
 #print axioms DOAMGalois.hard_mahler_integer_mod48
+
+
+namespace DOAMGalois
+local instance : Fact (Nat.Prime 7) := ⟨by decide⟩
+
+-- Connect to the ORIGINAL integer sequence in HardABCBridge,
+-- not a second definition of the recurrence.
+def hardEvalG {L : Type*} [Field L] (i : L) (a : GlobalSeparation.G) : L :=
+  (a.re:L)+(a.im:L)*i
+
+theorem hard_evalG_mul {L : Type*} [Field L] [CharZero L]
+    (i : L) (hi : i^2 = -1) (a b : GlobalSeparation.G) :
+    hardEvalG i (GlobalSeparation.mul a b) = hardEvalG i a * hardEvalG i b := by
+  simp only [hardEvalG,GlobalSeparation.mul,Int.cast_add,Int.cast_sub,Int.cast_mul]
+  linear_combination -((a.im:L)*(b.im:L))*hi
+
+theorem hard_evalG_pow {L : Type*} [Field L] [CharZero L]
+    (i : L) (hi : i^2 = -1) (a : GlobalSeparation.G) (n : ℕ) :
+    hardEvalG i (GlobalSeparation.gp a n) = (hardEvalG i a)^n := by
+  induction n with
+  | zero => simp [GlobalSeparation.gp,hardEvalG]
+  | succ n ih =>
+    rw [GlobalSeparation.gp,hard_evalG_mul i hi,ih,pow_succ]
+
+theorem hard_closed_form {L : Type*} [Field L] [CharZero L]
+    (i : L) (hi : i^2 = -1) (n : ℕ) :
+    (GlobalSeparation.hard n:L) =
+      (n:L) + ∑ j : Fin 4, hardCoeff i j * (hardLambda i j)^n := by
+  let a := GlobalSeparation.gp ⟨8,1⟩ n
+  let b := GlobalSeparation.gp ⟨-4,7⟩ n
+  have ha : hardEvalG i a = (8+i)^n := by
+    simpa [a,hardEvalG] using hard_evalG_pow i hi ⟨8,1⟩ n
+  have hac : hardEvalG i (GlobalSeparation.conj a) = (8-i)^n := by
+    rw [show GlobalSeparation.conj a = GlobalSeparation.gp ⟨8,-1⟩ n by
+      exact (GlobalSeparation.gp_conj_g ⟨8,1⟩ n).symm]
+    simpa [hardEvalG,sub_eq_add_neg] using hard_evalG_pow i hi ⟨8,-1⟩ n
+  have hb : hardEvalG i b = (-4+7*i)^n := by
+    simpa [b,hardEvalG] using hard_evalG_pow i hi ⟨-4,7⟩ n
+  have hbc : hardEvalG i (GlobalSeparation.conj b) = (-4-7*i)^n := by
+    rw [show GlobalSeparation.conj b = GlobalSeparation.gp ⟨-4,-7⟩ n by
+      exact (GlobalSeparation.gp_conj_g ⟨-4,7⟩ n).symm]
+    simpa [hardEvalG,sub_eq_add_neg] using hard_evalG_pow i hi ⟨-4,-7⟩ n
+  rw [Fin.sum_univ_four]
+  change (GlobalSeparation.hard n:L) =
+    (n:L)+(34*(8+i)^n+34*(8-i)^n+(4+i)*(-4+7*i)^n+(4-i)*(-4-7*i)^n)
+  rw [← ha,← hac,← hb,← hbc]
+  change ((n:ℤ)+68*a.re+2*(GlobalSeparation.mul ⟨4,1⟩ b).re:L) = _
+  simp [hardEvalG,GlobalSeparation.mul,GlobalSeparation.conj] <;> push_cast <;> ring
+
+-- Ordinary natural zeros are also in the single class modulo 48.
+theorem hard_ordinary_table48 :
+    ∀ r : Fin 48, DOAMFinitePrefix.mhard 48 r.val = 0 ↔ r.val = 4 := by
+  decide +kernel
+
+theorem hard_ordinary_zero_mod48 (n : ℕ) (hz : GlobalSeparation.hard n = 0) :
+    n%48 = 4 := by
+  have H := DOAMFinitePrefix.period_reduce_zero 48 48 n (by decide)
+    (DOAMFinitePrefix.close_of_mod 48 ⟨8,1⟩ 48 (by decide +kernel) (by decide))
+    (DOAMFinitePrefix.close_of_mod 48 ⟨-4,7⟩ 48 (by decide +kernel) (by decide)) hz
+  exact (hard_ordinary_table48 ⟨n%48,Nat.mod_lt _ (by decide)⟩).mp H
+
+theorem hard_mahler_nat_eq_original
+    {L : Type*} [NormedField L] [CharZero L] [NormedAlgebra ℚ_[7] L]
+    [Algebra ℤ_[7] L] [IsBoundedSMul ℤ_[7] L]
+    [IsUltrametricDist L] [CompleteSpace L]
+    (i : L) (hi : i^2 = -1) (k : ℕ) :
+    hardMahlerF i (k:ℤ_[7]) = (GlobalSeparation.hard (4+48*k):L) := by
+  rw [hard_mahler_nat i hi,hard_closed_form i hi]
+
+theorem hard_mahler_nat_zero_iff
+    {L : Type*} [NormedField L] [CharZero L] [NormedAlgebra ℚ_[7] L]
+    [Algebra ℤ_[7] L] [IsBoundedSMul ℤ_[7] L]
+    [IsUltrametricDist L] [CompleteSpace L]
+    (i : L) (hi : i^2 = -1) (k : ℕ) :
+    hardMahlerF i (k:ℤ_[7]) = 0 ↔ GlobalSeparation.hard (4+48*k) = 0 := by
+  rw [hard_mahler_nat_eq_original i hi]
+  exact Int.cast_eq_zero
+
+-- The two congruences locate every integral zero on one CRT progression.
+theorem hard_mahler_nat_index_reduction
+    {L : Type*} [NormedField L] [CharZero L] [NormedAlgebra ℚ_[7] L]
+    [Algebra ℤ_[7] L] [IsBoundedSMul ℤ_[7] L]
+    [IsUltrametricDist L] [CompleteSpace L]
+    (i : L) (hi : i^2 = -1) (α : ℤ_[7]) (n : ℕ)
+    (h : (4:ℚ_[7]) + 48*(α:ℚ_[7]) = (n:ℚ_[7]))
+    (hz : hardMahlerF i α = 0) :
+    ∃ k : ℕ, n=4+48*k ∧ α=(k:ℤ_[7]) ∧
+      GlobalSeparation.hard n=0 ∧ n%336=100 := by
+  have h48 := hard_mahler_integer_mod48 i hi α n h hz
+  have h7 := hard_mahler_integer_residue i hi α (n:ℤ) (by simpa using h) hz
+  have h7n : n%7=2 := by omega
+  have h336 : n%336=100 := by omega
+  let k := n/48
+  have hk : n=4+48*k := by dsimp [k]; omega
+  have he : (n:ℚ_[7]) = 4+48*(k:ℚ_[7]) := by
+    exact_mod_cast hk
+  have hα : α=(k:ℤ_[7]) := by
+    apply Subtype.coe_injective
+    rw [PadicInt.coe_natCast]
+    have H : (48:ℚ_[7])*((α:ℚ_[7])-(k:ℚ_[7])) = 0 := by
+      linear_combination h + he
+    exact sub_eq_zero.mp ((mul_eq_zero.mp H).resolve_left (by norm_num))
+  have hz' : hardMahlerF i (k:ℤ_[7])=0 := by simpa only [hα] using hz
+  refine ⟨k,hk,hα,?_,h336⟩
+  rw [hk]
+  exact (hard_mahler_nat_zero_iff i hi k).mp hz'
+
+-- A rational index has no nontrivial denominator at a zero.
+theorem hard_mahler_rational_index_reduction
+    {L : Type*} [NormedField L] [CharZero L] [NormedAlgebra ℚ_[7] L]
+    [Algebra ℤ_[7] L] [IsBoundedSMul ℤ_[7] L]
+    [IsUltrametricDist L] [CompleteSpace L] [IsAlgClosed L]
+    (i : L) (hi : i^2 = -1) (α : ℤ_[7]) (A : ℤ) (B : ℕ) (hB : 0 < B)
+    (h : (4:ℚ_[7]) + 48*(α:ℚ_[7]) = (A:ℚ_[7])/(B:ℚ_[7]))
+    (hz : hardMahlerF i α = 0) :
+    ∃ n k : ℕ, (A:ℤ)=(B:ℤ)*(n:ℤ) ∧ n=4+48*k ∧ α=(k:ℤ_[7]) ∧
+      GlobalSeparation.hard n=0 ∧ n%336=100 := by
+  have hd : (B:ℤ) ∣ A := by
+    by_contra hn
+    exact hard_mahler_no_nonintegral_zero i hi α A B hB hn h hz
+  obtain ⟨m,hm⟩ := hd
+  have hBq : (B:ℚ_[7]) ≠ 0 := by exact_mod_cast hB.ne'
+  have hmidx : (4:ℚ_[7])+48*(α:ℚ_[7]) = (m:ℚ_[7]) := by
+    rw [h,hm,Int.cast_mul,Int.cast_natCast]
+    exact (div_eq_iff hBq).mpr (mul_comm _ _)
+  have hmpos := hard_mahler_positive_integer_zero i hi α m hmidx hz
+  let n := m.toNat
+  have hn : (n:ℤ)=m := Int.toNat_of_nonneg hmpos.le
+  have hnidx : (4:ℚ_[7])+48*(α:ℚ_[7]) = (n:ℚ_[7]) := by
+    rw [hmidx,← hn,Int.cast_natCast]
+  obtain ⟨k,hk,hα,hu,hr⟩ := hard_mahler_nat_index_reduction i hi α n hnidx hz
+  exact ⟨n,k,by rw [hn,← hm],hk,hα,hu,hr⟩
+
+-- At a zero, rationality of alpha is equivalent to being an ordinary
+-- nonnegative integer parameter of the original recurrence.
+theorem hard_mahler_rational_zero_iff
+    {L : Type*} [NormedField L] [CharZero L] [NormedAlgebra ℚ_[7] L]
+    [Algebra ℤ_[7] L] [IsBoundedSMul ℤ_[7] L]
+    [IsUltrametricDist L] [CompleteSpace L] [IsAlgClosed L]
+    (i : L) (hi : i^2 = -1) (α : ℤ_[7]) :
+    (hardMahlerF i α=0 ∧ ∃ q : ℚ, (q:ℚ_[7])=(α:ℚ_[7])) ↔
+      ∃ k : ℕ, α=(k:ℤ_[7]) ∧ GlobalSeparation.hard (4+48*k)=0 ∧
+        (4+48*k)%336=100 := by
+  constructor
+  · rintro ⟨hz,q,hq⟩
+    let x : ℚ := 4+48*q
+    have hx : (4:ℚ_[7])+48*(α:ℚ_[7]) = (x:ℚ_[7]) := by
+      simp only [x,Rat.cast_add,Rat.cast_mul,Rat.cast_ofNat,hq]
+    have hfrac : (4:ℚ_[7])+48*(α:ℚ_[7]) = (x.num:ℚ_[7])/(x.den:ℚ_[7]) := by
+      exact hx.trans (Rat.cast_def x)
+    obtain ⟨n,k,_,hn,hα,hu,hr⟩ :=
+      hard_mahler_rational_index_reduction i hi α x.num x.den x.den_pos hfrac hz
+    exact ⟨k,hα,by rwa [← hn],by rwa [← hn]⟩
+  · rintro ⟨k,rfl,hk,_⟩
+    refine ⟨(hard_mahler_nat_zero_iff i hi k).mpr hk,⟨(k:ℚ),?_⟩⟩
+    simp
+
+-- Existence equivalence for ALL natural indices, not just for a selected
+-- residue class. This statement does not assert that a zero exists.
+theorem hard_rational_zero_exists_iff
+    {L : Type*} [NormedField L] [CharZero L] [NormedAlgebra ℚ_[7] L]
+    [Algebra ℤ_[7] L] [IsBoundedSMul ℤ_[7] L]
+    [IsUltrametricDist L] [CompleteSpace L] [IsAlgClosed L]
+    (i : L) (hi : i^2 = -1) :
+    (∃ α : ℤ_[7], hardMahlerF i α=0 ∧ ∃ q : ℚ, (q:ℚ_[7])=(α:ℚ_[7])) ↔
+      ∃ n : ℕ, GlobalSeparation.hard n=0 := by
+  constructor
+  · rintro ⟨α,h⟩
+    obtain ⟨k,_,hk,_⟩ := (hard_mahler_rational_zero_iff i hi α).mp h
+    exact ⟨4+48*k,hk⟩
+  · rintro ⟨n,hn⟩
+    have h48 := hard_ordinary_zero_mod48 n hn
+    let k := n/48
+    have hk : n=4+48*k := by dsimp [k]; omega
+    refine ⟨(k:ℤ_[7]),(hard_mahler_nat_zero_iff i hi k).mpr (by rwa [← hk]),(k:ℚ),?_⟩
+    simp
+
+end DOAMGalois
+#print axioms DOAMGalois.hard_evalG_mul
+#print axioms DOAMGalois.hard_evalG_pow
+#print axioms DOAMGalois.hard_closed_form
+#print axioms DOAMGalois.hard_ordinary_table48
+#print axioms DOAMGalois.hard_ordinary_zero_mod48
+#print axioms DOAMGalois.hard_mahler_nat_eq_original
+#print axioms DOAMGalois.hard_mahler_nat_zero_iff
+#print axioms DOAMGalois.hard_mahler_nat_index_reduction
+#print axioms DOAMGalois.hard_mahler_rational_index_reduction
+#print axioms DOAMGalois.hard_mahler_rational_zero_iff
+#print axioms DOAMGalois.hard_rational_zero_exists_iff
