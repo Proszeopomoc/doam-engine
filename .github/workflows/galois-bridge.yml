@@ -6,6 +6,12 @@ on:
     paths:
       - 'research/global_separation/GaloisTraceCandidate.lean'
       - '.github/workflows/galois-bridge.yml'
+      - 'research/global_separation/GlobalSeparation.lean'
+      - 'research/global_separation/UpperRoutesCore.lean'
+      - 'research/global_separation/ConditionalUpperCore.lean'
+      - 'research/global_separation/EffectiveABCOrbitCore.lean'
+      - 'research/global_separation/HardABCBridge.lean'
+      - 'research/global_separation/FinitePrefixCore.lean'
 permissions:
   contents: read
 jobs:
@@ -35,17 +41,28 @@ jobs:
           EOF
           printf '%s\n' 'leanprover/lean4:v4.34.1' > lean-toolchain
           cp "$GITHUB_WORKSPACE/research/global_separation/GaloisTraceCandidate.lean" .
+          for module in GlobalSeparation UpperRoutesCore ConditionalUpperCore EffectiveABCOrbitCore HardABCBridge FinitePrefixCore; do
+            cp "$GITHUB_WORKSPACE/research/global_separation/$module.lean" .
+          done
           lake update
           test "$(git -C .lake/packages/mathlib rev-parse HEAD)" = d13f23b723b8a846827a245b89c10fc7d3f11612
       - name: Fetch required Mathlib cache
         working-directory: ${{ runner.temp }}/galois
         run: |
           lake exe cache get Mathlib.RingTheory.Trace.Basic Mathlib.Analysis.Complex.Basic Mathlib.NumberTheory.Padics.PadicVal.Basic Mathlib.Tactic Mathlib.NumberTheory.Cyclotomic.Basic Mathlib.Analysis.Complex.Polynomial.Basic Mathlib.NumberTheory.Padics.MahlerBasis Mathlib.FieldTheory.AlgebraicClosure
+      - name: Compile original sequence and modular certificates
+        working-directory: ${{ runner.temp }}/galois
+        run: |
+          set -euo pipefail
+          for module in GlobalSeparation UpperRoutesCore ConditionalUpperCore EffectiveABCOrbitCore HardABCBridge FinitePrefixCore; do
+            lake env env LEAN_PATH=".:$(lake env printenv LEAN_PATH)" lean -o "$module.olean" "$module.lean" | tee "$module.check.log"
+            if grep -F sorryAx "$module.check.log"; then exit 1; fi
+          done
       - name: Check Galois lemmas and axioms
         working-directory: ${{ runner.temp }}/galois
         run: |
           set -euo pipefail
-          lake env lean GaloisTraceCandidate.lean | tee galois.check.log
+          lake env env LEAN_PATH=".:$(lake env printenv LEAN_PATH)" lean GaloisTraceCandidate.lean | tee galois.check.log
           if grep -F sorryAx galois.check.log; then exit 1; fi
           grep -F 'DOAMGalois.abelian_norm_denominator' galois.check.log
           grep -F 'DOAMGalois.no_base_cancellation' galois.check.log
@@ -71,6 +88,8 @@ jobs:
           grep -F 'DOAMGalois.hard_mahler_zero_reduces48' galois.check.log
           grep -F 'DOAMGalois.hard_const48_relation' galois.check.log
           grep -F 'DOAMGalois.hard_mahler_integer_mod48' galois.check.log
+          grep -F 'DOAMGalois.hard_closed_form' galois.check.log
+          grep -F 'DOAMGalois.hard_rational_zero_exists_iff' galois.check.log
           python3 - <<'PY'
           import re
           from pathlib import Path
