@@ -1784,18 +1784,16 @@ theorem hard_phi24_eq_cyclotomic :
   change expand ℤ 2 (cyclotomic 6 ℤ) = cyclotomic 12 ℤ at H
   change expand ℤ 2 (cyclotomic 12 ℤ) = cyclotomic 24 ℤ at H'
   rw [← H',← H,cyclotomic_six]
-  simp [hardPhi24,map_sub,map_add,map_pow,expand_X]
-  ring
+  simp [hardPhi24,map_sub,map_add,map_pow,expand_X] <;> ring
 
 theorem hard_phi24_monic (R : Type*) [CommRing R] [Nontrivial R] :
     (hardPhi24 R).Monic := by
   unfold hardPhi24
-  have h : (X^8-(X^4-1) : R[X]).Monic := by
-    apply (monic_X_pow 8).sub_of_left
-    calc
-      degree (X^4-1 : R[X]) ≤ max (degree (X^4 : R[X])) (degree (1:R[X])) := degree_sub_le _ _
-      _ < degree (X^8 : R[X]) := by simp
-  convert h using 1 <;> ring
+  have h : hardPhi24 R = cyclotomic 24 R := by
+    rw [← map_cyclotomic_int,← hard_phi24_eq_cyclotomic]
+    simp [hardPhi24]
+  rw [h]
+  exact cyclotomic.monic 24 R
 
 -- An exact algebraic zero vanishes already in the integral cyclotomic order.
 -- The evaluation is injective because Phi_24 is the minimal polynomial.
@@ -1839,22 +1837,24 @@ theorem hard_phase24_eq
   have hmul : (z^k)^(4-(n:ℤ)) = z^((k:ℤ)*(4-(n:ℤ))) := by
     rw [← zpow_natCast,← zpow_mul]
   rw [hmul,← zpow_natCast]
-  apply (orderOf_dvd_sub_iff_zpow_eq_zpow).mp
-  rw [← hz.eq_orderOf]
-  unfold twistPhase24
-  have hmod : (n%48:ℕ) ≤ 47 := by omega
-  have he : ((52-n%48:ℕ):ℤ) = 52-((n%48:ℕ):ℤ) := by
-    exact Int.ofNat_sub (by omega)
-  rw [Int.natCast_mod,Int.natCast_mul,he]
-  have H : (24:ℤ) ∣ (4-(n:ℤ))-(52-(n:ℤ)%48) := by omega
-  obtain ⟨a,ha⟩ := H
-  have H' : (24:ℤ) ∣ (k:ℤ)*(4-(n:ℤ))-(k:ℤ)*(52-(n:ℤ)%48) := by
-    refine ⟨(k:ℤ)*a,?_⟩
-    linear_combination (k:ℤ)*ha
-  have H'' : (24:ℤ) ∣ (k:ℤ)*(52-(n:ℤ)%48) -
-      ((k:ℤ)*(52-(n:ℤ)%48))%24 := by omega
-  have HH := dvd_add H' H''
-  convert HH using 1 <;> ring
+  have hd : (24:ℤ) ∣ (k:ℤ)*(4-(n:ℤ))-(twistPhase24 k n:ℤ) := by
+    unfold twistPhase24
+    have hmod : (n%48:ℕ) ≤ 47 := by omega
+    have he : ((52-n%48:ℕ):ℤ) = 52-((n%48:ℕ):ℤ) := by
+      exact Int.ofNat_sub (by omega)
+    rw [Int.natCast_mod,Int.natCast_mul,he,Int.natCast_mod]
+    have H : (24:ℤ) ∣ (4-(n:ℤ))-(52-(n:ℤ)%48) := by omega
+    obtain ⟨a,ha⟩ := H
+    have H' : (24:ℤ) ∣ (k:ℤ)*(4-(n:ℤ))-(k:ℤ)*(52-(n:ℤ)%48) := by
+      refine ⟨(k:ℤ)*a,?_⟩
+      linear_combination (k:ℤ)*ha
+    have H'' : (24:ℤ) ∣ (k:ℤ)*(52-(n:ℤ)%48) -
+        ((k:ℤ)*(52-(n:ℤ)%48))%24 := by omega
+    have HH := dvd_add H' H''
+    convert HH using 1 <;> ring
+  have H := (hz.zpow_eq_one_iff_dvd _).mpr hd
+  rw [zpow_sub₀ hzn] at H
+  exact (div_eq_one_iff_eq (zpow_ne_zero _ hzn)).mp H
 
 -- Ordinary nonnegative powers only; valid over every commutative ring.
 def hardRingLambda {R : Type*} [CommRing R] (i : R) : Fin 4 → R :=
@@ -1923,3 +1923,88 @@ end DOAMGalois
 #print axioms DOAMGalois.map_hardTwistRelation
 #print axioms DOAMGalois.hard_twist_zero_reduces48
 #print axioms DOAMGalois.hard_mahler_zero_reduces48
+
+
+namespace DOAMGalois
+open Polynomial
+
+abbrev HardOrder48 := AdjoinRoot (hardPhi24 (ZMod 48))
+noncomputable def hardZ48 : HardOrder48 := AdjoinRoot.root _
+noncomputable def hardI48 : HardOrder48 := -hardZ48^6
+
+theorem hard_z48_equation : hardZ48^8-hardZ48^4+1 = 0 := by
+  have H := AdjoinRoot.eval₂_root (hardPhi24 (ZMod 48))
+  simpa [hardPhi24,hardZ48,eval₂_add,eval₂_sub,eval₂_X_pow] using H
+
+theorem hard_z48_pow24 : hardZ48^24 = 1 := by
+  have H : hardZ48^12+1 = 0 := by
+    calc
+      _ = (hardZ48^4+1)*(hardZ48^8-hardZ48^4+1) := by ring
+      _ = 0 := by rw [hard_z48_equation,mul_zero]
+  have h12 : hardZ48^12 = -1 := eq_neg_of_add_eq_zero_left H
+  rw [show (24:ℕ)=12*2 by decide,pow_mul,h12]
+  norm_num
+
+theorem hard_i48_sq : hardI48^2 = -1 := by
+  have H : hardZ48^12+1 = 0 := by
+    calc
+      _ = (hardZ48^4+1)*(hardZ48^8-hardZ48^4+1) := by ring
+      _ = 0 := by rw [hard_z48_equation,mul_zero]
+  unfold hardI48
+  rw [neg_sq,← pow_mul]
+  exact eq_neg_of_add_eq_zero_left H
+
+-- Interpret Gaussian residues inside the quotient ring.
+noncomputable def twistG48Eval (a : ZMod 48 × ZMod 48) : HardOrder48 :=
+  algebraMap (ZMod 48) HardOrder48 a.1 + algebraMap (ZMod 48) HardOrder48 a.2 * hardI48
+
+theorem twist_eval_mul (a b : ZMod 48 × ZMod 48) :
+    twistG48Eval (twistG48Mul a b) = twistG48Eval a * twistG48Eval b := by
+  unfold twistG48Eval twistG48Mul
+  simp only [map_sub,map_add,map_mul]
+  linear_combination -(algebraMap (ZMod 48) HardOrder48 a.2 *
+    algebraMap (ZMod 48) HardOrder48 b.2)*hard_i48_sq
+
+theorem twist_eval_pow (a : ZMod 48 × ZMod 48) (n : ℕ) (hn : n < 64) :
+    twistG48Eval (twistG48Pow a n) = (twistG48Eval a)^n := by
+  let a2 := twistG48Mul a a
+  let a4 := twistG48Mul a2 a2
+  let a8 := twistG48Mul a4 a4
+  let a16 := twistG48Mul a8 a8
+  let a32 := twistG48Mul a16 a16
+  have h2 : twistG48Eval a2 = (twistG48Eval a)^2 := by dsimp [a2]; rw [twist_eval_mul,pow_two]
+  have h4 : twistG48Eval a4 = (twistG48Eval a)^4 := by dsimp only [a4]; rw [twist_eval_mul,h2]; ring
+  have h8 : twistG48Eval a8 = (twistG48Eval a)^8 := by dsimp only [a8]; rw [twist_eval_mul,h4]; ring
+  have h16 : twistG48Eval a16 = (twistG48Eval a)^16 := by dsimp only [a16]; rw [twist_eval_mul,h8]; ring
+  have h32 : twistG48Eval a32 = (twistG48Eval a)^32 := by dsimp only [a32]; rw [twist_eval_mul,h16]; ring
+  have h1 : twistG48Eval (1,0) = 1 := by simp [twistG48Eval]
+  have hbit (k : ℕ) (x : ZMod 48 × ZMod 48) (hx : twistG48Eval x = (twistG48Eval a)^k)
+      (b : ℕ) (hb : b < 2) :
+      twistG48Eval (if b=1 then x else (1,0)) = (twistG48Eval a)^(k*b) := by
+    have h : b=0 ∨ b=1 := by omega
+    rcases h with rfl|rfl <;> simp [hx,h1]
+  let u0 := if n%2=1 then a else (1,0)
+  let u1 := if (n/2)%2=1 then a2 else (1,0)
+  let u2 := if (n/4)%2=1 then a4 else (1,0)
+  let u3 := if (n/8)%2=1 then a8 else (1,0)
+  let u4 := if (n/16)%2=1 then a16 else (1,0)
+  let u5 := if (n/32)%2=1 then a32 else (1,0)
+  change twistG48Eval (twistG48Mul (twistG48Mul (twistG48Mul u0 u1) (twistG48Mul u2 u3))
+    (twistG48Mul u4 u5)) = _
+  have hu0 : twistG48Eval u0 = (twistG48Eval a)^(1*(n%2)) :=
+    hbit 1 a (by simp) _ (by omega)
+  have hu1 : twistG48Eval u1 = (twistG48Eval a)^(2*((n/2)%2)) := hbit 2 a2 h2 _ (by omega)
+  have hu2 : twistG48Eval u2 = (twistG48Eval a)^(4*((n/4)%2)) := hbit 4 a4 h4 _ (by omega)
+  have hu3 : twistG48Eval u3 = (twistG48Eval a)^(8*((n/8)%2)) := hbit 8 a8 h8 _ (by omega)
+  have hu4 : twistG48Eval u4 = (twistG48Eval a)^(16*((n/16)%2)) := hbit 16 a16 h16 _ (by omega)
+  have hu5 : twistG48Eval u5 = (twistG48Eval a)^(32*((n/32)%2)) := hbit 32 a32 h32 _ (by omega)
+  simp only [twist_eval_mul,hu0,hu1,hu2,hu3,hu4,hu5,← pow_add]
+  congr 1
+  omega
+
+end DOAMGalois
+#print axioms DOAMGalois.hard_z48_equation
+#print axioms DOAMGalois.hard_z48_pow24
+#print axioms DOAMGalois.hard_i48_sq
+#print axioms DOAMGalois.twist_eval_mul
+#print axioms DOAMGalois.twist_eval_pow
