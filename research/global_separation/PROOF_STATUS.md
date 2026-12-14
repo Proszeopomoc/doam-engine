@@ -1339,3 +1339,26 @@ primes, 2786 scalar local classes, 506 gate-compatible primes,
 21 least-large candidates in the tested range. No all-prime
 or non-scalar exclusion. Mathematical proof and replay saved;
 not yet Lean formalized. No global proof claimed.
+
+
+## All-order Mann torsion nonvanishing and cofactor budget
+
+See GLOBAL_MANN_TORSION.md. New mathematical theorem: the actual
+four-phase torsion sum C cannot vanish for ANY roots of unity,
+without even XY=ZW. Expand nine terms, take minimal vanishing
+subset containing 4, apply squarefree Mann bound to exclude
+both X and iX (and other pairs), leaving <=5 terms in mu_30.
+All 625 constant-coordinate integer combinations nonzero;
+independent degree-eight pair-sum check agrees. Therefore
+nonzero norm premise is removed for arbitrary d. Finite ring
+lifting gives p^e|Norm(C), hence e<2*phi(lcm(4,d))<=4*phi(d)
+for p>997. No uniform bound on d or global nonvanishing.
+Separate cofactor budget e*t>=255 for j=p^e*t at a zero;
+sparse j=5*p^e requires e odd >=53 and p divides an unfactored
+200-digit residual of F_-(5); both rotational axes nonscalar,
+scale not +/-1. No sparse closure. Integrated CI 49356461839
+failed on missing Decidable instance after 183/183 strict PASS.
+Repair 8aa7122, new integrated CI 49362415766 pending.
+TeichMannArithmetic.lean: six independent finite arithmetic
+checks, separate strict CI candidate. No extra axiom or full
+Mann formalization claimed. Exact scripts and hashes saved.

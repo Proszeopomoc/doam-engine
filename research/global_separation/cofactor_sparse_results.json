@@ -1,0 +1,76 @@
+{
+  "cofactor_budget": {
+    "archive_power_floor": 37767,
+    "contradiction_if_et_le": 250,
+    "hypothesis": "p>997, j=p^e*t at a zero, e>=1",
+    "index_power_bound_if_et_le": 37214,
+    "minimum_et": 255
+  },
+  "sparse_j_equals_5_p_pow_e": {
+    "absolute_F5_digits": 223,
+    "axis_scale_gcds": {
+      "R_minus": 2,
+      "R_plus": 48,
+      "U_imag": 48,
+      "V_imag": 48
+    },
+    "excluded_known_large_prime_periods": [
+      {
+        "allowed_exponents": [],
+        "order_mod_gate": 48,
+        "p": 2927
+      },
+      {
+        "allowed_exponents": [],
+        "order_mod_gate": 24,
+        "p": 835643
+      },
+      {
+        "allowed_exponents": [],
+        "order_mod_gate": 48,
+        "p": 1013603
+      },
+      {
+        "allowed_exponents": [],
+        "order_mod_gate": 12,
+        "p": 1127461
+      }
+    ],
+    "gate_modulus": 30940,
+    "gate_residue": 29987,
+    "known_prime_powers": [
+      [
+        2,
+        4
+      ],
+      [
+        3,
+        1
+      ],
+      [
+        2927,
+        1
+      ],
+      [
+        835643,
+        1
+      ],
+      [
+        1013603,
+        1
+      ],
+      [
+        1127461,
+        1
+      ]
+    ],
+    "minimum_e": 53,
+    "necessary_e_odd": true,
+    "necessary_p_mod4": 3,
+    "reflected_F5": "-6056083755392870895960054250056327989389302134002469093482189464054869425176150386211643561443401633686422726236412687505255394498184897012130446848429652206107674756610595878112486825400779875616783312283932217905683412496",
+    "residual_digits": 200,
+    "residual_fermat_compositeness_witness": 2,
+    "sparse_branch_closed": false,
+    "unfactored_residual": "45137522513793428403025707376289009997011318974147718212200686889813305742597910353817823010520951037194351737234013944736303939855618517871438391508330688435479855557416669771707316823651561687452529"
+  }
+}

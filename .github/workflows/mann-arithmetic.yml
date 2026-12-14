@@ -1,0 +1,52 @@
+name: Mann torsion finite arithmetic (strict kernel audit)
+on:
+  workflow_dispatch:
+  push:
+    branches: ['research/global-separation']
+    paths:
+      - 'research/global_separation/TeichMannArithmetic.lean'
+      - '.github/workflows/mann-arithmetic.yml'
+permissions:
+  contents: read
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - name: Fetch pinned Lean
+        run: |
+          set -euxo pipefail
+          curl --fail --location --retry 3 https://github.com/leanprover/lean4/releases/download/v4.34.1/lean-4.34.1-linux.tar.zst -o "$RUNNER_TEMP/lean.tar.zst"
+          tar --zstd -xf "$RUNNER_TEMP/lean.tar.zst" -C "$RUNNER_TEMP"
+          echo "$RUNNER_TEMP/lean-4.34.1-linux/bin" >> "$GITHUB_PATH"
+      - name: Compile finite arithmetic and audit axioms
+        working-directory: research/global_separation
+        run: |
+          set -euo pipefail
+          lean TeichMannArithmetic.lean | tee mann.check.log
+          if grep -F sorryAx mann.check.log; then exit 1; fi
+          python3 - <<'PY'
+          import re
+          from pathlib import Path
+          source=Path('TeichMannArithmetic.lean').read_text()
+          log=Path('mann.check.log').read_text()
+          declared={'DOAMMannArithmetic.'+x for x in re.findall(r'^theorem\s+(\w+)',source,re.M)}
+          requested=set(re.findall(r'^#print axioms\s+(\S+)',source,re.M))
+          reports=re.findall(r"'([^']+)' depends on axioms: \[([^\]]*)\]",log)
+          free=set(re.findall(r"'([^']+)' does not depend on any axioms",log))
+          reported={n for n,_ in reports}|free
+          assert declared==requested==reported,(declared,requested,reported)
+          assert len(reports)+len(free)==len(declared)
+          for n,axs in reports:
+              assert {x.strip() for x in axs.split(',') if x.strip()} <= {'propext','Classical.choice','Quot.sound'},(n,axs)
+          print(f'EXPLICIT MANN FINITE ARITHMETIC AUDIT: {len(declared)} / {len(declared)} PASS')
+          print('Arithmetic only; the general Mann theorem and root-of-unity reduction are not formalized here.')
+          PY
+      - name: Archive Lean output
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: mann-arithmetic-check
+          path: research/global_separation/mann.check.log
+          if-no-files-found: ignore
