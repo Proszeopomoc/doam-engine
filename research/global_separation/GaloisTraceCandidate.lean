@@ -1556,3 +1556,147 @@ theorem hard_mahler_common_twist
 end DOAMGalois
 #print axioms DOAMGalois.hard_mahler_explicit_twists
 #print axioms DOAMGalois.hard_mahler_common_twist
+
+
+namespace DOAMGalois
+local instance : Fact (Nat.Prime 7) := ⟨by decide⟩
+
+-- A residue congruence is preserved under all natural powers.
+theorem ultra_near_power
+    {L : Type*} [NormedField L] [IsUltrametricDist L]
+    (a b : L) (hb : ‖b‖ = 1) (hab : ‖a-b‖ < 1) (k : ℕ) :
+    ‖a^k-b^k‖ < 1 := by
+  have ha : ‖a‖ ≤ 1 := by
+    calc
+      ‖a‖ = ‖(a-b)+b‖ := by rw [sub_add_cancel]
+      _ ≤ max ‖a-b‖ ‖b‖ := IsUltrametricDist.norm_add_le_max _ _
+      _ ≤ 1 := by rw [hb]; exact max_le hab.le le_rfl
+  induction k with
+  | zero => simp
+  | succ k ih =>
+    rw [pow_succ,pow_succ,
+      show a^k*a-b^k*b = (a^k-b^k)*a+b^k*(a-b) by ring]
+    apply (IsUltrametricDist.norm_add_le_max _ _).trans_lt
+    rw [norm_mul,norm_mul,norm_pow,hb,one_pow,one_mul]
+    exact max_lt ((mul_le_of_le_one_right (norm_nonneg _) ha).trans_lt ih) hab
+
+-- The two proper maximal divisors of 48 are ruled out explicitly.
+theorem hard_generator_order
+    {L : Type*} [NormedField L] [CharZero L] [NormedAlgebra ℚ_[7] L]
+    [IsUltrametricDist L] (i η : L) (hi : i^2 = -1)
+    (hη : η^48 = 1) (h12 : η^12 = -i) (hnear : ‖(1+2*i)-η‖ < 1) :
+    IsPrimitiveRoot η 48 := by
+  have h24 : η^24 ≠ 1 := by
+    rw [show (24:ℕ)=12*2 by decide,pow_mul,h12,neg_sq,hi]
+    norm_num
+  have h16 : η^16 ≠ 1 := by
+    intro he
+    have H := ultra_near_power (1+2*i) η (root48_norm η hη) hnear 16
+    rw [he] at H
+    obtain ⟨_,_,_,hc,_⟩ := hard_generator_certificate i hi
+    obtain ⟨a,b,hab⟩ := hc
+    have hg : ‖(1+2*i)^16-4‖ < 1 := by
+      rw [hab]
+      exact gaussian_seven_small i hi a b
+    have hs := IsUltrametricDist.norm_add_le_max ((1+2*i)^16-1) (-((1+2*i)^16-4))
+    rw [show (1+2*i)^16-1+-((1+2*i)^16-4) = (3:L) by ring,
+      norm_neg] at hs
+    have h3 : ‖(3:L)‖ = 1 := by
+      rw [← map_ofNat (algebraMap ℚ_[7] L),norm_algebraMap']
+      exact Padic.norm_natCast_eq_one_iff.mpr (by decide)
+    rw [h3] at hs
+    exact (not_le_of_gt (max_lt H hg)) hs
+  have hord : orderOf η = 48 := by
+    apply orderOf_eq_of_pow_and_pow_div_prime (by decide) hη
+    intro p hp hd
+    have hp48 : p ≤ 48 := Nat.le_of_dvd (by decide) hd
+    interval_cases p <;> first | exact h24 | exact h16 | norm_num at hp hd
+  refine ⟨hη,?_⟩
+  intro k hk
+  rw [← hord]
+  exact orderOf_dvd_of_pow_eq_one hk
+
+-- Strengthened version of the already verified common-twist theorem:
+-- the common lift is primitive, not merely a 48th root.
+theorem hard_mahler_primitive_twist
+    {L : Type*} [NormedField L] [CharZero L] [NormedAlgebra ℚ_[7] L]
+    [Algebra ℤ_[7] L] [IsBoundedSMul ℤ_[7] L]
+    [IsUltrametricDist L] [CompleteSpace L]
+    (i : L) (hi : i^2 = -1) (α : ℤ_[7]) (n : ℕ)
+    (h : (4:ℚ_[7]) + 48*(α:ℚ_[7]) = (n:ℚ_[7])) :
+    ∃ η : L, IsPrimitiveRoot η 48 ∧ η^12 = -i ∧
+      hardMahlerF i α =
+        (n:L) + ∑ j : Fin 4, hardCoeff i j *
+          ((hardLambda i j)^n * (η^(hardTwistExponent j))^(4-(n:ℤ))) := by
+  obtain ⟨η,hη,hnear,hc,h12⟩ := exists_generator_lift i hi
+  refine ⟨η,hard_generator_order i η hi hη h12 hnear,h12,?_⟩
+  unfold hardMahlerF
+  rw [h,map_natCast]
+  congr 1
+  apply Finset.sum_congr rfl
+  intro j _
+  rw [hard_mahler_explicit_twists i hi α n h η hη hc j]
+
+-- Work with zeta = eta^2, so the four twist exponents are
+-- 17, 23, 20, 20 modulo 24.
+def hardTwistExponent24 : Fin 4 → ℕ := ![17,23,20,20]
+
+theorem hard_mahler_primitive_twist24
+    {L : Type*} [NormedField L] [CharZero L] [NormedAlgebra ℚ_[7] L]
+    [Algebra ℤ_[7] L] [IsBoundedSMul ℤ_[7] L]
+    [IsUltrametricDist L] [CompleteSpace L]
+    (i : L) (hi : i^2 = -1) (α : ℤ_[7]) (n : ℕ)
+    (h : (4:ℚ_[7]) + 48*(α:ℚ_[7]) = (n:ℚ_[7])) :
+    ∃ z : L, IsPrimitiveRoot z 24 ∧ z^6 = -i ∧
+      hardMahlerF i α =
+        (n:L) + ∑ j : Fin 4, hardCoeff i j *
+          ((hardLambda i j)^n * (z^(hardTwistExponent24 j))^(4-(n:ℤ))) := by
+  obtain ⟨η,hη,h12,H⟩ := hard_mahler_primitive_twist i hi α n h
+  refine ⟨η^2,?_,?_,?_⟩
+  · exact hη.pow_of_dvd (by decide : (2:ℕ) ≠ 0) (by decide)
+  · rw [← pow_mul]
+    exact h12
+  · rw [H]
+    congr 1
+    apply Finset.sum_congr rfl
+    intro j _
+    have hexp : 2*hardTwistExponent24 j = hardTwistExponent j := by
+      fin_cases j <;> decide
+    rw [← pow_mul,hexp]
+
+-- The minimal polynomial candidate is forced by the order:
+-- z^12=-1 and z^4+1 != 0, hence z^8-z^4+1=0.
+theorem hard_twist24_polynomial
+    {L : Type*} [Field L] [CharZero L] (z : L)
+    (hz : IsPrimitiveRoot z 24) : z^8-z^4+1 = 0 := by
+  have h12sq : (z^12)^2 = 1 := by
+    rw [← pow_mul]
+    exact hz.pow_eq_one
+  have h12ne : z^12 ≠ 1 := by
+    intro h
+    have H := hz.dvd_of_pow_eq_one 12 h
+    norm_num at H
+  have h12 : z^12 = -1 := by
+    rcases sq_eq_one_iff.mp h12sq with h|h
+    · exact (h12ne h).elim
+    · exact h
+  have h4 : z^4+1 ≠ 0 := by
+    intro h
+    have he : z^4 = -1 := eq_neg_of_add_eq_zero_left h
+    have H : z^8 = 1 := by
+      rw [show (8:ℕ)=4*2 by decide,pow_mul,he]
+      norm_num
+    have hd := hz.dvd_of_pow_eq_one 8 H
+    norm_num at hd
+  have H : (z^4+1)*(z^8-z^4+1) = 0 := by
+    calc
+      _ = z^12+1 := by ring
+      _ = 0 := by rw [h12]; ring
+  exact (mul_eq_zero.mp H).resolve_left h4
+
+end DOAMGalois
+#print axioms DOAMGalois.ultra_near_power
+#print axioms DOAMGalois.hard_generator_order
+#print axioms DOAMGalois.hard_mahler_primitive_twist
+#print axioms DOAMGalois.hard_mahler_primitive_twist24
+#print axioms DOAMGalois.hard_twist24_polynomial
