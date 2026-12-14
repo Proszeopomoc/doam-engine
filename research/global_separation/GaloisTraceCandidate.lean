@@ -2925,3 +2925,77 @@ theorem shared_radix_signed_precision (p q : ℕ) (k : ℤ)
 end DOAMGalois
 #print axioms DOAMGalois.shared_radix_valuation
 #print axioms DOAMGalois.shared_radix_signed_precision
+
+
+namespace DOAMGalois
+
+-- Zero is stated by equality, since padicValRat takes values in Z and
+-- uses a special convention at zero, not the extended valuation infinity.
+-- This countermodel concerns the valuation profile ALONE, not the
+-- actual analytic roots. All three components use the same scale.
+theorem normalized_contact_profile_compatible (q n : ℕ)
+    (hq : q=455 ∨ q=12^12-1 ∨ q=60*(60^12-1)) :
+    ∃ e5 e7 e13 : ℚ,
+      e5≠0 ∧ e7=0 ∧ e13≠0 ∧
+      padicValRat 5 e5=(n:ℤ)+1 ∧ padicValRat 13 e13=(n:ℤ) ∧
+      padicValRat 5 (e5/(q:ℚ)^n)=1 ∧
+      e7/(q:ℚ)^n=0 ∧ padicValRat 13 (e13/(q:ℚ)^n)=0 := by
+  letI : Fact (Nat.Prime 5) := ⟨by decide⟩
+  letI : Fact (Nat.Prime 13) := ⟨by decide⟩
+  have hq0 : q≠0 := by
+    rcases hq with rfl|rfl|rfl <;> decide
+  have hQ : (q:ℚ)^n≠0 := pow_ne_zero _ (by exact_mod_cast hq0)
+  have v5 : padicValRat 5 ((q:ℚ)^n)=(n:ℤ) := by
+    simpa only [zpow_natCast] using
+      shared_radix_signed_precision 5 q (n:ℤ) (Or.inl rfl) hq
+  have v13 : padicValRat 13 ((q:ℚ)^n)=(n:ℤ) := by
+    simpa only [zpow_natCast] using
+      shared_radix_signed_precision 13 q (n:ℤ) (Or.inr (Or.inr rfl)) hq
+  have h5 : padicValRat 5 (5:ℚ)=1 := by
+    exact padicValRat.self (by decide)
+  refine ⟨5*(q:ℚ)^n,0,(q:ℚ)^n,mul_ne_zero (by norm_num) hQ,rfl,hQ,?_,v13,?_,by simp,?_⟩
+  · rw [padicValRat.mul (by norm_num) hQ,h5,v5]
+    omega
+  · rw [show (5*(q:ℚ)^n)/(q:ℚ)^n=5 by field_simp]
+    exact h5
+  · rw [div_self hQ]
+    simp
+
+open GlobalSeparation
+
+-- Test the proposed moving-center reflection on the ACTUAL powers.
+-- The two axes group the same four terms differently.
+def normalizedReflectionPair (k : ℕ) (swap : Bool) : G :=
+  if swap then
+    mul (gp U (2*k)) (conj (den (conj (gp V (2*k)))))
+  else mul (den (gp U (2*k))) (gp V (2*k))
+
+-- After normalization, point reflection about -k/Q^(2k) and
+-- complex conjugation agree precisely when the original readout is 0.
+-- Imaginary components agree identically. This is a tested equivalence,
+-- not a proof of the open implication to a split-prime zero.
+theorem normalized_moving_center_reflection (k q : ℕ) (swap : Bool)
+    (hq : q≠0) :
+    let x : ℚ := ((normalizedReflectionPair k swap).re:ℚ)/(q:ℚ)^(2*k)
+    let c : ℚ := -(k:ℚ)/(q:ℚ)^(2*k)
+    2*c-x=x ↔ hard (2*k)=0 := by
+  have hread : hard (2*k)=2*(k:ℤ)+2*(normalizedReflectionPair k swap).re := by
+    rw [hard_even]
+    cases swap <;> simp [normalizedReflectionPair,mul,conj,den,add] <;> grind
+  have hQ : (q:ℚ)^(2*k)≠0 := pow_ne_zero _ (by exact_mod_cast hq)
+  have hc : (hard (2*k):ℚ)=2*(k:ℚ)+2*((normalizedReflectionPair k swap).re:ℚ) := by
+    exact_mod_cast hread
+  dsimp only
+  constructor
+  · intro h
+    field_simp [hQ] at h
+    have H : (hard (2*k):ℚ)=0 := by linarith
+    exact_mod_cast H
+  · intro h
+    have H : (hard (2*k):ℚ)=0 := by exact_mod_cast h
+    field_simp [hQ]
+    linarith
+
+end DOAMGalois
+#print axioms DOAMGalois.normalized_contact_profile_compatible
+#print axioms DOAMGalois.normalized_moving_center_reflection
