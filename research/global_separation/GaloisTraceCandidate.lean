@@ -2263,7 +2263,7 @@ theorem hard_closed_form {L : Type*} [Field L] [CharZero L]
   change (GlobalSeparation.hard n:L) =
     (n:L)+(34*(8+i)^n+34*(8-i)^n+(4+i)*(-4+7*i)^n+(4-i)*(-4-7*i)^n)
   rw [← ha,← hac,← hb,← hbc]
-  change ((n:ℤ)+68*a.re+2*(GlobalSeparation.mul ⟨4,1⟩ b).re:L) = _
+  change (((n:ℤ)+68*a.re+2*(GlobalSeparation.mul ⟨4,1⟩ b).re : ℤ):L) = _
   simp [hardEvalG,GlobalSeparation.mul,GlobalSeparation.conj] <;> push_cast <;> ring
 
 -- Ordinary natural zeros are also in the single class modulo 48.
