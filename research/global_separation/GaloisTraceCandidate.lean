@@ -3278,7 +3278,7 @@ theorem contact13_from_half_Spart (k : ℕ) (hk : 26≤k)
     exact H.resolve_left (contact13_norm_ne_zero k hk)
   have hP : (13:ℤ)^(2*(2*k)) ≤
       (13:ℤ)^(2*padicValInt 13 (GlobalSeparation.norm (contactS13 k))) := by
-    gcongr
+    gcongr <;> norm_num
   have hm (n : ℕ) (hn : 52≤n) :
       1521*(65:ℤ)^n < (169:ℤ)^n := by
     obtain ⟨j,hj⟩ : ∃ j : ℕ, n=52+j := ⟨n-52,by omega⟩
@@ -3294,8 +3294,12 @@ theorem contact13_from_half_Spart (k : ℕ) (hk : 26≤k)
   have H := hm (2*k) (by omega)
   rw [show (169:ℤ)=13^2 by norm_num,← pow_mul] at H
   have hW := (contact13_W_bounds k).2
-  rw [contact13_norm_identity,hz,mul_zero,zero_add] at hS
-  exact (not_lt_of_ge (hP.trans (hS.trans hW))) H
+  have hN : GlobalSeparation.norm (contactS13 k) =
+      GlobalSeparation.norm (contactW13 k) := by
+    rw [contact13_norm_identity,hz,mul_zero,zero_add]
+  have hSW : GlobalSeparation.norm (contactS13 k) ≤ 1521*(65:ℤ)^(2*k) :=
+    hN.le.trans hW
+  exact (not_lt_of_ge (hP.trans (hS.trans hSW))) H
 
 end DOAMGalois
 #print axioms DOAMGalois.contact13_norm_lrs_form
