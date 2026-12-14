@@ -3757,3 +3757,226 @@ theorem rational7_root_composite_nonpseudoprime
 
 end DOAMGalois
 #print axioms DOAMGalois.rational7_root_composite_nonpseudoprime
+
+
+namespace DOAMGalois
+open GlobalSeparation
+
+-- Frobenius descent along a prime divisor of the actual Mahler
+-- parameter j=p*t. Keep the two possible signs of i^p, so no
+-- splitting assumption is needed.
+def parameterTwist (r : Bool) (a : G) : G :=
+  if r then GlobalSeparation.conj a else a
+
+def parameterReducedG (t : ℕ) (r : Bool) (a : G) : G :=
+  mul (gp a 4) (gp (parameterTwist r a) (48*t))
+
+def parameterReduced (t : ℕ) (r : Bool) : ℤ :=
+  4+68*(parameterReducedG t r ⟨8,1⟩).re+
+    2*(mul ⟨4,1⟩ (parameterReducedG t r ⟨-4,7⟩)).re
+
+theorem descent_eval_mul {F : Type*} [Field F]
+    (i : F) (hi : i^2 = -1) (a b : G) :
+    hardEvalG i (mul a b) = hardEvalG i a * hardEvalG i b := by
+  simp only [hardEvalG,GlobalSeparation.mul,Int.cast_add,Int.cast_sub,Int.cast_mul]
+  linear_combination -((a.im:F)*(b.im:F))*hi
+
+theorem descent_eval_pow {F : Type*} [Field F]
+    (i : F) (hi : i^2 = -1) (a : G) (n : ℕ) :
+    hardEvalG i (gp a n) = (hardEvalG i a)^n := by
+  induction n with
+  | zero => simp [gp,hardEvalG]
+  | succ n ih => rw [gp,descent_eval_mul i hi,ih,pow_succ]
+
+theorem descent_eval_frobenius {F : Type*} [Field F] (p : ℕ) [ExpChar F p]
+    (i : F) (a : G) (r : Bool)
+    (h : frobenius F p i = if r then -i else i) :
+    (hardEvalG i a)^p = hardEvalG i (parameterTwist r a) := by
+  change frobenius F p (hardEvalG i a) = _
+  simp only [hardEvalG,map_add,map_mul,map_intCast,h]
+  cases r <;> simp [parameterTwist,GlobalSeparation.conj] <;> ring
+
+theorem descent_eval_reduced {F : Type*} [Field F] (p : ℕ) [ExpChar F p]
+    (i : F) (hi : i^2 = -1) (a : G) (r : Bool) (t : ℕ)
+    (h : frobenius F p i = if r then -i else i) :
+    hardEvalG i (gp a (4+48*(p*t))) =
+      hardEvalG i (parameterReducedG t r a) := by
+  rw [descent_eval_pow i hi,parameterReducedG,descent_eval_mul i hi,
+    descent_eval_pow i hi,descent_eval_pow i hi]
+  rw [show 4+48*(p*t)=4+p*(48*t) by ring,pow_add,pow_mul,
+    descent_eval_frobenius p i a r h]
+
+theorem descent_prime_divides_reduced (p t : ℕ) (hp : Nat.Prime p)
+    (hz : hard (4+48*(p*t))=0) :
+    ∃ r : Bool, (p:ℤ) ∣ parameterReduced t r := by
+  letI : Fact (Nat.Prime p) := ⟨hp⟩
+  let F := AlgebraicClosure (ZMod p)
+  letI : CharP F p := CharP.of_algebraMap_injective
+    (algebraMap (ZMod p) F).injective p
+  obtain ⟨i,hi⟩ := IsAlgClosed.exists_pow_nat_eq (-1:F) (by decide : 0<(2:ℕ))
+  let f := frobenius F p
+  have hf : (f i)^2 = -1 := by rw [← map_pow,hi,map_neg,map_one]
+  have H : (f i-i)*(f i+i)=0 := by
+    calc
+      _ = (f i)^2-i^2 := by ring
+      _ = 0 := by rw [hf,hi,sub_self]
+  obtain ⟨r,hr⟩ : ∃ r : Bool, f i = if r then -i else i := by
+    rcases mul_eq_zero.mp H with H|H
+    · exact ⟨false,sub_eq_zero.mp H⟩
+    · exact ⟨true,eq_neg_of_add_eq_zero_left H⟩
+  have hi' : (-i)^2 = -1 := by rw [neg_sq,hi]
+  have hr' : f (-i) = if r then -(-i) else -i := by
+    rw [map_neg,hr]
+    cases r <;> simp
+  have hRe (a : G) :
+      (2:F)*(gp a (4+48*(p*t))).re =
+        (2:F)*(parameterReducedG t r a).re := by
+    have H1 := descent_eval_reduced p i hi a r t hr
+    have H2 := descent_eval_reduced p (-i) hi' a r t hr'
+    simp only [hardEvalG] at H1 H2
+    linear_combination H1+H2
+  have hReB :
+      (2:F)*(mul ⟨4,1⟩ (gp ⟨-4,7⟩ (4+48*(p*t)))).re =
+        (2:F)*(mul ⟨4,1⟩ (parameterReducedG t r ⟨-4,7⟩)).re := by
+    have H1 := descent_eval_reduced p i hi ⟨-4,7⟩ r t hr
+    have H2 := descent_eval_reduced p (-i) hi' ⟨-4,7⟩ r t hr'
+    have M1 := congrArg (fun x : F => hardEvalG i ⟨4,1⟩*x) H1
+    have M2 := congrArg (fun x : F => hardEvalG (-i) ⟨4,1⟩*x) H2
+    simp only [← descent_eval_mul i hi,← descent_eval_mul (-i) hi',hardEvalG] at M1 M2
+    linear_combination M1+M2
+  have hcast := congrArg (fun x : ℤ => (x:F)) hz
+  simp only [hard,Int.cast_add,Int.cast_mul,Int.cast_natCast,Int.cast_ofNat,Int.cast_zero] at hcast
+  have hp0 : (p:F)=0 := CharP.cast_eq_zero F p
+  push_cast at hcast
+  rw [hp0] at hcast
+  simp only [mul_zero,zero_mul,add_zero] at hcast
+  refine ⟨r,(CharP.intCast_eq_zero_iff F p _).mp ?_⟩
+  unfold parameterReduced
+  push_cast
+  linear_combination hcast-34*hRe ⟨8,1⟩-hReB
+
+theorem descent_reduced_mod65 (t : ℕ) (ht : 1≤t) (r : Bool) :
+    parameterReduced t r %65 = if r then 4 else 50 := by
+  have plain (a : G)
+      (h : DOAMFinitePrefix.modG 65 (gp a 52)=DOAMFinitePrefix.modG 65 (gp a 4)) :
+      DOAMFinitePrefix.modG 65 (parameterReducedG t false a)=
+        DOAMFinitePrefix.modG 65 (gp a 4) := by
+    unfold parameterReducedG parameterTwist
+    simp only [Bool.false_eq_true,if_false]
+    rw [← DOAMFinitePrefix.gp_add]
+    exact match_phase_mod 65 a 4 48 t h
+  have reflected (a : G)
+      (h : DOAMFinitePrefix.modG 65
+        (mul (gp a 4) (gp (GlobalSeparation.conj a) 48))=⟨0,0⟩) :
+      DOAMFinitePrefix.modG 65 (parameterReducedG t true a)=⟨0,0⟩ := by
+    unfold parameterReducedG parameterTwist
+    simp only [if_true]
+    rw [show 48*t=48+48*(t-1) by omega,DOAMFinitePrefix.gp_add,← mul_assoc_g,
+      ← DOAMFinitePrefix.modG_mul,h]
+    simp [DOAMFinitePrefix.modG,GlobalSeparation.mul]
+  cases r
+  · have ha := plain ⟨8,1⟩ (by decide +kernel)
+    have hb := plain ⟨-4,7⟩ (by decide +kernel)
+    have ha' := ha.trans (show DOAMFinitePrefix.modG 65 (gp ⟨8,1⟩ 4)=⟨8,1⟩ by decide)
+    have hb' := hb.trans (show DOAMFinitePrefix.modG 65 (gp ⟨-4,7⟩ 4)=⟨33,56⟩ by decide)
+    have A := congrArg G.re ha'
+    have B := congrArg G.re hb'
+    have C := congrArg G.im hb'
+    change (parameterReducedG t false ⟨8,1⟩).re%65=8 at A
+    change (parameterReducedG t false ⟨-4,7⟩).re%65=33 at B
+    change (parameterReducedG t false ⟨-4,7⟩).im%65=56 at C
+    change (4+68*(parameterReducedG t false ⟨8,1⟩).re+
+      2*(4*(parameterReducedG t false ⟨-4,7⟩).re-
+        (parameterReducedG t false ⟨-4,7⟩).im))%65=50
+    omega
+  · have ha := reflected ⟨8,1⟩ (by decide +kernel)
+    have hb := reflected ⟨-4,7⟩ (by decide +kernel)
+    have A := congrArg G.re ha
+    have B := congrArg G.re hb
+    have C := congrArg G.im hb
+    change (parameterReducedG t true ⟨8,1⟩).re%65=0 at A
+    change (parameterReducedG t true ⟨-4,7⟩).re%65=0 at B
+    change (parameterReducedG t true ⟨-4,7⟩).im%65=0 at C
+    change (4+68*(parameterReducedG t true ⟨8,1⟩).re+
+      2*(4*(parameterReducedG t true ⟨-4,7⟩).re-
+        (parameterReducedG t true ⟨-4,7⟩).im))%65=4
+    omega
+
+theorem descent_reduced_nonzero (t : ℕ) (ht : 1≤t) (r : Bool) :
+    parameterReduced t r≠0 := by
+  intro h
+  have H := descent_reduced_mod65 t ht r
+  rw [h] at H
+  cases r <;> norm_num at H
+
+theorem descent_reduced_bounds (t : ℕ) (r : Bool) :
+    -(82*(65:ℤ)^(2+24*t)) ≤ parameterReduced t r ∧
+      parameterReduced t r ≤ 82*(65:ℤ)^(2+24*t) := by
+  let R : ℤ := (65:ℤ)^(2+24*t)
+  have hR : 0<R := by dsimp [R]; positivity
+  have hcoords (a : G) (ha : GlobalSeparation.norm a=65) :
+      -R≤(parameterReducedG t r a).re ∧
+      (parameterReducedG t r a).re≤R ∧
+      -R≤(parameterReducedG t r a).im ∧
+      (parameterReducedG t r a).im≤R := by
+    have hb : GlobalSeparation.norm (parameterTwist r a)=65 := by
+      cases r
+      · exact ha
+      · simp only [parameterTwist,if_true,GlobalSeparation.norm,GlobalSeparation.conj] at *
+        nlinarith only [ha]
+    have H : GlobalSeparation.norm (parameterReducedG t r a)=R*R := by
+      rw [parameterReducedG,norm_mul,norm_gp,norm_gp,ha,hb,← pow_add]
+      dsimp [R]
+      rw [show 4+48*t=(2+24*t)+(2+24*t) by omega,pow_add]
+    let x := (parameterReducedG t r a).re
+    let y := (parameterReducedG t r a).im
+    change x*x+y*y=R*R at H
+    change -R≤x ∧ x≤R ∧ -R≤y ∧ y≤R
+    have hx : 0≤x*x := GlobalSeparation.sq_nonneg x
+    have hy : 0≤y*y := GlobalSeparation.sq_nonneg y
+    refine ⟨?_,?_,?_,?_⟩ <;> by_contra h
+    · have P := mul_pos (show 0< -x-R by omega) (show 0< -x+R by omega)
+      nlinarith only [P,H,hy]
+    · have P := mul_pos (show 0<x-R by omega) (show 0<x+R by omega)
+      nlinarith only [P,H,hy]
+    · have P := mul_pos (show 0< -y-R by omega) (show 0< -y+R by omega)
+      nlinarith only [P,H,hx]
+    · have P := mul_pos (show 0<y-R by omega) (show 0<y+R by omega)
+      nlinarith only [P,H,hx]
+  obtain ⟨a,b,c,d⟩ := hcoords ⟨8,1⟩ (by decide)
+  obtain ⟨e,f,g,h⟩ := hcoords ⟨-4,7⟩ (by decide)
+  change -(82*R) ≤ 4+68*(parameterReducedG t r ⟨8,1⟩).re+
+    2*(4*(parameterReducedG t r ⟨-4,7⟩).re-
+      (parameterReducedG t r ⟨-4,7⟩).im) ∧
+    4+68*(parameterReducedG t r ⟨8,1⟩).re+
+    2*(4*(parameterReducedG t r ⟨-4,7⟩).re-
+      (parameterReducedG t r ⟨-4,7⟩).im) ≤ 82*R
+  constructor <;> omega
+
+-- Explicit upper bound for a prime divisor in terms of its cofactor.
+-- This excludes a family with bounded cofactor, not all composites.
+theorem descent_prime_cofactor_bound (p t : ℕ) (hp : Nat.Prime p) (ht : 1≤t)
+    (hz : hard (4+48*(p*t))=0) :
+    (p:ℤ)≤82*(65:ℤ)^(2+24*t) := by
+  obtain ⟨r,q,hq⟩ := descent_prime_divides_reduced p t hp hz
+  have hn := descent_reduced_nonzero t ht r
+  have hq0 : q≠0 := by intro h; rw [h,mul_zero] at hq; exact hn hq
+  have hp0 : 0≤(p:ℤ) := by positivity
+  obtain ⟨lo,hi⟩ := descent_reduced_bounds t r
+  rw [hq] at lo hi
+  rcases lt_or_gt_of_ne hq0 with hneg|hpos
+  · have H := mul_nonneg hp0 (show 0≤ -q-1 by omega)
+    nlinarith only [H,lo]
+  · have H := mul_nonneg hp0 (show 0≤q-1 by omega)
+    nlinarith only [H,hi]
+
+end DOAMGalois
+#print axioms DOAMGalois.descent_eval_mul
+#print axioms DOAMGalois.descent_eval_pow
+#print axioms DOAMGalois.descent_eval_frobenius
+#print axioms DOAMGalois.descent_eval_reduced
+#print axioms DOAMGalois.descent_prime_divides_reduced
+#print axioms DOAMGalois.descent_reduced_mod65
+#print axioms DOAMGalois.descent_reduced_nonzero
+#print axioms DOAMGalois.descent_reduced_bounds
+#print axioms DOAMGalois.descent_prime_cofactor_bound
