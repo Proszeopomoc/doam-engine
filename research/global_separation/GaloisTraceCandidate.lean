@@ -1194,3 +1194,270 @@ end DOAMGalois
 #print axioms DOAMGalois.hard_padic_coeff_norms
 #print axioms DOAMGalois.hard_mahler_integer_residue
 #print axioms DOAMGalois.hard_mahler_positive_integer_zero
+
+
+namespace DOAMGalois
+local instance : Fact (Nat.Prime 7) := ⟨by decide⟩
+
+-- The exponent table is exact: g=1+2i generates the residue group.
+def hardTwistExponent : Fin 4 → ℕ := ![34,46,40,40]
+
+-- Each table entry is certified by an exact Gaussian integer identity.
+theorem hard_generator_certificate
+    {L : Type*} [Field L] [CharZero L] (i : L) (hi : i^2 = -1) :
+    (∃ a b : ℤ, (1+2*i)^48-1 = 7*(a:L)+7*(b:L)*i) ∧
+    (∀ j : Fin 4, ∃ a b : ℤ,
+      (1+2*i)^(hardTwistExponent j)-hardLambda i j = 7*(a:L)+7*(b:L)*i) ∧
+    (∃ a b : ℤ, (1+2*i)^12-(-i) = 7*(a:L)+7*(b:L)*i) ∧
+    (∃ a b : ℤ, (1+2*i)^16-4 = 7*(a:L)+7*(b:L)*i) ∧
+    (∃ a b : ℤ, (1+2*i)^24-(-1) = 7*(a:L)+7*(b:L)*i) := by
+  have h2 : (1+2*i)^2 = (-3:L)+(4:L)*i := by
+    linear_combination 4*hi
+  have h4 : (1+2*i)^4 = (-7:L)+(-24:L)*i := by
+    rw [show (4:ℕ) = 2+2 by decide,pow_add,h2]
+    linear_combination (16:L)*hi
+  have h8 : (1+2*i)^8 = (-527:L)+(336:L)*i := by
+    rw [show (8:ℕ) = 4+4 by decide,pow_add,h4]
+    linear_combination (576:L)*hi
+  have h12 : (1+2*i)^12 = (11753:L)+(10296:L)*i := by
+    rw [show (12:ℕ) = 4+8 by decide,pow_add,h4,h8]
+    linear_combination (-8064:L)*hi
+  have h16 : (1+2*i)^16 = (164833:L)+(-354144:L)*i := by
+    rw [show (16:ℕ) = 8+8 by decide,pow_add,h8]
+    linear_combination (112896:L)*hi
+  have h24 : (1+2*i)^24 = (32125393:L)+(242017776:L)*i := by
+    rw [show (24:ℕ) = 12+12 by decide,pow_add,h12]
+    linear_combination (106007616:L)*hi
+  have h32 : (1+2*i)^32 = (-98248054847:L)+(-116749235904:L)*i := by
+    rw [show (32:ℕ) = 16+16 by decide,pow_add,h16]
+    linear_combination (125417972736:L)*hi
+  have h34 : (1+2*i)^34 = (761741108157:L)+(-42744511676:L)*i := by
+    rw [show (34:ℕ) = 32+2 by decide,pow_add,h32,h2]
+    linear_combination (-466996943616:L)*hi
+  have h40 : (1+2*i)^40 = (91004468168113:L)+(28515500892816:L)*i := by
+    rw [show (40:ℕ) = 32+8 by decide,pow_add,h32,h8]
+    linear_combination (-39227743263744:L)*hi
+  have h46 : (1+2*i)^46 = (9392840736385317:L)+(7340510203856444:L)*i := by
+    rw [show (46:ℕ) = 34+12 by decide,pow_add,h34,h12]
+    linear_combination (-440097492216096:L)*hi
+  have h48 : (1+2*i)^48 = (-57540563024581727:L)+(15549832333971936:L)*i := by
+    rw [show (48:ℕ) = 24+24 by decide,pow_add,h24]
+    linear_combination (58572603899986176:L)*hi
+
+  refine ⟨?_,?_,?_,?_,?_⟩
+  · refine ⟨(-8220080432083104),(2221404619138848),?_⟩
+    change (1+2*i)^48-((1:L)+(0:L)*i) = _
+    rw [h48]
+    push_cast
+    ring
+  · intro j
+    fin_cases j
+    · refine ⟨(108820158307),(-6106358811),?_⟩
+      change (1+2*i)^34-((8:L)+(1:L)*i) = _
+      rw [h34]
+      push_cast
+      ring
+    · refine ⟨(1341834390912187),(1048644314836635),?_⟩
+      change (1+2*i)^46-((8:L)+(-1:L)*i) = _
+      rw [h46]
+      push_cast
+      ring
+    · refine ⟨(13000638309731),(4073642984687),?_⟩
+      change (1+2*i)^40-((-4:L)+(7:L)*i) = _
+      rw [h40]
+      push_cast
+      ring
+    · refine ⟨(13000638309731),(4073642984689),?_⟩
+      change (1+2*i)^40-((-4:L)+(-7:L)*i) = _
+      rw [h40]
+      push_cast
+      ring
+  · refine ⟨(1679),(1471),?_⟩
+    change (1+2*i)^12-((0:L)+(-1:L)*i) = _
+    rw [h12]
+    push_cast
+    ring
+  · refine ⟨(23547),(-50592),?_⟩
+    change (1+2*i)^16-((4:L)+(0:L)*i) = _
+    rw [h16]
+    push_cast
+    ring
+  · refine ⟨(4589342),(34573968),?_⟩
+    change (1+2*i)^24-((-1:L)+(0:L)*i) = _
+    rw [h24]
+    push_cast
+    ring
+
+theorem gaussian_seven_small
+    {L : Type*} [NormedField L] [CharZero L] [NormedAlgebra ℚ_[7] L]
+    [IsUltrametricDist L] (i : L) (hi : i^2 = -1) (a b : ℤ) :
+    ‖7*(a:L)+7*(b:L)*i‖ < 1 := by
+  have hnInt (z : ℤ) : ‖(z:L)‖ ≤ 1 := by
+    rw [← map_intCast (algebraMap ℚ_[7] L),norm_algebraMap']
+    exact Padic.norm_int_le_one z
+  have hn7 : ‖(7:L)‖ < 1 := by
+    have H := norm_algebraMap' L (7:ℚ_[7])
+    rw [map_ofNat] at H
+    rw [H]
+    exact Padic.norm_p_lt_one
+  have hni : ‖i‖ ≤ 1 := by
+    have H := congrArg (fun z : L => ‖z‖) hi
+    rw [norm_pow,norm_neg,norm_one] at H
+    nlinarith [norm_nonneg i]
+  apply lt_of_le_of_lt (IsUltrametricDist.norm_add_le_max _ _)
+  apply max_lt
+  · rw [norm_mul]
+    exact (mul_le_of_le_one_right (norm_nonneg _) (hnInt a)).trans_lt hn7
+  · rw [norm_mul,norm_mul]
+    exact (mul_le_of_le_one_right (mul_nonneg (norm_nonneg _) (norm_nonneg _)) hni).trans_lt
+      ((mul_le_of_le_one_right (norm_nonneg _) (hnInt b)).trans_lt hn7)
+
+theorem near_one_norm
+    {L : Type*} [NormedField L] [IsUltrametricDist L]
+    (u : L) (hu : ‖u-1‖ < 1) : ‖u‖ = 1 := by
+  have hle : ‖u‖ ≤ 1 := by
+    calc
+      ‖u‖ = ‖(u-1)+1‖ := by rw [sub_add_cancel]
+      _ ≤ max ‖u-1‖ ‖(1:L)‖ := IsUltrametricDist.norm_add_le_max _ _
+      _ ≤ 1 := by rw [norm_one]; exact max_le hu.le le_rfl
+  apply le_antisymm hle
+  by_contra hn
+  have H := IsUltrametricDist.norm_add_le_max u (-(u-1))
+  rw [show u + -(u-1) = 1 by ring,norm_one,norm_neg] at H
+  exact (not_le_of_gt (max_lt (lt_of_not_ge hn) hu)) H
+
+theorem near_one_mul
+    {L : Type*} [NormedField L] [IsUltrametricDist L]
+    (u v : L) (hu : ‖u-1‖ < 1) (hv : ‖v-1‖ < 1) :
+    ‖u*v-1‖ < 1 := by
+  rw [show u*v-1 = (u-1)*v+(v-1) by ring]
+  apply (IsUltrametricDist.norm_add_le_max _ _).trans_lt
+  rw [norm_mul,near_one_norm v hv,mul_one]
+  exact max_lt hu hv
+
+theorem near_one_div
+    {L : Type*} [NormedField L] [IsUltrametricDist L]
+    (u v : L) (hu : ‖u-1‖ < 1) (hv : ‖v-1‖ < 1) :
+    ‖u/v-1‖ < 1 := by
+  have hvn : v ≠ 0 := by
+    intro hz
+    rw [hz,zero_sub,norm_neg,norm_one] at hv
+    exact (lt_irrefl _ hv)
+  rw [show u/v-1 = (u-v)/v by field_simp,
+    norm_div,near_one_norm v hv,div_one,
+    show u-v = (u-1)+(-(v-1)) by ring]
+  exact (IsUltrametricDist.norm_add_le_max _ _).trans_lt
+    (by rw [norm_neg]; exact max_lt hu hv)
+
+theorem root48_norm
+    {L : Type*} [NormedField L] (t : L) (ht : t^48 = 1) : ‖t‖ = 1 := by
+  apply (pow_left_inj₀ (norm_nonneg _) (by norm_num : (0:ℝ) ≤ 1)
+    (by decide : (48:ℕ) ≠ 0)).mp
+  rw [one_pow,← norm_pow,ht,norm_one]
+
+theorem principal48_unique
+    {L : Type*} [NormedField L] [CharZero L] [NormedAlgebra ℚ_[7] L]
+    [IsUltrametricDist L] (u v : L) (hu : ‖u-1‖ < 1)
+    (hv : ‖v-1‖ < 1) (hpow : u^48 = v^48) : u = v := by
+  have hvn : v ≠ 0 := by
+    intro hz
+    rw [hz,zero_sub,norm_neg,norm_one] at hv
+    exact lt_irrefl _ hv
+  have hr : (u/v)^48 = 1 := by
+    rw [div_pow,hpow,div_self (pow_ne_zero _ hvn)]
+  exact (div_eq_one_iff_eq hvn).mp
+    (root48_near_one_eq_one (u/v) hr (near_one_div u v hu hv))
+
+-- Construct the 48th root lift using Mahler interpolation at 1/48 in Z_7.
+-- No Hensel existence hypothesis is needed.
+theorem exists_generator_lift
+    {L : Type*} [NormedField L] [CharZero L] [NormedAlgebra ℚ_[7] L]
+    [Algebra ℤ_[7] L] [IsBoundedSMul ℤ_[7] L]
+    [IsUltrametricDist L] [CompleteSpace L]
+    (i : L) (hi : i^2 = -1) :
+    ∃ η : L, η^48 = 1 ∧ ‖(1+2*i)-η‖ < 1 ∧
+      (∀ j : Fin 4, ‖hardLambda i j-η^(hardTwistExponent j)‖ < 1) ∧
+      η^12 = -i := by
+  obtain ⟨h48,hj,h12,h16,h24⟩ := hard_generator_certificate i hi
+  let g : L := 1+2*i
+  have hq : ‖g^48-1‖ < 1 := by
+    obtain ⟨a,b,h⟩ := h48
+    change g^48-1 = _ at h
+    rw [h]
+    exact gaussian_seven_small i hi a b
+  let δ : ℤ_[7] := (48:ℤ_[7]).inv
+  have hδ : (48:ℤ_[7])*δ = 1 := by
+    apply PadicInt.mul_inv
+    exact PadicInt.norm_natCast_eq_one_iff.mpr (by decide)
+  let f := principalInterp (g^48)
+  let v : L := f δ
+  have hv : ‖v-1‖ < 1 :=
+    (interp_near_one _ hq f (principalInterp_nat _ hq) δ).trans_lt hq
+  have hvn : v ≠ 0 := by
+    intro hz
+    rw [hz,zero_sub,norm_neg,norm_one] at hv
+    exact lt_irrefl _ hv
+  have hv48 : v^48 = g^48 := by
+    have H := interp_mul_nat (g^48) f (principalInterp_nat _ hq) 48 δ
+    change f ((48:ℤ_[7])*δ) = v^48 at H
+    rw [hδ] at H
+    have H1 := principalInterp_nat (g^48) hq 1
+    change f 1 = (g^48)^1 at H1
+    rw [pow_one] at H1
+    exact H.symm.trans H1
+  let η := g/v
+  have hη : η^48 = 1 := by
+    change (g/v)^48 = 1
+    rw [div_pow,← hv48,div_self (pow_ne_zero _ hvn)]
+  have hηnorm : ‖η‖ = 1 := root48_norm η hη
+  have hg : g = η*v := by dsimp [η]; field_simp
+  have hnear (k : ℕ) : ‖g^k-η^k‖ < 1 := by
+    rw [hg,mul_pow,show (η^k)*(v^k)-η^k = η^k*(v^k-1) by ring,
+      norm_mul,norm_pow,hηnorm,one_pow,one_mul]
+    exact (principal_power_near_one v hv k).trans_lt hv
+  have hclose (k : ℕ) (w : L)
+      (hw : ∃ a b : ℤ, g^k-w = 7*(a:L)+7*(b:L)*i) :
+      ‖w-η^k‖ < 1 := by
+    obtain ⟨a,b,hab⟩ := hw
+    rw [show w-η^k = -(g^k-w)+(g^k-η^k) by ring]
+    apply (IsUltrametricDist.norm_add_le_max _ _).trans_lt
+    rw [norm_neg,hab]
+    exact max_lt (gaussian_seven_small i hi a b) (hnear k)
+  have hI : (-i)^48 = 1 := by
+    have h4 : (-i)^4 = 1 := by
+      rw [show (4:ℕ)=2*2 by decide,pow_mul,neg_sq,hi]
+      norm_num
+    rw [show (48:ℕ)=4*12 by decide,pow_mul,h4,one_pow]
+  have hη12 : (η^12)^48 = 1 := by rw [← pow_mul,show 12*48=48*12 by decide,pow_mul,hη,one_pow]
+  have hη12n : ‖η^12‖ = 1 := root48_norm _ hη12
+  have hIn : ‖(-i)/η^12-1‖ < 1 := by
+    have h := hclose 12 (-i) h12
+    have hn : η^12 ≠ 0 := by
+      intro hz
+      rw [hz,norm_zero] at hη12n
+      exact zero_ne_one hη12n
+    rw [show (-i)/η^12-1 = (-i-η^12)/η^12 by field_simp,
+      norm_div,hη12n,div_one]
+    exact h
+  have hratio : ((-i)/η^12)^48 = 1 := by rw [div_pow,hI,hη12,div_one]
+  have heq := root48_near_one_eq_one _ hratio hIn
+  have hlast : η^12 = -i := by
+    have hn : η^12 ≠ 0 := by
+      intro hz
+      rw [hz,norm_zero] at hη12n
+      exact zero_ne_one hη12n
+    exact ((div_eq_one_iff_eq hn).mp heq).symm
+  refine ⟨η,hη,?_,?_,hlast⟩
+  · simpa only [pow_one] using hnear 1
+  · intro j
+    exact hclose _ _ (hj j)
+
+end DOAMGalois
+#print axioms DOAMGalois.hard_generator_certificate
+#print axioms DOAMGalois.gaussian_seven_small
+#print axioms DOAMGalois.near_one_norm
+#print axioms DOAMGalois.near_one_mul
+#print axioms DOAMGalois.near_one_div
+#print axioms DOAMGalois.root48_norm
+#print axioms DOAMGalois.principal48_unique
+#print axioms DOAMGalois.exists_generator_lift
