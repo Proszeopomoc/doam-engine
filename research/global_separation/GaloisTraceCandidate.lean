@@ -2603,6 +2603,8 @@ theorem hard_C7_exists_i : ∃ i : ℂ_[7], i^2 = -1 :=
 noncomputable def hardC7F (i : ℂ_[7]) (α : ℤ_[7]) : ℂ_[7] :=
   @hardMahlerF ℂ_[7] inferInstance inferInstance hardC7Z7Algebra hardC7BoundedSMul i α
 
+-- Allow kernel reduction of the concrete completion and its scalar-action instances.
+set_option maxHeartbeats 10000000 in
 theorem hard_C7_rational_zero_exists_iff (i : ℂ_[7]) (hi : i^2 = -1) :
     (∃ α : ℤ_[7], hardC7F i α=0 ∧ ∃ q : ℚ, (q:ℚ_[7])=(α:ℚ_[7])) ↔
       ∃ n : ℕ, GlobalSeparation.hard n=0 :=
@@ -2791,12 +2793,16 @@ end DOAMGalois
 
 namespace DOAMGalois
 local instance : Fact (Nat.Prime 7) := ⟨by decide⟩
+-- Allow kernel reduction of the concrete completion and its scalar-action instances.
+set_option maxHeartbeats 10000000 in
 theorem hard_C7_exists_unique_zero (i : ℂ_[7]) (hi : i^2 = -1) :
     ∃! α : ℤ_[7], hardC7F i α=0 :=
   @hard_mahler_exists_unique_zero ℂ_[7] inferInstance inferInstance inferInstance
     hardC7Z7Algebra hardC7BoundedSMul inferInstance inferInstance i hi
 
 -- Fully instantiated version: no abstract field or root assumptions.
+-- Allow kernel reduction of the concrete completion and its scalar-action instances.
+set_option maxHeartbeats 10000000 in
 theorem hard_C7_concrete_reduction :
     ∃ i : ℂ_[7], i^2 = -1 ∧
       ∃ α : ℤ_[7], hardC7F i α=0 ∧
