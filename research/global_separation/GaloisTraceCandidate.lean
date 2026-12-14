@@ -2613,3 +2613,169 @@ end DOAMGalois
 #print axioms DOAMGalois.hard_exp_part_lipschitz
 #print axioms DOAMGalois.hard_C7_exists_i
 #print axioms DOAMGalois.hard_C7_rational_zero_exists_iff
+
+
+namespace DOAMGalois
+open scoped NNReal
+local instance : Fact (Nat.Prime 7) := ⟨by decide⟩
+
+noncomputable def hardPadicEmbed
+    {L : Type*} [NormedField L] [NormedAlgebra ℚ_[7] L] : ℤ_[7] →+* L :=
+  (algebraMap ℚ_[7] L).comp (algebraMap ℤ_[7] ℚ_[7])
+
+theorem hard_embed_norm {L : Type*} [NormedField L] [NormedAlgebra ℚ_[7] L]
+    (x : ℤ_[7]) : ‖(hardPadicEmbed x : L)‖ = ‖x‖ := by
+  change ‖algebraMap ℚ_[7] L (x:ℚ_[7])‖ = ‖x‖
+  rw [norm_algebraMap',← PadicInt.norm_def]
+
+theorem hard_embed_isometry {L : Type*} [NormedField L] [NormedAlgebra ℚ_[7] L] :
+    Isometry (hardPadicEmbed : ℤ_[7] → L) := by
+  apply Isometry.of_dist_eq
+  intro x y
+  rw [dist_eq_norm,dist_eq_norm,← map_sub,hard_embed_norm]
+
+-- This map has the same zeros as the Mahler function after subtracting
+-- the input. Its exponential part is 1/7-Lipschitz.
+noncomputable def hardTValue
+    {L : Type*} [NormedField L] [Algebra ℤ_[7] L]
+    [IsBoundedSMul ℤ_[7] L] (i : L) (x : ℤ_[7]) : L :=
+  -((4:L)+hardExpPart i x)/48
+
+theorem hard_F_factor
+    {L : Type*} [NormedField L] [CharZero L] [NormedAlgebra ℚ_[7] L]
+    [Algebra ℤ_[7] L] [IsBoundedSMul ℤ_[7] L]
+    (i : L) (x : ℤ_[7]) :
+    hardMahlerF i x = 48*(hardPadicEmbed x-hardTValue i x) := by
+  unfold hardMahlerF hardTValue hardExpPart
+  change algebraMap ℚ_[7] L (4+48*(x:ℚ_[7])) + _ =
+    48*(algebraMap ℚ_[7] L (x:ℚ_[7])- _)
+  simp only [map_add,map_mul,map_ofNat]
+  field_simp <;> ring
+
+theorem hard_T_value_lipschitz
+    {L : Type*} [NormedField L] [CharZero L] [NormedAlgebra ℚ_[7] L]
+    [Algebra ℤ_[7] L] [IsBoundedSMul ℤ_[7] L]
+    [IsUltrametricDist L] [CompleteSpace L]
+    (i : L) (hi : i^2 = -1) (x y : ℤ_[7]) :
+    ‖hardTValue i x-hardTValue i y‖ ≤ (1/7:ℝ)*‖x-y‖ := by
+  unfold hardTValue
+  rw [show -(4+hardExpPart i x)/48 - -(4+hardExpPart i y)/48 =
+      -(hardExpPart i x-hardExpPart i y)/48 by ring,
+      norm_div,norm_neg,hard_norm_fortyeight,div_one]
+  exact hard_exp_part_lipschitz i hi x y
+
+-- Show that T really maps Z_7 to itself, rather than merely into C_7.
+-- Closedness plus density of natural numbers avoids assuming this.
+theorem hard_T_range
+    {L : Type*} [NormedField L] [CharZero L] [NormedAlgebra ℚ_[7] L]
+    [Algebra ℤ_[7] L] [IsBoundedSMul ℤ_[7] L]
+    [IsUltrametricDist L] [CompleteSpace L]
+    (i : L) (hi : i^2 = -1) (x : ℤ_[7]) :
+    hardTValue i x ∈ Set.range (hardPadicEmbed : ℤ_[7] → L) := by
+  have hLip : LipschitzWith (1/7:ℝ≥0) (hardTValue i) := by
+    apply lipschitzWith_iff_dist_le_mul.mpr
+    intro a b
+    simpa [dist_eq_norm] using hard_T_value_lipschitz i hi a b
+  refine PadicInt.denseRange_natCast.induction_on x ?_ ?_
+  · exact (hard_embed_isometry (L:=L)).isClosed_range.preimage hLip.continuous
+  · intro k
+    let δ : ℤ_[7] := (48:ℤ_[7]).inv
+    have hδ : (48:ℤ_[7])*δ=1 :=
+      PadicInt.mul_inv (PadicInt.norm_natCast_eq_one_iff.mpr (by decide))
+    have hδ' : (hardPadicEmbed δ : L) = (48:L)⁻¹ := by
+      have H := congrArg (hardPadicEmbed : ℤ_[7] →+* L) hδ
+      rw [map_mul,map_ofNat,map_one] at H
+      apply (mul_left_cancel₀ (by norm_num : (48:L) ≠ 0))
+      rw [H,mul_inv_cancel₀ (by norm_num : (48:L) ≠ 0)]
+    refine ⟨(k:ℤ_[7])-δ*(GlobalSeparation.hard (4+48*k):ℤ_[7]),?_⟩
+    have H := hard_F_factor i (k:ℤ_[7])
+    rw [hard_mahler_nat_eq_original i hi,map_natCast] at H
+    rw [map_sub,map_mul,hδ',map_natCast,map_intCast]
+    apply (mul_left_cancel₀ (by norm_num : (48:L) ≠ 0))
+    rw [mul_sub,← mul_assoc,mul_inv_cancel₀ (by norm_num : (48:L) ≠ 0),one_mul]
+    linear_combination -H
+
+noncomputable def hardT
+    {L : Type*} [NormedField L] [CharZero L] [NormedAlgebra ℚ_[7] L]
+    [Algebra ℤ_[7] L] [IsBoundedSMul ℤ_[7] L]
+    [IsUltrametricDist L] [CompleteSpace L]
+    (i : L) (hi : i^2 = -1) (x : ℤ_[7]) : ℤ_[7] :=
+  Classical.choose (hard_T_range i hi x)
+
+theorem hard_T_spec
+    {L : Type*} [NormedField L] [CharZero L] [NormedAlgebra ℚ_[7] L]
+    [Algebra ℤ_[7] L] [IsBoundedSMul ℤ_[7] L]
+    [IsUltrametricDist L] [CompleteSpace L]
+    (i : L) (hi : i^2 = -1) (x : ℤ_[7]) :
+    hardPadicEmbed (hardT i hi x) = hardTValue i x :=
+  Classical.choose_spec (hard_T_range i hi x)
+
+theorem hard_T_contracting
+    {L : Type*} [NormedField L] [CharZero L] [NormedAlgebra ℚ_[7] L]
+    [Algebra ℤ_[7] L] [IsBoundedSMul ℤ_[7] L]
+    [IsUltrametricDist L] [CompleteSpace L]
+    (i : L) (hi : i^2 = -1) :
+    ContractingWith (1/7:ℝ≥0) (hardT i hi) := by
+  refine ⟨by norm_num,lipschitzWith_iff_dist_le_mul.mpr ?_⟩
+  intro x y
+  rw [← (hard_embed_isometry (L:=L)).dist_eq (hardT i hi x) (hardT i hi y)]
+  rw [hard_T_spec,hard_T_spec]
+  simpa [dist_eq_norm] using hard_T_value_lipschitz i hi x y
+
+theorem hard_zero_iff_fixed
+    {L : Type*} [NormedField L] [CharZero L] [NormedAlgebra ℚ_[7] L]
+    [Algebra ℤ_[7] L] [IsBoundedSMul ℤ_[7] L]
+    [IsUltrametricDist L] [CompleteSpace L]
+    (i : L) (hi : i^2 = -1) (x : ℤ_[7]) :
+    hardMahlerF i x=0 ↔ Function.IsFixedPt (hardT i hi) x := by
+  rw [hard_F_factor i x,← hard_T_spec i hi x]
+  have h48 : (48:L) ≠ 0 := by norm_num
+  constructor
+  · intro H
+    have he := sub_eq_zero.mp ((mul_eq_zero.mp H).resolve_left h48)
+    exact ((hard_embed_isometry (L:=L)).injective he).symm
+  · intro H
+    change hardT i hi x=x at H
+    rw [H,sub_self,mul_zero]
+
+-- Existence and uniqueness are now consequences of completeness of Z_7.
+theorem hard_mahler_exists_unique_zero
+    {L : Type*} [NormedField L] [CharZero L] [NormedAlgebra ℚ_[7] L]
+    [Algebra ℤ_[7] L] [IsBoundedSMul ℤ_[7] L]
+    [IsUltrametricDist L] [CompleteSpace L]
+    (i : L) (hi : i^2 = -1) : ∃! α : ℤ_[7], hardMahlerF i α=0 := by
+  let hc := hard_T_contracting i hi
+  refine ⟨hc.fixedPoint, (hard_zero_iff_fixed i hi _).mpr hc.fixedPoint_isFixedPt,?_⟩
+  intro b hb
+  exact hc.fixedPoint_unique ((hard_zero_iff_fixed i hi b).mp hb)
+
+-- At the unique root, irrationality is precisely the remaining Skolem
+-- question. This is an equivalence, NOT a proof of irrationality.
+theorem hard_unique_zero_irrational_iff
+    {L : Type*} [NormedField L] [CharZero L] [NormedAlgebra ℚ_[7] L]
+    [Algebra ℤ_[7] L] [IsBoundedSMul ℤ_[7] L]
+    [IsUltrametricDist L] [CompleteSpace L] [IsAlgClosed L]
+    (i : L) (hi : i^2 = -1) (α : ℤ_[7]) (hα : hardMahlerF i α=0) :
+    (¬ ∃ q : ℚ, (q:ℚ_[7])=(α:ℚ_[7])) ↔
+      ∀ n : ℕ, GlobalSeparation.hard n ≠ 0 := by
+  obtain ⟨a,ha,hu⟩ := hard_mahler_exists_unique_zero i hi
+  constructor
+  · intro hir n hn
+    obtain ⟨b,hb,q,hq⟩ := (hard_rational_zero_exists_iff i hi).mpr ⟨n,hn⟩
+    have he : b=α := (hu b hb).trans (hu α hα).symm
+    exact hir ⟨q,by rwa [← he]⟩
+  · intro hn hq
+    obtain ⟨n,hz⟩ := (hard_rational_zero_exists_iff i hi).mp ⟨α,hα,hq⟩
+    exact hn n hz
+
+end DOAMGalois
+#print axioms DOAMGalois.hard_embed_norm
+#print axioms DOAMGalois.hard_embed_isometry
+#print axioms DOAMGalois.hard_F_factor
+#print axioms DOAMGalois.hard_T_value_lipschitz
+#print axioms DOAMGalois.hard_T_range
+#print axioms DOAMGalois.hard_T_spec
+#print axioms DOAMGalois.hard_T_contracting
+#print axioms DOAMGalois.hard_zero_iff_fixed
+#print axioms DOAMGalois.hard_mahler_exists_unique_zero
+#print axioms DOAMGalois.hard_unique_zero_irrational_iff
