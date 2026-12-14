@@ -76,7 +76,15 @@ theorem real_coordinate_nonzero (z : G) (h : ∃ r s : Int, r*z.re+s*z.im=1)
   have A := congrArg Int.natAbs H
   rw [Int.natAbs_mul] at A
   change s.natAbs*z.im.natAbs=1 at A
-  have B : z.im.natAbs=1 := (Nat.mul_eq_one.mp A).2
+  have B : z.im.natAbs=1 := by
+    have hd : z.im.natAbs ∣ 1 :=
+      ⟨s.natAbs,by simpa only [Nat.mul_comm] using A.symm⟩
+    have hl := Nat.le_of_dvd (by decide : 0<(1:Nat)) hd
+    have hp : z.im.natAbs≠0 := by
+      intro h0
+      rw [h0,Nat.mul_zero] at A
+      omega
+    omega
   have C : z.im.natAbs*z.im.natAbs=1 := by rw [B]
   have J : z.im*z.im=1 := by
     have H' := congrArg (fun x : Nat => (x:Int)) C
