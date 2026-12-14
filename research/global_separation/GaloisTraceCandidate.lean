@@ -2777,6 +2777,35 @@ theorem hard_unique_zero_irrational_iff
     obtain ⟨n,hz⟩ := (hard_rational_zero_exists_iff i hi).mp ⟨α,hα,hq⟩
     exact hn n hz
 
+-- Resume the original joint-orbit route at a rational zero. This explicit
+-- termwise bridge shows that no nontrivial cyclotomic twist remains in
+-- the positive integer branch. The orbital target is not yet excluded.
+theorem hard_rational_root_orbital_target
+    {L : Type*} [NormedField L] [CharZero L] [NormedAlgebra ℚ_[7] L]
+    [Algebra ℤ_[7] L] [IsBoundedSMul ℤ_[7] L]
+    [IsUltrametricDist L] [CompleteSpace L] [IsAlgClosed L]
+    (i : L) (hi : i^2 = -1) (α : ℤ_[7])
+    (hz : hardMahlerF i α=0)
+    (hr : ∃ q : ℚ, (q:ℚ_[7])=(α:ℚ_[7])) :
+    ∃ k : ℕ, α=(k:ℤ_[7]) ∧ (4+48*k)%336=100 ∧
+      (∀ j : Fin 4,
+        (hardLambda i j)^4 * principalInterp ((hardLambda i j)^48) α =
+          (hardLambda i j)^(4+48*k)) ∧
+      (GlobalSeparation.mul
+        (GlobalSeparation.den (GlobalSeparation.gp GlobalSeparation.U (4+48*k)))
+        (GlobalSeparation.gp GlobalSeparation.V (4+48*k))).re =
+          -((2+24*k:ℕ):ℤ) := by
+  obtain ⟨k,hα,hn,hgate⟩ :=
+    (hard_mahler_rational_zero_iff i hi α).mp ⟨hz,hr⟩
+  refine ⟨k,hα,hgate,?_,?_⟩
+  · intro j
+    rw [hα, principalInterp_nat _ (hard_principal_unit_norm i hi j) k,
+      ← pow_mul, ← pow_add]
+  · have H := GlobalSeparation.hard_even (2+24*k)
+    have E : 2*(2+24*k)=4+48*k := by omega
+    rw [E,hn] at H
+    omega
+
 -- These definitions are transparent propositions, not assumptions. All
 -- algebraic/normed-field reductions are checked with a generic field.
 def HardUniqueZeroProperty
@@ -2851,3 +2880,5 @@ end DOAMGalois
 #print axioms DOAMGalois.hard_concrete_reduction_property
 #print axioms DOAMGalois.hard_C7_exists_unique_zero
 #print axioms DOAMGalois.hard_C7_concrete_reduction
+
+#print axioms DOAMGalois.hard_rational_root_orbital_target
