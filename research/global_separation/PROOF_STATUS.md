@@ -367,3 +367,57 @@ condition based on valuations of arbitrary numbers. The previous
 countermodel verifies only this last limitation. To finish the
 proof the actual root-specific contact restriction remains needed.
 No new nonvanishing or irrationality theorem claimed.
+
+
+## Discrete 13-contact and exact 7-contact consolidation
+
+Repaired CI 49301896705 (job 151696098613) completed:
+EXPLICIT AXIOM AUDIT 126/126 PASS, standard axioms only.
+This remains the pinned fully checked baseline (GaloisTraceCandidate.lean
+blob 2edd88126443981a0ed2a0947962a55cea66051b).
+
+The owner's question was whether infinite 7-adic contact has been
+assumed or follows from other exact constraints. To avoid any
+assumption about the analytic split-prime roots, use the actual
+Gaussian vector S13 at each even n=2k:
+  W = den(U^n)*V^n, S13=n+conj(W).
+  N(S13)=n*u(n)+N(W).
+  N(W)=N(den(U^n))*13^n.
+At k>=26, |n*u(n)|<13^n. Proof: |Re W|<=39*65^k from
+the existing norm upper bound; k<65^k and k<2^k give
+|u(n)|<=80*65^k and |n*u(n)|<=160*130^k<169^k=13^n.
+The final strict inequality follows by induction from k=26.
+Thus 13^n divides N(S13) iff u(n)=0, without assuming
+anything about gamma7 or gamma13. N(S13) is nonzero for k>=26:
+otherwise this equivalence forces u(n)=0, so N(S13)=N(W)>0.
+Consequently v13(N(S13))<n iff u(n) !=0 on the entire even tail.
+
+Using the verified full 7-adic interpolation, for n=4+48*j,
+j>=1, and its unique parameter root t7:
+  13^n | N(S13) iff t7=j.
+  v13(N(S13))<n iff t7!=j.
+In index coordinates this is gamma7=n versus gamma7!=n, i.e.
+infinite versus finite contact. No claim that infinity occurs.
+Combining the verified gate n=4 mod48 and the checked n=4 case
+gives the exact all-index criterion in hard_nonzero_iff_discrete_contact13.
+
+Added ten candidate theorems to the existing GaloisTraceCandidate.lean
+under the contact13_* names and hard_nonzero_iff_discrete_contact13.
+First commit aae0d0e2e276f9813c2f425e69f7427767943821;
+proof housekeeping commit 652c1d7e7ab4bebc823c420b8a8cdf6d842f2ea5,
+blob 86e0a7ac4e8701df45ecbf32785fdafab1fe6ec0. Strict CI pending.
+Exact independent Gaussian arithmetic diagnostic: 100 indices
+n=4+48*j, j=1..100 (52..4804). Identity, divisibility, strict
+archimedean margin and finite contact equivalence all PASS.
+Maximum observed v13(N(S13))=2. These indices are already covered
+by the older finite lower certificate; no new lower bound inferred.
+
+Important scope: this integrates the DISCRETE Gaussian norm
+criterion with the actual full 7-adic root. It does not construct
+gamma5 or gamma13 in Lean, nor identify their local analytic errors
+with these norms at all indices. The earlier exact norm contacts
+at zeros (n+1,n) remain independently checked in ExactContact.lean.
+No new independent uniform bound, no proof of irrationality or
+global nonvanishing. The remaining target is the all-index inequality
+v13(N(S13(n)))<n on the surviving tail, equivalently the original
+open question. Do not treat this equivalence as its proof.
