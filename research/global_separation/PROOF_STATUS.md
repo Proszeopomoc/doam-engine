@@ -647,3 +647,76 @@ Independent modular computation checked n=4,244,484 mod325;
 all phase and norm residues agree. Await strict CI result
 before accepting the three new lemmas.
 No effective tail cutoff, no global nonvanishing proof found.
+
+
+## Nonlinear product and complete pair-matching audit
+
+CI 49323929181, job 151774456845: EXPLICIT AXIOM AUDIT
+141/141 PASS, standard axioms only. Verified source blob
+150c77a80fec55437da8a7e22d409f63b7dd8789.
+
+Reopened the older verified archives in skolem-new-hard-order6:
+audits/20261213_lean4_hard6_joint_norm_elimination,
+joint_square_elimination, linear_resultant_factors. The nonlinear
+product and the two resultant branches have ALREADY been formalized.
+Do not duplicate these modules. With A=8+i, B=-4+7i,
+P=34*A^n, Q=(4+i)*B^n, R=65^n, at an actual zero
+(P+Q)*(P+conj(Q))=A^n*(-34*n-1139*conj(A)^n).
+For the previously defined cofactors a and b this gives
+5*a*b=N(34*n+1139*conj(A)^n).
+Although the right side is a two-term logarithmic-form candidate
+with a coefficient of height O(log n), the fixed-prime estimates
+on its valuations do not bound either entire cofactor: a,b may have
+arbitrary other prime divisors. Their exact 5/13 valuations are
+already small (v5=1 and v13=0 for 5ab). No contradiction.
+
+Complete the earlier matching audit: the five terms are
+n,P,conj(P),Q,conj(Q). Four cross pairings were handled in the
+141-theorem revision. The remaining six have the following
+exact residues on n=4 mod48, n=19 mod65 (necessary zero gates):
+  P = 12+34i mod65, Q = 11+62i mod65;
+  P+conj(P)=24 mod65; Q+conj(Q)=22 mod65;
+  N(n+P)=N(n+conj(P))=37 mod65;
+  N(n+Q)=N(n+conj(Q))=64 mod65.
+Thus all six have norms coprime to65. They remain in the numerator
+of the reduced rational norm under any scaling by a Gaussian
+S-unit supported over 5,13.
+
+Quantitative height conclusion (ordinary mathematical argument,
+not a formalization of Matveev): for the four pairs involving n,
+|n+P| >=34*65^(n/2)-n and |n+Q|>=sqrt(17)*65^(n/2)-n.
+For the two conjugate pairs apply the complex logarithmic-form
+bound, Bugeaud--Evertse Theorem 3.1, p.7, a corollary of Matveev
+(https://pub.math.leidenuniv.nl/~evertsejh/16-LinRecBuEv.pdf).
+Use (A/conj(A))^n*(-1)-1 and
+(B/conj(B))^n*(-(4+i)/(4-i))-1.
+The factors have degree <=2; logarithmic heights <=log65 or log17
+or 0 and principal argument <=pi. Take both log A_i=5, B=n.
+Nonvanishing follows from the residues above. The theorem's
+constant is <2*10^15, giving for either conjugate sum T
+  log|T| > (n/2)*log65 - 2*10^15*log(2*e*n)
+(up to the positive log of the original coefficient magnitude).
+For n>=10^20 this exceeds n/2 (use monotonicity of log(2en)/n).
+For the other four pairings the previous cofactor lower bounds
+also give height >= n/2 after scaling; for the six new pairs
+use h(N(z))<=2h(z) and coprimality to65 of the norms.
+Therefore EVERY one of the ten pair sums, on the necessary
+gates and for n>=10^20, has logarithmic height >= n/2 after
+any Gaussian S-unit scaling supported over 5,13. No fixed
+sequence of ordinary pair merges using those units can start
+by producing a coefficient of logarithmic size in n.
+This only concerns these ten pairings and this support, not
+arbitrary nonlinear operations or all S-unit methods.
+
+Added two candidate Lean residue theorems
+match_shift_norm_mod and match_remaining_pair_residues.
+Commit da86053ec87be60ed68d6949e482493c55d8e1ff,
+blob 35f830f8baa92910e342550d86e2dfd88ad63d48.
+The external height bound is NOT a Lean axiom or a formally
+proved theorem. Independent exact modular tests: 100 indices
+n=2164+3120*j, j=0..99, all four stated residues PASS.
+No new lower cutoff, no effective upper bound.
+The complete pair matching audit is finished mathematically;
+do not continue trying different pairs. The remaining problem
+is a genuinely joint restriction on the three-term local
+contact, not rearrangement of the same terms.
