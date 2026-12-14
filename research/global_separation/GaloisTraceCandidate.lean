@@ -3400,3 +3400,90 @@ end DOAMGalois
 #print axioms DOAMGalois.match_phase_mod
 #print axioms DOAMGalois.match_den_norm_mod
 #print axioms DOAMGalois.match_cross_cofactors
+
+
+namespace DOAMGalois
+open GlobalSeparation
+
+-- The remaining pairings: conjugate pairs and the linear term paired
+-- with one of the exponentials. These residues are on the actual gate.
+theorem match_shift_norm_mod (p t : ℤ) (z : G) :
+    GlobalSeparation.norm (GlobalSeparation.add ⟨t,0⟩ z)%p =
+    GlobalSeparation.norm
+      (GlobalSeparation.add ⟨t%p,0⟩ (DOAMFinitePrefix.modG p z))%p := by
+  let a := GlobalSeparation.add ⟨t,0⟩ z
+  let b := GlobalSeparation.add ⟨t%p,0⟩ (DOAMFinitePrefix.modG p z)
+  let x := t/p+z.re/p
+  let y := z.im/p
+  have hx : a.re=b.re+p*x := by
+    dsimp [a,b,x,GlobalSeparation.add,DOAMFinitePrefix.modG]
+    have h1 := Int.emod_add_mul_ediv t p
+    have h2 := Int.emod_add_mul_ediv z.re p
+    grind
+  have hy : a.im=b.im+p*y := by
+    dsimp [a,b,y,GlobalSeparation.add,DOAMFinitePrefix.modG]
+    have h := Int.emod_add_mul_ediv z.im p
+    grind
+  change GlobalSeparation.norm a%p=GlobalSeparation.norm b%p
+  apply Int.emod_eq_emod_iff_emod_sub_eq_zero.mpr
+  apply Int.emod_eq_zero_of_dvd
+  refine ⟨2*b.re*x+2*b.im*y+p*(x*x+y*y),?_⟩
+  simp only [GlobalSeparation.norm,hx,hy]
+  ring
+
+theorem match_remaining_pair_residues (j : ℕ)
+    (hn : (4+48*j)%65=19) :
+    let n := 4+48*j
+    let P := mul (gp ⟨8,1⟩ n) ⟨34,0⟩
+    let Q := mul (gp ⟨-4,7⟩ n) ⟨4,1⟩
+    (2*P.re)%65=24 ∧ (2*Q.re)%65=22 ∧
+      GlobalSeparation.norm (GlobalSeparation.add ⟨(n:ℤ),0⟩ P)%65=37 ∧
+      GlobalSeparation.norm (GlobalSeparation.add ⟨(n:ℤ),0⟩ Q)%65=64 := by
+  let n := 4+48*j
+  let P := mul (gp ⟨8,1⟩ n) ⟨34,0⟩
+  let Q := mul (gp ⟨-4,7⟩ n) ⟨4,1⟩
+  have ha0 : DOAMFinitePrefix.modG 65 (gp ⟨8,1⟩ (4+48)) =
+      DOAMFinitePrefix.modG 65 (gp ⟨8,1⟩ 4) := by
+    rw [← DOAMFinitePrefix.mgp_correct 65 ⟨8,1⟩ (4+48),
+      ← DOAMFinitePrefix.mgp_correct 65 ⟨8,1⟩ 4]
+    decide +kernel
+  have hb0 : DOAMFinitePrefix.modG 65 (gp ⟨-4,7⟩ (4+48)) =
+      DOAMFinitePrefix.modG 65 (gp ⟨-4,7⟩ 4) := by
+    rw [← DOAMFinitePrefix.mgp_correct 65 ⟨-4,7⟩ (4+48),
+      ← DOAMFinitePrefix.mgp_correct 65 ⟨-4,7⟩ 4]
+    decide +kernel
+  have hA : DOAMFinitePrefix.modG 65 (gp ⟨8,1⟩ n)=⟨8,1⟩ :=
+    (match_phase_mod 65 ⟨8,1⟩ 4 48 j ha0).trans (by decide)
+  have hB : DOAMFinitePrefix.modG 65 (gp ⟨-4,7⟩ n)=⟨33,56⟩ :=
+    (match_phase_mod 65 ⟨-4,7⟩ 4 48 j hb0).trans (by decide)
+  have hP : DOAMFinitePrefix.modG 65 P=⟨12,34⟩ := by
+    dsimp [P]
+    rw [← DOAMFinitePrefix.modG_mul,hA]
+    decide
+  have hQ : DOAMFinitePrefix.modG 65 Q=⟨11,62⟩ := by
+    dsimp [Q]
+    rw [← DOAMFinitePrefix.modG_mul,hB]
+    decide
+  have hp := congrArg G.re hP
+  have hq := congrArg G.re hQ
+  change P.re%65=12 at hp
+  change Q.re%65=11 at hq
+  have hn' : (n:ℤ)%65=19 := by
+    change n%65=19 at hn
+    exact_mod_cast hn
+  change (2*P.re)%65=24 ∧ (2*Q.re)%65=22 ∧
+    GlobalSeparation.norm (GlobalSeparation.add ⟨(n:ℤ),0⟩ P)%65=37 ∧
+    GlobalSeparation.norm (GlobalSeparation.add ⟨(n:ℤ),0⟩ Q)%65=64
+  refine ⟨?_,?_,?_,?_⟩
+  · rw [Int.mul_emod,hp]
+    decide
+  · rw [Int.mul_emod,hq]
+    decide
+  · rw [match_shift_norm_mod,hn',hP]
+    decide
+  · rw [match_shift_norm_mod,hn',hQ]
+    decide
+
+end DOAMGalois
+#print axioms DOAMGalois.match_shift_norm_mod
+#print axioms DOAMGalois.match_remaining_pair_residues
