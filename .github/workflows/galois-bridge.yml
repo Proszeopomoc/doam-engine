@@ -12,6 +12,7 @@ on:
       - 'research/global_separation/EffectiveABCOrbitCore.lean'
       - 'research/global_separation/HardABCBridge.lean'
       - 'research/global_separation/FinitePrefixCore.lean'
+      - 'research/global_separation/FastModCore.lean'
 permissions:
   contents: read
 jobs:
@@ -41,7 +42,7 @@ jobs:
           EOF
           printf '%s\n' 'leanprover/lean4:v4.34.1' > lean-toolchain
           cp "$GITHUB_WORKSPACE/research/global_separation/GaloisTraceCandidate.lean" .
-          for module in GlobalSeparation UpperRoutesCore ConditionalUpperCore EffectiveABCOrbitCore HardABCBridge FinitePrefixCore; do
+          for module in GlobalSeparation UpperRoutesCore ConditionalUpperCore EffectiveABCOrbitCore HardABCBridge FinitePrefixCore FastModCore; do
             cp "$GITHUB_WORKSPACE/research/global_separation/$module.lean" .
           done
           lake update
@@ -54,7 +55,7 @@ jobs:
         working-directory: ${{ runner.temp }}/galois
         run: |
           set -euo pipefail
-          for module in GlobalSeparation UpperRoutesCore ConditionalUpperCore EffectiveABCOrbitCore HardABCBridge FinitePrefixCore; do
+          for module in GlobalSeparation UpperRoutesCore ConditionalUpperCore EffectiveABCOrbitCore HardABCBridge FinitePrefixCore FastModCore; do
             lake env env LEAN_PATH=".:$(lake env printenv LEAN_PATH)" lean -o "$module.olean" "$module.lean" | tee "$module.check.log"
             if grep -F sorryAx "$module.check.log"; then exit 1; fi
           done
