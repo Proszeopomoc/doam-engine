@@ -941,7 +941,8 @@ theorem hard_negative_relation
   have hxInt (j : Fin 4) : IsIntegral K (x j) := by
     refine ⟨X^48-C ((hardLambda ii j)^(48*n)),
       monic_X_pow_sub_C _ (by decide),?_⟩
-    simp only [map_sub,map_pow,aeval_X,aeval_C,map_zpow₀,map_hardLambda,hiMap,hpow j,sub_self]
+    change (X^48-C ((hardLambda ii j)^(48*n))).eval₂ (algebraMap K L) (x j) = 0
+    rw [eval₂_sub,eval₂_X_pow,eval₂_C,map_zpow₀,map_hardLambda,hiMap,hpow j,sub_self]
   have hxQ (j : Fin 4) : IsIntegral ℚ (x j) :=
     isIntegral_trans (x j) (hxInt j)
   let y (j : Fin 4) : K := ⟨x j,hxQ j⟩
@@ -954,14 +955,14 @@ theorem hard_negative_relation
   have hyz : (n:K) + ∑ j, hardCoeff ii j * y j = 0 := by
     apply (algebraMap K L).injective
     simpa only [map_add,map_intCast,map_sum,map_mul,map_hardCoeff,hiMap,hyMap,map_zero] using hz
-  let f : K →ₐ[ℚ] ℂ := IsAlgClosed.lift
+  let f : K →+* ℂ := (IsAlgClosed.lift : K →ₐ[ℚ] ℂ).toRingHom
   have hfi : (f ii)^2 = -1 := by
     rw [← map_pow,hii,map_neg,map_one]
   have hfPow (j : Fin 4) : (f (y j))^48 = (hardLambda (f ii) j)^(48*n) := by
-    have H := congrArg (fun z : K => f.toRingHom z) (hypow j)
+    have H := congrArg (fun z : K => f z) (hypow j)
     simpa only [map_pow,map_zpow₀,map_hardLambda] using H
   apply hard_negative_complex_relation n hn (f ii) hfi (fun j => f (y j)) hfPow
-  have H := congrArg (fun z : K => f.toRingHom z) hyz
+  have H := congrArg (fun z : K => f z) hyz
   simpa only [map_add,map_intCast,map_sum,map_mul,map_hardCoeff,map_zero] using H
 
 -- The negative-index obstruction for the actual Mahler zero function.
