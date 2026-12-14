@@ -1,0 +1,17 @@
+{
+  "C": 64,
+  "base_field": "Q",
+  "discriminant_term": 0,
+  "epsilon": [
+    1,
+    2
+  ],
+  "even_readouts_checked": 257,
+  "excluded_places": [],
+  "graph_determinant": -1139,
+  "homogeneous_boundary_degree": 3,
+  "indices_checked": 513,
+  "relative_degree": 1,
+  "safe_rational_cut_degree_and_log_height_exponent": 97,
+  "scope": "Exact identities and finite checks; no full Encoded, cut or global proof"
+}
