@@ -3665,7 +3665,7 @@ theorem hard_zero_mod65 (n : ℕ) (hz : hard n=0) :
   rw [hz,Int.zero_emod] at H
   unfold DOAMFinitePrefix.mhard at H
   rw [DOAMFinitePrefix.mgp_correct,ha,DOAMFinitePrefix.mgp_correct,hb] at H
-  change ((n:ℤ)+696)%65=0 at H
+  change ((n:ℤ)+68*8+2*(4*33-56))%65=0 at H
   have H' : (n:ℤ)%65=19 := by omega
   exact_mod_cast H'
 
@@ -3729,3 +3729,31 @@ end DOAMGalois
 #print axioms DOAMGalois.hard_zero_parameter_not_prime
 #print axioms DOAMGalois.parameter_fermat_witness
 #print axioms DOAMGalois.hard_zero_parameter_fermat_fails
+
+
+namespace DOAMGalois
+open GlobalSeparation
+local instance : Fact (Nat.Prime 7) := ⟨by decide⟩
+
+-- Apply the index classification to the actual verified 7-adic
+-- rational-zero theorem. Rationality is an explicit hypothesis,
+-- not inferred from the finite prefix or from compositeness.
+theorem rational7_root_composite_nonpseudoprime
+    {L : Type*} [NormedField L] [CharZero L] [NormedAlgebra ℚ_[7] L]
+    [Algebra ℤ_[7] L] [IsBoundedSMul ℤ_[7] L]
+    [IsUltrametricDist L] [CompleteSpace L] [IsAlgClosed L]
+    (i : L) (hi : i^2 = -1) (α : ℤ_[7])
+    (hz : hardMahlerF i α=0)
+    (hr : ∃ q : ℚ, (q:ℚ_[7])=(α:ℚ_[7])) :
+    ∃ j : ℕ, α=(j:ℤ_[7]) ∧ hard (4+48*j)=0 ∧
+      j%4=3 ∧ j%65=45 ∧ ¬ Nat.Prime j ∧
+      2^(j-1)%j≠1 ∧ 3^(j-1)%j≠1 := by
+  obtain ⟨j,hα,hn,hgate⟩ :=
+    (hard_mahler_rational_zero_iff i hi α).mp ⟨hz,hr⟩
+  obtain ⟨h4,h65⟩ := hard_zero_parameter_gate j hn
+  exact ⟨j,hα,hn,h4,h65,hard_zero_parameter_not_prime j hn,
+    hard_zero_parameter_fermat_fails j 2 hn (Or.inl rfl),
+    hard_zero_parameter_fermat_fails j 3 hn (Or.inr rfl)⟩
+
+end DOAMGalois
+#print axioms DOAMGalois.rational7_root_composite_nonpseudoprime
