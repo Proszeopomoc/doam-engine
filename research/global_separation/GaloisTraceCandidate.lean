@@ -1821,8 +1821,7 @@ noncomputable def hardOrderReduce48 :
     AdjoinRoot (hardPhi24 ℤ) →+* AdjoinRoot (hardPhi24 (ZMod 48)) :=
   AdjoinRoot.map (Int.castRingHom (ZMod 48)) _ _ (by
     rw [show (hardPhi24 ℤ).map (Int.castRingHom (ZMod 48)) =
-      hardPhi24 (ZMod 48) by simp [hardPhi24]]
-    exact dvd_rfl)
+      hardPhi24 (ZMod 48) by simp [hardPhi24]])
 
 -- Replace a negative phase exponent by its canonical natural representative.
 theorem hard_phase24_eq
@@ -1874,7 +1873,7 @@ theorem map_hardTwistRelation
   congr 1
   apply Finset.sum_congr rfl
   intro j _
-  fin_cases j <;> simp [hardRingLambda,hardRingCoeff]
+  fin_cases j <;> simp [hardRingLambda,hardRingCoeff,map_ofNat]
 
 -- This is the actual bridge from the zero equation to the finite order.
 theorem hard_twist_zero_reduces48
@@ -1932,8 +1931,10 @@ noncomputable def hardZ48 : HardOrder48 := AdjoinRoot.root _
 noncomputable def hardI48 : HardOrder48 := -hardZ48^6
 
 theorem hard_z48_equation : hardZ48^8-hardZ48^4+1 = 0 := by
-  have H := AdjoinRoot.eval₂_root (hardPhi24 (ZMod 48))
-  simpa [hardPhi24,hardZ48,eval₂_add,eval₂_sub,eval₂_X_pow] using H
+  have H : AdjoinRoot.mk (hardPhi24 (ZMod 48)) (hardPhi24 (ZMod 48)) = 0 := by simp
+  change AdjoinRoot.mk (hardPhi24 (ZMod 48)) (X^8-X^4+1) = 0 at H
+  simp only [map_add,map_sub,map_pow,AdjoinRoot.mk_X,map_one] at H
+  exact H
 
 theorem hard_z48_pow24 : hardZ48^24 = 1 := by
   have H : hardZ48^12+1 = 0 := by
@@ -2012,6 +2013,7 @@ end DOAMGalois
 namespace DOAMGalois
 open Polynomial
 local instance : Fact (Nat.Prime 7) := ⟨by decide⟩
+local instance : Fact (1 < (48:ℕ)) := ⟨by decide⟩
 
 noncomputable def hardConst48 (x : HardOrder48) : ZMod 48 :=
   (AdjoinRoot.modByMonicHom (hard_phi24_monic (ZMod 48)) x).coeff 0
@@ -2039,17 +2041,18 @@ theorem hard_phi24_degree :
     rw [← map_cyclotomic_int,← H]
     simp [hardPhi24]
   rw [he,degree_cyclotomic]
-  decide
+  decide +kernel
 
 theorem hard_const48_small (k : ℕ) (hk : k < 8) :
     hardConst48 (hardZ48^k) = if k=0 then 1 else 0 := by
-  unfold hardConst48 hardZ48
-  rw [← AdjoinRoot.mk_X,← map_pow,AdjoinRoot.modByMonicHom_mk,
-    (modByMonic_eq_self_iff (hard_phi24_monic (ZMod 48))).mpr]
-  · rw [coeff_X_pow]
-    by_cases h : k=0 <;> simp [h,eq_comm]
-  · rw [degree_X_pow,hard_phi24_degree]
+  have hd : (X^k : (ZMod 48)[X]).degree < (hardPhi24 (ZMod 48)).degree := by
+    rw [degree_X_pow,hard_phi24_degree]
     exact_mod_cast hk
+  have hm : (X^k : (ZMod 48)[X]) %ₘ hardPhi24 (ZMod 48) = X^k :=
+    (modByMonic_eq_self_iff (hard_phi24_monic (ZMod 48))).mpr hd
+  unfold hardConst48 hardZ48
+  rw [← AdjoinRoot.mk_X,← map_pow,AdjoinRoot.modByMonicHom_mk,hm,coeff_X_pow]
+  by_cases h : k=0 <;> simp [h,eq_comm]
 
 theorem hard_const48_one : hardConst48 1 = 1 := by
   simpa using hard_const48_small 0 (by decide)
@@ -2068,7 +2071,7 @@ theorem hard_const48_zpow (k : ℕ) :
     rw [pow_add,h8,sub_mul,one_mul,← pow_add,hard_const48_sub,
       hard_const48_small (4+r) (by omega),hard_const48_small r (by omega)]
     have hne : 4+r ≠ 0 := by omega
-    simp [hne]
+    by_cases h : r=0 <;> simp [h,hne]
   have hper : hardZ48^k = hardZ48^(k%24) := by
     conv_lhs => rw [← Nat.mod_add_div k 24,pow_add,pow_mul,hard_z48_pow24,one_pow,mul_one]
   rw [hper]
@@ -2126,10 +2129,10 @@ theorem hard_ring_lambda48 (j : Fin 4) :
   rw [c,h1] at H2
   rw [d,h1] at H3
   fin_cases j
-  · simpa [hardRingLambda,twistG48Eval] using H0.symm
-  · simpa [hardRingLambda,twistG48Eval,sub_eq_add_neg] using H1.symm
-  · simpa [hardRingLambda,twistG48Eval] using H2.symm
-  · simpa [hardRingLambda,twistG48Eval,sub_eq_add_neg] using H3.symm
+  · simpa [hardRingLambda,twistG48Eval,map_ofNat] using H0.symm
+  · simpa [hardRingLambda,twistG48Eval,sub_eq_add_neg,map_ofNat] using H1.symm
+  · simpa [hardRingLambda,twistG48Eval,map_ofNat] using H2.symm
+  · simpa [hardRingLambda,twistG48Eval,sub_eq_add_neg,map_ofNat] using H3.symm
 
 -- Exact connection of the previous finite arithmetic table to the order.
 theorem hard_const48_relation (n : ℕ) :
@@ -2146,14 +2149,14 @@ theorem hard_const48_relation (n : ℕ) :
   have h1 := twist_eval_pow (8,-1) (n%48) hn
   have h2 := twist_eval_pow (-4,7) (n%48) hn
   have h3 := twist_eval_pow (-4,-7) (n%48) hn
-  have hl0 : twistG48Eval (8,1) = hardRingLambda hardI48 0 := by simp [twistG48Eval,hardRingLambda]
-  have hl1 : twistG48Eval (8,-1) = hardRingLambda hardI48 1 := by simp [twistG48Eval,hardRingLambda,sub_eq_add_neg]
-  have hl2 : twistG48Eval (-4,7) = hardRingLambda hardI48 2 := by simp [twistG48Eval,hardRingLambda]
-  have hl3 : twistG48Eval (-4,-7) = hardRingLambda hardI48 3 := by simp [twistG48Eval,hardRingLambda,sub_eq_add_neg]
-  have hc0 : twistG48Eval (34,0) = hardRingCoeff hardI48 0 := by simp [twistG48Eval,hardRingCoeff]
-  have hc1 : twistG48Eval (34,0) = hardRingCoeff hardI48 1 := by simp [twistG48Eval,hardRingCoeff]
-  have hc2 : twistG48Eval (4,1) = hardRingCoeff hardI48 2 := by simp [twistG48Eval,hardRingCoeff]
-  have hc3 : twistG48Eval (4,-1) = hardRingCoeff hardI48 3 := by simp [twistG48Eval,hardRingCoeff,sub_eq_add_neg]
+  have hl0 : twistG48Eval (8,1) = hardRingLambda hardI48 0 := by simp [twistG48Eval,hardRingLambda,map_ofNat]
+  have hl1 : twistG48Eval (8,-1) = hardRingLambda hardI48 1 := by simp [twistG48Eval,hardRingLambda,sub_eq_add_neg,map_ofNat]
+  have hl2 : twistG48Eval (-4,7) = hardRingLambda hardI48 2 := by simp [twistG48Eval,hardRingLambda,map_ofNat]
+  have hl3 : twistG48Eval (-4,-7) = hardRingLambda hardI48 3 := by simp [twistG48Eval,hardRingLambda,sub_eq_add_neg,map_ofNat]
+  have hc0 : twistG48Eval (34,0) = hardRingCoeff hardI48 0 := by simp [twistG48Eval,hardRingCoeff,map_ofNat]
+  have hc1 : twistG48Eval (34,0) = hardRingCoeff hardI48 1 := by simp [twistG48Eval,hardRingCoeff,map_ofNat]
+  have hc2 : twistG48Eval (4,1) = hardRingCoeff hardI48 2 := by simp [twistG48Eval,hardRingCoeff,map_ofNat]
+  have hc3 : twistG48Eval (4,-1) = hardRingCoeff hardI48 3 := by simp [twistG48Eval,hardRingCoeff,sub_eq_add_neg,map_ofNat]
   have H (j : Fin 4) (a c : ZMod 48 × ZMod 48)
       (ha : twistG48Eval a = hardRingLambda hardI48 j)
       (hc : twistG48Eval c = hardRingCoeff hardI48 j) :
