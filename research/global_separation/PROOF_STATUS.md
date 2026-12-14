@@ -1321,3 +1321,21 @@ this argument; not yet Lean formalized. Strict baseline 183/183;
 integrated smooth-support audit 49356461839 pending.
 No global nonvanishing claim. All source, replay and witness
 files are saved in the same directory with hashes in the note.
+
+
+## All-order scalar phase and least-large-prime constraints
+
+See GLOBAL_SCALAR_PHASE.md. For p>997 dividing j, if both
+Gaussian phases A^(48j),B^(48j) are scalars modulo p, then
+at a zero v_p(j)=v_p(C^(p-1)-1) and
+12*j+C^(p-1)-1=0 mod p^(v_p(j)+1), C in {57179,69063}.
+Proof uses finite Gaussian ring lifting, not infinite limits.
+No bound on p or d is assumed, but scalar hypothesis is essential.
+For the least prime divisor p>997, joint period P satisfies
+P/gcd(P,J) | d, since gcd(P,j)|J for either certified small cap.
+If scalar, norm-one period S divides J. Exact diagnostic: 9424
+primes, 2786 scalar local classes, 506 gate-compatible primes,
+342 joint class eliminations, 164 remaining scalar primes,
+21 least-large candidates in the tested range. No all-prime
+or non-scalar exclusion. Mathematical proof and replay saved;
+not yet Lean formalized. No global proof claimed.
