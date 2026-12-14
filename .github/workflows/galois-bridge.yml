@@ -98,8 +98,10 @@ jobs:
           declared = {"DOAMGalois." + x for x in re.findall(r"^theorem\s+(\w+)", source, re.M)}
           requested = set(re.findall(r"^#print axioms\s+(\S+)", source, re.M))
           reports = re.findall(r"'([^']+)' depends on axioms: \[([^\]]*)\]", log)
-          reported = {name for name, _ in reports}
+          axiom_free = set(re.findall(r"'([^']+)' does not depend on any axioms", log))
+          reported = {name for name, _ in reports} | axiom_free
           assert declared == requested == reported, (declared-requested, requested-reported, reported-declared)
+          print(f"AXIOM-FREE THEOREMS: {len(axiom_free)}")
           allowed = {"propext", "Classical.choice", "Quot.sound"}
           for name, axioms in reports:
               assert set(axioms.split(", ")) <= allowed, (name, axioms)
