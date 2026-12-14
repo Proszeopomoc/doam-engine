@@ -154,3 +154,35 @@ multiplicity two), four archimedean dominant roots and three dominant
 roots at each place above 5 or 13. The remaining polynomial term n
 cannot be dropped from the local dominant sum.
 No external theorem is imported as an assumption.
+
+
+## Verified cyclotomic–orbital bridge and doubling test
+
+Commit 97d2500d3370b06bd22ebb5909543eedde58149f; CI 49280578610,
+job 151622028280: EXPLICIT AXIOM AUDIT 122/122 PASS.
+hard_rational_root_orbital_target uses only propext, Classical.choice,
+Quot.sound. Companion CI 49280578733: Python and Lean both PASS.
+
+Attempt: exploit n=100 mod336, hence n=4l, and halve the exponent
+before the nonlinear orbital update. Set m=n/2, R=65^m,
+x+iy=(8+i)^m, s+it=(-4+7i)^m. Then
+x^2+y^2=s^2+t^2=R and exact complex squaring gives
+u(n)=4*(l+34*x^2+4*s^2-s*t-19*R).
+At a zero this is an inhomogeneous quadratic constraint, not a
+zero at m. Since m=50 mod168, m cannot satisfy the ordinary
+mod48 zero gate. No implication u(n)=0 => u(m)=0 is established.
+
+Exact integer diagnostic (binary Gaussian powering):
+100 indices n=100+336*j, j=0..99, n<=33364.
+All norm and quadratic identities verified. Sign pairs
+(sign u(m), sign u(n)): (++):25, (--):24, (-+):25, (+-):26.
+Witness indices respectively 100,436,1780,4468.
+All 100 satisfy |u(n)-n|*64^m >=65^m, the base-8 gap.
+This finite test does not prove that inequality on the infinite tail;
+all tested n are already below the archived lower cutoff.
+No sign-preservation rule, no unconditional upper bound, and no
+new Lean theorem is claimed from the doubling test.
+Keep the 122-theorem checkpoint unchanged. Any further proof
+must supply a genuinely independent quantitative restriction on the
+actual powers, beyond equal radii, squaring, and untwisted Galois
+conjugation. Do not recast another equivalent zero equation as progress.
