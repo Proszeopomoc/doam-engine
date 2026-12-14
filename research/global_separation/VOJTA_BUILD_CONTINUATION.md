@@ -44,3 +44,13 @@ Hashes:
 - ToricVojtaProbe.lean: 0eb78d9e5f96c059f5a88c00ed15377a54986434adc2208bf023e8e65d629517
 - audit_vojta_probe.py: c3fb6531bd7d4eea2fa165680adc23e4fb357665ad735654b8adb72fd620dd9f
 - .github/workflows/toric-vojta.yml: 70bd2016f95de446508019bc6a0309dadfefb5a11f6bedf1617a14a91f8b860c
+
+## Stale concurrency recovery
+
+Run 49389365892 retained in_progress after runner shutdown.
+Normal and force cancellation accepted by GitHub but status
+remained unchanged. Pending replacement 49395630989 cancellation
+requested to avoid duplicate builds. Changed only concurrency
+namespace to recovery-v2. Saved problem cache verified via gh.
+Same pinned solver, concrete input, sliced build and audit.
+No mathematical result or actual cut claimed.

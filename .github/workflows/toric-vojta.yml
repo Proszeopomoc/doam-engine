@@ -12,7 +12,7 @@ on:
 permissions:
   contents: read
 concurrency:
-  group: toric-vojta-${{ github.ref }}
+  group: toric-vojta-recovery-v2-${{ github.ref }}
   cancel-in-progress: false
 jobs:
   probe:
