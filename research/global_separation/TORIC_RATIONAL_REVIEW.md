@@ -187,3 +187,15 @@ Hashes:
 - toric_rational_checks.json: e16d36283f7236e8c911b8fe540e89d0e48af9744eb725a08081d870b18989c6
 - verify_modular_certificate_obstruction.py: 8b0a307aea53d6b6c2d9cfd952568760045a4f9030929252d5e906f937ca3a7f
 - modular_certificate_obstruction_checks.json: 5ed263b0b3d33e2ee1e1f5a698d4d54242861a08e93302a3a3a8ee0ab77df1e5
+
+## Audit update
+
+CI 49392773959 job 152021164139: first seven theorem axiom
+reports contain only the standard axioms. The full audit
+failed because a redundant decide tactic ran after rw had
+already closed the real-coordinate goal. The two downstream
+reports consequently contained sorryAx; neither is accepted.
+Removed only that redundant tactic at bb8c1acba7067a8f1416064d6503bfc2792e7643.
+New strict audit 49393269576 pending. No changed theorem or
+audit criteria. Updated ToricRationalCore.lean SHA256:
+21598ed151be465d63d9992126580675c802341729335659ec580f9726076702.
