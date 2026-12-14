@@ -3624,3 +3624,108 @@ end DOAMGalois
 #print axioms DOAMGalois.literature_cutoff_closes
 #print axioms DOAMGalois.literature_sparse_row_obstruction
 #print axioms DOAMGalois.literature_xy_shift_grid_fails
+
+
+namespace DOAMGalois
+open GlobalSeparation
+
+-- A primality audit on the actual index, not on the p-adic field
+-- element before its integrality has been established.
+theorem hard_zero_mod64 (n : ℕ) (hz : hard n=0) :
+    n%64=20 := by
+  have H := DOAMFinitePrefix.period_reduce_zero 64 64 n (by decide)
+    (DOAMFinitePrefix.close_of_mod 64 ⟨8,1⟩ 64 (by decide +kernel) (by decide))
+    (DOAMFinitePrefix.close_of_mod 64 ⟨-4,7⟩ 64 (by decide +kernel) (by decide)) hz
+  have T : ∀ j : Fin 64, DOAMFinitePrefix.mhard 64 j.val=0 →
+      j.val=20 := by decide +kernel
+  exact T ⟨n%64,Nat.mod_lt _ (by decide)⟩ H
+
+theorem hard_zero_mod65 (n : ℕ) (hz : hard n=0) :
+    n%65=19 := by
+  have h48 := hard_ordinary_zero_mod48 n hz
+  let j := n/48
+  have hn : n=4+48*j := by dsimp [j]; omega
+  have ha0 : DOAMFinitePrefix.modG 65 (gp ⟨8,1⟩ (4+48)) =
+      DOAMFinitePrefix.modG 65 (gp ⟨8,1⟩ 4) := by
+    rw [← DOAMFinitePrefix.mgp_correct 65 ⟨8,1⟩ (4+48),
+      ← DOAMFinitePrefix.mgp_correct 65 ⟨8,1⟩ 4]
+    decide +kernel
+  have hb0 : DOAMFinitePrefix.modG 65 (gp ⟨-4,7⟩ (4+48)) =
+      DOAMFinitePrefix.modG 65 (gp ⟨-4,7⟩ 4) := by
+    rw [← DOAMFinitePrefix.mgp_correct 65 ⟨-4,7⟩ (4+48),
+      ← DOAMFinitePrefix.mgp_correct 65 ⟨-4,7⟩ 4]
+    decide +kernel
+  have ha : DOAMFinitePrefix.modG 65 (gp ⟨8,1⟩ n)=⟨8,1⟩ := by
+    rw [hn]
+    exact (match_phase_mod 65 ⟨8,1⟩ 4 48 j ha0).trans (by decide)
+  have hb : DOAMFinitePrefix.modG 65 (gp ⟨-4,7⟩ n)=⟨33,56⟩ := by
+    rw [hn]
+    exact (match_phase_mod 65 ⟨-4,7⟩ 4 48 j hb0).trans (by decide)
+  have H := DOAMFinitePrefix.mhard_correct 65 n
+  rw [hz,Int.zero_emod] at H
+  unfold DOAMFinitePrefix.mhard at H
+  rw [DOAMFinitePrefix.mgp_correct,ha,DOAMFinitePrefix.mgp_correct,hb] at H
+  change ((n:ℤ)+696)%65=0 at H
+  have H' : (n:ℤ)%65=19 := by omega
+  exact_mod_cast H'
+
+theorem hard_zero_index_not_prime (n : ℕ) (hz : hard n=0) :
+    ¬ Nat.Prime n := by
+  have h := hard_ordinary_zero_mod48 n hz
+  intro hp
+  have hd : 2∣n := ⟨n/2,by omega⟩
+  rcases hp.eq_one_or_self_of_dvd 2 hd with e|e <;> omega
+
+theorem hard_zero_parameter_gate (j : ℕ) (hz : hard (4+48*j)=0) :
+    j%4=3 ∧ j%65=45 := by
+  have H := hard_zero_mod64 (4+48*j) hz
+  have J := hard_zero_mod65 (4+48*j) hz
+  omega
+
+theorem hard_zero_parameter_not_prime (j : ℕ) (hz : hard (4+48*j)=0) :
+    ¬ Nat.Prime j := by
+  obtain ⟨h4,h65⟩ := hard_zero_parameter_gate j hz
+  have hd : 5∣j := ⟨j/5,by omega⟩
+  intro hp
+  rcases hp.eq_one_or_self_of_dvd 5 hd with e|e <;> omega
+
+-- A stronger witness than a probabilistic primality test:
+-- at a putative integral root j, 2 and 3 both violate Fermat
+-- modulo the known divisor 5. No assumption of primality of
+-- the unknown root is used.
+theorem parameter_fermat_witness (j b : ℕ)
+    (h4 : j%4=3) (h5 : j%5=0) (hb : b=2 ∨ b=3) :
+    b^(j-1)%5=4 := by
+  have E : j-1=4*(j/4)+2 := by omega
+  have H : ∀ t : ℕ, b^(4*t)%5=1 := by
+    intro t
+    induction t with
+    | zero => simp
+    | succ t ih =>
+      rw [Nat.mul_succ,Nat.pow_add,Nat.mul_mod,ih]
+      rcases hb with rfl|rfl <;> decide
+  rw [E,Nat.pow_add,Nat.mul_mod,H]
+  rcases hb with rfl|rfl <;> decide
+
+theorem hard_zero_parameter_fermat_fails (j b : ℕ)
+    (hz : hard (4+48*j)=0) (hb : b=2 ∨ b=3) :
+    b^(j-1)%j≠1 := by
+  obtain ⟨h4,h65⟩ := hard_zero_parameter_gate j hz
+  have h5 : j%5=0 := by omega
+  have hd : 5∣j := ⟨j/5,by omega⟩
+  have hw := parameter_fermat_witness j b h4 h5 hb
+  intro h
+  have H := congrArg (fun x : ℕ => x%5) h
+  rw [Nat.mod_mod_of_dvd _ hd,hw] at H
+  omega
+
+-- A composite non-pseudoprime natural integer is still a possible
+-- integral p-adic root. These tests are necessary restrictions only.
+end DOAMGalois
+#print axioms DOAMGalois.hard_zero_mod64
+#print axioms DOAMGalois.hard_zero_mod65
+#print axioms DOAMGalois.hard_zero_index_not_prime
+#print axioms DOAMGalois.hard_zero_parameter_gate
+#print axioms DOAMGalois.hard_zero_parameter_not_prime
+#print axioms DOAMGalois.parameter_fermat_witness
+#print axioms DOAMGalois.hard_zero_parameter_fermat_fails
