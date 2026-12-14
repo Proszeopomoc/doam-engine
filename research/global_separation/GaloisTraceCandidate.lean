@@ -3487,3 +3487,136 @@ theorem match_remaining_pair_residues (j : ℕ)
 end DOAMGalois
 #print axioms DOAMGalois.match_shift_norm_mod
 #print axioms DOAMGalois.match_remaining_pair_residues
+
+
+namespace DOAMGalois
+open GlobalSeparation
+
+-- Bugeaud--Evertse, Mathematika 63 (2017), Theorem 1.1:
+-- with delta=0, epsilon=3/5, its conclusion at a given index
+-- implies hS. The inequality is written without real roots/logs.
+-- This does not claim the external bound for all indices.
+theorem literature_three_fifths_margin (n : ℕ) (hn : 73≤n) :
+    (1521*(65:ℤ)^n)^3 < (13:ℤ)^(5*n) := by
+  have H (j : ℕ) : (1521:ℤ)^3*(274625:ℤ)^(73+j) <
+      (371293:ℤ)^(73+j) := by
+    induction j with
+    | zero => norm_num
+    | succ j ih =>
+      rw [show 73+(j+1)=73+j+1 by omega,pow_succ,pow_succ]
+      have hp : 0<(274625:ℤ)^(73+j) := by positivity
+      have P := mul_lt_mul_of_pos_right ih (show (0:ℤ)<371293 by norm_num)
+      nlinarith only [P,hp]
+  obtain ⟨j,hj⟩ : ∃ j : ℕ, n=73+j := ⟨n-73,by omega⟩
+  have E := H j
+  rw [← hj] at E
+  rw [mul_pow,← pow_mul, Nat.mul_comm n 3, pow_mul, pow_mul]
+  change (1521:ℤ)^3*(274625:ℤ)^n < (371293:ℤ)^n
+  exact E
+
+theorem literature_three_fifths_excludes_zero (k : ℕ) (hk : 37≤k)
+    (hS : (13:ℤ)^(5*padicValInt 13 (GlobalSeparation.norm (contactS13 k))) ≤
+      (GlobalSeparation.norm (contactS13 k))^3) :
+    hard (2*k)≠0 := by
+  intro hz
+  letI : Fact (Nat.Prime 13) := ⟨by decide⟩
+  have hk26 : 26≤k := by omega
+  have hv : 2*k≤padicValInt 13 (GlobalSeparation.norm (contactS13 k)) := by
+    have H := (padicValInt_dvd_iff (p:=13) (2*k)
+      (GlobalSeparation.norm (contactS13 k))).mp ((contact13_norm_dvd_iff k hk26).mpr hz)
+    exact H.resolve_left (contact13_norm_ne_zero k hk26)
+  have hP : (13:ℤ)^(5*(2*k)) ≤
+      (13:ℤ)^(5*padicValInt 13 (GlobalSeparation.norm (contactS13 k))) := by
+    gcongr <;> norm_num
+  have hN : GlobalSeparation.norm (contactS13 k) =
+      GlobalSeparation.norm (contactW13 k) := by
+    rw [contact13_norm_identity,hz,mul_zero,zero_add]
+  have hSW : GlobalSeparation.norm (contactS13 k) ≤ 1521*(65:ℤ)^(2*k) :=
+    hN.le.trans (contact13_W_bounds k).2
+  have hN0 : 0≤GlobalSeparation.norm (contactS13 k) := by
+    unfold GlobalSeparation.norm
+    positivity
+  have hCube : (GlobalSeparation.norm (contactS13 k))^3 ≤
+      (1521*(65:ℤ)^(2*k))^3 := by
+    gcongr
+  exact (not_lt_of_ge (hP.trans (hS.trans hCube)))
+    (literature_three_fifths_margin (2*k) (by omega))
+
+-- Exact logical adapter: an explicit bound plus its finite prefix
+-- closes the question. The prefix is not inferred from asymptotic
+-- existence, and no global S-part estimate is declared as an axiom.
+theorem literature_cutoff_closes (K : ℕ)
+    (hPrefix : ∀ n : ℕ, n<4+48*K → hard n≠0)
+    (hTail : ∀ j : ℕ, K≤j →
+      (13:ℤ)^(5*padicValInt 13
+        (GlobalSeparation.norm (contactS13 (2+24*j)))) ≤
+        (GlobalSeparation.norm (contactS13 (2+24*j)))^3)
+    (hK : 2≤K) :
+    ∀ n : ℕ, hard n≠0 := by
+  intro n hz
+  have h48 := hard_ordinary_zero_mod48 n hz
+  let j := n/48
+  have hn : n=4+48*j := by dsimp [j]; omega
+  by_cases hj : j<K
+  · exact hPrefix n (by omega) hz
+  · have H := literature_three_fifths_excludes_zero (2+24*j)
+        (by omega) (hTail j (by omega))
+    apply H
+    rwa [show 2*(2+24*j)=n by omega]
+
+-- Bajpai--Bennett, Acta Arithmetica 214 (2024), section 3:
+-- a necessary matrix hypothesis is full rank on EVERY m-column
+-- restriction. State it via the left kernel, invariant under
+-- invertible row operations.
+def LiteratureFullColumnRank {F : Type*} [Field F] {m N : ℕ}
+    (A : Fin m → Fin N → F) : Prop :=
+  ∀ J : Finset (Fin N), J.card=m →
+    ∀ c : Fin m → F,
+      (∀ j ∈ J, ∑ i : Fin m, c i*A i j=0) → ∀ i, c i=0
+
+theorem literature_sparse_row_obstruction
+    {F : Type*} [Field F] {m N : ℕ}
+    (A : Fin m → Fin N → F) (w : Fin m → F)
+    (hw : ∃ i, w i≠0)
+    (hGap : m+5≤N)
+    [DecidableEq F]
+    (hSparse : (Finset.univ.filter
+      (fun j : Fin N => (∑ i : Fin m, w i*A i j)≠0)).card≤5) :
+    ¬ LiteratureFullColumnRank A := by
+  intro hFull
+  let z : Fin N → F := fun j => ∑ i : Fin m, w i*A i j
+  have hCount : (Finset.univ.filter (fun j : Fin N => z j=0)).card +
+      (Finset.univ.filter (fun j : Fin N => z j≠0)).card=N := by
+    simpa using
+      (Finset.card_filter_add_card_filter_not (s:=Finset.univ) (fun j : Fin N => z j=0))
+  have hs : (Finset.univ.filter (fun j : Fin N => z j≠0)).card≤5 := hSparse
+  have hZero : m≤(Finset.univ.filter (fun j : Fin N => z j=0)).card := by omega
+  obtain ⟨J,hJ,hcard⟩ := Finset.exists_subset_card_eq hZero
+  have hz : ∀ j ∈ J, ∑ i : Fin m, w i*A i j=0 := by
+    intro j hj
+    exact (Finset.mem_filter.mp (hJ hj)).2
+  obtain ⟨i,hi⟩ := hw
+  exact hi (hFull J hcard w hz i)
+
+-- In the X,Y shift grid of the normalized 5-term equation,
+-- there are m=(d+1)^2 rows, N=(d+2)^2+(d+1)^2 distinct formal
+-- monomials (the Z-layer is disjoint). With |S|=5, the matching
+-- criterion (11) fails for every grid size.
+theorem literature_xy_shift_grid_fails (d : ℕ) :
+    let m := (d+1)^2
+    let N := (d+2)^2+(d+1)^2
+    2*N≤5*(N-m-1) := by
+  dsimp only
+  have H : (d+2)^2+(d+1)^2-(d+1)^2-1=(d+2)^2-1 := by omega
+  rw [H]
+  have E : (d+2)^2=(d+2)^2-1+1 := by
+    have : 1≤(d+2)^2 := by nlinarith only [Nat.zero_le d, Nat.zero_le (d*d)]
+    omega
+  nlinarith only [E, Nat.zero_le d, Nat.zero_le (d*d)]
+
+end DOAMGalois
+#print axioms DOAMGalois.literature_three_fifths_margin
+#print axioms DOAMGalois.literature_three_fifths_excludes_zero
+#print axioms DOAMGalois.literature_cutoff_closes
+#print axioms DOAMGalois.literature_sparse_row_obstruction
+#print axioms DOAMGalois.literature_xy_shift_grid_fails
