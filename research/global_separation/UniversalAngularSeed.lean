@@ -127,12 +127,13 @@ theorem universal_seed (p : Nat) (hp : Nat.Prime p) (hbig : 997<p) :
       have hd := (CharP.intCast_eq_zero_iff (ZMod p) p _).mp H'
       exact (not_le_of_gt (show 65<p by omega))
         (Nat.le_of_dvd (by decide : 0<65) (Int.ofNat_dvd.mp hd))
-    cases b
-    · change ((1:Int):ZMod p)≠0
-      exact one_ne_zero
-    · change (((65:Int)^48):ZMod p)≠0
-      rw [Int.cast_pow]
+    by_cases hb0 : b = true
+    · have hss : s=(65:Int)^48 := if_pos hb0
+      rw [hss,Int.cast_pow]
       exact pow_ne_zero 48 (by exact_mod_cast h65z)
+    · have hss : s=1 := if_neg hb0
+      rw [hss,Int.cast_one]
+      exact one_ne_zero
   exact ⟨S,by dsimp [S]; cases b <;> simp <;> omega,
     by dsimp [S]; cases b <;> simp,s,
     seed ⟨8,1⟩ (by decide),seed ⟨-4,7⟩ (by decide),hs⟩
