@@ -86,9 +86,14 @@ theorem N_zero (a : G) : N a=0 ↔ a=zero := by
     rw [h] at H
     have hr := sq_nonneg a.re
     have hi := sq_nonneg a.im
-    apply geq <;> simp [zero]
-    · simp [norm] at H; grind
-    · simp [norm] at H; grind
+    simp only [norm] at H
+    have hr0 : a.re*a.re=0 := by omega
+    have hi0 : a.im*a.im=0 := by omega
+    have hr' : a.re=0 := by
+      rcases Int.mul_eq_zero.mp hr0 with h|h <;> exact h
+    have hi' : a.im=0 := by
+      rcases Int.mul_eq_zero.mp hi0 with h|h <;> exact h
+    exact geq a zero hr' hi'
   · intro h
     rw [h]
     decide
@@ -108,10 +113,11 @@ theorem row_escape (a c x u : G) (hb : Bez x u) (hu : 0<N u)
   have H := congrArg N he
   rw [N_mul] at H
   have hz0 : N z=0 := by
-    by_contra hn
-    have J := Nat.mul_le_mul_left (N u) (show 1≤N z by omega)
-    simp only [Nat.mul_one] at J
-    omega
+    by_cases hn : N z=0
+    · exact hn
+    · have J := Nat.mul_le_mul_left (N u) (show 1≤N z by omega)
+      simp only [Nat.mul_one] at J
+      omega
   have ha0 : a=zero := (N_zero a).mp (by omega)
   have hc0 : N c*N u=0 := by
     have H := congrArg N hz
@@ -175,10 +181,11 @@ theorem no_small_bilinear_cut (k : Nat) (hk : 1024≤k) (a b c d : G)
   have Hrow := row_norm_bound a c (2*k) (2^k) ha hc
   have hm := Nat.lt_of_le_of_lt (Nat.mul_le_mul_left ((4*k)^2) Hrow) (cut_margin k hk)
   have hw0 : N w=0 := by
-    by_contra h
-    have J := Nat.mul_le_mul_left (13^(2*k)) (show 1≤N w by omega)
-    simp only [Nat.mul_one] at J
-    omega
+    by_cases h : N w=0
+    · exact h
+    · have J := Nat.mul_le_mul_left (13^(2*k)) (show 1≤N w by omega)
+      simp only [Nat.mul_one] at J
+      omega
   have Hpos : 0<(4*k)^2 := Nat.pow_pos (by omega)
   have hr0 : N (row a c (X (2*k)) (D (2*k)))=0 := by
     rw [hw0,Nat.mul_zero] at hn
