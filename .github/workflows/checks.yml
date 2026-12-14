@@ -64,3 +64,27 @@ jobs:
             lean -o "$f.olean" "$f.lean" | tee "$f.log"
             if grep -F sorryAx "$f.log"; then exit 1; fi
           done
+
+      - name: Verify the exact orbital upper-bound criterion
+        working-directory: research/global_separation
+        run: |
+          set -euo pipefail
+          export LEAN_PATH="$PWD:$PWD/../.."
+          lean OrbitalUpperProbe.lean | tee OrbitalUpperProbe.log
+          if grep -F sorryAx OrbitalUpperProbe.log; then exit 1; fi
+          python3 - <<'PY'
+          import re
+          from pathlib import Path
+          source = Path("OrbitalUpperProbe.lean").read_text()
+          log = Path("OrbitalUpperProbe.log").read_text()
+          declared = {"DOAMOrbitalUpper." + x for x in re.findall(r"^theorem\s+(\w+)", source, re.M)}
+          requested = set(re.findall(r"^#print axioms\s+(\S+)", source, re.M))
+          reports = re.findall(r"'([^']+)' depends on axioms: \[([^\]]*)\]", log)
+          free = set(re.findall(r"'([^']+)' does not depend on any axioms", log))
+          assert declared == requested == ({name for name, _ in reports} | free)
+          assert "DOAMOrbitalUpper.orbital_upper_from_gap" in declared
+          assert len(reports) + len(free) == len(declared)
+          for name, axioms in reports:
+              assert {x.strip() for x in axioms.split(",") if x.strip()} <= {"propext","Classical.choice","Quot.sound"}, (name, axioms)
+          print(f"ORBITAL AXIOM AUDIT: {len(declared)} / {len(declared)} PASS")
+          PY
