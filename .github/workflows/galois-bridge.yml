@@ -93,6 +93,8 @@ jobs:
           grep -F 'DOAMGalois.hard_T_contracting' galois.check.log
           grep -F 'DOAMGalois.hard_mahler_exists_unique_zero' galois.check.log
           grep -F 'DOAMGalois.hard_C7_concrete_reduction' galois.check.log
+          grep -F 'DOAMGalois.hard_C7_rational_zero_exists_iff' galois.check.log
+          grep -F 'DOAMGalois.hard_C7_exists_unique_zero' galois.check.log
           python3 - <<'PY'
           import re
           from pathlib import Path
@@ -107,7 +109,8 @@ jobs:
           print(f"AXIOM-FREE THEOREMS: {len(axiom_free)}")
           allowed = {"propext", "Classical.choice", "Quot.sound"}
           for name, axioms in reports:
-              assert set(axioms.split(", ")) <= allowed, (name, axioms)
+              assert {x.strip() for x in axioms.split(",") if x.strip()} <= allowed, (name, axioms)
+          assert len(reports) + len(axiom_free) == len(declared), "Duplicate or missing axiom report"
           print(f"EXPLICIT AXIOM AUDIT: {len(declared)} / {len(declared)} PASS")
           PY
       - name: Archive Lean output
