@@ -72,3 +72,131 @@ end DOAMOrbitalUpper
 #print axioms DOAMOrbitalUpper.angular_margin
 #print axioms DOAMOrbitalUpper.orbital_upper_from_gap
 #print axioms DOAMOrbitalUpper.orbital_numerator_nonzero
+
+
+namespace DOAMOrbitalUpper
+open GlobalSeparation
+
+-- The two axes group the four terms into conjugate pairs.
+-- Reversing U or V independently conjugates its numerator.
+def orient (reverse : Bool) (a : G) : G :=
+  if reverse then conj a else a
+
+def axisPair (swap : Bool) (a b : G) : G :=
+  if swap then mul a (conj (den (conj b))) else mul (den a) b
+
+def directedPair (k : Nat) (swap reverseU reverseV : Bool) : G :=
+  axisPair swap (orient reverseU (gp U (2*k)))
+    (orient reverseV (gp V (2*k)))
+
+theorem reflection_norm (a : G) : norm (conj a) = norm a := by
+  simp [norm,conj]
+  grind
+
+-- This is the exact numerator of the inverse, not a new zero.
+theorem inverse_product (a : G) :
+    mul a (conj a) = ⟨norm a,0⟩ := by
+  apply geq <;> simp [mul,conj,norm] <;> grind
+
+-- Swapping the two split axes preserves the FULL real readout only
+-- when the conjugate partner is retained.
+theorem full_axis_decomposition (k : Nat) (swap : Bool) :
+    add (add ⟨2*(k:Int),0⟩ (directedPair k swap false false))
+      (conj (directedPair k swap false false)) = ⟨hard (2*k),0⟩ := by
+  rw [hard_even]
+  cases swap <;> apply geq <;>
+    simp [directedPair,orient,axisPair,add,conj,den,mul] <;> grind
+
+-- All eight choices of split axis and directions retain the annulus.
+theorem directed_pair_bounds (k : Nat) (swap reverseU reverseV : Bool) :
+    841*(65:Int)^(2*k) ≤ norm (directedPair k swap reverseU reverseV) ∧
+    norm (directedPair k swap reverseU reverseV) ≤ 1521*(65:Int)^(2*k) := by
+  let a := orient reverseU (gp U (2*k))
+  let b := orient reverseV (gp V (2*k))
+  have ha : norm a=(5:Int)^(2*k) := by
+    dsimp [a]
+    cases reverseU <;> simp [orient,reflection_norm,norm_gp,U,norm]
+  have hb : norm b=(13:Int)^(2*k) := by
+    dsimp [b]
+    cases reverseV <;> simp [orient,reflection_norm,norm_gp,V,norm]
+  have ha0 : 0≤norm a := by
+    rw [ha]
+    exact Int.pow_nonneg (by decide)
+  have hb0 : 0≤norm b := by
+    rw [hb]
+    exact Int.pow_nonneg (by decide)
+  have hp : (5:Int)^(2*k)*(13:Int)^(2*k)=(65:Int)^(2*k) := by
+    rw [← Int.mul_pow]
+    rfl
+  change 841*(65:Int)^(2*k) ≤ norm (axisPair swap a b) ∧
+    norm (axisPair swap a b) ≤ 1521*(65:Int)^(2*k)
+  cases swap
+  · change 841*(65:Int)^(2*k) ≤ norm (mul (den a) b) ∧
+      norm (mul (den a) b) ≤ 1521*(65:Int)^(2*k)
+    rw [norm_mul]
+    have L := Int.mul_le_mul_of_nonneg_right (norm_den_lower a) hb0
+    have H := Int.mul_le_mul_of_nonneg_right (norm_den_upper a) hb0
+    rw [ha,hb] at L H
+    rw [hb]
+    grind
+  · change 841*(65:Int)^(2*k) ≤ norm (mul a (conj (den (conj b)))) ∧
+      norm (mul a (conj (den (conj b)))) ≤ 1521*(65:Int)^(2*k)
+    rw [norm_mul,reflection_norm]
+    have L := Int.mul_le_mul_of_nonneg_left (norm_den_lower (conj b)) ha0
+    have H := Int.mul_le_mul_of_nonneg_left (norm_den_upper (conj b)) ha0
+    rw [reflection_norm,ha,hb] at L H
+    rw [ha]
+    grind
+
+-- A norm-preserving rotation/reflection of a single pair cannot reach
+-- the zero target at the SAME positive index or at its negative.
+-- In the negative direction the pair is a numerator with denominator
+-- 65^(2*k); hence the scaled target is +2*k*65^(2*k).
+-- This does not exclude cancellation BETWEEN the two pairs.
+theorem no_same_index_isometric_transfer (k : Nat) (hk : 1024≤k)
+    (swap reverseU reverseV : Bool) (z : G)
+    (hz : norm z=norm (directedPair k swap reverseU reverseV)) :
+    z ≠ ⟨-2*(k:Int),0⟩ ∧ z ≠ ⟨2*(k:Int)*(65:Int)^(2*k),0⟩ := by
+  let R : Int := (65:Int)^(2*k)
+  have hR : 0<R := by dsimp [R]; exact Int.pow_pos (by decide)
+  obtain ⟨lo,hi⟩ := directed_pair_bounds k swap reverseU reverseV
+  rw [← hz] at lo hi
+  change 841*R≤norm z at lo
+  change norm z≤1521*R at hi
+  have Hnat : k*k ≤ 65^(2*k) := by
+    rw [show 2*k=k+k by omega,Nat.pow_add]
+    exact Nat.mul_le_mul (Nat.le_of_lt (nat_lt_pow65 k))
+      (Nat.le_of_lt (nat_lt_pow65 k))
+  have Hi : (k:Int)*(k:Int)≤R := by
+    have H : ((k*k:Nat):Int)≤((65^(2*k):Nat):Int) := by omega
+    push_cast at H
+    exact H
+  have Hf := Int.mul_le_mul_of_nonneg_left Hi (by decide : 0≤(4:Int))
+  have Hf' := Int.mul_lt_mul_of_pos_right (by decide : (4:Int)<841) hR
+  have F : 4*(k:Int)*(k:Int)<841*R := by grind
+  have hkI : (1024:Int)≤(k:Int) := by omega
+  have K := Int.mul_nonneg (show 0≤(k:Int)-1024 by omega)
+    (show 0≤(k:Int)+1024 by omega)
+  have hc : (1521:Int)<4*(k:Int)*(k:Int) := by grind
+  have G := Int.mul_lt_mul_of_pos_right hc hR
+  have J := Int.mul_nonneg (show 0≤R-1 by omega) (show 0≤R by omega)
+  have Jr : R≤R*R := by grind
+  have G' := Int.mul_le_mul_of_nonneg_left Jr
+    (show 0≤4*(k:Int)*(k:Int) by omega)
+  have B : 1521*R < (2*(k:Int)*R)*(2*(k:Int)*R) := by grind
+  constructor
+  · intro e
+    rw [e] at lo
+    simp [norm] at lo
+    grind
+  · intro e
+    rw [e] at hi
+    change (2*(k:Int)*R)*(2*(k:Int)*R)+0*0≤1521*R at hi
+    omega
+
+end DOAMOrbitalUpper
+#print axioms DOAMOrbitalUpper.reflection_norm
+#print axioms DOAMOrbitalUpper.inverse_product
+#print axioms DOAMOrbitalUpper.full_axis_decomposition
+#print axioms DOAMOrbitalUpper.directed_pair_bounds
+#print axioms DOAMOrbitalUpper.no_same_index_isometric_transfer
