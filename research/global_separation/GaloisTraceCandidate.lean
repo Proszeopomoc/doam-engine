@@ -1788,7 +1788,6 @@ theorem hard_phi24_eq_cyclotomic :
 
 theorem hard_phi24_monic (R : Type*) [CommRing R] [Nontrivial R] :
     (hardPhi24 R).Monic := by
-  unfold hardPhi24
   have h : hardPhi24 R = cyclotomic 24 R := by
     rw [← map_cyclotomic_int,← hard_phi24_eq_cyclotomic]
     simp [hardPhi24]
@@ -2008,3 +2007,209 @@ end DOAMGalois
 #print axioms DOAMGalois.hard_i48_sq
 #print axioms DOAMGalois.twist_eval_mul
 #print axioms DOAMGalois.twist_eval_pow
+
+
+namespace DOAMGalois
+open Polynomial
+local instance : Fact (Nat.Prime 7) := ⟨by decide⟩
+
+noncomputable def hardConst48 (x : HardOrder48) : ZMod 48 :=
+  (AdjoinRoot.modByMonicHom (hard_phi24_monic (ZMod 48)) x).coeff 0
+
+theorem hard_const48_add (x y : HardOrder48) :
+    hardConst48 (x+y) = hardConst48 x+hardConst48 y := by
+  simp [hardConst48,coeff_add]
+
+theorem hard_const48_sub (x y : HardOrder48) :
+    hardConst48 (x-y) = hardConst48 x-hardConst48 y := by
+  simp [hardConst48,coeff_sub]
+
+theorem hard_const48_neg (x : HardOrder48) :
+    hardConst48 (-x) = -hardConst48 x := by simp [hardConst48]
+
+theorem hard_const48_scale (a : ZMod 48) (x : HardOrder48) :
+    hardConst48 (algebraMap (ZMod 48) HardOrder48 a * x) = a*hardConst48 x := by
+  rw [← Algebra.smul_def]
+  simp [hardConst48,coeff_smul,smul_eq_mul]
+
+theorem hard_phi24_degree :
+    (hardPhi24 (ZMod 48)).degree = 8 := by
+  have H := hard_phi24_eq_cyclotomic
+  have he : hardPhi24 (ZMod 48) = cyclotomic 24 (ZMod 48) := by
+    rw [← map_cyclotomic_int,← H]
+    simp [hardPhi24]
+  rw [he,degree_cyclotomic]
+  decide
+
+theorem hard_const48_small (k : ℕ) (hk : k < 8) :
+    hardConst48 (hardZ48^k) = if k=0 then 1 else 0 := by
+  unfold hardConst48 hardZ48
+  rw [← AdjoinRoot.mk_X,← map_pow,AdjoinRoot.modByMonicHom_mk,
+    (modByMonic_eq_self_iff (hard_phi24_monic (ZMod 48))).mpr]
+  · rw [coeff_X_pow]
+    by_cases h : k=0 <;> simp [h,eq_comm]
+  · rw [degree_X_pow,hard_phi24_degree]
+    exact_mod_cast hk
+
+theorem hard_const48_one : hardConst48 1 = 1 := by
+  simpa using hard_const48_small 0 (by decide)
+
+theorem hard_const48_zpow (k : ℕ) :
+    hardConst48 (hardZ48^k) = twistCycloConst48 k := by
+  have h12 : hardZ48^12 = -1 := by
+    have H : hardZ48^12+1 = 0 := by
+      calc
+        _ = (hardZ48^4+1)*(hardZ48^8-hardZ48^4+1) := by ring
+        _ = 0 := by rw [hard_z48_equation,mul_zero]
+    exact eq_neg_of_add_eq_zero_left H
+  have h8 : hardZ48^8 = hardZ48^4-1 := by linear_combination hard_z48_equation
+  have hmid (r : ℕ) (hr : r < 4) :
+      hardConst48 (hardZ48^(8+r)) = if r=0 then -1 else 0 := by
+    rw [pow_add,h8,sub_mul,one_mul,← pow_add,hard_const48_sub,
+      hard_const48_small (4+r) (by omega),hard_const48_small r (by omega)]
+    have hne : 4+r ≠ 0 := by omega
+    simp [hne]
+  have hper : hardZ48^k = hardZ48^(k%24) := by
+    conv_lhs => rw [← Nat.mod_add_div k 24,pow_add,pow_mul,hard_z48_pow24,one_pow,mul_one]
+  rw [hper]
+  let r := k%24
+  have hr : r < 24 := Nat.mod_lt _ (by decide)
+  have he : k%24 = r := rfl
+  change hardConst48 (hardZ48^r) =
+    (if r=0 ∨ r=20 then 1 else if r=8 ∨ r=12 then -1 else 0)
+  interval_cases r
+  · rw [hard_const48_small 0 (by decide)] <;> decide +kernel
+  · rw [hard_const48_small 1 (by decide)] <;> decide +kernel
+  · rw [hard_const48_small 2 (by decide)] <;> decide +kernel
+  · rw [hard_const48_small 3 (by decide)] <;> decide +kernel
+  · rw [hard_const48_small 4 (by decide)] <;> decide +kernel
+  · rw [hard_const48_small 5 (by decide)] <;> decide +kernel
+  · rw [hard_const48_small 6 (by decide)] <;> decide +kernel
+  · rw [hard_const48_small 7 (by decide)] <;> decide +kernel
+  · change hardConst48 (hardZ48^(8+0)) = _; rw [hmid 0 (by decide)] <;> decide +kernel
+  · change hardConst48 (hardZ48^(8+1)) = _; rw [hmid 1 (by decide)] <;> decide +kernel
+  · change hardConst48 (hardZ48^(8+2)) = _; rw [hmid 2 (by decide)] <;> decide +kernel
+  · change hardConst48 (hardZ48^(8+3)) = _; rw [hmid 3 (by decide)] <;> decide +kernel
+  · change hardConst48 (hardZ48^(12+0)) = _; rw [pow_add,h12,neg_one_mul,hard_const48_neg,hard_const48_small 0 (by decide)] <;> decide +kernel
+  · change hardConst48 (hardZ48^(12+1)) = _; rw [pow_add,h12,neg_one_mul,hard_const48_neg,hard_const48_small 1 (by decide)] <;> decide +kernel
+  · change hardConst48 (hardZ48^(12+2)) = _; rw [pow_add,h12,neg_one_mul,hard_const48_neg,hard_const48_small 2 (by decide)] <;> decide +kernel
+  · change hardConst48 (hardZ48^(12+3)) = _; rw [pow_add,h12,neg_one_mul,hard_const48_neg,hard_const48_small 3 (by decide)] <;> decide +kernel
+  · change hardConst48 (hardZ48^(12+4)) = _; rw [pow_add,h12,neg_one_mul,hard_const48_neg,hard_const48_small 4 (by decide)] <;> decide +kernel
+  · change hardConst48 (hardZ48^(12+5)) = _; rw [pow_add,h12,neg_one_mul,hard_const48_neg,hard_const48_small 5 (by decide)] <;> decide +kernel
+  · change hardConst48 (hardZ48^(12+6)) = _; rw [pow_add,h12,neg_one_mul,hard_const48_neg,hard_const48_small 6 (by decide)] <;> decide +kernel
+  · change hardConst48 (hardZ48^(12+7)) = _; rw [pow_add,h12,neg_one_mul,hard_const48_neg,hard_const48_small 7 (by decide)] <;> decide +kernel
+  · change hardConst48 (hardZ48^(12+(8+0))) = _; rw [pow_add,h12,neg_one_mul,hard_const48_neg,hmid 0 (by decide)] <;> decide +kernel
+  · change hardConst48 (hardZ48^(12+(8+1))) = _; rw [pow_add,h12,neg_one_mul,hard_const48_neg,hmid 1 (by decide)] <;> decide +kernel
+  · change hardConst48 (hardZ48^(12+(8+2))) = _; rw [pow_add,h12,neg_one_mul,hard_const48_neg,hmid 2 (by decide)] <;> decide +kernel
+  · change hardConst48 (hardZ48^(12+(8+3))) = _; rw [pow_add,h12,neg_one_mul,hard_const48_neg,hmid 3 (by decide)] <;> decide +kernel
+
+theorem hard_const48_term (ab : ZMod 48 × ZMod 48) (k : ℕ) :
+    hardConst48 (twistG48Eval ab * hardZ48^k) = twistTermConst48 ab k := by
+  unfold twistG48Eval twistTermConst48 hardI48
+  rw [show (algebraMap (ZMod 48) HardOrder48 ab.1 +
+      algebraMap (ZMod 48) HardOrder48 ab.2 * (-hardZ48^6)) * hardZ48^k =
+      algebraMap (ZMod 48) HardOrder48 ab.1 * hardZ48^k -
+      algebraMap (ZMod 48) HardOrder48 ab.2 * hardZ48^(k+6) by rw [pow_add]; ring]
+  rw [hard_const48_sub,hard_const48_scale,hard_const48_scale,
+    hard_const48_zpow,hard_const48_zpow]
+
+theorem hard_ring_lambda48 (j : Fin 4) :
+    (hardRingLambda hardI48 j)^48 = 1 := by
+  obtain ⟨a,b,c,d⟩ := hard_twist_gauss48_period
+  have h1 : twistG48Eval (1,0) = 1 := by simp [twistG48Eval]
+  have H0 := twist_eval_pow (8,1) 48 (by decide)
+  have H1 := twist_eval_pow (8,-1) 48 (by decide)
+  have H2 := twist_eval_pow (-4,7) 48 (by decide)
+  have H3 := twist_eval_pow (-4,-7) 48 (by decide)
+  rw [a,h1] at H0
+  rw [b,h1] at H1
+  rw [c,h1] at H2
+  rw [d,h1] at H3
+  fin_cases j
+  · simpa [hardRingLambda,twistG48Eval] using H0.symm
+  · simpa [hardRingLambda,twistG48Eval,sub_eq_add_neg] using H1.symm
+  · simpa [hardRingLambda,twistG48Eval] using H2.symm
+  · simpa [hardRingLambda,twistG48Eval,sub_eq_add_neg] using H3.symm
+
+-- Exact connection of the previous finite arithmetic table to the order.
+theorem hard_const48_relation (n : ℕ) :
+    hardConst48 (hardTwistRelation hardZ48 n) = hardTwistConst48 n := by
+  have hp (j : Fin 4) : (hardRingLambda hardI48 j)^n =
+      (hardRingLambda hardI48 j)^(n%48) := by
+    conv_lhs => rw [← Nat.mod_add_div n 48,pow_add,pow_mul,hard_ring_lambda48,one_pow,mul_one]
+  have hn : n%48 < 64 := by omega
+  have hnat : hardConst48 (n:HardOrder48) = (n:ZMod 48) := by
+    rw [← map_natCast (algebraMap (ZMod 48) HardOrder48),
+      ← mul_one (algebraMap (ZMod 48) HardOrder48 (n:ZMod 48)),
+      hard_const48_scale,hard_const48_one,mul_one]
+  have h0 := twist_eval_pow (8,1) (n%48) hn
+  have h1 := twist_eval_pow (8,-1) (n%48) hn
+  have h2 := twist_eval_pow (-4,7) (n%48) hn
+  have h3 := twist_eval_pow (-4,-7) (n%48) hn
+  have hl0 : twistG48Eval (8,1) = hardRingLambda hardI48 0 := by simp [twistG48Eval,hardRingLambda]
+  have hl1 : twistG48Eval (8,-1) = hardRingLambda hardI48 1 := by simp [twistG48Eval,hardRingLambda,sub_eq_add_neg]
+  have hl2 : twistG48Eval (-4,7) = hardRingLambda hardI48 2 := by simp [twistG48Eval,hardRingLambda]
+  have hl3 : twistG48Eval (-4,-7) = hardRingLambda hardI48 3 := by simp [twistG48Eval,hardRingLambda,sub_eq_add_neg]
+  have hc0 : twistG48Eval (34,0) = hardRingCoeff hardI48 0 := by simp [twistG48Eval,hardRingCoeff]
+  have hc1 : twistG48Eval (34,0) = hardRingCoeff hardI48 1 := by simp [twistG48Eval,hardRingCoeff]
+  have hc2 : twistG48Eval (4,1) = hardRingCoeff hardI48 2 := by simp [twistG48Eval,hardRingCoeff]
+  have hc3 : twistG48Eval (4,-1) = hardRingCoeff hardI48 3 := by simp [twistG48Eval,hardRingCoeff,sub_eq_add_neg]
+  have H (j : Fin 4) (a c : ZMod 48 × ZMod 48)
+      (ha : twistG48Eval a = hardRingLambda hardI48 j)
+      (hc : twistG48Eval c = hardRingCoeff hardI48 j) :
+      hardConst48 (hardRingCoeff hardI48 j *
+        ((hardRingLambda hardI48 j)^n * hardZ48^(twistPhase24 (hardTwistExponent24 j) n))) =
+      twistTermConst48 (twistG48Mul c (twistG48Pow a (n%48)))
+        (twistPhase24 (hardTwistExponent24 j) n) := by
+    rw [← hard_const48_term,twist_eval_mul,twist_eval_pow a _ hn,ha,hc,hp]
+    congr 1
+    ring
+  unfold hardTwistRelation
+  change hardConst48 ((n:HardOrder48) + ∑ j : Fin 4, hardRingCoeff hardI48 j *
+    ((hardRingLambda hardI48 j)^n * hardZ48^(twistPhase24 (hardTwistExponent24 j) n))) = _
+  rw [Fin.sum_univ_four]
+  simp only [hard_const48_add,hnat]
+  rw [H 0 (8,1) (34,0) hl0 hc0,H 1 (8,-1) (34,0) hl1 hc1,
+    H 2 (-4,7) (4,1) hl2 hc2,H 3 (-4,-7) (4,-1) hl3 hc3]
+  unfold hardTwistConst48
+  have hE0 : hardTwistExponent24 0 = 17 := rfl
+  have hE1 : hardTwistExponent24 1 = 23 := rfl
+  have hE2 : hardTwistExponent24 2 = 20 := rfl
+  have hE3 : hardTwistExponent24 3 = 20 := rfl
+  rw [hE0,hE1,hE2,hE3] <;> ring
+
+theorem hard_twist_const48_period (n : ℕ) :
+    hardTwistConst48 n = hardTwistConst48 (n%48) := by
+  unfold hardTwistConst48 twistPhase24
+  simp only [Nat.mod_mod,ZMod.natCast_mod]
+
+-- Final bridge: zero in the quotient forces the single residue class.
+theorem hard_mahler_integer_mod48
+    {L : Type*} [NormedField L] [CharZero L] [NormedAlgebra ℚ_[7] L]
+    [Algebra ℤ_[7] L] [IsBoundedSMul ℤ_[7] L]
+    [IsUltrametricDist L] [CompleteSpace L]
+    (i : L) (hi : i^2 = -1) (α : ℤ_[7]) (n : ℕ)
+    (h : (4:ℚ_[7]) + 48*(α:ℚ_[7]) = (n:ℚ_[7]))
+    (hz : hardMahlerF i α = 0) : n%48 = 4 := by
+  have H := hard_mahler_zero_reduces48 i hi α n h hz
+  change hardTwistRelation hardZ48 n = 0 at H
+  have hc := hard_const48_relation n
+  rw [H] at hc
+  have hc0 : hardConst48 0 = 0 := by simp [hardConst48]
+  rw [hc0,hard_twist_const48_period] at hc
+  exact (hard_twist_const48_table ⟨n%48,Nat.mod_lt _ (by decide)⟩).mp hc.symm
+
+end DOAMGalois
+#print axioms DOAMGalois.hard_const48_add
+#print axioms DOAMGalois.hard_const48_sub
+#print axioms DOAMGalois.hard_const48_neg
+#print axioms DOAMGalois.hard_const48_scale
+#print axioms DOAMGalois.hard_phi24_degree
+#print axioms DOAMGalois.hard_const48_small
+#print axioms DOAMGalois.hard_const48_one
+#print axioms DOAMGalois.hard_const48_zpow
+#print axioms DOAMGalois.hard_const48_term
+#print axioms DOAMGalois.hard_ring_lambda48
+#print axioms DOAMGalois.hard_const48_relation
+#print axioms DOAMGalois.hard_twist_const48_period
+#print axioms DOAMGalois.hard_mahler_integer_mod48
