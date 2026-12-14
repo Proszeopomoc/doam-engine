@@ -1246,44 +1246,44 @@ theorem hard_generator_certificate
 
   refine ⟨?_,?_,?_,?_,?_⟩
   · refine ⟨(-8220080432083104),(2221404619138848),?_⟩
-    change (1+2*i)^48-((1:L)+(0:L)*i) = _
+    change (1+2*i)^48-1 = _
     rw [h48]
     push_cast
     ring
   · intro j
     fin_cases j
     · refine ⟨(108820158307),(-6106358811),?_⟩
-      change (1+2*i)^34-((8:L)+(1:L)*i) = _
+      change (1+2*i)^34-(8+i) = _
       rw [h34]
       push_cast
       ring
     · refine ⟨(1341834390912187),(1048644314836635),?_⟩
-      change (1+2*i)^46-((8:L)+(-1:L)*i) = _
+      change (1+2*i)^46-(8-i) = _
       rw [h46]
       push_cast
       ring
     · refine ⟨(13000638309731),(4073642984687),?_⟩
-      change (1+2*i)^40-((-4:L)+(7:L)*i) = _
+      change (1+2*i)^40-(-4+7*i) = _
       rw [h40]
       push_cast
       ring
     · refine ⟨(13000638309731),(4073642984689),?_⟩
-      change (1+2*i)^40-((-4:L)+(-7:L)*i) = _
+      change (1+2*i)^40-(-4-7*i) = _
       rw [h40]
       push_cast
       ring
   · refine ⟨(1679),(1471),?_⟩
-    change (1+2*i)^12-((0:L)+(-1:L)*i) = _
+    change (1+2*i)^12-(-i) = _
     rw [h12]
     push_cast
     ring
   · refine ⟨(23547),(-50592),?_⟩
-    change (1+2*i)^16-((4:L)+(0:L)*i) = _
+    change (1+2*i)^16-4 = _
     rw [h16]
     push_cast
     ring
   · refine ⟨(4589342),(34573968),?_⟩
-    change (1+2*i)^24-((-1:L)+(0:L)*i) = _
+    change (1+2*i)^24-(-1) = _
     rw [h24]
     push_cast
     ring
@@ -1461,3 +1461,98 @@ end DOAMGalois
 #print axioms DOAMGalois.root48_norm
 #print axioms DOAMGalois.principal48_unique
 #print axioms DOAMGalois.exists_generator_lift
+
+
+namespace DOAMGalois
+local instance : Fact (Nat.Prime 7) := ⟨by decide⟩
+
+-- The lifted generator determines all four actual exponential terms
+-- at a nonnegative integral index, not just unspecified 48th roots.
+theorem hard_mahler_explicit_twists
+    {L : Type*} [NormedField L] [CharZero L] [NormedAlgebra ℚ_[7] L]
+    [Algebra ℤ_[7] L] [IsBoundedSMul ℤ_[7] L]
+    [IsUltrametricDist L] [CompleteSpace L]
+    (i : L) (hi : i^2 = -1) (α : ℤ_[7]) (n : ℕ)
+    (h : (4:ℚ_[7]) + 48*(α:ℚ_[7]) = (n:ℚ_[7]))
+    (η : L) (hη : η^48 = 1)
+    (hclose : ∀ j : Fin 4, ‖hardLambda i j-η^(hardTwistExponent j)‖ < 1) :
+    ∀ j : Fin 4,
+      (hardLambda i j)^4 * principalInterp ((hardLambda i j)^48) α =
+        (hardLambda i j)^n * (η^(hardTwistExponent j))^(4-(n:ℤ)) := by
+  intro j
+  let lam := hardLambda i j
+  let t := η^(hardTwistExponent j)
+  have ht48 : t^48 = 1 := by
+    change (η^(hardTwistExponent j))^48 = 1
+    rw [← pow_mul,mul_comm,pow_mul,hη,one_pow]
+  have htNorm : ‖t‖ = 1 := root48_norm _ ht48
+  have htn : t ≠ 0 := by
+    intro hz
+    rw [hz,norm_zero] at htNorm
+    exact zero_ne_one htNorm
+  let p := lam/t
+  have hp : ‖p-1‖ < 1 := by
+    change ‖lam/t-1‖ < 1
+    rw [show lam/t-1 = (lam-t)/t by field_simp,norm_div,htNorm,div_one]
+    exact hclose j
+  have hp48 : p^48 = lam^48 := by
+    change (lam/t)^48 = lam^48
+    rw [div_pow,ht48,div_one]
+  have hunit : ‖p^48-1‖ < 1 := by
+    rw [hp48]
+    exact hard_principal_unit_norm i hi j
+  let f := principalInterp (p^48)
+  have hf : ‖f α-1‖ < 1 :=
+    (interp_near_one _ hunit f (principalInterp_nat _ hunit) α).trans_lt hunit
+  have hu : ‖p^4*f α-1‖ < 1 :=
+    near_one_mul _ _ ((principal_power_near_one p hp 4).trans_lt hp) hf
+  have hv : ‖p^n-1‖ < 1 := (principal_power_near_one p hp n).trans_lt hp
+  have hidx : (4:ℚ_[7])+48*(α:ℚ_[7]) = ((n:ℤ):ℚ_[7])/(1:ℕ) := by
+    simpa using h
+  have H := hard_mahler_power p hunit α (n:ℤ) 1 (by decide) hidx
+  have hpowers : (p^4*f α)^48 = (p^n)^48 := by
+    change (p^4*principalInterp (p^48) α)^48 = _
+    have H' : (p^4*principalInterp (p^48) α)^48 = p^(48*(n:ℤ)) := by
+      simpa using H
+    rw [H',← pow_mul,← zpow_natCast]
+    congr 1
+    push_cast
+    ring
+  have heq : p^4*f α = p^n := principal48_unique _ _ hu hv hpowers
+  have hlam : lam = t*p := by dsimp [p]; field_simp
+  change lam^4*principalInterp (lam^48) α = lam^n*t^(4-(n:ℤ))
+  rw [← hp48]
+  change lam^4*f α = lam^n*t^(4-(n:ℤ))
+  calc
+    _ = t^4*(p^4*f α) := by rw [hlam,mul_pow]; ring
+    _ = t^4*p^n := by rw [heq]
+    _ = lam^n*t^(4-(n:ℤ)) := by
+      rw [show t^(4-(n:ℤ)) = t^4/(t^n) by
+        rw [zpow_sub₀ htn]; norm_num]
+      dsimp [p]
+      rw [div_pow]
+      ring
+
+-- All four twists are described by one common lift of g=1+2i.
+theorem hard_mahler_common_twist
+    {L : Type*} [NormedField L] [CharZero L] [NormedAlgebra ℚ_[7] L]
+    [Algebra ℤ_[7] L] [IsBoundedSMul ℤ_[7] L]
+    [IsUltrametricDist L] [CompleteSpace L]
+    (i : L) (hi : i^2 = -1) (α : ℤ_[7]) (n : ℕ)
+    (h : (4:ℚ_[7]) + 48*(α:ℚ_[7]) = (n:ℚ_[7])) :
+    ∃ η : L, η^48 = 1 ∧ η^12 = -i ∧
+      hardMahlerF i α =
+        (n:L) + ∑ j : Fin 4, hardCoeff i j *
+          ((hardLambda i j)^n * (η^(hardTwistExponent j))^(4-(n:ℤ))) := by
+  obtain ⟨η,hη,_,hc,h12⟩ := exists_generator_lift i hi
+  refine ⟨η,hη,h12,?_⟩
+  unfold hardMahlerF
+  rw [h,map_natCast]
+  congr 1
+  apply Finset.sum_congr rfl
+  intro j _
+  rw [hard_mahler_explicit_twists i hi α n h η hη hc j]
+
+end DOAMGalois
+#print axioms DOAMGalois.hard_mahler_explicit_twists
+#print axioms DOAMGalois.hard_mahler_common_twist
