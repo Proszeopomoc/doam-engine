@@ -1404,3 +1404,15 @@ Next formal priority: universal angular/scale seed and Bezout
 bridge from verified Frobenius lemmas. Mathematical missing step:
 effective separation for actual orbit, not mere finite tables.
 No global nonvanishing claim. No relaxed axioms.
+
+
+## Angular bridge verified 11/11
+
+Strict CI 49369491484, job 151938136768, commit
+93d0c024d0bd5977a9b635c3f29b2e3e97b5f138: 11/11 PASS.
+All exact-depth and bounded-representative statements verified
+with only standard axioms. The last theorem retains the explicit
+angular seed, Fermat seed and Bezout witness. Do not equate exact
+depth with an upper bound on that depth. Next formal task is to
+discharge these premises uniformly for prime p>997 via the
+existing Galois/Frobenius lemmas. Global separation remains open.

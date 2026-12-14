@@ -13,8 +13,10 @@ available at that exact commit.
 
 The subsequent three exact-depth/representative theorems in
 AngularFermatBridge.lean, commit 93d0c024d0bd5977a9b635c3f29b2e3e97b5f138,
-have separate strict CI 49369491484, pending at this checkpoint.
-Do not count pending statements as verified.
+passed strict CI 49369491484, job 151938136768:
+EXPLICIT ANGULAR BRIDGE AUDIT: 11/11 PASS. All three are now
+verified with standard axioms only. Explicit seed and Bezout
+hypotheses are still part of the final theorem.
 
 Integrated smooth-support CI 49362415766: the original 183/183
 audit passed again; the new finite phase data certification
@@ -57,7 +59,7 @@ The general prime-to-seed implication has not yet been connected
 to the core bridge in Lean, although the previously verified
 Galois lemmas provide the needed Frobenius identity.
 
-## 2. Bounded representative and exact depth (candidate formalization)
+## 2. Bounded representative and exact depth (strict 11/11 PASS)
 
 For j=p^e*t, set r=p^e*(t mod S), k=t/S.
 Then r<S*p^e, p^e divides r, and j=r+S*p^e*k.
@@ -69,7 +71,7 @@ p-adic digit of j:
 
     F+12*4^(p-1)*j=0 mod p^(e+1).
 
-The three new candidate theorems scaled_fermat_exact_depth,
+The three audited theorems scaled_fermat_exact_depth,
 hard_angular_small_representative, hard_angular_exact_depth
 encode these steps; the last uses an explicit Bezout witness
 for invertibility. The formal theorem is not a uniform
