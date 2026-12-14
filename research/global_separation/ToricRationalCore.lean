@@ -77,7 +77,7 @@ theorem real_coordinate_nonzero (z : G) (h : ∃ r s : Int, r*z.re+s*z.im=1)
   rw [Int.natAbs_mul] at A
   change s.natAbs*z.im.natAbs=1 at A
   have B : z.im.natAbs=1 := (Nat.mul_eq_one.mp A).2
-  have C : z.im.natAbs*z.im.natAbs=1 := by rw [B]; decide
+  have C : z.im.natAbs*z.im.natAbs=1 := by rw [B]
   have J : z.im*z.im=1 := by
     have H' := congrArg (fun x : Nat => (x:Int)) C
     simpa only [Int.natAbs_mul_self',Int.ofNat_one,Int.natCast_mul] using H'
