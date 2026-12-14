@@ -7,6 +7,8 @@ import Mathlib.Analysis.Complex.Polynomial.Basic
 import Mathlib.NumberTheory.Padics.MahlerBasis
 import Mathlib.FieldTheory.AlgebraicClosure
 import FinitePrefixCore
+import Mathlib.NumberTheory.Padics.Complex
+import Mathlib.Topology.MetricSpace.Contracting
 
 /-! Galois bridge for the rational-zero obstruction.
 The cyclotomic-field instantiation and p-adic interpolation remain separate. -/
@@ -2408,3 +2410,206 @@ end DOAMGalois
 #print axioms DOAMGalois.hard_mahler_rational_index_reduction
 #print axioms DOAMGalois.hard_mahler_rational_zero_iff
 #print axioms DOAMGalois.hard_rational_zero_exists_iff
+
+
+namespace DOAMGalois
+open scoped NNReal
+local instance : Fact (Nat.Prime 7) := ⟨by decide⟩
+
+-- A uniform ultrametric bound for finite sums.
+theorem hard_ultra_sum_le {L ι : Type*} [NormedField L] [IsUltrametricDist L]
+    (s : Finset ι) (f : ι → L) (c : ℝ) (hc : 0 ≤ c)
+    (h : ∀ j ∈ s, ‖f j‖ ≤ c) : ‖∑ j ∈ s, f j‖ ≤ c := by
+  classical
+  induction s using Finset.induction_on with
+  | empty => simpa using hc
+  | @insert a s ha ih =>
+    rw [Finset.sum_insert ha]
+    exact (IsUltrametricDist.norm_add_le_max _ _).trans
+      (max_le (h a (Finset.mem_insert_self _ _))
+        (ih fun j hj => h j (Finset.mem_insert_of_mem hj)))
+
+theorem hard_norm_seven {L : Type*} [NormedField L] [CharZero L]
+    [NormedAlgebra ℚ_[7] L] : ‖(7:L)‖ = (1:ℝ)/7 := by
+  rw [← map_ofNat (algebraMap ℚ_[7] L),norm_algebraMap']
+  simpa [one_div] using (Padic.norm_p (p:=7))
+
+theorem hard_norm_fortyeight {L : Type*} [NormedField L] [CharZero L]
+    [NormedAlgebra ℚ_[7] L] : ‖(48:L)‖ = 1 := by
+  rw [← map_ofNat (algebraMap ℚ_[7] L),norm_algebraMap']
+  exact Padic.norm_natCast_eq_one_iff.mpr (by decide)
+
+-- Quantitative version of the already verified Gaussian congruence.
+theorem hard_principal_unit_le_seventh
+    {L : Type*} [NormedField L] [CharZero L] [NormedAlgebra ℚ_[7] L]
+    [IsUltrametricDist L] (i : L) (hi : i^2 = -1) (j : Fin 4) :
+    ‖(hardLambda i j)^48-1‖ ≤ (1:ℝ)/7 := by
+  obtain ⟨a,b,hab⟩ := hard_principal_unit_certificate i hi j
+  have hnInt (z : ℤ) : ‖(z:L)‖ ≤ 1 := by
+    rw [← map_intCast (algebraMap ℚ_[7] L),norm_algebraMap']
+    exact Padic.norm_int_le_one z
+  have hni : ‖i‖ ≤ 1 := by
+    have H := congrArg (fun z : L => ‖z‖) hi
+    rw [norm_pow,norm_neg,norm_one] at H
+    nlinarith [norm_nonneg i]
+  rw [hab]
+  apply (IsUltrametricDist.norm_add_le_max _ _).trans
+  apply max_le
+  · rw [norm_mul,hard_norm_seven]
+    nlinarith [hnInt a,norm_nonneg (a:L)]
+  · rw [norm_mul,norm_mul,hard_norm_seven]
+    calc
+      (1/7:ℝ)*‖(b:L)‖*‖i‖ ≤ (1/7:ℝ)*‖(b:L)‖ :=
+        mul_le_of_le_one_right (by positivity) hni
+      _ ≤ 1/7 := by nlinarith [hnInt b,norm_nonneg (b:L)]
+
+-- One seventh-power step contracts a principal unit by at least 1/7.
+-- Use the geometric sum instead of a formal p-adic logarithm.
+theorem hard_principal_pow_seven
+    {L : Type*} [NormedField L] [CharZero L] [NormedAlgebra ℚ_[7] L]
+    [IsUltrametricDist L] (q : L) (hq : ‖q-1‖ ≤ (1:ℝ)/7) :
+    ‖q^7-1‖ ≤ ((1:ℝ)/7)*‖q-1‖ := by
+  let S : L := ∑ k ∈ Finset.range 7, q^k
+  have hsum : ‖S-(7:L)‖ ≤ (1:ℝ)/7 := by
+    have H := hard_ultra_sum_le (Finset.range 7) (fun k : ℕ => q^k-1)
+      (1/7) (by norm_num) (fun k _ =>
+        (principal_power_near_one q (hq.trans_lt (by norm_num)) k).trans hq)
+    simpa [S,Finset.sum_sub_distrib] using H
+  have hS : ‖S‖ ≤ (1:ℝ)/7 := by
+    calc
+      ‖S‖ = ‖(S-7)+7‖ := by rw [sub_add_cancel]
+      _ ≤ max ‖S-7‖ ‖(7:L)‖ := IsUltrametricDist.norm_add_le_max _ _
+      _ ≤ 1/7 := by rw [hard_norm_seven]; exact max_le hsum le_rfl
+  have hp := geom_sum_mul q 7
+  change S*(q-1) = q^7-1 at hp
+  rw [← hp,norm_mul]
+  exact mul_le_mul_of_nonneg_right hS (norm_nonneg _)
+
+theorem hard_principal_pow_seven_iter
+    {L : Type*} [NormedField L] [CharZero L] [NormedAlgebra ℚ_[7] L]
+    [IsUltrametricDist L] (q : L) (hq : ‖q-1‖ ≤ (1:ℝ)/7) (m : ℕ) :
+    ‖q^(7^m)-1‖ ≤ ((1:ℝ)/7)^m*‖q-1‖ := by
+  induction m with
+  | zero => simp
+  | succ m ih =>
+    have hqm : ‖q^(7^m)-1‖ ≤ (1:ℝ)/7 := by
+      exact ih.trans ((mul_le_of_le_one_left (norm_nonneg _)
+        (pow_le_one₀ (by norm_num : (0:ℝ) ≤ 1/7) (by norm_num) )).trans hq)
+    rw [pow_succ (7:ℕ),pow_mul]
+    calc
+      _ ≤ (1/7:ℝ)*‖q^(7^m)-1‖ := hard_principal_pow_seven _ hqm
+      _ ≤ (1/7:ℝ)*(((1:ℝ)/7)^m*‖q-1‖) := mul_le_mul_of_nonneg_left ih (by norm_num)
+      _ = _ := by rw [pow_succ]; ring
+
+-- Interpolation is Lipschitz with its principal-unit constant.
+theorem hard_interp_lipschitz_zero
+    {L : Type*} [NormedField L] [CharZero L] [NormedAlgebra ℚ_[7] L]
+    [Algebra ℤ_[7] L] [IsBoundedSMul ℤ_[7] L]
+    [IsUltrametricDist L] [CompleteSpace L]
+    (q : L) (hq : ‖q-1‖ ≤ (1:ℝ)/7) (x : ℤ_[7]) :
+    ‖principalInterp q x-1‖ ≤ ‖q-1‖*‖x‖ := by
+  have hq' := hq.trans_lt (by norm_num : (1:ℝ)/7 < 1)
+  have hf := principalInterp_nat q hq'
+  by_cases hx : x=0
+  · rw [hx,show principalInterp q 0 = 1 by simpa using hf 0]
+    simp
+  let m := x.valuation
+  have hn : ‖x‖ = (7:ℝ)^(-(m:ℤ)) := PadicInt.norm_eq_zpow_neg_valuation hx
+  have hmem : x ∈ (Ideal.span {(7:ℤ_[7])^m} : Ideal ℤ_[7]) := by
+    apply (PadicInt.norm_le_pow_iff_mem_span_pow x m).mp
+    rw [hn]
+  obtain ⟨b,hb⟩ := Ideal.mem_span_singleton.mp hmem
+  have hnormb := interp_near_one q hq' _ hf b
+  have he : principalInterp q x = (principalInterp q b)^(7^m) := by
+    rw [hb,← Nat.cast_pow]
+    exact interp_mul_nat q _ hf (7^m) b
+  have h7b : ‖principalInterp q b-1‖ ≤ (1:ℝ)/7 := hnormb.trans hq
+  rw [he,hn,zpow_neg,zpow_natCast,← inv_pow]
+  calc
+    _ ≤ ((1:ℝ)/7)^m*‖principalInterp q b-1‖ :=
+      hard_principal_pow_seven_iter _ h7b m
+    _ ≤ ((1:ℝ)/7)^m*‖q-1‖ := mul_le_mul_of_nonneg_left hnormb (by positivity)
+    _ = _ := by rw [one_div,mul_comm]
+
+theorem hard_interp_lipschitz
+    {L : Type*} [NormedField L] [CharZero L] [NormedAlgebra ℚ_[7] L]
+    [Algebra ℤ_[7] L] [IsBoundedSMul ℤ_[7] L]
+    [IsUltrametricDist L] [CompleteSpace L]
+    (q : L) (hq : ‖q-1‖ ≤ (1:ℝ)/7) (x y : ℤ_[7]) :
+    ‖principalInterp q x-principalInterp q y‖ ≤ (1/7:ℝ)*‖x-y‖ := by
+  have hq' := hq.trans_lt (by norm_num : (1:ℝ)/7 < 1)
+  have hf := principalInterp_nat q hq'
+  have hy : ‖principalInterp q y‖ = 1 :=
+    near_one_norm _ ((interp_near_one q hq' _ hf y).trans_lt hq')
+  have H := interp_add q _ hf y (x-y)
+  rw [show y+(x-y)=x by ring] at H
+  rw [show principalInterp q x-principalInterp q y =
+    principalInterp q y*(principalInterp q (x-y)-1) by rw [H]; ring,norm_mul,hy,one_mul]
+  exact (hard_interp_lipschitz_zero q hq (x-y)).trans
+    (mul_le_mul_of_nonneg_right hq (norm_nonneg _))
+
+noncomputable def hardExpPart
+    {L : Type*} [NormedField L] [Algebra ℤ_[7] L]
+    [IsBoundedSMul ℤ_[7] L] (i : L) (x : ℤ_[7]) : L :=
+  ∑ j : Fin 4, hardCoeff i j *
+    ((hardLambda i j)^4 * principalInterp ((hardLambda i j)^48) x)
+
+theorem hard_exp_part_lipschitz
+    {L : Type*} [NormedField L] [CharZero L] [NormedAlgebra ℚ_[7] L]
+    [Algebra ℤ_[7] L] [IsBoundedSMul ℤ_[7] L]
+    [IsUltrametricDist L] [CompleteSpace L]
+    (i : L) (hi : i^2 = -1) (x y : ℤ_[7]) :
+    ‖hardExpPart i x-hardExpPart i y‖ ≤ (1/7:ℝ)*‖x-y‖ := by
+  obtain ⟨hc,hl⟩ := hard_padic_coeff_norms i hi
+  unfold hardExpPart
+  rw [← Finset.sum_sub_distrib]
+  apply hard_ultra_sum_le _ _ _ (by positivity)
+  intro j _
+  let lam := hardLambda i j
+  let q := lam^48
+  have hf := hard_interp_lipschitz q (hard_principal_unit_le_seventh i hi j) x y
+  have hp : ‖lam‖^4 ≤ 1 := pow_le_one₀ (norm_nonneg _) (hl j)
+  change ‖hardCoeff i j*(lam^4*principalInterp q x)-
+    hardCoeff i j*(lam^4*principalInterp q y)‖ ≤ _
+  rw [show hardCoeff i j*(lam^4*principalInterp q x)-
+    hardCoeff i j*(lam^4*principalInterp q y) =
+      hardCoeff i j*(lam^4*(principalInterp q x-principalInterp q y)) by ring,
+      norm_mul,norm_mul,norm_pow]
+  calc
+    _ ≤ 1*(1*‖principalInterp q x-principalInterp q y‖) :=
+      mul_le_mul (hc j) (mul_le_mul_of_nonneg_right hp (norm_nonneg _))
+        (mul_nonneg (pow_nonneg (norm_nonneg _) _) (norm_nonneg _)) (by norm_num)
+    _ ≤ _ := by simpa using hf
+
+-- Instantiate all previously abstract field assumptions in Mathlib's C_7.
+-- The Z_7 action is the restriction of the Q_7 action along its inclusion.
+noncomputable local instance hardC7Z7Algebra : Algebra ℤ_[7] ℂ_[7] :=
+  Algebra.compHom ℂ_[7] (algebraMap ℤ_[7] ℚ_[7])
+
+local instance hardC7BoundedSMul : IsBoundedSMul ℤ_[7] ℂ_[7] := by
+  apply IsBoundedSMul.of_norm_smul_le
+  intro a b
+  rw [Algebra.smul_def,norm_mul]
+  change ‖algebraMap ℚ_[7] ℂ_[7] (a:ℚ_[7])‖ * ‖b‖ ≤ ‖a‖ * ‖b‖
+  rw [norm_algebraMap',← PadicInt.norm_def]
+
+theorem hard_C7_exists_i : ∃ i : ℂ_[7], i^2 = -1 :=
+  IsAlgClosed.exists_pow_nat_eq (-1:ℂ_[7]) (by decide)
+
+theorem hard_C7_rational_zero_exists_iff (i : ℂ_[7]) (hi : i^2 = -1) :
+    (∃ α : ℤ_[7], hardMahlerF i α=0 ∧ ∃ q : ℚ, (q:ℚ_[7])=(α:ℚ_[7])) ↔
+      ∃ n : ℕ, GlobalSeparation.hard n=0 :=
+  hard_rational_zero_exists_iff i hi
+
+end DOAMGalois
+#print axioms DOAMGalois.hard_ultra_sum_le
+#print axioms DOAMGalois.hard_norm_seven
+#print axioms DOAMGalois.hard_norm_fortyeight
+#print axioms DOAMGalois.hard_principal_unit_le_seventh
+#print axioms DOAMGalois.hard_principal_pow_seven
+#print axioms DOAMGalois.hard_principal_pow_seven_iter
+#print axioms DOAMGalois.hard_interp_lipschitz_zero
+#print axioms DOAMGalois.hard_interp_lipschitz
+#print axioms DOAMGalois.hard_exp_part_lipschitz
+#print axioms DOAMGalois.hard_C7_exists_i
+#print axioms DOAMGalois.hard_C7_rational_zero_exists_iff
