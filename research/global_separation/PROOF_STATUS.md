@@ -421,3 +421,82 @@ No new independent uniform bound, no proof of irrationality or
 global nonvanishing. The remaining target is the all-index inequality
 v13(N(S13(n)))<n on the surviving tail, equivalently the original
 open question. Do not treat this equivalence as its proof.
+
+
+## Literature checkpoint: Bugeaud--Evertse S-parts
+
+2017: Yann Bugeaud and Jan-Hendrik Evertse, S-parts of terms of
+integer linear recurrence sequences, Mathematika 63, 840--851,
+DOI 10.1112/S0025579317000298, arXiv:1611.00485,
+Theorem 1.1 (PDF p.3). The theorem gives [a_k]_S <= |a_k|^epsilon
+eventually for a nondegenerate integer LRS when
+gcd(product of primes in S, recurrence coefficients)=1.
+The threshold in this theorem is INEFFECTIVE, as the authors
+explicitly state immediately after Theorem 1.1.
+
+Application to our ACTUAL norm (not to u_n at its hypothetical zero):
+Let n=2k and a_k=N(S13(k)), where W=den(U^n)*V^n, S13=n+conj(W).
+Expansion:
+  a_k = n*u(n) + 1173*65^n + 68*Re((4+i)*(39-52i)^n).
+This is an integer LRS in k, with characteristic polynomial
+  (X-1)^3 (X^2-126X+4225)^2 (X^2+66X+4225)^2
+  (X-4225) (X^2+2366X+4225^2).
+Degree 14, eight distinct roots; coefficients of the corresponding
+exponential-polynomial terms are nonzero. The four Gaussian prime
+coordinates (U,conj U,V,conj V) of their valuations are:
+  1:             (0,0,0,0)
+  63+16i:        (2,0,2,0)
+  63-16i:        (0,2,0,2)
+  -33-56i:       (2,0,0,2)
+  -33+56i:       (0,2,2,0)
+  4225:          (2,2,2,2)
+  -1183-4056i:   (4,0,2,2)
+  -1183+4056i:   (0,4,2,2)
+All eight vectors distinct, so no quotient of distinct roots is
+a root of unity. The constant-term polynomial is nonzero and the
+root 1 ensures the polynomial modulo 13 is not X^14; at least one
+recurrence coefficient is a 13-adic unit. Thus the S={13} case of
+Theorem 1.1 applies. These are mathematical checks, not a fully
+formalized proof of the literature theorem in Lean.
+
+Take epsilon=1/2. Then eventually 13^(2*v13(a_k)) <= a_k.
+For k>=26, a hypothetical zero at n=2k implies
+  13^n | a_k,  a_k=N(W)<=1521*65^n<169^n=13^(2*n).
+This contradicts the S-part inequality. Consequently there EXISTS
+an eventual tail on which u(n) !=0 and v13(a_k)<n.
+This is an unconditional mathematical asymptotic consequence of
+the published theorem, not an effective cutoff or proof of no zero
+at every index. In particular it cannot yet be joined to the finite
+lower archive L (~10^11369). The older at-most-one-root result makes
+existence of an unspecified upper bound unsurprising; the useful
+specific new information is a literature-supported bound on the
+NONZERO norm sequence even at a hypothetical zero of u(n).
+Theorem 1.2's effective dominant-root assumption does not hold:
+three roots have absolute value 4225 at the infinite place. Theorem
+1.3 covers binary recurrences only. Theorem 1.4 requires a single
+p-adic unit dominant root, absent here (at 13, 1 and two exponential
+roots are units; at 5, at least 1 and two others are units; at all
+other primes all roots are units). Moreover its stated S-part bound
+does not give the needed exponent 1/2. The effective two-log bounds
+(e.g. Kwok Chi Chim, JNT 266 (2025), 295--349, DOI
+10.1016/j.jnt.2024.07.012) control differences of two powers, not
+our three-term local sum including n. See also Bilu, arXiv:2501.16290v2,
+Theorems 1.4/1.6 for the at-most-two-dominant-root limitation of
+effective Skolem arguments at finite places.
+
+Lean: CI 49305593732 failed on ambiguous sq_nonneg and missing
+local Fact (Nat.Prime 7); the first three norm theorems separately
+printed only standard axioms. Corrected both issues in commit
+a33c44b3caf9e9489dce191231ee7a6c156a6e6c, CI 49307999293.
+Appended two candidate theorems in commit
+ef2cf4ac1eef6ff382114568955fc0a5d4d095bc:
+  contact13_norm_lrs_form (the explicit expansion);
+  contact13_from_half_Spart (local implication with hS explicit).
+New CI 49308424370; pending when recorded. No external theorem
+declared as an axiom. Full independent exact-arithmetic tests
+for k=0..100: 101/101 expansions, 75/75 strict margins (k>=26),
+8/8 distinct valuation vectors. No new finite lower cutoff.
+The full Subspace Theorem and the Bugeaud--Evertse bound have
+not been formalized in this project. The only task that would
+close the gap is an effective estimate for this norm (with
+explicit usable threshold), or direct all-index exclusion.
