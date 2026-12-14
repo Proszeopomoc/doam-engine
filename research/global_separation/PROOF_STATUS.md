@@ -1304,3 +1304,20 @@ and separate teich-smooth.yml are candidates for integrated
 smooth-support closure and arithmetic envelope, with explicit
 compiler-trusted finite certificates. Pending audit. Original
 strict audit unchanged. No global proof claimed.
+
+
+## Reduced norm envelope and finite ring bridge, order 10
+
+See GLOBAL_PHASE_ORDER10.md. 466 exact norm products cover 2756
+exact-order tuples. Independent determinant/resultant/product
+checks; 474 extracted primes, 386 large checked, only 5347 and
+509689 retain cap 1; unfactored residual retained in full.
+U has 36633 bits, initial and joint index envelopes 37376/37066
+bits, strictly below 2^37767. Under the archive and mathematical
+finite ring argument, any zero requires p>997 dividing j with
+joint phase order >=11. Finite ring lifting and cyclotomic
+product evaluation replace the infinite Teichmuller limit in
+this argument; not yet Lean formalized. Strict baseline 183/183;
+integrated smooth-support audit 49356461839 pending.
+No global nonvanishing claim. All source, replay and witness
+files are saved in the same directory with hashes in the note.
