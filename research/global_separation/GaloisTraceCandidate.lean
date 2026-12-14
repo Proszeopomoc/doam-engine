@@ -1436,7 +1436,7 @@ theorem exists_generator_lift
       intro hz
       rw [hz,norm_zero] at hη12n
       exact zero_ne_one hη12n
-    rw [show (-i)/η^12-1 = (-i-η^12)/η^12 by field_simp,
+    rw [show (-i)/η^12-1 = (-i-η^12)/η^12 by field_simp [hn] <;> ring,
       norm_div,hη12n,div_one]
     exact h
   have hratio : ((-i)/η^12)^48 = 1 := by rw [div_pow,hI,hη12,div_one]
