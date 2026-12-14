@@ -1,0 +1,36 @@
+{
+  "affine_arity": 2,
+  "boundary_bidegree": [
+    3,
+    3
+  ],
+  "boundary_corner_values": [
+    1,
+    1,
+    1,
+    68
+  ],
+  "boundary_homogeneous_degree": 3,
+  "epsilon": [
+    1,
+    2
+  ],
+  "even_index_checks": 65,
+  "excluded_rational_primes": [
+    2,
+    5,
+    13,
+    17,
+    67
+  ],
+  "log_canonical_bidegree": [
+    1,
+    1
+  ],
+  "patches": 1,
+  "prescribed_C": -1,
+  "relative_degree_bound": 1,
+  "scope": "syntactic candidate plus exact algebraic identities; NOT Problem.Encoded",
+  "segre_coordinates": 4,
+  "trial_cut_validity": "false for C=-1; see negative control report"
+}

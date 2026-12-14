@@ -1542,3 +1542,20 @@ Four candidate Lean integer lemmas only, da04ac7. The actual
 prescribed arithmetic cut and encoded geometry still missing.
 Public Matveev Lean source found, uses 4.36.0 not our 4.34.1;
 not imported or independently audited. No global proof claimed.
+
+
+## Concrete toric prescribed-constant input and cut validation
+
+Resultant budget 4/4 strict PASS CI 49387156342 job 152001188319.
+See TORIC_VOJTA_CONCRETE_INPUT.md. Actual upstream solver is
+proof search over encoded (candidate,stage), not a direct formula.
+One A2 patch, Segre [1,x,y,xy], homogeneous cubic contact
+z0*z3*(z3+z1+z2+68*z0), epsilon=1/2, C=-1, relative degree 1.
+Exact symbolic and 65 readout checks PASS. Intended heights imply
+any zero lies in a valid arithmetic cut. Full Problem.Encoded
+and actual solver output still missing. Crucial negative control:
+four geometric exceptional rulings alone fail at (-2,-2);
+66 mandatory integer points in [-8,8]^2, 47 missed by that cut.
+Exact decoder checks Q(i) normalization, degree/height budget
+and all 66 mandatory points. Bounded separate solver CI prepared;
+no actual output claimed. No relaxed axioms, no global proof.

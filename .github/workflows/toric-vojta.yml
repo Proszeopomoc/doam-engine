@@ -1,0 +1,97 @@
+name: Toric Vojta concrete cut probe (research)
+on:
+  workflow_dispatch:
+  push:
+    branches: ['research/global-separation']
+    paths:
+      - 'research/global_separation/ToricVojtaInput.lean'
+      - 'research/global_separation/ToricVojtaProbe.lean'
+      - 'research/global_separation/decode_toric_cut.py'
+      - '.github/workflows/toric-vojta.yml'
+permissions:
+  contents: read
+concurrency:
+  group: toric-vojta-${{ github.ref }}
+  cancel-in-progress: false
+jobs:
+  probe:
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    steps:
+      - uses: actions/checkout@v4
+      - name: Fetch pinned Lean and sources
+        shell: bash
+        run: |
+          set -euxo pipefail
+          curl --fail --location --retry 3 https://github.com/leanprover/lean4/releases/download/v4.34.1/lean-4.34.1-linux.tar.zst -o "$RUNNER_TEMP/lean.tar.zst"
+          tar --zstd -xf "$RUNNER_TEMP/lean.tar.zst" -C "$RUNNER_TEMP"
+          echo "$RUNNER_TEMP/lean-4.34.1-linux/bin" >> "$GITHUB_PATH"
+          git init "$RUNNER_TEMP/vojta-source"
+          git -C "$RUNNER_TEMP/vojta-source" fetch --depth=1 https://github.com/openai/math.git 0a7d702ba75db81ba09de7600adeefcd637588c1
+          git -C "$RUNNER_TEMP/vojta-source" update-ref HEAD FETCH_HEAD
+          python research/global_separation/prepare_vojta.py "$RUNNER_TEMP/vojta-source" "$RUNNER_TEMP/vojta-build"
+          python -c "import json; d=json.load(open('$RUNNER_TEMP/vojta-build/source_manifest.json')); assert d['module_count']==1327"
+          cp research/global_separation/{ToricVojtaInput.lean,ToricVojtaProbe.lean,decode_toric_cut.py} "$RUNNER_TEMP/vojta-build/"
+      - name: Resolve pinned Mathlib
+        working-directory: ${{ runner.temp }}/vojta-build
+        run: |
+          set -euxo pipefail
+          lake update
+          test "$(git -C .lake/packages/mathlib rev-parse HEAD)" = d13f23b723b8a846827a245b89c10fc7d3f11612
+          lake exe cache get
+      - name: Restore compiled Vojta dependencies
+        id: vojta-cache
+        uses: actions/cache/restore@v4
+        with:
+          path: ${{ runner.temp }}/vojta-build/.lake/build
+          key: effective-vojta-linux-v4341-0a7d702-d13f23b-v1
+          restore-keys: |
+            effective-vojta-linux-v4341-0a7d702-d13f23b-toric-problem-v1
+      - name: Type-check concrete toric payload
+        working-directory: ${{ runner.temp }}/vojta-build
+        run: |
+          set -euxo pipefail
+          lake build OAI.NumberTheory.EffectiveVojta.Problem
+          lake env lean -o ToricVojtaInput.olean ToricVojtaInput.lean | tee toric-input.check.log
+          if grep -F sorryAx toric-input.check.log; then exit 1; fi
+          python decode_toric_cut.py
+          echo PAYLOAD_TYPECHECK_ONLY
+      - name: Preserve partial dependency checkpoint
+        if: steps.vojta-cache.outputs.cache-matched-key == ''
+        uses: actions/cache/save@v4
+        with:
+          path: ${{ runner.temp }}/vojta-build/.lake/build
+          key: effective-vojta-linux-v4341-0a7d702-d13f23b-toric-problem-v1
+      - name: Build actual solver
+        working-directory: ${{ runner.temp }}/vojta-build
+        run: |
+          set -euxo pipefail
+          lake build OAI.NumberTheory.EffectiveVojta.Main
+      - name: Save compiled Vojta dependencies
+        if: steps.vojta-cache.outputs.cache-hit != 'true'
+        uses: actions/cache/save@v4
+        with:
+          path: ${{ runner.temp }}/vojta-build/.lake/build
+          key: effective-vojta-linux-v4341-0a7d702-d13f23b-v1
+      - name: Bounded candidate and solver step probe
+        working-directory: ${{ runner.temp }}/vojta-build
+        run: |
+          set -euxo pipefail
+          lake env bash -c 'export LEAN_PATH="$LEAN_PATH:$PWD"; timeout 180 lean ToricVojtaProbe.lean' | tee toric-probe.check.log
+          if grep -F sorryAx toric-probe.check.log; then exit 1; fi
+          grep -E 'NO_CANDIDATE_IN_16_STEPS|CANDIDATE_CUT at step' toric-probe.check.log
+          if test -f toric_accepted_cut.txt; then
+            python decode_toric_cut.py --cut-file toric_accepted_cut.txt --output toric_accepted_cut_report.json
+          fi
+      - name: Preserve verification logs and any accepted candidate
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: toric-vojta-cut-probe
+          path: |
+            ${{ runner.temp }}/vojta-build/*.check.log
+            ${{ runner.temp }}/vojta-build/toric_cut_decode_report.json
+            ${{ runner.temp }}/vojta-build/toric_negative_control_accepted.txt
+            ${{ runner.temp }}/vojta-build/toric_accepted_cut.txt
+            ${{ runner.temp }}/vojta-build/toric_accepted_cut_report.json
+          if-no-files-found: ignore
