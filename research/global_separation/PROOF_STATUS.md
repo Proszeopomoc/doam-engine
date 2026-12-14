@@ -1246,3 +1246,16 @@ checked 1504962 Gaussian phase readouts and 871 deletion witnesses.
 The two candidate Lean declarations teich_no_cube_263 and
 teich_263_cube_excluded state the exact cube exclusion, not e263=2.
 Their audit is pending. No new complete audit PASS claimed.
+
+
+## Verified baseline advances to 176/176
+
+CI 49341382431, job 151837306066, source commit
+6032bccfa2d72d465da4d0323c02d1d603eeda87, completed success.
+EXPLICIT AXIOM AUDIT: 176 / 176 PASS. AXIOM-FREE THEOREMS: 1.
+Both descent cast repairs and five teich_* lemmas pass with
+only propext, Classical.choice, Quot.sound. No sorryAx.
+This supersedes the earlier complete baseline of 156/156.
+The two exceptional cube declarations on commit 399fadcb
+are in separate CI 49344227820, not yet accepted. No change
+to the open global proof obligation or analytic norm gap.

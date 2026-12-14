@@ -304,13 +304,18 @@ From research/global_separation, with Python 3.12:
 
 ## 8. Lean verification status at this checkpoint
 
-- Last complete standard-axiom audit: 156/156 PASS (run 49331877716).
+- Last complete standard-axiom audit: 176/176 PASS (run 49341382431,
+  job 151837306066, source commit 6032bccfa2d72d465da4d0323c02d1d603eeda87).
+  One theorem is axiom-free; the others use only propext, Classical.choice,
+  Quot.sound. No sorryAx in the audited reports. Earlier baseline: 156/156.
 - Five existing teich_* lemmas reported only standard axioms in run
   49339236134, but the complete run failed on two descent cast proofs.
 - Repair 6032bccfa2d72d465da4d0323c02d1d603eeda87: run 49341382431
-  was in progress when checked. No relaxation of audit criteria.
+  completed successfully. Both descent cast proofs now pass.
+  No relaxation of audit criteria.
 - Two additional candidate theorems explicitly exclude 263^3.
-  Their new full audit is not yet a PASS.
+  Their new full audit is run 49344227820, at commit
+  399fadcb3182cfb0acafb54c6bbdc238c4330c68, pending at this checkpoint.
 - All 165 prime caps, joint propagation and the entire analytic
   Teichmuller/norm construction are not yet fully formalized in Lean.
 - Neither full irrationality nor global nonvanishing has been proved.
