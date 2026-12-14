@@ -2603,13 +2603,29 @@ theorem hard_C7_exists_i : ∃ i : ℂ_[7], i^2 = -1 :=
 noncomputable def hardC7F (i : ℂ_[7]) (α : ℤ_[7]) : ℂ_[7] :=
   @hardMahlerF ℂ_[7] inferInstance inferInstance hardC7Z7Algebra hardC7BoundedSMul i α
 
--- Allow kernel reduction of the concrete completion and its scalar-action instances.
-set_option maxHeartbeats 10000000 in
-theorem hard_C7_rational_zero_exists_iff (i : ℂ_[7]) (hi : i^2 = -1) :
-    (∃ α : ℤ_[7], hardC7F i α=0 ∧ ∃ q : ℚ, (q:ℚ_[7])=(α:ℚ_[7])) ↔
-      ∃ n : ℕ, GlobalSeparation.hard n=0 :=
-  @hard_rational_zero_exists_iff ℂ_[7] inferInstance inferInstance inferInstance
-    hardC7Z7Algebra hardC7BoundedSMul inferInstance inferInstance inferInstance i hi
+-- Abstract the statement over the field BEFORE specializing. Keeping the
+-- exact same proposition head in the theorem type and proof avoids expanding
+-- the completion's algebraic and metric instance diamonds in kernel conversion.
+def HardRationalZeroProperty
+    (L : Type*) [NormedField L] [NormedAlgebra ℚ_[7] L]
+    [Algebra ℤ_[7] L] [IsBoundedSMul ℤ_[7] L] : Prop :=
+  ∀ i : L, i^2 = -1 →
+    ((∃ α : ℤ_[7], hardMahlerF i α=0 ∧ ∃ q : ℚ, (q:ℚ_[7])=(α:ℚ_[7])) ↔
+      ∃ n : ℕ, GlobalSeparation.hard n=0)
+
+theorem hard_rational_zero_property
+    (L : Type*) [NormedField L] [CharZero L] [NormedAlgebra ℚ_[7] L]
+    [Algebra ℤ_[7] L] [IsBoundedSMul ℤ_[7] L]
+    [IsUltrametricDist L] [CompleteSpace L] [IsAlgClosed L] :
+    HardRationalZeroProperty L := by
+  intro i hi
+  exact hard_rational_zero_exists_iff i hi
+
+theorem hard_C7_rational_zero_exists_iff :
+    @HardRationalZeroProperty ℂ_[7] inferInstance inferInstance
+      hardC7Z7Algebra hardC7BoundedSMul :=
+  @hard_rational_zero_property ℂ_[7] inferInstance inferInstance inferInstance
+    hardC7Z7Algebra hardC7BoundedSMul inferInstance inferInstance inferInstance
 
 end DOAMGalois
 #print axioms DOAMGalois.hard_ultra_sum_le
@@ -2622,6 +2638,7 @@ end DOAMGalois
 #print axioms DOAMGalois.hard_interp_lipschitz
 #print axioms DOAMGalois.hard_exp_part_lipschitz
 #print axioms DOAMGalois.hard_C7_exists_i
+#print axioms DOAMGalois.hard_rational_zero_property
 #print axioms DOAMGalois.hard_C7_rational_zero_exists_iff
 
 
@@ -2793,28 +2810,55 @@ end DOAMGalois
 
 namespace DOAMGalois
 local instance : Fact (Nat.Prime 7) := ⟨by decide⟩
--- Allow kernel reduction of the concrete completion and its scalar-action instances.
-set_option maxHeartbeats 10000000 in
-theorem hard_C7_exists_unique_zero (i : ℂ_[7]) (hi : i^2 = -1) :
-    ∃! α : ℤ_[7], hardC7F i α=0 :=
-  @hard_mahler_exists_unique_zero ℂ_[7] inferInstance inferInstance inferInstance
-    hardC7Z7Algebra hardC7BoundedSMul inferInstance inferInstance i hi
+-- These definitions are transparent propositions, not assumptions. All
+-- algebraic/normed-field reductions are checked with a generic field.
+def HardUniqueZeroProperty
+    (L : Type*) [NormedField L] [NormedAlgebra ℚ_[7] L]
+    [Algebra ℤ_[7] L] [IsBoundedSMul ℤ_[7] L] : Prop :=
+  ∀ i : L, i^2 = -1 → ∃! α : ℤ_[7], hardMahlerF i α=0
 
--- Fully instantiated version: no abstract field or root assumptions.
--- Allow kernel reduction of the concrete completion and its scalar-action instances.
-set_option maxHeartbeats 10000000 in
+theorem hard_unique_zero_property
+    (L : Type*) [NormedField L] [CharZero L] [NormedAlgebra ℚ_[7] L]
+    [Algebra ℤ_[7] L] [IsBoundedSMul ℤ_[7] L]
+    [IsUltrametricDist L] [CompleteSpace L] :
+    HardUniqueZeroProperty L := by
+  intro i hi
+  exact hard_mahler_exists_unique_zero i hi
+
+def HardConcreteReductionProperty
+    (L : Type*) [NormedField L] [NormedAlgebra ℚ_[7] L]
+    [Algebra ℤ_[7] L] [IsBoundedSMul ℤ_[7] L] : Prop :=
+  ∃ i : L, i^2 = -1 ∧
+    ∃ α : ℤ_[7], hardMahlerF i α=0 ∧
+      (∀ β : ℤ_[7], hardMahlerF i β=0 → β=α) ∧
+      ((¬ ∃ q : ℚ, (q:ℚ_[7])=(α:ℚ_[7])) ↔
+        ∀ n : ℕ, GlobalSeparation.hard n ≠ 0)
+
+theorem hard_concrete_reduction_property
+    (L : Type*) [NormedField L] [CharZero L] [NormedAlgebra ℚ_[7] L]
+    [Algebra ℤ_[7] L] [IsBoundedSMul ℤ_[7] L]
+    [IsUltrametricDist L] [CompleteSpace L] [IsAlgClosed L] :
+    HardConcreteReductionProperty L := by
+  obtain ⟨i,hi⟩ := IsAlgClosed.exists_pow_nat_eq (-1:L) (by decide : 0 < (2:ℕ))
+  obtain ⟨α,hα,hu⟩ := hard_mahler_exists_unique_zero i hi
+  exact ⟨i,hi,α,hα,hu,hard_unique_zero_irrational_iff i hi α hα⟩
+
+-- The two concrete statements use exactly the same predicate heads as
+-- the generic proofs. No additional mathematical hypotheses are supplied.
+theorem hard_C7_exists_unique_zero :
+    @HardUniqueZeroProperty ℂ_[7] inferInstance inferInstance
+      hardC7Z7Algebra hardC7BoundedSMul :=
+  @hard_unique_zero_property ℂ_[7] inferInstance inferInstance inferInstance
+    hardC7Z7Algebra hardC7BoundedSMul inferInstance inferInstance
+
 theorem hard_C7_concrete_reduction :
-    ∃ i : ℂ_[7], i^2 = -1 ∧
-      ∃ α : ℤ_[7], hardC7F i α=0 ∧
-        (∀ β : ℤ_[7], hardC7F i β=0 → β=α) ∧
-        ((¬ ∃ q : ℚ, (q:ℚ_[7])=(α:ℚ_[7])) ↔
-          ∀ n : ℕ, GlobalSeparation.hard n ≠ 0) := by
-  obtain ⟨i,hi⟩ := hard_C7_exists_i
-  obtain ⟨α,hα,hu⟩ := hard_C7_exists_unique_zero i hi
-  exact ⟨i,hi,α,hα,hu,@hard_unique_zero_irrational_iff ℂ_[7]
-    inferInstance inferInstance inferInstance hardC7Z7Algebra hardC7BoundedSMul
-    inferInstance inferInstance inferInstance i hi α hα⟩
+    @HardConcreteReductionProperty ℂ_[7] inferInstance inferInstance
+      hardC7Z7Algebra hardC7BoundedSMul :=
+  @hard_concrete_reduction_property ℂ_[7] inferInstance inferInstance inferInstance
+    hardC7Z7Algebra hardC7BoundedSMul inferInstance inferInstance inferInstance
 
 end DOAMGalois
+#print axioms DOAMGalois.hard_unique_zero_property
+#print axioms DOAMGalois.hard_concrete_reduction_property
 #print axioms DOAMGalois.hard_C7_exists_unique_zero
 #print axioms DOAMGalois.hard_C7_concrete_reduction
