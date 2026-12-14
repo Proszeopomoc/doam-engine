@@ -3811,7 +3811,7 @@ theorem descent_prime_divides_reduced (p t : ℕ) (hp : Nat.Prime p)
     ∃ r : Bool, (p:ℤ) ∣ parameterReduced t r := by
   letI : Fact (Nat.Prime p) := ⟨hp⟩
   let F := AlgebraicClosure (ZMod p)
-  letI : CharP F p := CharP.of_algebraMap_injective
+  letI : CharP F p := charP_of_injective_algebraMap
     (algebraMap (ZMod p) F).injective p
   obtain ⟨i,hi⟩ := IsAlgClosed.exists_pow_nat_eq (-1:F) (by decide : 0<(2:ℕ))
   let f := frobenius F p
@@ -3823,7 +3823,9 @@ theorem descent_prime_divides_reduced (p t : ℕ) (hp : Nat.Prime p)
   obtain ⟨r,hr⟩ : ∃ r : Bool, f i = if r then -i else i := by
     rcases mul_eq_zero.mp H with H|H
     · exact ⟨false,sub_eq_zero.mp H⟩
-    · exact ⟨true,eq_neg_of_add_eq_zero_left H⟩
+    · refine ⟨true,?_⟩
+      change f i = -i
+      linear_combination H
   have hi' : (-i)^2 = -1 := by rw [neg_sq,hi]
   have hr' : f (-i) = if r then -(-i) else -i := by
     rw [map_neg,hr]
@@ -3847,7 +3849,7 @@ theorem descent_prime_divides_reduced (p t : ℕ) (hp : Nat.Prime p)
   have hcast := congrArg (fun x : ℤ => (x:F)) hz
   simp only [hard,Int.cast_add,Int.cast_mul,Int.cast_natCast,Int.cast_ofNat,Int.cast_zero] at hcast
   have hp0 : (p:F)=0 := CharP.cast_eq_zero F p
-  push_cast at hcast
+  try push_cast at hcast
   rw [hp0] at hcast
   simp only [mul_zero,zero_mul,add_zero] at hcast
   refine ⟨r,(CharP.intCast_eq_zero_iff F p _).mp ?_⟩
