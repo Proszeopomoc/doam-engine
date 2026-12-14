@@ -7,6 +7,7 @@ import Mathlib.Analysis.Complex.Polynomial.Basic
 import Mathlib.NumberTheory.Padics.MahlerBasis
 import Mathlib.FieldTheory.AlgebraicClosure
 import FinitePrefixCore
+import FastModCore
 import Mathlib.NumberTheory.Padics.Complex
 import Mathlib.Topology.MetricSpace.Contracting
 
@@ -4131,3 +4132,349 @@ end DOAMGalois
 #print axioms DOAMGalois.descent_primepower_cofactor_bound
 #print axioms DOAMGalois.hard_zero_parameter_mod25
 #print axioms DOAMGalois.hard_zero_parameter_v5
+
+
+namespace DOAMGalois
+open GlobalSeparation
+
+-- A finite certificate at any precision, using the existing kernel-checked
+-- binary Gaussian powering routine. No Teichmuller or Frobenius axiom is
+-- needed for these concrete modular consequences.
+def teichFastReadout (q : ℤ) (n : ℕ) : ℤ :=
+  ((n:ℤ)+68*(DOAMFastMod.fastG q ⟨8,1⟩ n).re+
+    2*(mul ⟨4,1⟩ (DOAMFastMod.fastG q ⟨-4,7⟩ n)).re)%q
+
+theorem teich_fast_readout_correct (q : ℤ) (n : ℕ) :
+    teichFastReadout q n=hard n%q := by
+  rw [← DOAMFinitePrefix.mhard_correct]
+  simp only [teichFastReadout,DOAMFinitePrefix.mhard,DOAMFastMod.fastG_correct,
+    DOAMFinitePrefix.mgp_correct]
+
+theorem teich_phase_certificate (q step L t : ℕ)
+    (hL : 0<L) (hdiv : (q:ℤ) ∣ ((step*L:ℕ):ℤ))
+    (h1 : (1:ℤ)%(q:ℤ)=1)
+    (ha : DOAMFastMod.fastG (q:ℤ) ⟨8,1⟩ (step*L)=⟨1,0⟩)
+    (hb : DOAMFastMod.fastG (q:ℤ) ⟨-4,7⟩ (step*L)=⟨1,0⟩)
+    (htab : ∀ r : Fin L, teichFastReadout (q:ℤ) (4+step*r.val)≠0) :
+    hard (4+step*t)≠0 := by
+  intro hz
+  have ha' : DOAMFinitePrefix.mgp (q:ℤ) ⟨8,1⟩ (step*L)=⟨1,0⟩ := by
+    rw [DOAMFinitePrefix.mgp_correct,← DOAMFastMod.fastG_correct]
+    exact ha
+  have hb' : DOAMFinitePrefix.mgp (q:ℤ) ⟨-4,7⟩ (step*L)=⟨1,0⟩ := by
+    rw [DOAMFinitePrefix.mgp_correct,← DOAMFastMod.fastG_correct]
+    exact hb
+  have H := DOAMFinitePrefix.period_all (q:ℤ) (step*L)
+    (4+step*(t%L)) (t/L) hdiv
+    (DOAMFinitePrefix.close_of_mod _ _ _ ha' h1)
+    (DOAMFinitePrefix.close_of_mod _ _ _ hb' h1)
+  have E : 4+step*(t%L)+(t/L)*(step*L)=4+step*t := by
+    calc
+      _ = 4+step*(t%L+L*(t/L)) := by ring
+      _ = _ := by rw [Nat.mod_add_div]
+  rw [E,hz,zero_sub] at H
+  have D : (q:ℤ) ∣ hard (4+step*(t%L)) := dvd_neg.mp H
+  have Z : teichFastReadout (q:ℤ) (4+step*(t%L))=0 := by
+    rw [teich_fast_readout_correct]
+    exact Int.emod_eq_zero_of_dvd D
+  exact htab ⟨t%L,Nat.mod_lt _ hL⟩ Z
+
+-- The two lists are exhaustive for the primes 3..199 other than 5 and 13.
+-- Check each finite phase table separately, then audit the public aggregate.
+private theorem teich_no_factor_3 (t : ℕ) :
+    hard (4+144*t)≠0 :=
+  teich_phase_certificate 9 144 1 t (by decide) (by decide) (by decide)
+    (by decide +kernel) (by decide +kernel) (by decide +kernel)
+
+private theorem teich_no_factor_7 (t : ℕ) :
+    hard (4+336*t)≠0 :=
+  teich_phase_certificate 7 336 1 t (by decide) (by decide) (by decide)
+    (by decide +kernel) (by decide +kernel) (by decide +kernel)
+
+private theorem teich_no_factor_11 (t : ℕ) :
+    hard (4+528*t)≠0 :=
+  teich_phase_certificate 11 528 5 t (by decide) (by decide) (by decide)
+    (by decide +kernel) (by decide +kernel) (by decide +kernel)
+
+private theorem teich_no_factor_17 (t : ℕ) :
+    hard (4+816*t)≠0 :=
+  teich_phase_certificate 17 816 1 t (by decide) (by decide) (by decide)
+    (by decide +kernel) (by decide +kernel) (by decide +kernel)
+
+private theorem teich_no_factor_23 (t : ℕ) :
+    hard (4+1104*t)≠0 :=
+  teich_phase_certificate 23 1104 11 t (by decide) (by decide) (by decide)
+    (by decide +kernel) (by decide +kernel) (by decide +kernel)
+
+private theorem teich_no_factor_29 (t : ℕ) :
+    hard (4+1392*t)≠0 :=
+  teich_phase_certificate 29 1392 7 t (by decide) (by decide) (by decide)
+    (by decide +kernel) (by decide +kernel) (by decide +kernel)
+
+private theorem teich_no_factor_37 (t : ℕ) :
+    hard (4+1776*t)≠0 :=
+  teich_phase_certificate 37 1776 3 t (by decide) (by decide) (by decide)
+    (by decide +kernel) (by decide +kernel) (by decide +kernel)
+
+private theorem teich_no_factor_41 (t : ℕ) :
+    hard (4+1968*t)≠0 :=
+  teich_phase_certificate 41 1968 5 t (by decide) (by decide) (by decide)
+    (by decide +kernel) (by decide +kernel) (by decide +kernel)
+
+private theorem teich_no_factor_47 (t : ℕ) :
+    hard (4+2256*t)≠0 :=
+  teich_phase_certificate 47 2256 46 t (by decide) (by decide) (by decide)
+    (by decide +kernel) (by decide +kernel) (by decide +kernel)
+
+private theorem teich_no_factor_53 (t : ℕ) :
+    hard (4+2544*t)≠0 :=
+  teich_phase_certificate 53 2544 13 t (by decide) (by decide) (by decide)
+    (by decide +kernel) (by decide +kernel) (by decide +kernel)
+
+private theorem teich_no_factor_61 (t : ℕ) :
+    hard (4+2928*t)≠0 :=
+  teich_phase_certificate 61 2928 5 t (by decide) (by decide) (by decide)
+    (by decide +kernel) (by decide +kernel) (by decide +kernel)
+
+private theorem teich_no_factor_71 (t : ℕ) :
+    hard (4+3408*t)≠0 :=
+  teich_phase_certificate 71 3408 105 t (by decide) (by decide) (by decide)
+    (by decide +kernel) (by decide +kernel) (by decide +kernel)
+
+private theorem teich_no_factor_73 (t : ℕ) :
+    hard (4+3504*t)≠0 :=
+  teich_phase_certificate 73 3504 3 t (by decide) (by decide) (by decide)
+    (by decide +kernel) (by decide +kernel) (by decide +kernel)
+
+private theorem teich_no_factor_79 (t : ℕ) :
+    hard (4+3792*t)≠0 :=
+  teich_phase_certificate 79 3792 130 t (by decide) (by decide) (by decide)
+    (by decide +kernel) (by decide +kernel) (by decide +kernel)
+
+private theorem teich_no_factor_89 (t : ℕ) :
+    hard (4+4272*t)≠0 :=
+  teich_phase_certificate 89 4272 11 t (by decide) (by decide) (by decide)
+    (by decide +kernel) (by decide +kernel) (by decide +kernel)
+
+private theorem teich_no_factor_97 (t : ℕ) :
+    hard (4+4656*t)≠0 :=
+  teich_phase_certificate 97 4656 2 t (by decide) (by decide) (by decide)
+    (by decide +kernel) (by decide +kernel) (by decide +kernel)
+
+private theorem teich_no_factor_101 (t : ℕ) :
+    hard (4+4848*t)≠0 :=
+  teich_phase_certificate 101 4848 25 t (by decide) (by decide) (by decide)
+    (by decide +kernel) (by decide +kernel) (by decide +kernel)
+
+private theorem teich_no_factor_109 (t : ℕ) :
+    hard (4+5232*t)≠0 :=
+  teich_phase_certificate 109 5232 9 t (by decide) (by decide) (by decide)
+    (by decide +kernel) (by decide +kernel) (by decide +kernel)
+
+private theorem teich_no_factor_113 (t : ℕ) :
+    hard (4+5424*t)≠0 :=
+  teich_phase_certificate 113 5424 7 t (by decide) (by decide) (by decide)
+    (by decide +kernel) (by decide +kernel) (by decide +kernel)
+
+private theorem teich_no_factor_137 (t : ℕ) :
+    hard (4+6576*t)≠0 :=
+  teich_phase_certificate 137 6576 17 t (by decide) (by decide) (by decide)
+    (by decide +kernel) (by decide +kernel) (by decide +kernel)
+
+private theorem teich_no_factor_173 (t : ℕ) :
+    hard (4+8304*t)≠0 :=
+  teich_phase_certificate 173 8304 43 t (by decide) (by decide) (by decide)
+    (by decide +kernel) (by decide +kernel) (by decide +kernel)
+
+private theorem teich_no_factor_181 (t : ℕ) :
+    hard (4+8688*t)≠0 :=
+  teich_phase_certificate 181 8688 15 t (by decide) (by decide) (by decide)
+    (by decide +kernel) (by decide +kernel) (by decide +kernel)
+
+private theorem teich_no_factor_193 (t : ℕ) :
+    hard (4+9264*t)≠0 :=
+  teich_phase_certificate 193 9264 4 t (by decide) (by decide) (by decide)
+    (by decide +kernel) (by decide +kernel) (by decide +kernel)
+
+private theorem teich_no_factor_197 (t : ℕ) :
+    hard (4+9456*t)≠0 :=
+  teich_phase_certificate 197 9456 49 t (by decide) (by decide) (by decide)
+    (by decide +kernel) (by decide +kernel) (by decide +kernel)
+private theorem teich_no_square_19 (t : ℕ) :
+    hard (4+17328*t)≠0 :=
+  teich_phase_certificate 361 17328 15 t (by decide) (by decide) (by decide)
+    (by decide +kernel) (by decide +kernel) (by decide +kernel)
+
+private theorem teich_no_square_31 (t : ℕ) :
+    hard (4+46128*t)≠0 :=
+  teich_phase_certificate 961 46128 20 t (by decide) (by decide) (by decide)
+    (by decide +kernel) (by decide +kernel) (by decide +kernel)
+
+private theorem teich_no_square_43 (t : ℕ) :
+    hard (4+88752*t)≠0 :=
+  teich_phase_certificate 1849 88752 77 t (by decide) (by decide) (by decide)
+    (by decide +kernel) (by decide +kernel) (by decide +kernel)
+
+private theorem teich_no_square_59 (t : ℕ) :
+    hard (4+167088*t)≠0 :=
+  teich_phase_certificate 3481 167088 145 t (by decide) (by decide) (by decide)
+    (by decide +kernel) (by decide +kernel) (by decide +kernel)
+
+private theorem teich_no_square_67 (t : ℕ) :
+    hard (4+215472*t)≠0 :=
+  teich_phase_certificate 4489 215472 187 t (by decide) (by decide) (by decide)
+    (by decide +kernel) (by decide +kernel) (by decide +kernel)
+
+private theorem teich_no_square_83 (t : ℕ) :
+    hard (4+330672*t)≠0 :=
+  teich_phase_certificate 6889 330672 287 t (by decide) (by decide) (by decide)
+    (by decide +kernel) (by decide +kernel) (by decide +kernel)
+
+private theorem teich_no_square_103 (t : ℕ) :
+    hard (4+509232*t)≠0 :=
+  teich_phase_certificate 10609 509232 221 t (by decide) (by decide) (by decide)
+    (by decide +kernel) (by decide +kernel) (by decide +kernel)
+
+private theorem teich_no_square_107 (t : ℕ) :
+    hard (4+549552*t)≠0 :=
+  teich_phase_certificate 11449 549552 477 t (by decide) (by decide) (by decide)
+    (by decide +kernel) (by decide +kernel) (by decide +kernel)
+
+private theorem teich_no_square_127 (t : ℕ) :
+    hard (4+774192*t)≠0 :=
+  teich_phase_certificate 16129 774192 336 t (by decide) (by decide) (by decide)
+    (by decide +kernel) (by decide +kernel) (by decide +kernel)
+
+private theorem teich_no_square_131 (t : ℕ) :
+    hard (4+823728*t)≠0 :=
+  teich_phase_certificate 17161 823728 715 t (by decide) (by decide) (by decide)
+    (by decide +kernel) (by decide +kernel) (by decide +kernel)
+
+private theorem teich_no_square_139 (t : ℕ) :
+    hard (4+927408*t)≠0 :=
+  teich_phase_certificate 19321 927408 805 t (by decide) (by decide) (by decide)
+    (by decide +kernel) (by decide +kernel) (by decide +kernel)
+
+private theorem teich_no_square_149 (t : ℕ) :
+    hard (4+1065648*t)≠0 :=
+  teich_phase_certificate 22201 1065648 37 t (by decide) (by decide) (by decide)
+    (by decide +kernel) (by decide +kernel) (by decide +kernel)
+
+private theorem teich_no_square_151 (t : ℕ) :
+    hard (4+1094448*t)≠0 :=
+  teich_phase_certificate 22801 1094448 475 t (by decide) (by decide) (by decide)
+    (by decide +kernel) (by decide +kernel) (by decide +kernel)
+
+private theorem teich_no_square_157 (t : ℕ) :
+    hard (4+1183152*t)≠0 :=
+  teich_phase_certificate 24649 1183152 13 t (by decide) (by decide) (by decide)
+    (by decide +kernel) (by decide +kernel) (by decide +kernel)
+
+private theorem teich_no_square_163 (t : ℕ) :
+    hard (4+1275312*t)≠0 :=
+  teich_phase_certificate 26569 1275312 1107 t (by decide) (by decide) (by decide)
+    (by decide +kernel) (by decide +kernel) (by decide +kernel)
+
+private theorem teich_no_square_167 (t : ℕ) :
+    hard (4+1338672*t)≠0 :=
+  teich_phase_certificate 27889 1338672 581 t (by decide) (by decide) (by decide)
+    (by decide +kernel) (by decide +kernel) (by decide +kernel)
+
+private theorem teich_no_square_179 (t : ℕ) :
+    hard (4+1537968*t)≠0 :=
+  teich_phase_certificate 32041 1537968 1335 t (by decide) (by decide) (by decide)
+    (by decide +kernel) (by decide +kernel) (by decide +kernel)
+
+private theorem teich_no_square_191 (t : ℕ) :
+    hard (4+1751088*t)≠0 :=
+  teich_phase_certificate 36481 1751088 760 t (by decide) (by decide) (by decide)
+    (by decide +kernel) (by decide +kernel) (by decide +kernel)
+
+private theorem teich_no_square_199 (t : ℕ) :
+    hard (4+1900848*t)≠0 :=
+  teich_phase_certificate 39601 1900848 825 t (by decide) (by decide) (by decide)
+    (by decide +kernel) (by decide +kernel) (by decide +kernel)
+
+theorem teich_small_prime_exclusions (p j : ℕ)
+    (hp : p ∈ [3,7,11,17,23,29,37,41,47,53,61,71,73,79,89,97,101,109,113,137,173,181,193,197])
+    (hz : hard (4+48*j)=0) : ¬ p∣j := by
+  rintro ⟨t,rfl⟩
+  rw [show 4+48*(p*t)=4+(48*p)*t by ring] at hz
+  simp only [List.mem_cons,List.not_mem_nil,or_false] at hp
+  rcases hp with rfl|rfl|rfl|rfl|rfl|rfl|rfl|rfl|rfl|rfl|rfl|rfl|rfl|rfl|rfl|rfl|rfl|rfl|rfl|rfl|rfl|rfl|rfl|rfl
+  · exact teich_no_factor_3 t hz
+  · exact teich_no_factor_7 t hz
+  · exact teich_no_factor_11 t hz
+  · exact teich_no_factor_17 t hz
+  · exact teich_no_factor_23 t hz
+  · exact teich_no_factor_29 t hz
+  · exact teich_no_factor_37 t hz
+  · exact teich_no_factor_41 t hz
+  · exact teich_no_factor_47 t hz
+  · exact teich_no_factor_53 t hz
+  · exact teich_no_factor_61 t hz
+  · exact teich_no_factor_71 t hz
+  · exact teich_no_factor_73 t hz
+  · exact teich_no_factor_79 t hz
+  · exact teich_no_factor_89 t hz
+  · exact teich_no_factor_97 t hz
+  · exact teich_no_factor_101 t hz
+  · exact teich_no_factor_109 t hz
+  · exact teich_no_factor_113 t hz
+  · exact teich_no_factor_137 t hz
+  · exact teich_no_factor_173 t hz
+  · exact teich_no_factor_181 t hz
+  · exact teich_no_factor_193 t hz
+  · exact teich_no_factor_197 t hz
+
+theorem teich_small_prime_square_exclusions (p j : ℕ)
+    (hp : p ∈ [19,31,43,59,67,83,103,107,127,131,139,149,151,157,163,167,179,191,199])
+    (hz : hard (4+48*j)=0) : ¬ p^2∣j := by
+  rintro ⟨t,rfl⟩
+  rw [show 4+48*(p^2*t)=4+(48*p^2)*t by ring] at hz
+  simp only [List.mem_cons,List.not_mem_nil,or_false] at hp
+  rcases hp with rfl|rfl|rfl|rfl|rfl|rfl|rfl|rfl|rfl|rfl|rfl|rfl|rfl|rfl|rfl|rfl|rfl|rfl|rfl
+  · exact teich_no_square_19 t hz
+  · exact teich_no_square_31 t hz
+  · exact teich_no_square_43 t hz
+  · exact teich_no_square_59 t hz
+  · exact teich_no_square_67 t hz
+  · exact teich_no_square_83 t hz
+  · exact teich_no_square_103 t hz
+  · exact teich_no_square_107 t hz
+  · exact teich_no_square_127 t hz
+  · exact teich_no_square_131 t hz
+  · exact teich_no_square_139 t hz
+  · exact teich_no_square_149 t hz
+  · exact teich_no_square_151 t hz
+  · exact teich_no_square_157 t hz
+  · exact teich_no_square_163 t hz
+  · exact teich_no_square_167 t hz
+  · exact teich_no_square_179 t hz
+  · exact teich_no_square_191 t hz
+  · exact teich_no_square_199 t hz
+
+-- Arithmetic endpoint of the cyclotomic norm argument. The local
+-- Teichmuller expansion and norm divisibility are explicit premises;
+-- they are not yet a formal theorem in this module.
+theorem teich_norm_exponent_bound (p e D N : ℕ)
+    (hp : 3≤p) (hD : 0<D) (hlo : p^e≤N) (hhi : N≤330000^D) :
+    e<12*D := by
+  have H : (330000:ℕ)^D < (3^12)^D := by
+    exact Nat.pow_lt_pow_left (by decide) (by omega)
+  have J : (3^12)^D≤(p^12)^D := by gcongr
+  rw [← pow_mul,← pow_mul] at J
+  have K : (330000:ℕ)^D < p^(12*D) := by
+    calc
+      _ < (3^12)^D := H
+      _ ≤ _ := by rw [← pow_mul]; exact J
+  by_contra he
+  have P : p^(12*D)≤p^e := by gcongr <;> omega
+  exact (not_lt_of_ge (P.trans (hlo.trans hhi))) K
+
+end DOAMGalois
+#print axioms DOAMGalois.teich_fast_readout_correct
+#print axioms DOAMGalois.teich_phase_certificate
+#print axioms DOAMGalois.teich_small_prime_exclusions
+#print axioms DOAMGalois.teich_small_prime_square_exclusions
+#print axioms DOAMGalois.teich_norm_exponent_bound
