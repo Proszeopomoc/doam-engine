@@ -58,3 +58,46 @@ verification caveat).
 No other sequence, global Skolem conjecture, or new engine is in scope.
 Do not declare the upper bound proved unless the separation estimate
 itself is proved without additional assumptions.
+
+
+## Direct inverse-operator checkpoint (2026-12-14)
+
+OrbitalUpperProbe.lean: CI 49276347850, ORBITAL AXIOM AUDIT 4/4 PASS.
+The base-8 separation criterion is conditional; OrbitalGap is not proved.
+
+Recovered the earlier exact inverse construction in
+Proszeopomoc/skolem-new-hard-order6, audits/20261213_lean4_hard6_inverse_coordinate,
+inverse_phase_selector, boolean_reduction and shifted_inverse_operator.
+In the last path these suffixes have the same audits/20261213_lean4_hard6_
+prefix. Their archived Lean results already establish the inverse readout,
+its norm/phase selector and the rigidity of universal affine reflections.
+Do not re-formalize these statements.
+
+The previous solved sequence uses a common 23-adic axis on n=12 mod24.
+For the present n=4 mod48, A^528=B^528=1 mod23. Checking the 11 states
+n=4+48j, 0<=j<11, gives Re(B^n)=0 in 11/11 cases and Re(A^n)=0 in 0/11.
+The full correction modulo23 is respectively
+4,18,12,8,13,1,16,3,2,9,6. All are nonzero.
+Thus the old common-axis separator is unavailable; a putative zero must
+have n not divisible by23. This is a finite exact arithmetic observation,
+not a new lower cutoff or a new all-index nonvanishing theorem.
+
+Independent exact inverse-coordinate diagnostic: all 105 indices
+n=4+48j, 0<=j<=104 (n<=4996). For each, construct p+iq=conj(V)^n,
+M=13^n, x=-n/2, centered y=x*q*p^(-1) mod M, C=(x+iy)/(p+iq),
+T(C)=34 conj(C)-(4-i)C, and coordinatewise quotient z=floor(T(C)/1139).
+Check integrality of C, the exact residual relation
+Im(T(C))=38 Re(T(C)) mod1139, and the archived selector versus the
+original recurrence. All checks passed. The norm N(z) was >5^n at
+104 indices, <5^n at one, equal at none. All 105 also pass the base-8
+gap. This is finite diagnostic evidence only and does not address the
+surviving astronomical tail. No new numerical cutoff follows.
+
+Conclusion: the exact inverse operator reconstructs a unique candidate
+at a given n; the remaining issue is to exclude the inverse norm equality
+on the surviving tail, or directly prove OrbitalGap. The verified affine
+rigidity result rules out obtaining an independent constraint just by
+adding further universal linear reflections. It does not rule out a
+new nonlinear orbit-specific argument. Preserve scope; no new Lean
+modules added in this checkpoint and no claim of an unconditional upper
+bound.
