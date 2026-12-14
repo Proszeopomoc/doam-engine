@@ -794,3 +794,91 @@ without published proofs; not used as a theorem. Next useful
 route must supply additional independent constraints or an
 effective bound for the actual norm, not just enlarge a sparse
 system by multiplying its existing row.
+
+
+## Prime / pseudoprime audit and conditional cutoff (2026-12-14)
+
+User asked whether the possible 7-adic zero could be prime or
+pseudoprime, and to repair the latest compilation.
+
+CI 49329403811 (job 151794073235) failed on the three-fifths
+margin induction and the proof of Gaussian norm nonnegativity.
+The sparse-row and XY-grid obstruction theorems independently
+reported only standard axioms. Repair commit
+30c9fbe68adee0554bbcef6c165897d44e947c11 uses an explicit
+monotone multiplication chain and the existing Gaussian
+square-nonnegative lemma. CI 49331130339 pending at this note.
+The last complete strictly checked baseline remains 143/143.
+
+Interpret the screenshot precisely. In the 7-adic chart
+n=4+48*j, alpha is the unique zero in the parameter coordinate j.
+The verified theorem hard_mahler_rational_zero_iff proves
+that if alpha is rational, then alpha is a natural integer j
+and hard(4+48*j)=0. Thus nonintegrality suffices to settle
+the original question without an effective upper bound.
+Primality, however, is a property of a natural integer, not
+of a general 7-adic field element. No assumption of primality
+of a putative index or of alpha is permitted.
+
+Uniform arithmetic restrictions:
+- hard(n)=0 implies n=4 mod48, hence n is composite and
+  cannot be a base-2 Fermat pseudoprime.
+- A^64=B^64=1 mod64 and the complete 64-entry modular table
+  has only one zero residue, 20. Therefore n=20 mod64.
+- Along n=4 mod48, A^n=(8,1) and B^n=(33,56) mod65.
+  The original readout gives hard(n)=n+696 mod65, so n=19
+  mod65 at any zero.
+- Substitution n=4+48*j gives j=3 mod4 and j=45 mod65.
+  Hence j=175 mod260, is odd, is divisible by5 and exceeds5.
+  In particular j is composite; it cannot even be a prime
+  power, because any such power would have base5 and would be
+  1 mod4. This last prime-power consequence is mathematical,
+  not a separate new Lean declaration.
+- For b=2 and b=3 the same j satisfies b^(j-1)=4 mod5.
+  Since 5 divides j, b^(j-1) cannot be 1 mod j. This excludes
+  Fermat pseudoprimality to both bases at every putative
+  integral zero. It does NOT exclude pseudoprimality to all
+  other bases, nor exclude such composite integers themselves.
+  Mathlib definition reference:
+  https://leanprover-community.github.io/mathlib4_docs/Mathlib/NumberTheory/FermatPsp.html
+
+Independent exact arithmetic replay at the current archived lower
+L=r+256*M in ConcreteArchiveNative.lean, blob
+fe38994b590880bbbf08d2cfa6cc8bb5b0bfe519, 11370 digits:
+L mod3120=2164, L mod64=20. L/4 has distinct prime divisors
+1129,52859,57527, each with exponent1; this is partial
+factorization only. For m=L/4, using the divisor1129,
+2^(m-1) mod1129=293, 3^(m-1) mod1129=600,
+5^(m-1) mod1129=621. Thus this particular cofactor is not
+a Fermat pseudoprime to bases2,3,5. The corresponding j=(L-4)/48
+has divisors5,17,31 (each exponent1); j mod65=45, j mod4=3.
+These are tests of the finite lower-bound endpoint, not
+identification or exclusion of the unknown root. No new
+lower bound inferred from primality tests.
+Earlier UPPER_ROUTES.md already excluded prime-power odd
+cofactors n/4 at zeros by Frobenius and the 17/48 gates;
+the full prime-power reduction there was not all Lean-checked.
+
+The screenshot's 10^5474 lower threshold is outdated:
+the exact archive gives no zero below L with 11370 decimal
+digits. Its concrete arithmetic premises use native_decide
+(compiler-trusted) and independent Python/FLINT replay.
+The symbolic certificate uses standard axioms. Any established
+inclusive upper bound Nmax strictly less than L would close
+the problem; the endpoint L itself is not covered.
+Preserve literature_cutoff_closes as an explicit conditional
+adapter. Neither Bugeaud--Evertse nor the primality restrictions
+supply an effective global cutoff.
+
+Added eight candidate Lean declarations for the prime/modular
+audit, including rational7_root_composite_nonpseudoprime, which
+applies the restrictions to the actual verified rational-root
+bridge. Commits 39b3a23d7436788a47b33f7e46057a03fb649205
+and 13d1e4207829ab190838120934577e5e7ec01264, source blob
+aacdd8a3028448381184863d9bd1845626e4af33.
+CI 49331877716 pending (156 theorem reports expected).
+No new axiom or global irrationality theorem claimed.
+The prime audit narrows the form of a hypothetical natural
+zero, not its existence. Retain the Galois irrationality
+route and the conditional effective-cutoff route; a proof
+must exclude the remaining composite integer parameters.
