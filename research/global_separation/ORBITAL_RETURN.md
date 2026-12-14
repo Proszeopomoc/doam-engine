@@ -101,3 +101,56 @@ adding further universal linear reflections. It does not rule out a
 new nonlinear orbit-specific argument. Preserve scope; no new Lean
 modules added in this checkpoint and no claim of an unconditional upper
 bound.
+
+
+## Return to the cyclotomic–orbital bridge (2026-12-14)
+
+The owner's screenshots of the earlier 42-theorem phase refer to the
+same New Hard order-six instance. The authoritative later version is
+research/global_separation/GaloisTraceCandidate.lean, 2854 lines at
+commit 47d254dad584cb37f804249bf16e82c5c91ce92a, blob
+f723bbb3f6b5f9ddc0fa82310e06c17d96e93581. CI 49266074202,
+job 151572024492, independently re-read: 121/121 PASS, one axiom-free
+theorem, no sorryAx and only standard Lean axioms for the others.
+Lean 4.34.1, Mathlib d13f23b723b8a846827a245b89c10fc7d3f11612.
+
+The strongest relevant checked statements are:
+- hard_mahler_power and hard_mahler_no_nonintegral_zero;
+- hard_mahler_positive_integer_zero and hard_mahler_integer_mod48;
+- hard_mahler_rational_index_reduction and hard_mahler_rational_zero_iff;
+- hard_mahler_exists_unique_zero and hard_C7_concrete_reduction.
+
+All intermediate obligations visible in the screenshots have therefore
+been discharged. Continue from these statements, not from the old
+42-theorem version or the unintegrated publication snapshot.
+
+Reason for the return: the 7-adic reduction eliminates every spurious
+rational candidate and isolates a single possible natural index on
+n = 100 mod 336. The inverse-orbital construction supplies exact
+geometric constraints at that index. We should use the two together,
+rather than restart the standard methods, CRT scans, or affine inverse
+reconstruction.
+
+Important limit: when the root is rational the surviving index has
+n=4+48k. The interpolated terms are then exactly lambda_j^n; the
+cyclotomic twists are 1. Thus the original nonintegral Galois-trace
+contradiction is unavailable in this positive integer branch. The
+remaining issue is a genuine nonlinear orbital separation, not another
+field embedding, convergence proof, or nontrivial twist elimination.
+
+Next minimal Lean bridge: from a rational root derive the individual
+untwisted exponentials and the exact joint orbital target
+Re(den(U^n)*V^n) = -n/2. This only connects already-verified results;
+it does not assert nonvanishing or an upper cutoff. The actual
+separation estimate must still be established, without new axioms.
+The earlier 4/4 OrbitalUpperProbe criterion is retained unmodified.
+
+Literature cross-check: Bacik et al., On the p-adic Skolem Problem,
+STACS 2026, section 4.1 and introduction, explicitly distinguish
+isolating a p-adic zero from deciding rationality. Bilu's four-distinct-
+root result (arXiv:2501.16290v2, Theorems 1.4 and 1.6) does not directly
+apply: our recurrence has five distinct roots (including 1 with
+multiplicity two), four archimedean dominant roots and three dominant
+roots at each place above 5 or 13. The remaining polynomial term n
+cannot be dropped from the local dominant sum.
+No external theorem is imported as an assumption.
