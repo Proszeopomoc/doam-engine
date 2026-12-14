@@ -1510,3 +1510,18 @@ of X,D then forces all four cut coefficients zero. Mathematical
 proof and exact symbolic/257 even-index replay saved. Candidate
 13 Lean lemmas CI 49384172621 pending. No actual cut or Vojta
 constant obtained, higher bidegree not covered, no global proof.
+
+
+## Unconditional two-orbit strip escape
+
+See TORIC_STRIP_ESCAPE.md. Bilinear 13/13 strict PASS, CI
+49385299743 job 151994617401; strip 6/6 strict PASS, CI
+49385473918 job 151995257206. For any n, polynomial of x-degree
+<=1 and arbitrary y-degree, coefficient squared norm B<5^n,
+138*B*5^n<13^n, cannot vanish on X/D,Y/E unless zero polynomial.
+No hypothesis u(n)=0. Explicit Gaussian Bezout and leading-row
+elimination. For n>=32 B<=2^n formally verified; exact arithmetic
+shows sufficient n>=19. Exact budgets and 12 power-pair replays
+saved. Higher x-degree and actual arithmetic cut unknown. The
+old toric-height audit rerun failed on runner shutdown. No
+new axioms, no global nonvanishing claim.
