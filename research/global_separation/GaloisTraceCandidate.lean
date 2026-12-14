@@ -3977,3 +3977,149 @@ end DOAMGalois
 #print axioms DOAMGalois.descent_reduced_nonzero
 #print axioms DOAMGalois.descent_reduced_bounds
 #print axioms DOAMGalois.descent_prime_cofactor_bound
+
+
+namespace DOAMGalois
+open GlobalSeparation
+
+-- Iteration removes the full prime power from the exponent, but
+-- it preserves a congruence in characteristic p, NOT modulo p^e.
+theorem descent_eval_iterated {F : Type*} [Field F] (p e : ℕ)
+    [ExpChar F p] (i : F) (a : G) (r : Bool)
+    (h : iterateFrobenius F p e i = if r then -i else i) :
+    (hardEvalG i a)^(p^e) = hardEvalG i (parameterTwist r a) := by
+  change iterateFrobenius F p e (hardEvalG i a) = _
+  simp only [hardEvalG,map_add,map_mul,map_intCast,h]
+  cases r <;> simp [parameterTwist,GlobalSeparation.conj] <;> ring
+
+theorem descent_eval_primepower {F : Type*} [Field F] (p e : ℕ)
+    [ExpChar F p] (i : F) (hi : i^2 = -1) (a : G) (r : Bool) (t : ℕ)
+    (h : iterateFrobenius F p e i = if r then -i else i) :
+    hardEvalG i (gp a (4+48*(p^e*t))) =
+      hardEvalG i (parameterReducedG t r a) := by
+  rw [descent_eval_pow i hi,parameterReducedG,descent_eval_mul i hi,
+    descent_eval_pow i hi,descent_eval_pow i hi]
+  rw [show 4+48*(p^e*t)=4+p^e*(48*t) by ring,pow_add,pow_mul,
+    descent_eval_iterated p e i a r h]
+
+theorem descent_primepower_divides_reduced (p e t : ℕ) (hp : Nat.Prime p) (he : 0<e)
+    (hz : hard (4+48*(p^e*t))=0) :
+    ∃ r : Bool, (p:ℤ) ∣ parameterReduced t r := by
+  letI : Fact (Nat.Prime p) := ⟨hp⟩
+  let F := AlgebraicClosure (ZMod p)
+  letI : CharP F p := charP_of_injective_algebraMap
+    (algebraMap (ZMod p) F).injective p
+  obtain ⟨i,hi⟩ := IsAlgClosed.exists_pow_nat_eq (-1:F) (by decide : 0<(2:ℕ))
+  let f := iterateFrobenius F p e
+  have hf : (f i)^2 = -1 := by rw [← map_pow,hi,map_neg,map_one]
+  have H : (f i-i)*(f i+i)=0 := by
+    calc
+      _ = (f i)^2-i^2 := by ring
+      _ = 0 := by rw [hf,hi,sub_self]
+  obtain ⟨r,hr⟩ : ∃ r : Bool, f i = if r then -i else i := by
+    rcases mul_eq_zero.mp H with H|H
+    · exact ⟨false,sub_eq_zero.mp H⟩
+    · refine ⟨true,?_⟩
+      change f i = -i
+      linear_combination H
+  have hi' : (-i)^2 = -1 := by rw [neg_sq,hi]
+  have hr' : f (-i) = if r then -(-i) else -i := by
+    rw [map_neg,hr]
+    cases r <;> simp
+  have hRe (a : G) :
+      (2:F)*(gp a (4+48*(p^e*t))).re =
+        (2:F)*(parameterReducedG t r a).re := by
+    have H1 := descent_eval_primepower p e i hi a r t hr
+    have H2 := descent_eval_primepower p e (-i) hi' a r t hr'
+    simp only [hardEvalG] at H1 H2
+    linear_combination H1+H2
+  have hReB :
+      (2:F)*(mul ⟨4,1⟩ (gp ⟨-4,7⟩ (4+48*(p^e*t)))).re =
+        (2:F)*(mul ⟨4,1⟩ (parameterReducedG t r ⟨-4,7⟩)).re := by
+    have H1 := descent_eval_primepower p e i hi ⟨-4,7⟩ r t hr
+    have H2 := descent_eval_primepower p e (-i) hi' ⟨-4,7⟩ r t hr'
+    have M1 : hardEvalG i (mul ⟨4,1⟩ (gp ⟨-4,7⟩ (4+48*(p^e*t)))) =
+        hardEvalG i (mul ⟨4,1⟩ (parameterReducedG t r ⟨-4,7⟩)) := by
+      rw [descent_eval_mul i hi,descent_eval_mul i hi,H1]
+    have M2 : hardEvalG (-i) (mul ⟨4,1⟩ (gp ⟨-4,7⟩ (4+48*(p^e*t)))) =
+        hardEvalG (-i) (mul ⟨4,1⟩ (parameterReducedG t r ⟨-4,7⟩)) := by
+      rw [descent_eval_mul (-i) hi',descent_eval_mul (-i) hi',H2]
+    simp only [hardEvalG] at M1 M2
+    linear_combination M1+M2
+  have hcast := congrArg (fun x : ℤ => (x:F)) hz
+  simp only [hard,Int.cast_add,Int.cast_mul,Int.cast_natCast,Int.cast_ofNat,
+    Int.cast_zero,Nat.cast_add,Nat.cast_mul,Nat.cast_ofNat,Nat.cast_pow] at hcast
+  have hp0 : (p:F)=0 := CharP.cast_eq_zero F p
+  rw [hp0,zero_pow (Nat.ne_of_gt he)] at hcast
+  simp only [mul_zero,zero_mul,add_zero] at hcast
+  refine ⟨r,(CharP.intCast_eq_zero_iff F p _).mp ?_⟩
+  simp only [parameterReduced,Int.cast_add,Int.cast_mul,Int.cast_ofNat]
+  linear_combination hcast-34*hRe ⟨8,1⟩-hReB
+
+
+theorem descent_primepower_cofactor_bound (p e t : ℕ)
+    (hp : Nat.Prime p) (he : 0<e) (ht : 1≤t)
+    (hz : hard (4+48*(p^e*t))=0) :
+    (p:ℤ)≤82*(65:ℤ)^(2+24*t) := by
+  obtain ⟨r,q,hq⟩ := descent_primepower_divides_reduced p e t hp he hz
+  have hn := descent_reduced_nonzero t ht r
+  have hq0 : q≠0 := by intro h; rw [h,mul_zero] at hq; exact hn hq
+  have hp0 : 0≤(p:ℤ) := by positivity
+  obtain ⟨lo,hi⟩ := descent_reduced_bounds t r
+  rw [hq] at lo hi
+  rcases lt_or_gt_of_ne hq0 with hneg|hpos
+  · have H := mul_nonneg hp0 (show 0≤ -q-1 by omega)
+    nlinarith only [H,lo]
+  · have H := mul_nonneg hp0 (show 0≤q-1 by omega)
+    nlinarith only [H,hi]
+
+-- The compulsory factor 5 occurs exactly once in an integral
+-- Mahler root. This is stronger than the previous mod65 gate.
+theorem hard_zero_parameter_mod25 (j : ℕ) (hz : hard (4+48*j)=0) :
+    j%25=10 := by
+  obtain ⟨h4,h65⟩ := hard_zero_parameter_gate j hz
+  have hj : j=5*(j/5) := by omega
+  have hn : 4+48*j=4+20*(12*(j/5)) := by omega
+  have hA0 : DOAMFinitePrefix.modG 25 (gp ⟨8,1⟩ (4+20)) =
+      DOAMFinitePrefix.modG 25 (gp ⟨8,1⟩ 4) := by decide +kernel
+  have hB0 : DOAMFinitePrefix.modG 25 (gp ⟨-4,7⟩ (4+20)) =
+      DOAMFinitePrefix.modG 25 (gp ⟨-4,7⟩ 4) := by decide +kernel
+  have ha : DOAMFinitePrefix.modG 25 (gp ⟨8,1⟩ (4+48*j))=⟨13,16⟩ := by
+    rw [hn]
+    exact (match_phase_mod 25 ⟨8,1⟩ 4 20 (12*(j/5)) hA0).trans (by decide)
+  have hb : DOAMFinitePrefix.modG 25 (gp ⟨-4,7⟩ (4+48*j))=⟨3,21⟩ := by
+    rw [hn]
+    exact (match_phase_mod 25 ⟨-4,7⟩ 4 20 (12*(j/5)) hB0).trans (by decide)
+  have H := DOAMFinitePrefix.mhard_correct 25 (4+48*j)
+  rw [hz,Int.zero_emod] at H
+  unfold DOAMFinitePrefix.mhard at H
+  rw [DOAMFinitePrefix.mgp_correct,ha,DOAMFinitePrefix.mgp_correct,hb] at H
+  change (((4+48*j:ℕ):ℤ)+68*13+2*(4*3-21))%25=0 at H
+  push_cast at H
+  have hJ : (j:ℤ)%25=10 := by omega
+  exact_mod_cast hJ
+
+theorem hard_zero_parameter_v5 (j : ℕ) (hz : hard (4+48*j)=0) :
+    padicValNat 5 j=1 := by
+  letI : Fact (Nat.Prime 5) := ⟨by decide⟩
+  have H := hard_zero_parameter_mod25 j hz
+  have h0 : j≠0 := by omega
+  have h5 : 5^1∣j := ⟨j/5,by norm_num; omega⟩
+  have h25 : ¬ 5^2∣j := by
+    intro h
+    obtain ⟨t,ht⟩ := h
+    norm_num at ht
+    omega
+  have L := (padicValNat_dvd_iff_le (p:=5) h0).mp h5
+  have U : ¬ 2≤padicValNat 5 j := by
+    intro h
+    exact h25 ((padicValNat_dvd_iff_le (p:=5) h0).mpr h)
+  omega
+
+end DOAMGalois
+#print axioms DOAMGalois.descent_eval_iterated
+#print axioms DOAMGalois.descent_eval_primepower
+#print axioms DOAMGalois.descent_primepower_divides_reduced
+#print axioms DOAMGalois.descent_primepower_cofactor_bound
+#print axioms DOAMGalois.hard_zero_parameter_mod25
+#print axioms DOAMGalois.hard_zero_parameter_v5
