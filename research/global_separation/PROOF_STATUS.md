@@ -1383,3 +1383,24 @@ mathematically with exact certificates and archive; not yet Lean.
 New arithmetic lemma angular10000_bit_budget pending CI.
 No global nonvanishing claim. Integrated 997-smooth CI
 49362415766 pending at this checkpoint. Exact code and hashes saved.
+
+
+## Strict finite angular bridge to the original recurrence
+
+See ANGULAR_BRIDGE_STATUS.md. Strict 8/8 PASS, CI 49368881696
+job 151935971006 on be7d33f: original readout, lifted scalar shift,
+first-order expansion and hard_angular_fermat. No native_decide.
+At a zero, under explicit angular-period and scalar Fermat seeds,
+j=r+S*p^e*k, p^e|j, obtain
+p^(e+1)|T(r)^(p-1)-4^(p-1)*(1-12*j).
+The new original-correction replay checks all 73247 prior classes
+across 1061 primes, exact agreement. No new enumeration.
+The next three candidate exact-depth/representative theorems
+on 93d0c02 have separate strict CI 49369491484 pending.
+Mann arithmetic 7/7 PASS, CI 49366097692. Integrated smooth CI
+49362415766 failed due to a theorem-local Decidable free variable;
+closed instance repair 76423d0, CI 49368966448 pending.
+Next formal priority: universal angular/scale seed and Bezout
+bridge from verified Frobenius lemmas. Mathematical missing step:
+effective separation for actual orbit, not mere finite tables.
+No global nonvanishing claim. No relaxed axioms.
