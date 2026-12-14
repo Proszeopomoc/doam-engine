@@ -2779,3 +2779,27 @@ end DOAMGalois
 #print axioms DOAMGalois.hard_zero_iff_fixed
 #print axioms DOAMGalois.hard_mahler_exists_unique_zero
 #print axioms DOAMGalois.hard_unique_zero_irrational_iff
+
+
+namespace DOAMGalois
+local instance : Fact (Nat.Prime 7) := ⟨by decide⟩
+attribute [local instance] hardC7Z7Algebra hardC7BoundedSMul
+
+theorem hard_C7_exists_unique_zero (i : ℂ_[7]) (hi : i^2 = -1) :
+    ∃! α : ℤ_[7], hardMahlerF i α=0 :=
+  hard_mahler_exists_unique_zero i hi
+
+-- Fully instantiated version: no abstract field or root assumptions.
+theorem hard_C7_concrete_reduction :
+    ∃ i : ℂ_[7], i^2 = -1 ∧
+      ∃ α : ℤ_[7], hardMahlerF i α=0 ∧
+        (∀ β : ℤ_[7], hardMahlerF i β=0 → β=α) ∧
+        ((¬ ∃ q : ℚ, (q:ℚ_[7])=(α:ℚ_[7])) ↔
+          ∀ n : ℕ, GlobalSeparation.hard n ≠ 0) := by
+  obtain ⟨i,hi⟩ := hard_C7_exists_i
+  obtain ⟨α,hα,hu⟩ := hard_C7_exists_unique_zero i hi
+  exact ⟨i,hi,α,hα,hu,hard_unique_zero_irrational_iff i hi α hα⟩
+
+end DOAMGalois
+#print axioms DOAMGalois.hard_C7_exists_unique_zero
+#print axioms DOAMGalois.hard_C7_concrete_reduction
