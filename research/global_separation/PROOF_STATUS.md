@@ -313,3 +313,57 @@ toward closure; it is an explicit audit of the proposed mechanism.
 The next meaningful step would need a recurrence-specific constraint
 on the actual local errors, not an arbitrary permutation of their
 valuations. Preserve the verified baseline.
+
+
+## Audit of the actual normalized contact implication
+
+CI 49300568049 failed on the moving-center theorem only: unqualified
+conj was resolved to Mathlib's star-ring map, not GlobalSeparation.conj.
+normalized_contact_profile_compatible independently printed standard
+axioms only. Fix commit fda296ec9b9911721efcd479816de1c8984f4d94
+qualifies the Gaussian conjugation in the definition and simp list.
+The repaired theorem needs a new successful audit.
+
+The user's question is whether (1,infinity,0) really follows for
+this recurrence. Independently re-read the archived exact_norm_contacts
+and geometry_padic_equivalence proofs. The following is the mathematical
+derivation, not yet an end-to-end Lean theorem.
+
+Suppose u(n)=0; the existing gates give n=4 mod48, n=4 mod5,
+n=6 mod13. Thus n=4 mod20 and n=4 mod12. Write U=2-i, V=3+2i.
+At the split embeddings i=2 mod5 and i=5 mod13, the nonunit parts are
+ E5=U^n*(34*V^n+(4+i)*conj(V)^n),
+ E13=V^n*(34*U^n+(4-i)*conj(U)^n).
+The corresponding full integer equation is u(n)=G_p(n)+E_p(n).
+At p=5 use the lift i=7 mod25; U=20 mod25, V=17 mod25.
+V^20=conj(V)^20=1 mod25 in this embedding, and the bracket at n=4
+is 15 mod25. Hence v5(E5)=n+1 exactly.
+At p=13 use the lift i=70 mod169; V=143 mod169, v13(V)=1.
+U^12=conj(U)^12=1 mod13 and the bracket at n=4 is 2 mod13
+(41 mod169 at n=4). Hence v13(E13)=n exactly.
+These residues were independently checked by modular exponentiation.
+
+The unit-part analytic maps G_p(x) are defined by the two unit
+exponentials with parameter (x-4)/48. Their base 48th powers are
+1 mod p, and 48 is a unit for p=5,13. Binomial interpolation is
+1/p-Lipschitz in x for the exponential correction. Consequently
+G_p=x+correction is an isometry by the ultrametric inequality,
+and the corresponding negative-correction map is a contraction
+of Z_p. At its unique zero gamma_p,
+v_p(G_p(n))=v_p(n-gamma_p). Since u(n)=0 implies G_p(n)=-E_p(n),
+the exact contacts are v5(n-gamma5)=n+1 and v13(n-gamma13)=n.
+The full interpolation at 7 gives gamma7=n (index coordinate,
+not the Mahler parameter t7).
+Dividing these three errors by Q^n gives the claimed local profile.
+
+Important: the three differences belong to three different fields.
+The common rational factor Q^n is invertible in all three fields.
+It does NOT identify the fields, or transport an analytic zero,
+and imposes no cross-field equality. In the product of the three
+fields the middle zero does not force the other coordinates zero.
+The profile is a necessary consequence of a hypothetical actual
+zero, not evidence that such a zero exists, and not a sufficient
+condition based on valuations of arbitrary numbers. The previous
+countermodel verifies only this last limitation. To finish the
+proof the actual root-specific contact restriction remains needed.
+No new nonvanishing or irrationality theorem claimed.
