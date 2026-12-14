@@ -3232,3 +3232,71 @@ end DOAMGalois
 #print axioms DOAMGalois.contact13_iff_exact7
 #print axioms DOAMGalois.contact13_finite_iff_nonintegral7
 #print axioms DOAMGalois.hard_nonzero_iff_discrete_contact13
+
+
+namespace DOAMGalois
+open GlobalSeparation
+
+-- Exact exponential-polynomial form of the integer norm sequence.
+-- The extra roots arise from the cross term in the Gaussian norm.
+theorem contact13_norm_lrs_form (k : ℕ) :
+    GlobalSeparation.norm (contactS13 k) =
+      2*(k:ℤ)*hard (2*k) + 1173*(65:ℤ)^(2*k) +
+        68*(mul ⟨4,1⟩ (gp ⟨39,-52⟩ (2*k))).re := by
+  have hden (a : G) : GlobalSeparation.norm (den a) =
+      1173*GlobalSeparation.norm a + 68*(mul ⟨4,1⟩ (mul a a)).re := by
+    simp only [GlobalSeparation.norm,den,GlobalSeparation.add,
+      GlobalSeparation.mul,GlobalSeparation.conj]
+    ring
+  have hp (n : ℕ) : gp ⟨13,0⟩ n = ⟨(13:ℤ)^n,0⟩ := by
+    induction n with
+    | zero => rfl
+    | succ n ih =>
+      rw [gp,ih,pow_succ]
+      apply geq <;> simp [GlobalSeparation.mul]
+  rw [contact13_norm_identity,contact13_W_norm,hden,norm_gp,
+    show GlobalSeparation.norm U=(5:ℤ) by decide]
+  rw [show (65:ℤ)^(2*k)=(5:ℤ)^(2*k)*(13:ℤ)^(2*k) by
+    rw [← mul_pow]; norm_num]
+  rw [show (⟨39,-52⟩:G)=mul ⟨13,0⟩ (mul U U) by decide,
+    gp_product_g,gp_product_g,hp]
+  simp only [GlobalSeparation.mul]
+  ring
+
+-- Bugeaud--Evertse Theorem 1.1 at epsilon=1/2 would yield the
+-- explicit hypothesis hS eventually. This adapter does NOT formalize
+-- or assume the Subspace Theorem as a new global axiom.
+theorem contact13_from_half_Spart (k : ℕ) (hk : 26≤k)
+    (hS : (13:ℤ)^(2*padicValInt 13 (GlobalSeparation.norm (contactS13 k))) ≤
+      GlobalSeparation.norm (contactS13 k)) :
+    hard (2*k)≠0 := by
+  intro hz
+  letI : Fact (Nat.Prime 13) := ⟨by decide⟩
+  have hv : 2*k≤padicValInt 13 (GlobalSeparation.norm (contactS13 k)) := by
+    have H := (padicValInt_dvd_iff (p:=13) (2*k)
+      (GlobalSeparation.norm (contactS13 k))).mp ((contact13_norm_dvd_iff k hk).mpr hz)
+    exact H.resolve_left (contact13_norm_ne_zero k hk)
+  have hP : (13:ℤ)^(2*(2*k)) ≤
+      (13:ℤ)^(2*padicValInt 13 (GlobalSeparation.norm (contactS13 k))) := by
+    gcongr
+  have hm (n : ℕ) (hn : 52≤n) :
+      1521*(65:ℤ)^n < (169:ℤ)^n := by
+    obtain ⟨j,hj⟩ : ∃ j : ℕ, n=52+j := ⟨n-52,by omega⟩
+    subst n
+    clear hn
+    induction j with
+    | zero => norm_num
+    | succ j ih =>
+      rw [show 52+(j+1)=52+j+1 by omega,pow_succ,pow_succ]
+      have hp : 0<(65:ℤ)^(52+j) := by positivity
+      have P := mul_lt_mul_of_pos_right ih (show (0:ℤ)<169 by norm_num)
+      nlinarith only [P,hp]
+  have H := hm (2*k) (by omega)
+  rw [show (169:ℤ)=13^2 by norm_num,← pow_mul] at H
+  have hW := (contact13_W_bounds k).2
+  rw [contact13_norm_identity,hz,mul_zero,zero_add] at hS
+  exact (not_lt_of_ge (hP.trans (hS.trans hW))) H
+
+end DOAMGalois
+#print axioms DOAMGalois.contact13_norm_lrs_form
+#print axioms DOAMGalois.contact13_from_half_Spart
