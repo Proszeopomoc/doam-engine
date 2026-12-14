@@ -71,7 +71,7 @@ theorem norm_seed_eval {F : Type*} [Field F] (p : Nat) [ExpChar F p]
     simp
   · simp only [if_true] at hpow ⊢
     have H : (ev i a)^(p+1)=(65:F) := by
-      rw [pow_succ,hpow,mul_comm,hnorm]
+      rw [pow_succ,hpow,_root_.mul_comm,hnorm]
     rw [Nat.mul_comm 48 (p+1),pow_mul,H]
     norm_num
 
@@ -123,10 +123,16 @@ theorem universal_seed (p : Nat) (hp : Nat.Prime p) (hbig : 997<p) :
     apply ZMod.pow_card_sub_one_eq_one
     have h65z : (65:ZMod p)≠0 := by
       intro H
-      have H' := congrArg (algebraMap (ZMod p) F) H
-      exact h65 (by simpa using H')
-    dsimp [s]
-    cases b <;> simp [h65z]
+      have H' : ((65:Int):ZMod p)=0 := by exact_mod_cast H
+      have hd := (CharP.intCast_eq_zero_iff (ZMod p) p _).mp H'
+      exact (not_le_of_gt (show 65<p by omega))
+        (Nat.le_of_dvd (by decide : 0<65) (Int.ofNat_dvd.mp hd))
+    cases b
+    · change ((1:Int):ZMod p)≠0
+      exact one_ne_zero
+    · change (((65:Int)^48):ZMod p)≠0
+      rw [Int.cast_pow]
+      exact pow_ne_zero 48 (by exact_mod_cast h65z)
   exact ⟨S,by dsimp [S]; cases b <;> simp <;> omega,
     by dsimp [S]; cases b <;> simp,s,
     seed ⟨8,1⟩ (by decide),seed ⟨-4,7⟩ (by decide),hs⟩
