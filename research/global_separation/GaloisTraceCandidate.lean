@@ -3503,10 +3503,14 @@ theorem literature_three_fifths_margin (n : ℕ) (hn : 73≤n) :
     induction j with
     | zero => norm_num
     | succ j ih =>
-      rw [show 73+(j+1)=73+j+1 by omega,pow_succ,pow_succ]
-      have hp : 0<(274625:ℤ)^(73+j) := by positivity
-      have P := mul_lt_mul_of_pos_right ih (show (0:ℤ)<371293 by norm_num)
-      nlinarith only [P,hp]
+      rw [show 73+(j+1)=73+j+1 by omega]
+      rw [pow_succ (274625:ℤ),pow_succ (371293:ℤ)]
+      have hp : 0≤(1521:ℤ)^3*(274625:ℤ)^(73+j) := by positivity
+      calc
+        _ = ((1521:ℤ)^3*(274625:ℤ)^(73+j))*274625 := by ring
+        _ ≤ ((1521:ℤ)^3*(274625:ℤ)^(73+j))*371293 :=
+          mul_le_mul_of_nonneg_left (by norm_num) hp
+        _ < _ := mul_lt_mul_of_pos_right ih (by norm_num)
   obtain ⟨j,hj⟩ : ∃ j : ℕ, n=73+j := ⟨n-73,by omega⟩
   have E := H j
   rw [← hj] at E
@@ -3534,11 +3538,11 @@ theorem literature_three_fifths_excludes_zero (k : ℕ) (hk : 37≤k)
   have hSW : GlobalSeparation.norm (contactS13 k) ≤ 1521*(65:ℤ)^(2*k) :=
     hN.le.trans (contact13_W_bounds k).2
   have hN0 : 0≤GlobalSeparation.norm (contactS13 k) := by
-    unfold GlobalSeparation.norm
-    positivity
+    exact add_nonneg (GlobalSeparation.sq_nonneg (contactS13 k).re)
+      (GlobalSeparation.sq_nonneg (contactS13 k).im)
   have hCube : (GlobalSeparation.norm (contactS13 k))^3 ≤
       (1521*(65:ℤ)^(2*k))^3 := by
-    gcongr
+    gcongr <;> first | exact hN0 | positivity
   exact (not_lt_of_ge (hP.trans (hS.trans hCube)))
     (literature_three_fifths_margin (2*k) (by omega))
 
