@@ -1235,3 +1235,14 @@ then reuse the generic finite phase theorem plus elementary
 CRT/divisibility adapters. Next target is a constraint
 independent of a fixed prime limit, not mere larger tables.
 No global proof or new full Lean PASS claimed.
+
+
+## Explicit audit ledger and exceptional prime 263
+
+See TEICH_AUDIT.md for definitions, full prime-cap table, exact
+conditional upper product, archive trust level, reproducible commands,
+SHA256 and explicit verification status. Independent GitHub-data replay
+checked 1504962 Gaussian phase readouts and 871 deletion witnesses.
+The two candidate Lean declarations teich_no_cube_263 and
+teich_263_cube_excluded state the exact cube exclusion, not e263=2.
+Their audit is pending. No new complete audit PASS claimed.

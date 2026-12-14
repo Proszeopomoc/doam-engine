@@ -4487,9 +4487,27 @@ theorem teich_norm_exponent_bound (p e D N : ℕ)
   have P : p^(12*D)≤p^e := by gcongr <;> omega
   exact (not_lt_of_ge (P.trans (hlo.trans hhi))) K
 
+
+-- Explicit exceptional prime: a second power is locally admissible,
+-- but the complete cube phase table contains no zero.
+theorem teich_no_cube_263 (t : ℕ) :
+    hard (4+873189456*t)≠0 :=
+  teich_phase_certificate 18191447 873189456 1441 t
+    (by decide) (by decide) (by decide)
+    (by decide +kernel) (by decide +kernel) (by decide +kernel)
+
+theorem teich_263_cube_excluded (j : ℕ)
+    (hz : hard (4+48*j)=0) : ¬ (263:ℕ)^3 ∣ j := by
+  rintro ⟨t,rfl⟩
+  rw [show 4+48*(263^3*t)=4+873189456*t by ring] at hz
+  exact teich_no_cube_263 t hz
+
 end DOAMGalois
 #print axioms DOAMGalois.teich_fast_readout_correct
 #print axioms DOAMGalois.teich_phase_certificate
 #print axioms DOAMGalois.teich_small_prime_exclusions
 #print axioms DOAMGalois.teich_small_prime_square_exclusions
 #print axioms DOAMGalois.teich_norm_exponent_bound
+
+#print axioms DOAMGalois.teich_no_cube_263
+#print axioms DOAMGalois.teich_263_cube_excluded
