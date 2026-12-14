@@ -57,6 +57,8 @@ jobs:
           grep -F 'DOAMGalois.hard_mahler_nat' galois.check.log
           grep -F 'DOAMGalois.hard_mahler_integer_twists' galois.check.log
           grep -F 'DOAMGalois.hard_mahler_no_negative_two' galois.check.log
+          grep -F 'DOAMGalois.root48_near_one_eq_one' galois.check.log
+          grep -F 'DOAMGalois.hard_mahler_positive_integer_zero' galois.check.log
       - name: Archive Lean output
         if: always()
         uses: actions/upload-artifact@v4
