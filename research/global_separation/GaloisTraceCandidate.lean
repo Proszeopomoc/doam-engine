@@ -614,3 +614,184 @@ end DOAMGalois
 #print axioms DOAMGalois.map_hardLambda
 #print axioms DOAMGalois.map_hardCoeff
 #print axioms DOAMGalois.hard_no_nonintegral_intrinsic
+
+
+namespace DOAMGalois
+local instance : Fact (Nat.Prime 7) := ⟨by decide⟩
+
+-- Exact Gaussian-integer certificate: both coordinates of lambda^48-1
+-- are multiples of 7. All computations are ring identities, not native_decide.
+theorem hard_principal_unit_certificate
+    {L : Type*} [Field L] [CharZero L] (i : L) (hi : i^2 = -1)
+    (j : Fin 4) :
+    ∃ a b : ℤ, (hardLambda i j)^48 - 1 =
+      7 * (a:L) + 7 * (b:L) * i := by
+  fin_cases j
+  · have h2 : (8+i)^2 = (63:L) + (16:L)*i := by
+      linear_combination (1:L) * hi
+    have h4 : (8+i)^4 = (3713:L) + (2016:L)*i := by
+      rw [show (4:ℕ) = 2*2 by decide,pow_mul,h2]
+      linear_combination (256:L) * hi
+    have h8 : (8+i)^8 = (9722113:L) + (14970816:L)*i := by
+      rw [show (8:ℕ) = 4*2 by decide,pow_mul,h4]
+      linear_combination (4064256:L) * hi
+    have h16 : (8+i)^16 = (-129605850521087:L) + (291095929708416:L)*i := by
+      rw [show (16:ℕ) = 8*2 by decide,pow_mul,h8]
+      linear_combination (224125331705856:L) * hi
+    have h32 : (8+i)^32 = (-67939163803512721389349567487:L) + (-75455471106171625115138736384:L)*i := by
+      rw [show (32:ℕ) = 16*2 by decide,pow_mul,h16]
+      linear_combination (84736840292807068778781229056:L) * hi
+    refine ⟨4395727660240466307977369357292814404758016,(-1428191934544460138564227667969625499677312),?_⟩
+    change (8+i)^48 - 1 = 7 * ((4395727660240466307977369357292814404758016:ℤ):L) + 7 * ((-1428191934544460138564227667969625499677312:ℤ):L) * i
+    rw [show (48:ℕ) = 16+32 by decide,pow_add,h16,h32]
+    push_cast
+    linear_combination (-21964780513237549865480720409152703810207744:L) * hi
+  · have h2 : (8-i)^2 = (63:L) + (-16:L)*i := by
+      linear_combination (1:L) * hi
+    have h4 : (8-i)^4 = (3713:L) + (-2016:L)*i := by
+      rw [show (4:ℕ) = 2*2 by decide,pow_mul,h2]
+      linear_combination (256:L) * hi
+    have h8 : (8-i)^8 = (9722113:L) + (-14970816:L)*i := by
+      rw [show (8:ℕ) = 4*2 by decide,pow_mul,h4]
+      linear_combination (4064256:L) * hi
+    have h16 : (8-i)^16 = (-129605850521087:L) + (-291095929708416:L)*i := by
+      rw [show (16:ℕ) = 8*2 by decide,pow_mul,h8]
+      linear_combination (224125331705856:L) * hi
+    have h32 : (8-i)^32 = (-67939163803512721389349567487:L) + (75455471106171625115138736384:L)*i := by
+      rw [show (32:ℕ) = 16*2 by decide,pow_mul,h16]
+      linear_combination (84736840292807068778781229056:L) * hi
+    refine ⟨4395727660240466307977369357292814404758016,1428191934544460138564227667969625499677312,?_⟩
+    change (8-i)^48 - 1 = 7 * ((4395727660240466307977369357292814404758016:ℤ):L) + 7 * ((1428191934544460138564227667969625499677312:ℤ):L) * i
+    rw [show (48:ℕ) = 16+32 by decide,pow_add,h16,h32]
+    push_cast
+    linear_combination (-21964780513237549865480720409152703810207744:L) * hi
+  · have h2 : (-4+7*i)^2 = (-33:L) + (-56:L)*i := by
+      linear_combination (49:L) * hi
+    have h4 : (-4+7*i)^4 = (-2047:L) + (3696:L)*i := by
+      rw [show (4:ℕ) = 2*2 by decide,pow_mul,h2]
+      linear_combination (3136:L) * hi
+    have h8 : (-4+7*i)^8 = (-9470207:L) + (-15131424:L)*i := by
+      rw [show (8:ℕ) = 4*2 by decide,pow_mul,h4]
+      linear_combination (13660416:L) * hi
+    have h16 : (-4+7*i)^16 = (-139275171644927:L) + (286595434969536:L)*i := by
+      rw [show (16:ℕ) = 8*2 by decide,pow_mul,h8]
+      linear_combination (228959992267776:L) * hi
+    have h32 : (-4+7*i)^32 = (-62739369908653660506283219967:L) + (-79831256796069280558507887744:L)*i := by
+      rw [show (32:ℕ) = 16*2 by decide,pow_mul,h16]
+      linear_combination (82136943345377538337248055296:L) * hi
+    refine ⟨4516758611222358415519139688665531701203456,(-980329287968917114698800010404059698407232),?_⟩
+    change (-4+7*i)^48 - 1 = 7 * ((4516758611222358415519139688665531701203456:ℤ):L) + 7 * ((-980329287968917114698800010404059698407232:ℤ):L) * i
+    rw [show (48:ℕ) = 16+32 by decide,pow_add,h16,h32]
+    push_cast
+    linear_combination (-22879273765634202344767156475988464347766784:L) * hi
+  · have h2 : (-4-7*i)^2 = (-33:L) + (56:L)*i := by
+      linear_combination (49:L) * hi
+    have h4 : (-4-7*i)^4 = (-2047:L) + (-3696:L)*i := by
+      rw [show (4:ℕ) = 2*2 by decide,pow_mul,h2]
+      linear_combination (3136:L) * hi
+    have h8 : (-4-7*i)^8 = (-9470207:L) + (15131424:L)*i := by
+      rw [show (8:ℕ) = 4*2 by decide,pow_mul,h4]
+      linear_combination (13660416:L) * hi
+    have h16 : (-4-7*i)^16 = (-139275171644927:L) + (-286595434969536:L)*i := by
+      rw [show (16:ℕ) = 8*2 by decide,pow_mul,h8]
+      linear_combination (228959992267776:L) * hi
+    have h32 : (-4-7*i)^32 = (-62739369908653660506283219967:L) + (79831256796069280558507887744:L)*i := by
+      rw [show (32:ℕ) = 16*2 by decide,pow_mul,h16]
+      linear_combination (82136943345377538337248055296:L) * hi
+    refine ⟨4516758611222358415519139688665531701203456,980329287968917114698800010404059698407232,?_⟩
+    change (-4-7*i)^48 - 1 = 7 * ((4516758611222358415519139688665531701203456:ℤ):L) + 7 * ((980329287968917114698800010404059698407232:ℤ):L) * i
+    rw [show (48:ℕ) = 16+32 by decide,pow_add,h16,h32]
+    push_cast
+    linear_combination (-22879273765634202344767156475988464347766784:L) * hi
+
+-- The exact Gaussian certificate implies the principal-unit norm bound.
+theorem hard_principal_unit_norm
+    {L : Type*} [NormedField L] [CharZero L] [NormedAlgebra ℚ_[7] L]
+    [IsUltrametricDist L] (i : L) (hi : i^2 = -1) (j : Fin 4) :
+    ‖(hardLambda i j)^48 - 1‖ < 1 := by
+  have hnInt (z : ℤ) : ‖(z:L)‖ ≤ 1 := by
+    rw [← map_intCast (algebraMap ℚ_[7] L),norm_algebraMap']
+    exact Padic.norm_int_le_one z
+  have hn7 : ‖(7:L)‖ < 1 := by
+    have H := norm_algebraMap' L (7:ℚ_[7])
+    rw [map_ofNat] at H
+    rw [H]
+    exact Padic.norm_p_lt_one
+  have hni : ‖i‖ ≤ 1 := by
+    have H := congrArg (fun z : L => ‖z‖) hi
+    rw [norm_pow,norm_neg,norm_one] at H
+    nlinarith [norm_nonneg i]
+  obtain ⟨a,b,hab⟩ := hard_principal_unit_certificate i hi j
+  rw [hab]
+  apply lt_of_le_of_lt (IsUltrametricDist.norm_add_le_max _ _)
+  apply max_lt
+  · rw [norm_mul]
+    exact (mul_le_of_le_one_right (norm_nonneg _) (hnInt a)).trans_lt hn7
+  · rw [norm_mul,norm_mul]
+    exact (mul_le_of_le_one_right (mul_nonneg (norm_nonneg _) (norm_nonneg _)) hni).trans_lt
+      ((mul_le_of_le_one_right (norm_nonneg _) (hnInt b)).trans_lt hn7)
+
+-- The actual Mahler zero function for the four concrete roots.
+noncomputable def hardMahlerF
+    {L : Type*} [NormedField L] [NormedAlgebra ℚ_[7] L]
+    [Algebra ℤ_[7] L] [IsBoundedSMul ℤ_[7] L]
+    (i : L) (α : ℤ_[7]) : L :=
+  algebraMap ℚ_[7] L (4 + 48*(α:ℚ_[7])) +
+    ∑ j : Fin 4, hardCoeff i j *
+      ((hardLambda i j)^4 * principalInterp ((hardLambda i j)^48) α)
+
+-- No nonintegral rational index can be a zero of this concrete interpolant.
+-- The denominator obstruction and principal-unit conditions are both proved.
+theorem hard_mahler_no_nonintegral_zero
+    {L : Type*} [NormedField L] [CharZero L] [NormedAlgebra ℚ_[7] L]
+    [Algebra ℤ_[7] L] [IsBoundedSMul ℤ_[7] L]
+    [IsUltrametricDist L] [CompleteSpace L] [IsAlgClosed L]
+    (i : L) (hi : i^2 = -1) (α : ℤ_[7])
+    (A : ℤ) (B : ℕ) (hB : 0 < B) (hdiv : ¬ (B:ℤ) ∣ A)
+    (h : (4:ℚ_[7]) + 48*(α:ℚ_[7]) = (A:ℚ_[7])/(B:ℚ_[7])) :
+    hardMahlerF i α ≠ 0 := by
+  let x (j : Fin 4) : L :=
+    (hardLambda i j)^4 * principalInterp ((hardLambda i j)^48) α
+  have hu (j : Fin 4) : ‖(hardLambda i j)^48 - 1‖ < 1 :=
+    hard_principal_unit_norm i hi j
+  have hpow (j : Fin 4) : (x j)^(48*B) = (hardLambda i j)^(48*A) :=
+    hard_mahler_power _ (hu j) α A B hB h
+  have hlam (j : Fin 4) : hardLambda i j ≠ 0 := by
+    intro hz
+    have H := hu j
+    rw [hz] at H
+    norm_num at H
+  have hx (j : Fin 4) : x j ≠ 0 := by
+    intro hz
+    have H := hpow j
+    rw [hz,zero_pow (Nat.mul_pos (by decide) hB).ne'] at H
+    exact (zpow_ne_zero _ (hlam j)) H.symm
+  have H := hard_no_nonintegral_intrinsic A B hB hdiv i hi x hx hpow
+  intro hz
+  apply H
+  unfold hardMahlerF at hz
+  rw [h,map_div₀,map_intCast,map_natCast] at hz
+  exact hz
+
+-- The continuous interpolation agrees with the original exponential
+-- formula at each natural index 4+48n.
+theorem hard_mahler_nat
+    {L : Type*} [NormedField L] [CharZero L] [NormedAlgebra ℚ_[7] L]
+    [Algebra ℤ_[7] L] [IsBoundedSMul ℤ_[7] L]
+    [IsUltrametricDist L] [CompleteSpace L]
+    (i : L) (hi : i^2 = -1) (n : ℕ) :
+    hardMahlerF i (n:ℤ_[7]) =
+      ((4+48*n:ℕ):L) + ∑ j : Fin 4, hardCoeff i j * (hardLambda i j)^(4+48*n) := by
+  unfold hardMahlerF
+  have hterm (j : Fin 4) :
+      principalInterp ((hardLambda i j)^48) (n:ℤ_[7]) =
+        ((hardLambda i j)^48)^n :=
+    principalInterp_nat _ (hard_principal_unit_norm i hi j) n
+  simp only [PadicInt.coe_natCast,map_add,map_mul,map_ofNat,map_natCast,
+    Nat.cast_add,Nat.cast_mul,Nat.cast_ofNat,hterm,pow_add,pow_mul]
+
+end DOAMGalois
+#print axioms DOAMGalois.hard_principal_unit_certificate
+#print axioms DOAMGalois.hard_principal_unit_norm
+#print axioms DOAMGalois.hard_mahler_no_nonintegral_zero
+#print axioms DOAMGalois.hard_mahler_nat
