@@ -2264,7 +2264,8 @@ theorem hard_closed_form {L : Type*} [Field L] [CharZero L]
     (n:L)+(34*(8+i)^n+34*(8-i)^n+(4+i)*(-4+7*i)^n+(4-i)*(-4-7*i)^n)
   rw [← ha,← hac,← hb,← hbc]
   change (((n:ℤ)+68*a.re+2*(GlobalSeparation.mul ⟨4,1⟩ b).re : ℤ):L) = _
-  simp [hardEvalG,GlobalSeparation.mul,GlobalSeparation.conj] <;> push_cast <;> ring
+  simp [hardEvalG,GlobalSeparation.mul,GlobalSeparation.conj] <;> push_cast <;>
+    ring_nf <;> rw [hi] <;> ring
 
 -- Ordinary natural zeros are also in the single class modulo 48.
 theorem hard_ordinary_table48 :
@@ -2315,6 +2316,7 @@ theorem hard_mahler_nat_index_reduction
     exact_mod_cast hk
   have hα : α=(k:ℤ_[7]) := by
     apply Subtype.coe_injective
+    change (α:ℚ_[7]) = ((k:ℤ_[7]):ℚ_[7])
     rw [PadicInt.coe_natCast]
     have H : (48:ℚ_[7])*((α:ℚ_[7])-(k:ℚ_[7])) = 0 := by
       linear_combination h + he
