@@ -77,9 +77,10 @@ The derivation of the complete prime-cap tables and joint propagation
 as Lean theorems remains separate and open.
 
 The earlier 176/176 strict audit (run 49341382431) is verified.
-The separate cube-exclusion audit (run 49344227820) was still in
-progress when this note was prepared. Do not treat compilation
-as completed until its actual log is checked.
+The cube-exclusion audit (run 49344227820) subsequently completed:
+178/178 PASS, with both cube lemmas using only propext,
+Classical.choice and Quot.sound. The bit-budget audit
+(run 49347165598) remains pending at this checkpoint.
 
 Data: [full audit ledger](TEICH_AUDIT.md),
 [phase tables](teich_smooth_support_results.json),

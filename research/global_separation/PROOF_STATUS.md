@@ -1271,3 +1271,18 @@ teich_initial_index_bound, teich_joint_index_bound, teich_263_phase_link.
 The product index adapters have explicit divisibility hypotheses;
 no full formal prime-cap or joint propagation theorem claimed.
 Preserve strict CI audit; do not infer global nonvanishing.
+
+
+## Verified baseline advances to 178/178
+
+CI 49344227820, job 151847520082, source commit
+399fadcb3182cfb0acafb54c6bbdc238c4330c68: success.
+EXPLICIT AXIOM AUDIT: 178 / 178 PASS.
+Both teich_no_cube_263 and teich_263_cube_excluded report only
+propext, Classical.choice, Quot.sound. Thus the cube exclusion
+is now formally verified, not merely a computational candidate.
+The subsequent 183-theorem audit (run 49347165598, source
+2d1366f037eb11aed22e537f2714d3720de97778) was still in progress
+at the time of this check, in the Galois lemma/axiom step.
+Separate DOAM checks 49347165724: both Python and Lean jobs success.
+No global proof or full prime-cap formalization claimed.

@@ -335,3 +335,11 @@ Five new candidate Lean lemmas encode the explicit products,
 conditional index bounds and the phase coordinate link.
 Their complete formal audit is pending. The full formal
 derivation of j dividing the joint product remains open.
+
+
+## Verified cube exclusion (subsequent audit)
+
+Run 49344227820 completed with 178/178 PASS. Both explicit
+263 cube theorems use only standard Lean axioms. The subsequent
+183-theorem bit-budget audit, run 49347165598, remains pending
+at this checkpoint. The complete prime-cap formalization is open.
