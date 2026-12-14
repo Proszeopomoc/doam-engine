@@ -3304,3 +3304,99 @@ theorem contact13_from_half_Spart (k : ℕ) (hk : 26≤k)
 end DOAMGalois
 #print axioms DOAMGalois.contact13_norm_lrs_form
 #print axioms DOAMGalois.contact13_from_half_Spart
+
+
+namespace DOAMGalois
+open GlobalSeparation
+
+-- Test the small-height matching step of Bajpai--Bennett on the
+-- actual cross-pair groupings. All n=4 mod240 are covered; no zero
+-- hypothesis or S-unit theorem is used in these arithmetic facts.
+theorem match_phase_mod (p : ℤ) (a : G) (r L j : ℕ)
+    (h : DOAMFinitePrefix.modG p (gp a (r+L)) =
+      DOAMFinitePrefix.modG p (gp a r)) :
+    DOAMFinitePrefix.modG p (gp a (r+L*j)) =
+      DOAMFinitePrefix.modG p (gp a r) := by
+  induction j with
+  | zero => simp
+  | succ j ih =>
+    rw [Nat.mul_succ,← Nat.add_assoc,DOAMFinitePrefix.gp_add]
+    calc
+      _ = DOAMFinitePrefix.modG p
+          (mul (DOAMFinitePrefix.modG p (gp a (r+L*j))) (gp a L)) :=
+        (DOAMFinitePrefix.modG_mul p _ _).symm
+      _ = DOAMFinitePrefix.modG p
+          (mul (DOAMFinitePrefix.modG p (gp a r)) (gp a L)) := by rw [ih]
+      _ = _ := by
+        rw [DOAMFinitePrefix.modG_mul,← DOAMFinitePrefix.gp_add]
+        exact h
+
+theorem match_den_norm_mod (p : ℤ) (a b : G)
+    (h : DOAMFinitePrefix.modG p a=DOAMFinitePrefix.modG p b) :
+    GlobalSeparation.norm (den a)%p=GlobalSeparation.norm (den b)%p := by
+  have hr := congrArg G.re h
+  have hi := congrArg G.im h
+  change a.re%p=b.re%p at hr
+  change a.im%p=b.im%p at hi
+  obtain ⟨x,hx⟩ := Int.dvd_iff_emod_eq_zero.mpr
+    (Int.emod_eq_emod_iff_emod_sub_eq_zero.mp hr)
+  obtain ⟨y,hy⟩ := Int.dvd_iff_emod_eq_zero.mpr
+    (Int.emod_eq_emod_iff_emod_sub_eq_zero.mp hi)
+  have ex : a.re=b.re+p*x := by omega
+  have ey : a.im=b.im+p*y := by omega
+  apply Int.emod_eq_emod_iff_emod_sub_eq_zero.mpr
+  apply Int.emod_eq_zero_of_dvd
+  refine ⟨2*(38*b.re-b.im)*(38*x-y)+2*(30*b.im-b.re)*(30*y-x)
+    +p*((38*x-y)^2+(30*y-x)^2),?_⟩
+  simp only [GlobalSeparation.norm,den,GlobalSeparation.add,
+    GlobalSeparation.mul,GlobalSeparation.conj]
+  rw [ex,ey]
+  ring
+
+-- Removing all 5/13 factors leaves exponentially large norm
+-- cofactors in both ways of matching different conjugate pairs.
+theorem match_cross_cofactors (j : ℕ) :
+    let n := 4+240*j
+    let a := GlobalSeparation.norm (den (gp U n))
+    let b := GlobalSeparation.norm (den (gp ⟨3,-2⟩ n))/5
+    a%325=133 ∧ b%65=38 ∧
+      5*b=GlobalSeparation.norm (den (gp ⟨3,-2⟩ n)) ∧
+      841*(5:ℤ)^n≤a ∧ 841*(13:ℤ)^n≤5*b := by
+  let n := 4+240*j
+  let a := GlobalSeparation.norm (den (gp U n))
+  let d := GlobalSeparation.norm (den (gp ⟨3,-2⟩ n))
+  let b := d/5
+  change a%325=133 ∧ b%65=38 ∧ 5*b=d ∧
+    841*(5:ℤ)^n≤a ∧ 841*(13:ℤ)^n≤5*b
+  have hU : DOAMFinitePrefix.modG 325 (gp U (4+240)) =
+      DOAMFinitePrefix.modG 325 (gp U 4) := by
+    rw [← DOAMFinitePrefix.mgp_correct 325 U (4+240),
+      ← DOAMFinitePrefix.mgp_correct 325 U 4]
+    decide +kernel
+  have hV : DOAMFinitePrefix.modG 325 (gp ⟨3,-2⟩ (4+240)) =
+      DOAMFinitePrefix.modG 325 (gp ⟨3,-2⟩ 4) := by
+    rw [← DOAMFinitePrefix.mgp_correct 325 ⟨3,-2⟩ (4+240),
+      ← DOAMFinitePrefix.mgp_correct 325 ⟨3,-2⟩ 4]
+    decide +kernel
+  have ha : a%325=133 := by
+    change GlobalSeparation.norm (den (gp U (4+240*j)))%325=133
+    rw [match_den_norm_mod 325 _ _ (match_phase_mod 325 U 4 240 j hU)]
+    decide
+  have hd : d%325=190 := by
+    change GlobalSeparation.norm (den (gp ⟨3,-2⟩ (4+240*j)))%325=190
+    rw [match_den_norm_mod 325 _ _ (match_phase_mod 325 ⟨3,-2⟩ 4 240 j hV)]
+    decide
+  have hb : b%65=38 := by dsimp [b]; omega
+  have he : 5*b=d := by dsimp [b]; omega
+  have L := norm_den_lower (gp U n)
+  rw [norm_gp,show GlobalSeparation.norm U=(5:ℤ) by decide] at L
+  have M := norm_den_lower (gp ⟨3,-2⟩ n)
+  rw [norm_gp,show GlobalSeparation.norm (⟨3,-2⟩:G)=(13:ℤ) by decide] at M
+  refine ⟨ha,hb,he, L,?_⟩
+  rw [he]
+  exact M
+
+end DOAMGalois
+#print axioms DOAMGalois.match_phase_mod
+#print axioms DOAMGalois.match_den_norm_mod
+#print axioms DOAMGalois.match_cross_cofactors
