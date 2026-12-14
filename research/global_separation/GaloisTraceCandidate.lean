@@ -993,3 +993,204 @@ end DOAMGalois
 #print axioms DOAMGalois.hard_negative_complex_relation
 #print axioms DOAMGalois.hard_negative_relation
 #print axioms DOAMGalois.hard_mahler_no_negative_two
+
+
+namespace DOAMGalois
+local instance : Fact (Nat.Prime 7) := ⟨by decide⟩
+
+-- A closed ultrametric unit ball is stable under powers.
+theorem principal_power_near_one
+    {L : Type*} [NormedField L] [IsUltrametricDist L]
+    (q : L) (hq : ‖q-1‖ < 1) (n : ℕ) :
+    ‖q^n-1‖ ≤ ‖q-1‖ := by
+  have hq1 : ‖q‖ ≤ 1 := by
+    calc
+      ‖q‖ = ‖(q-1)+1‖ := by rw [sub_add_cancel]
+      _ ≤ max ‖q-1‖ ‖(1:L)‖ := IsUltrametricDist.norm_add_le_max _ _
+      _ ≤ 1 := by rw [norm_one]; exact max_le hq.le le_rfl
+  induction n with
+  | zero => simp
+  | succ n ih =>
+    rw [pow_succ,show q^n*q-1 = (q^n-1)*q+(q-1) by ring]
+    apply le_trans (IsUltrametricDist.norm_add_le_max _ _)
+    apply max_le _ le_rfl
+    rw [norm_mul]
+    exact (mul_le_of_le_one_right (norm_nonneg _) hq1).trans ih
+
+-- Extend the closed-ball estimate by density of natural numbers in Z_7.
+theorem interp_near_one
+    {L : Type*} [NormedField L] [IsUltrametricDist L]
+    (q : L) (hq : ‖q-1‖ < 1) (f : C(ℤ_[7], L))
+    (hf : ∀ n : ℕ, f (n : ℤ_[7]) = q^n) (α : ℤ_[7]) :
+    ‖f α-1‖ ≤ ‖q-1‖ := by
+  refine PadicInt.denseRange_natCast.induction_on α ?_ ?_
+  · exact isClosed_le (f.continuous.sub continuous_const).norm continuous_const
+  · intro n
+    rw [hf]
+    exact principal_power_near_one q hq n
+
+theorem ultra_sum_lt_one
+    {L ι : Type*} [NormedField L] [IsUltrametricDist L]
+    (s : Finset ι) (f : ι → L)
+    (h : ∀ j ∈ s, ‖f j‖ < 1) :
+    ‖∑ j ∈ s, f j‖ < 1 := by
+  classical
+  induction s using Finset.induction_on with
+  | empty => simp
+  | @insert a s ha ih =>
+    rw [Finset.sum_insert ha]
+    exact (IsUltrametricDist.norm_add_le_max _ _).trans_lt
+      (max_lt (h a (Finset.mem_insert_self _ _))
+        (ih fun j hj => h j (Finset.mem_insert_of_mem hj)))
+
+-- Roots of unity of order dividing 48 cannot be nontrivially
+-- congruent to 1 in residue characteristic 7.
+theorem root48_near_one_eq_one
+    {L : Type*} [NormedField L] [CharZero L]
+    [NormedAlgebra ℚ_[7] L] [IsUltrametricDist L]
+    (t : L) (ht : t^48 = 1) (hnear : ‖t-1‖ < 1) : t = 1 := by
+  let S : L := ∑ k ∈ Finset.range 48, t^k
+  have hsum : ‖S-(48:L)‖ < 1 := by
+    have H := ultra_sum_lt_one (Finset.range 48) (fun k : ℕ => t^k-1)
+      (fun k _ => (principal_power_near_one t hnear k).trans_lt hnear)
+    simpa [S,Finset.sum_sub_distrib] using H
+  have h48 : ‖(48:L)‖ = 1 := by
+    rw [← map_ofNat (algebraMap ℚ_[7] L),norm_algebraMap']
+    exact Padic.norm_natCast_eq_one_iff.mpr (by decide)
+  have hS : S ≠ 0 := by
+    intro hz
+    rw [hz,zero_sub,norm_neg,h48] at hsum
+    exact (lt_irrefl _ hsum)
+  have hp := geom_sum_mul t 48
+  change S*(t-1) = t^48-1 at hp
+  rw [ht,sub_self] at hp
+  exact sub_eq_zero.mp ((mul_eq_zero.mp hp).resolve_left hS)
+
+-- The exact constant part of the exponential sum at ordinary index 4.
+theorem hard_exp_sum_four {L : Type*} [Field L] [CharZero L]
+    (i : L) (hi : i^2 = -1) :
+    ∑ j : Fin 4, hardCoeff i j * (hardLambda i j)^4 = (228716:L) := by
+  have a2 : (8+i)^2 = 63+16*i := by linear_combination hi
+  have ac2 : (8-i)^2 = 63-16*i := by linear_combination hi
+  have b2 : (-4+7*i)^2 = -33-56*i := by linear_combination 49*hi
+  have bc2 : (-4-7*i)^2 = -33+56*i := by linear_combination 49*hi
+  have a4 : (8+i)^4 = 3713+2016*i := by
+    rw [show (4:ℕ)=2*2 by decide,pow_mul,a2]
+    linear_combination 256*hi
+  have ac4 : (8-i)^4 = 3713-2016*i := by
+    rw [show (4:ℕ)=2*2 by decide,pow_mul,ac2]
+    linear_combination 256*hi
+  have b4 : (-4+7*i)^4 = -2047+3696*i := by
+    rw [show (4:ℕ)=2*2 by decide,pow_mul,b2]
+    linear_combination 3136*hi
+  have bc4 : (-4-7*i)^4 = -2047-3696*i := by
+    rw [show (4:ℕ)=2*2 by decide,pow_mul,bc2]
+    linear_combination 3136*hi
+  rw [Fin.sum_univ_four]
+  -- Use concrete Fin indices rather than an expanded exponent.
+  change 34*(8+i)^4+34*(8-i)^4+(4+i)*(-4+7*i)^4+
+    (4-i)*(-4-7*i)^4 = _
+  rw [a4,ac4,b4,bc4]
+  linear_combination 7392*hi
+
+-- The Gaussian coefficients and roots belong to the ultrametric unit ball.
+theorem hard_padic_coeff_norms
+    {L : Type*} [NormedField L] [CharZero L] [NormedAlgebra ℚ_[7] L]
+    [IsUltrametricDist L] (i : L) (hi : i^2 = -1) :
+    (∀ j : Fin 4, ‖hardCoeff i j‖ ≤ 1) ∧
+    (∀ j : Fin 4, ‖hardLambda i j‖ ≤ 1) := by
+  have hnInt (z : ℤ) : ‖(z:L)‖ ≤ 1 := by
+    rw [← map_intCast (algebraMap ℚ_[7] L),norm_algebraMap']
+    exact Padic.norm_int_le_one z
+  have hni : ‖i‖ ≤ 1 := by
+    have H := congrArg (fun z : L => ‖z‖) hi
+    rw [norm_pow,norm_neg,norm_one] at H
+    nlinarith [norm_nonneg i]
+  have hlinear (a b : ℤ) : ‖(a:L)+(b:L)*i‖ ≤ 1 := by
+    apply le_trans (IsUltrametricDist.norm_add_le_max _ _)
+    apply max_le (hnInt a)
+    rw [norm_mul]
+    exact (mul_le_of_le_one_right (norm_nonneg _) hni).trans (hnInt b)
+  constructor
+  · intro j
+    fin_cases j
+    · simpa [hardCoeff] using hnInt 34
+    · simpa [hardCoeff] using hnInt 34
+    · simpa [hardCoeff] using hlinear 4 1
+    · simpa [hardCoeff,sub_eq_add_neg] using hlinear 4 (-1)
+  · intro j
+    fin_cases j
+    · simpa [hardLambda] using hlinear 8 1
+    · simpa [hardLambda,sub_eq_add_neg] using hlinear 8 (-1)
+    · simpa [hardLambda] using hlinear (-4) 7
+    · simpa [hardLambda,sub_eq_add_neg] using hlinear (-4) (-7)
+
+-- Every integral zero has index n = 2 mod 7.
+theorem hard_mahler_integer_residue
+    {L : Type*} [NormedField L] [CharZero L] [NormedAlgebra ℚ_[7] L]
+    [Algebra ℤ_[7] L] [IsBoundedSMul ℤ_[7] L]
+    [IsUltrametricDist L] [CompleteSpace L]
+    (i : L) (hi : i^2 = -1) (α : ℤ_[7]) (n : ℤ)
+    (h : (4:ℚ_[7]) + 48*(α:ℚ_[7]) = (n:ℚ_[7]))
+    (hz : hardMahlerF i α = 0) : n % 7 = 2 := by
+  obtain ⟨hc,hl⟩ := hard_padic_coeff_norms i hi
+  let f (j : Fin 4) := principalInterp ((hardLambda i j)^48) α
+  have hf (j : Fin 4) : ‖f j-1‖ < 1 :=
+    (interp_near_one _ (hard_principal_unit_norm i hi j) _
+      (principalInterp_nat _ (hard_principal_unit_norm i hi j)) α).trans_lt
+        (hard_principal_unit_norm i hi j)
+  have ht (j : Fin 4) :
+      ‖hardCoeff i j * ((hardLambda i j)^4*(f j-1))‖ < 1 := by
+    rw [norm_mul,norm_mul,norm_pow]
+    have hpow : ‖hardLambda i j‖^4 ≤ 1 := by
+      exact pow_le_one₀ (norm_nonneg _) (hl j)
+    calc
+      _ ≤ 1*(1*‖f j-1‖) := mul_le_mul (hc j)
+        (mul_le_mul_of_nonneg_right hpow (norm_nonneg _))
+        (mul_nonneg (pow_nonneg (norm_nonneg _) _) (norm_nonneg _)) (by norm_num)
+      _ < 1 := by simpa using hf j
+  have hs := ultra_sum_lt_one Finset.univ
+    (fun j : Fin 4 => hardCoeff i j * ((hardLambda i j)^4*(f j-1)))
+    (fun j _ => ht j)
+  have hsum : (∑ j : Fin 4, hardCoeff i j * ((hardLambda i j)^4*(f j-1))) =
+      -(n:L)-(228716:L) := by
+    unfold hardMahlerF at hz
+    rw [h,map_intCast] at hz
+    have H : (∑ j : Fin 4, hardCoeff i j * ((hardLambda i j)^4*(f j-1))) =
+        (∑ j : Fin 4, hardCoeff i j * ((hardLambda i j)^4*f j)) -
+        ∑ j : Fin 4, hardCoeff i j * (hardLambda i j)^4 := by
+      rw [← Finset.sum_sub_distrib]
+      apply Finset.sum_congr rfl
+      intro j _
+      ring
+    rw [H,hard_exp_sum_four i hi]
+    have hz' : (n:L) + ∑ j : Fin 4, hardCoeff i j * ((hardLambda i j)^4*f j) = 0 := hz
+    linear_combination hz'
+  rw [hsum,show -(n:L)-(228716:L) = -((n+228716:ℤ):L) by push_cast; ring,
+    norm_neg,← map_intCast (algebraMap ℚ_[7] L),norm_algebraMap'] at hs
+  have hd : (7:ℤ) ∣ n+228716 := Padic.norm_intCast_lt_one_iff.mp hs
+  omega
+
+theorem hard_mahler_positive_integer_zero
+    {L : Type*} [NormedField L] [CharZero L] [NormedAlgebra ℚ_[7] L]
+    [Algebra ℤ_[7] L] [IsBoundedSMul ℤ_[7] L]
+    [IsUltrametricDist L] [CompleteSpace L]
+    (i : L) (hi : i^2 = -1) (α : ℤ_[7]) (n : ℤ)
+    (h : (4:ℚ_[7]) + 48*(α:ℚ_[7]) = (n:ℚ_[7]))
+    (hz : hardMahlerF i α = 0) : 0 < n := by
+  have hr := hard_mahler_integer_residue i hi α n h hz
+  by_contra hn
+  have hn0 : n ≤ 0 := by omega
+  by_cases hsmall : n ≤ -2
+  · exact hard_mahler_no_negative_two i hi α n hsmall h hz
+  · omega
+
+end DOAMGalois
+#print axioms DOAMGalois.principal_power_near_one
+#print axioms DOAMGalois.interp_near_one
+#print axioms DOAMGalois.ultra_sum_lt_one
+#print axioms DOAMGalois.root48_near_one_eq_one
+#print axioms DOAMGalois.hard_exp_sum_four
+#print axioms DOAMGalois.hard_padic_coeff_norms
+#print axioms DOAMGalois.hard_mahler_integer_residue
+#print axioms DOAMGalois.hard_mahler_positive_integer_zero
