@@ -1433,3 +1433,14 @@ Confirmed across existing 1061 primes; general formalization open.
 For m=j/5, Jacobi signs (5|m)=-1,(13|m)=1,(-1|m)=-1.
 Zsigmondy gives no link to divisors of j without additional proof.
 No global nonvanishing or weakened audit claim.
+
+
+## Universal angular bridge and concrete closure target
+
+See CONCRETE_CLOSURE_TARGET.md. Strict angular audit 16/16 PASS,
+CI 49371381324. New UniversalAngularSeed.lean on 6868105,
+CI 49372892863 pending: derive period/Fermat/Bezout hypotheses
+for arbitrary prime p>997. No new prime enumeration. The exact
+missing contact theorem is v13(norm(contactS13(2+24*j)))<4+48*j
+on the surviving tail, by the already verified equivalence
+hard_nonzero_iff_discrete_contact13. No global proof claimed.
