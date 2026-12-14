@@ -255,9 +255,9 @@ theorem order_cancel_prime_power (p d t e : Nat)
   | succ e ih =>
     rw [Nat.pow_succ, show p^e*p*t=p*(p^e*t) by ac_rfl]
     constructor
-    • intro h
+    · intro h
       exact ih.mp (hc.dvd_of_dvd_mul_left h)
-    • intro h
+    · intro h
       obtain ⟨k,hk⟩ := ih.mpr h
       exact ⟨p*k,by rw [hk]; ac_rfl⟩
 
