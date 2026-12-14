@@ -3855,15 +3855,22 @@ theorem descent_prime_divides_reduced (p t : ℕ) (hp : Nat.Prime p)
   have hncast : (((4+48*(p*t):ℕ):ℤ):F)=4 := by
     rw [Int.cast_natCast,Nat.cast_add,Nat.cast_mul,Nat.cast_mul,hp0]
     simp
+  let castF : ℤ →+* F := Int.castRingHom F
+  have hcindex : castF (((4+48*(p*t):ℕ):ℤ))=4 := hncast
   have hcast : (4:F)+68*((gp ⟨8,1⟩ (4+48*(p*t))).re:F)+
       2*((mul ⟨4,1⟩ (gp ⟨-4,7⟩ (4+48*(p*t)))).re:F)=0 := by
-    have H := congrArg (fun x : ℤ => (x:F)) hz
-    change ((((4+48*(p*t):ℕ):ℤ)+68*(gp ⟨8,1⟩ (4+48*(p*t))).re+
-      2*(mul ⟨4,1⟩ (gp ⟨-4,7⟩ (4+48*(p*t)))).re:ℤ):F)=0 at H
-    simpa only [Int.cast_add,Int.cast_mul,hncast,Int.cast_ofNat] using H
+    have H := congrArg castF hz
+    change castF (hard (4+48*(p*t)))=castF 0 at H
+    rw [hard,map_add,map_add,map_mul,map_mul,map_zero] at H
+    rw [hcindex] at H
+    simpa [castF] using H
   refine ⟨r,(CharP.intCast_eq_zero_iff F p _).mp ?_⟩
-  simp only [parameterReduced,Int.cast_add,Int.cast_mul,Int.cast_ofNat]
+  change castF (parameterReduced t r)=0
+  rw [parameterReduced,map_add,map_add,map_mul,map_mul]
+  change (4:F)+68*((parameterReducedG t r ⟨8,1⟩).re:F)+
+    2*((mul ⟨4,1⟩ (parameterReducedG t r ⟨-4,7⟩)).re:F)=0
   linear_combination hcast-34*hRe ⟨8,1⟩-hReB
+
 
 theorem descent_reduced_mod65 (t : ℕ) (ht : 1≤t) (r : Bool) :
     parameterReduced t r %65 = if r then 4 else 50 := by
@@ -4055,14 +4062,20 @@ theorem descent_primepower_divides_reduced (p e t : ℕ) (hp : Nat.Prime p) (he 
   have hncast : (((4+48*(p^e*t):ℕ):ℤ):F)=4 := by
     rw [Int.cast_natCast,Nat.cast_add,Nat.cast_mul,Nat.cast_mul,Nat.cast_pow,hp0,zero_pow (Nat.ne_of_gt he)]
     simp
+  let castF : ℤ →+* F := Int.castRingHom F
+  have hcindex : castF (((4+48*(p^e*t):ℕ):ℤ))=4 := hncast
   have hcast : (4:F)+68*((gp ⟨8,1⟩ (4+48*(p^e*t))).re:F)+
       2*((mul ⟨4,1⟩ (gp ⟨-4,7⟩ (4+48*(p^e*t)))).re:F)=0 := by
-    have H := congrArg (fun x : ℤ => (x:F)) hz
-    change ((((4+48*(p^e*t):ℕ):ℤ)+68*(gp ⟨8,1⟩ (4+48*(p^e*t))).re+
-      2*(mul ⟨4,1⟩ (gp ⟨-4,7⟩ (4+48*(p^e*t)))).re:ℤ):F)=0 at H
-    simpa only [Int.cast_add,Int.cast_mul,hncast,Int.cast_ofNat] using H
+    have H := congrArg castF hz
+    change castF (hard (4+48*(p^e*t)))=castF 0 at H
+    rw [hard,map_add,map_add,map_mul,map_mul,map_zero] at H
+    rw [hcindex] at H
+    simpa [castF] using H
   refine ⟨r,(CharP.intCast_eq_zero_iff F p _).mp ?_⟩
-  simp only [parameterReduced,Int.cast_add,Int.cast_mul,Int.cast_ofNat]
+  change castF (parameterReduced t r)=0
+  rw [parameterReduced,map_add,map_add,map_mul,map_mul]
+  change (4:F)+68*((parameterReducedG t r ⟨8,1⟩).re:F)+
+    2*((mul ⟨4,1⟩ (parameterReducedG t r ⟨-4,7⟩)).re:F)=0
   linear_combination hcast-34*hRe ⟨8,1⟩-hReB
 
 
@@ -4463,11 +4476,11 @@ theorem teich_norm_exponent_bound (p e D N : ℕ)
   have H : (330000:ℕ)^D < (3^12)^D := by
     exact Nat.pow_lt_pow_left (by decide) (by omega)
   have J : (3^12)^D≤(p^12)^D := by gcongr
-  rw [← pow_mul,← pow_mul] at J
   have K : (330000:ℕ)^D < p^(12*D) := by
     calc
       _ < (3^12)^D := H
-      _ ≤ _ := by rw [← pow_mul]; exact J
+      _ ≤ (p^12)^D := J
+      _ = _ := by rw [pow_mul]
   by_contra he
   have P : p^(12*D)≤p^e := by gcongr <;> omega
   exact (not_lt_of_ge (P.trans (hlo.trans hhi))) K
