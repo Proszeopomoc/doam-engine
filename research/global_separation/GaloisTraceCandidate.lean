@@ -3867,9 +3867,10 @@ theorem descent_prime_divides_reduced (p t : ℕ) (hp : Nat.Prime p)
   refine ⟨r,(CharP.intCast_eq_zero_iff F p _).mp ?_⟩
   change castF (parameterReduced t r)=0
   rw [parameterReduced,map_add,map_add,map_mul,map_mul]
-  change (4:F)+68*((parameterReducedG t r ⟨8,1⟩).re:F)+
-    2*((mul ⟨4,1⟩ (parameterReducedG t r ⟨-4,7⟩)).re:F)=0
-  linear_combination hcast-34*hRe ⟨8,1⟩-hReB
+  have H : (4:F)+68*((parameterReducedG t r ⟨8,1⟩).re:F)+
+      2*((mul ⟨4,1⟩ (parameterReducedG t r ⟨-4,7⟩)).re:F)=0 := by
+    linear_combination hcast-34*hRe ⟨8,1⟩-hReB
+  simpa [castF] using H
 
 
 theorem descent_reduced_mod65 (t : ℕ) (ht : 1≤t) (r : Bool) :
@@ -4074,9 +4075,10 @@ theorem descent_primepower_divides_reduced (p e t : ℕ) (hp : Nat.Prime p) (he 
   refine ⟨r,(CharP.intCast_eq_zero_iff F p _).mp ?_⟩
   change castF (parameterReduced t r)=0
   rw [parameterReduced,map_add,map_add,map_mul,map_mul]
-  change (4:F)+68*((parameterReducedG t r ⟨8,1⟩).re:F)+
-    2*((mul ⟨4,1⟩ (parameterReducedG t r ⟨-4,7⟩)).re:F)=0
-  linear_combination hcast-34*hRe ⟨8,1⟩-hReB
+  have H : (4:F)+68*((parameterReducedG t r ⟨8,1⟩).re:F)+
+      2*((mul ⟨4,1⟩ (parameterReducedG t r ⟨-4,7⟩)).re:F)=0 := by
+    linear_combination hcast-34*hRe ⟨8,1⟩-hReB
+  simpa [castF] using H
 
 
 theorem descent_primepower_cofactor_bound (p e t : ℕ)
