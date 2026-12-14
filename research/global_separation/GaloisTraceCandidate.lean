@@ -2518,11 +2518,13 @@ theorem hard_interp_lipschitz_zero
   have hmem : x ∈ (Ideal.span {(7:ℤ_[7])^m} : Ideal ℤ_[7]) := by
     apply (PadicInt.norm_le_pow_iff_mem_span_pow x m).mp
     rw [hn]
+    norm_num
   obtain ⟨b,hb⟩ := Ideal.mem_span_singleton.mp hmem
   have hnormb := interp_near_one q hq' _ hf b
   have he : principalInterp q x = (principalInterp q b)^(7^m) := by
-    rw [hb,← Nat.cast_pow]
-    exact interp_mul_nat q _ hf (7^m) b
+    rw [hb]
+    have H := interp_mul_nat q _ hf (7^m) b
+    simpa only [Nat.cast_pow,Nat.cast_ofNat] using H
   have h7b : ‖principalInterp q b-1‖ ≤ (1:ℝ)/7 := hnormb.trans hq
   rw [he,hn,zpow_neg,zpow_natCast,← inv_pow]
   calc
@@ -2596,10 +2598,16 @@ local instance hardC7BoundedSMul : IsBoundedSMul ℤ_[7] ℂ_[7] := by
 theorem hard_C7_exists_i : ∃ i : ℂ_[7], i^2 = -1 :=
   IsAlgClosed.exists_pow_nat_eq (-1:ℂ_[7]) (by decide)
 
+-- Pin both scalar-action instances explicitly; C7 is an abbreviation
+-- of a completion and instance search can otherwise choose another path.
+noncomputable def hardC7F (i : ℂ_[7]) (α : ℤ_[7]) : ℂ_[7] :=
+  @hardMahlerF ℂ_[7] inferInstance inferInstance hardC7Z7Algebra hardC7BoundedSMul i α
+
 theorem hard_C7_rational_zero_exists_iff (i : ℂ_[7]) (hi : i^2 = -1) :
-    (∃ α : ℤ_[7], hardMahlerF i α=0 ∧ ∃ q : ℚ, (q:ℚ_[7])=(α:ℚ_[7])) ↔
+    (∃ α : ℤ_[7], hardC7F i α=0 ∧ ∃ q : ℚ, (q:ℚ_[7])=(α:ℚ_[7])) ↔
       ∃ n : ℕ, GlobalSeparation.hard n=0 :=
-  hard_rational_zero_exists_iff i hi
+  @hard_rational_zero_exists_iff ℂ_[7] inferInstance inferInstance inferInstance
+    hardC7Z7Algebra hardC7BoundedSMul inferInstance inferInstance inferInstance i hi
 
 end DOAMGalois
 #print axioms DOAMGalois.hard_ultra_sum_le
@@ -2677,7 +2685,7 @@ theorem hard_T_range
     intro a b
     simpa [dist_eq_norm] using hard_T_value_lipschitz i hi a b
   refine PadicInt.denseRange_natCast.induction_on x ?_ ?_
-  · exact (hard_embed_isometry (L:=L)).isClosed_range.preimage hLip.continuous
+  · exact (hard_embed_isometry (L:=L)).isClosedEmbedding.isClosed_range.preimage hLip.continuous
   · intro k
     let δ : ℤ_[7] := (48:ℤ_[7]).inv
     have hδ : (48:ℤ_[7])*δ=1 :=
@@ -2783,22 +2791,23 @@ end DOAMGalois
 
 namespace DOAMGalois
 local instance : Fact (Nat.Prime 7) := ⟨by decide⟩
-attribute [local instance] hardC7Z7Algebra hardC7BoundedSMul
-
 theorem hard_C7_exists_unique_zero (i : ℂ_[7]) (hi : i^2 = -1) :
-    ∃! α : ℤ_[7], hardMahlerF i α=0 :=
-  hard_mahler_exists_unique_zero i hi
+    ∃! α : ℤ_[7], hardC7F i α=0 :=
+  @hard_mahler_exists_unique_zero ℂ_[7] inferInstance inferInstance inferInstance
+    hardC7Z7Algebra hardC7BoundedSMul inferInstance inferInstance i hi
 
 -- Fully instantiated version: no abstract field or root assumptions.
 theorem hard_C7_concrete_reduction :
     ∃ i : ℂ_[7], i^2 = -1 ∧
-      ∃ α : ℤ_[7], hardMahlerF i α=0 ∧
-        (∀ β : ℤ_[7], hardMahlerF i β=0 → β=α) ∧
+      ∃ α : ℤ_[7], hardC7F i α=0 ∧
+        (∀ β : ℤ_[7], hardC7F i β=0 → β=α) ∧
         ((¬ ∃ q : ℚ, (q:ℚ_[7])=(α:ℚ_[7])) ↔
           ∀ n : ℕ, GlobalSeparation.hard n ≠ 0) := by
   obtain ⟨i,hi⟩ := hard_C7_exists_i
   obtain ⟨α,hα,hu⟩ := hard_C7_exists_unique_zero i hi
-  exact ⟨i,hi,α,hα,hu,hard_unique_zero_irrational_iff i hi α hα⟩
+  exact ⟨i,hi,α,hα,hu,@hard_unique_zero_irrational_iff ℂ_[7]
+    inferInstance inferInstance inferInstance hardC7Z7Algebra hardC7BoundedSMul
+    inferInstance inferInstance inferInstance i hi α hα⟩
 
 end DOAMGalois
 #print axioms DOAMGalois.hard_C7_exists_unique_zero
