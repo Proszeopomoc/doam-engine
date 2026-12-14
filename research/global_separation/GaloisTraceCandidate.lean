@@ -3010,7 +3010,7 @@ def contactW13 (k : ℕ) : G :=
   mul (den (gp U (2*k))) (gp V (2*k))
 
 def contactS13 (k : ℕ) : G :=
-  add ⟨2*(k:ℤ),0⟩ (GlobalSeparation.conj (contactW13 k))
+  GlobalSeparation.add ⟨2*(k:ℤ),0⟩ (GlobalSeparation.conj (contactW13 k))
 
 theorem contact13_norm_identity (k : ℕ) :
     GlobalSeparation.norm (contactS13 k) =
@@ -3083,6 +3083,7 @@ theorem contact13_arch_margin (k : ℕ) (hk : 26≤k) :
   have hg : 160*(130:ℤ)^k < (169:ℤ)^k := by
     obtain ⟨j,hj⟩ : ∃ j : ℕ, k=26+j := ⟨k-26,by omega⟩
     rw [hj]
+    clear hj
     induction j with
     | zero => norm_num
     | succ j ih =>
