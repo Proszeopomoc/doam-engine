@@ -1459,3 +1459,21 @@ Not transcendence or global separation. Universal angular CI
 repair; norm seed evaluation and Bezout reported standard axioms.
 Repair 8212103 pending strict CI. Integrated finite support
 49368966448 final step pending. No new full proof claimed.
+
+
+## Toric height bridge and accepted universal audits
+
+Universal angular 7/7 strict PASS, CI 49375508317, job 151959599563.
+Integrated 997-smooth closure 9/9 compiler-trusted PASS, CI
+49368966448 job 151936273845; Galois 183/183 PASS. See
+TORIC_HEIGHT_TARGET.md. Both embeddings mod13 exclude every
+proper nonempty vanishing subsum at a zero. Six Lean candidates,
+CI 49378129425. Actual five-term point satisfies t1*t2=68*t3*t4,
+so the log pair is P1 x P1, four ruling lines plus (1,1) graph
+G=(x+1)y+x+68. K+D=O(1,1), h=n/2*log65+log68, truncated
+contact <=log n. Geometric exceptional curves identified,
+not the arbitrary arithmetic cut. Goel Thm6.3 revised Dec14
+is a direct match and promises effective constants; no numerical
+constant or external theorem formalized here. Both constants
+<=2^37750 would suffice against archive. Next task explicit
+Vojta encoding/height bound. No claim of global proof.

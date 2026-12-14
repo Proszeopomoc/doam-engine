@@ -1,0 +1,55 @@
+{
+  "archive_floor_exponent": 37767,
+  "boundary_bidegree": [
+    3,
+    3
+  ],
+  "boundary_bilinear_determinant": 67,
+  "gaussian_norms": [
+    65,
+    65,
+    5,
+    13,
+    17
+  ],
+  "joint_zero_masks": [
+    [
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      1,
+      1,
+      1,
+      1,
+      1
+    ]
+  ],
+  "log_canonical_bidegree": [
+    1,
+    1
+  ],
+  "mask_count": 32,
+  "projection_rows": [
+    [
+      6,
+      0,
+      11,
+      9,
+      0
+    ],
+    [
+      6,
+      11,
+      0,
+      0,
+      9
+    ]
+  ],
+  "quadric_factor": 68,
+  "scope": "Exact finite algebraic checks; height theorem and numerical constant still needed.",
+  "sufficient_constant_exponent": 37750
+}
