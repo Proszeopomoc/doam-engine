@@ -1362,3 +1362,24 @@ Repair 8aa7122, new integrated CI 49362415766 pending.
 TeichMannArithmetic.lean: six independent finite arithmetic
 checks, separate strict CI candidate. No extra axiom or full
 Mann formalization claimed. Exact scripts and hashes saved.
+
+
+## Generalized angular Fermat quotient and 10000-smooth restriction
+
+Independent Mann arithmetic CI 49364357207 job 151919827929:
+6/6 strict PASS. New mathematical all-phase result in
+GLOBAL_ANGULAR_FERMAT.md: normalize a=A^48/65^24,b=B^48/65^24;
+D is scalar angular torsion sum /4 and Rt is scalar torsion scale.
+At a zero e=v_p(j)=v_p(D^(p-1)-1), j=-(D^(p-1)-1)/12
+mod p^(e+1). No uniform p-bound; D varies with angular phase.
+Exact normalized phase enumeration O(p) table steps instead of
+product period, 1061 primes up to 10000, 73247 classes, 13 e=2.
+Independent full coverage replay agrees; 135 full-period brute
+checks agree. Ascending forced-prime propagation leaves 480 large
+primes. All primes <=10000: caps 701/525/3 for e=0/1/2;
+cap2 263,3659,5387. Smooth parameter/index products 6320/6325
+bits below archive floor. Excludes 10000-smooth parameters
+mathematically with exact certificates and archive; not yet Lean.
+New arithmetic lemma angular10000_bit_budget pending CI.
+No global nonvanishing claim. Integrated 997-smooth CI
+49362415766 pending at this checkpoint. Exact code and hashes saved.
