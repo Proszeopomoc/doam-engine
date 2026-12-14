@@ -1,0 +1,78 @@
+name: Toric bilinear escape (strict kernel audit)
+on:
+  workflow_dispatch:
+  push:
+    branches: ['research/global-separation']
+    paths:
+      - 'research/global_separation/ToricBilinearEscape.lean'
+      - '.github/workflows/toric-cut.yml'
+      - 'LiftingCore.lean'
+      - 'research/global_separation/ArchiveCRTCore.lean'
+      - 'research/global_separation/PrimeLiftCore.lean'
+      - 'research/global_separation/GlobalSeparation.lean'
+      - 'research/global_separation/UpperRoutesCore.lean'
+      - 'research/global_separation/ConditionalUpperCore.lean'
+      - 'research/global_separation/EffectiveABCOrbitCore.lean'
+      - 'research/global_separation/HardABCBridge.lean'
+      - 'research/global_separation/GaussianUpperCore.lean'
+      - 'research/global_separation/ExceptionalCore.lean'
+      - 'research/global_separation/PolynomialEscapeCore.lean'
+      - 'research/global_separation/FinitePrefixCore.lean'
+      - 'research/global_separation/FastModCore.lean'
+      - 'research/global_separation/JointAxisCore.lean'
+      - 'research/global_separation/NeighborAxisCore.lean'
+permissions:
+  contents: read
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - name: Fetch pinned Lean
+        run: |
+          set -euxo pipefail
+          curl --fail --location --retry 3 https://github.com/leanprover/lean4/releases/download/v4.34.1/lean-4.34.1-linux.tar.zst -o "$RUNNER_TEMP/lean.tar.zst"
+          tar --zstd -xf "$RUNNER_TEMP/lean.tar.zst" -C "$RUNNER_TEMP"
+          echo "$RUNNER_TEMP/lean-4.34.1-linux/bin" >> "$GITHUB_PATH"
+      - name: Compile existing exact dependencies
+        run: |
+          set -euo pipefail
+          mkdir "$RUNNER_TEMP/bridge"
+          cp LiftingCore.lean "$RUNNER_TEMP/bridge/"
+          cp research/global_separation/{GlobalSeparation,UpperRoutesCore,ConditionalUpperCore,EffectiveABCOrbitCore,HardABCBridge,GaussianUpperCore,ExceptionalCore,PolynomialEscapeCore,FinitePrefixCore,FastModCore,PrimeLiftCore,JointAxisCore,NeighborAxisCore,ArchiveCRTCore,ToricBilinearEscape}.lean "$RUNNER_TEMP/bridge/"
+          cd "$RUNNER_TEMP/bridge"
+          export LEAN_PATH=.
+          for m in LiftingCore GlobalSeparation UpperRoutesCore ConditionalUpperCore EffectiveABCOrbitCore HardABCBridge GaussianUpperCore ExceptionalCore PolynomialEscapeCore FinitePrefixCore FastModCore PrimeLiftCore JointAxisCore NeighborAxisCore ArchiveCRTCore; do
+            lean -o "$m.olean" "$m.lean" | tee "$m.log"
+            if grep -F sorryAx "$m.log"; then exit 1; fi
+          done
+      - name: Compile angular bridge and audit axioms
+        run: |
+          set -euo pipefail
+          cd "$RUNNER_TEMP/bridge"
+          LEAN_PATH=. lean ToricBilinearEscape.lean | tee angular.check.log
+          if grep -F sorryAx angular.check.log; then exit 1; fi
+          python3 - <<'PY'
+          import re
+          from pathlib import Path
+          source=Path('ToricBilinearEscape.lean').read_text()
+          log=Path('angular.check.log').read_text()
+          declared={'DOAMToricCut.'+x for x in re.findall(r'^theorem\s+(\w+)',source,re.M)}
+          requested=set(re.findall(r'^#print axioms\s+(\S+)',source,re.M))
+          reports=re.findall(r"'([^']+)' depends on axioms: \[([^\]]*)\]",log)
+          free=set(re.findall(r"'([^']+)' does not depend on any axioms",log))
+          reported={n for n,_ in reports}|free
+          assert declared==requested==reported,(declared,requested,reported)
+          assert len(reports)+len(free)==len(declared)
+          for n,axs in reports:
+              assert {x.strip() for x in axs.split(',') if x.strip()} <= {'propext','Classical.choice','Quot.sound'},(n,axs)
+          print(f'EXPLICIT TORIC CUT AUDIT: {len(declared)} / {len(declared)} PASS')
+          PY
+      - name: Archive Lean output
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: toric-cut-check
+          path: ${{ runner.temp }}/bridge/*.log
+          if-no-files-found: ignore
