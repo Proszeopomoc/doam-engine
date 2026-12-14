@@ -54,7 +54,11 @@ abbrev PhaseData (p : ℕ) : Prop :=
 -- Compiler-trusted finite computation ONLY; no analytical hypothesis.
 theorem finite_phase_data :
     ∀ p : Fin 998, Nat.Prime p.val → p.val≠2 → p.val≠5 →
-      p.val≠13 → p.val≠263 → PhaseData p.val := by native_decide
+      p.val≠13 → p.val≠263 → PhaseData p.val := by
+  letI (p : ℕ) : Decidable (PhaseData p) := by
+    unfold PhaseData
+    infer_instance
+  native_decide
 
 -- This finite check relates the cap table to the explicit, already
 -- kernel-audited product. It does not factor an unknown j.
