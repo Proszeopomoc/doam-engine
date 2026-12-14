@@ -1416,3 +1416,20 @@ angular seed, Fermat seed and Bezout witness. Do not equate exact
 depth with an upper bound on that depth. Next formal task is to
 discharge these premises uniformly for prime p>997 via the
 existing Galois/Frobenius lemmas. Global separation remains open.
+
+
+## Review of order/reciprocity suggestions
+
+See ORDER_SUGGESTION_AUDIT.md. Coprimality gives d|48*p^e*t iff
+ d|48*t, not a contradiction. Explicit local witness p=10007,
+j=11426053302681203335, u(4+48*j)=0 mod p^2, three gates met,
+no forbidden small factors, theta order139, theta^(48*j)=(3992,7851).
+Not an actual zero. Candidate kernel certificates and order
+cancellation in 8d57fdc, CI 49370969873 pending. All 13 raw e=2
+classes in prior range inert; not a universal bound. New exact
+quadratic sign identities for h,k,theta in norm-one group H;
+S|H/gcd(H,24), strengthened to H/gcd(H,48) when (65|p)=1.
+Confirmed across existing 1061 primes; general formalization open.
+For m=j/5, Jacobi signs (5|m)=-1,(13|m)=1,(-1|m)=-1.
+Zsigmondy gives no link to divisors of j without additional proof.
+No global nonvanishing or weakened audit claim.
