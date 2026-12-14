@@ -3850,12 +3850,16 @@ theorem descent_prime_divides_reduced (p t : ℕ) (hp : Nat.Prime p)
       rw [descent_eval_mul (-i) hi',descent_eval_mul (-i) hi',H2]
     simp only [hardEvalG] at M1 M2
     linear_combination M1+M2
-  have hcast := congrArg (fun x : ℤ => (x:F)) hz
-  simp only [hard,Int.cast_add,Int.cast_mul,Int.cast_natCast,Int.cast_ofNat,
-    Int.cast_zero,Nat.cast_add,Nat.cast_mul,Nat.cast_ofNat] at hcast
   have hp0 : (p:F)=0 := CharP.cast_eq_zero F p
-  rw [hp0] at hcast
-  simp only [mul_zero,zero_mul,add_zero] at hcast
+  have hncast : (((4+48*(p*t):ℕ):ℤ):F)=4 := by
+    rw [Int.cast_natCast,Nat.cast_add,Nat.cast_mul,Nat.cast_mul,hp0]
+    simp
+  have hcast : (4:F)+68*((gp ⟨8,1⟩ (4+48*(p*t))).re:F)+
+      2*((mul ⟨4,1⟩ (gp ⟨-4,7⟩ (4+48*(p*t)))).re:F)=0 := by
+    have H := congrArg (fun x : ℤ => (x:F)) hz
+    change ((((4+48*(p*t):ℕ):ℤ)+68*(gp ⟨8,1⟩ (4+48*(p*t))).re+
+      2*(mul ⟨4,1⟩ (gp ⟨-4,7⟩ (4+48*(p*t)))).re:ℤ):F)=0 at H
+    simpa only [Int.cast_add,Int.cast_mul,hncast,Int.cast_ofNat] using H
   refine ⟨r,(CharP.intCast_eq_zero_iff F p _).mp ?_⟩
   simp only [parameterReduced,Int.cast_add,Int.cast_mul,Int.cast_ofNat]
   linear_combination hcast-34*hRe ⟨8,1⟩-hReB
@@ -4046,12 +4050,16 @@ theorem descent_primepower_divides_reduced (p e t : ℕ) (hp : Nat.Prime p) (he 
       rw [descent_eval_mul (-i) hi',descent_eval_mul (-i) hi',H2]
     simp only [hardEvalG] at M1 M2
     linear_combination M1+M2
-  have hcast := congrArg (fun x : ℤ => (x:F)) hz
-  simp only [hard,Int.cast_add,Int.cast_mul,Int.cast_natCast,Int.cast_ofNat,
-    Int.cast_zero,Nat.cast_add,Nat.cast_mul,Nat.cast_ofNat,Nat.cast_pow] at hcast
   have hp0 : (p:F)=0 := CharP.cast_eq_zero F p
-  rw [hp0,zero_pow (Nat.ne_of_gt he)] at hcast
-  simp only [mul_zero,zero_mul,add_zero] at hcast
+  have hncast : (((4+48*(p^e*t):ℕ):ℤ):F)=4 := by
+    rw [Int.cast_natCast,Nat.cast_add,Nat.cast_mul,Nat.cast_mul,Nat.cast_pow,hp0,zero_pow (Nat.ne_of_gt he)]
+    simp
+  have hcast : (4:F)+68*((gp ⟨8,1⟩ (4+48*(p^e*t))).re:F)+
+      2*((mul ⟨4,1⟩ (gp ⟨-4,7⟩ (4+48*(p^e*t)))).re:F)=0 := by
+    have H := congrArg (fun x : ℤ => (x:F)) hz
+    change ((((4+48*(p^e*t):ℕ):ℤ)+68*(gp ⟨8,1⟩ (4+48*(p^e*t))).re+
+      2*(mul ⟨4,1⟩ (gp ⟨-4,7⟩ (4+48*(p^e*t)))).re:ℤ):F)=0 at H
+    simpa only [Int.cast_add,Int.cast_mul,hncast,Int.cast_ofNat] using H
   refine ⟨r,(CharP.intCast_eq_zero_iff F p _).mp ?_⟩
   simp only [parameterReduced,Int.cast_add,Int.cast_mul,Int.cast_ofNat]
   linear_combination hcast-34*hRe ⟨8,1⟩-hReB
