@@ -115,10 +115,10 @@ theorem directed_pair_bounds (k : Nat) (swap reverseU reverseV : Bool) :
   let b := orient reverseV (gp V (2*k))
   have ha : norm a=(5:Int)^(2*k) := by
     dsimp [a]
-    cases reverseU <;> simp [orient,reflection_norm,norm_gp,U,norm]
+    cases reverseU <;> simp only [orient, Bool.false_eq_true, if_false, if_true, reflection_norm, norm_gp] <;> rw [show norm U = (5:Int) by decide]
   have hb : norm b=(13:Int)^(2*k) := by
     dsimp [b]
-    cases reverseV <;> simp [orient,reflection_norm,norm_gp,V,norm]
+    cases reverseV <;> simp only [orient, Bool.false_eq_true, if_false, if_true, reflection_norm, norm_gp] <;> rw [show norm V = (13:Int) by decide]
   have ha0 : 0≤norm a := by
     rw [ha]
     exact Int.pow_nonneg (by decide)
