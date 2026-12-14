@@ -2882,3 +2882,46 @@ end DOAMGalois
 #print axioms DOAMGalois.hard_C7_concrete_reduction
 
 #print axioms DOAMGalois.hard_rational_root_orbital_target
+
+
+namespace DOAMGalois
+
+-- Shared precision for the exact proposed radices and the minimal example.
+theorem shared_radix_valuation (p q : ℕ)
+    (hp : p=5 ∨ p=7 ∨ p=13)
+    (hq : q=455 ∨ q=12^12-1 ∨ q=60*(60^12-1)) :
+    padicValNat p q=1 := by
+  have hp' : p.Prime := by
+    rcases hp with rfl|rfl|rfl <;> decide
+  letI : Fact p.Prime := ⟨hp'⟩
+  have hq0 : q≠0 := by
+    rcases hq with rfl|rfl|rfl <;> decide
+  have hd : p^1 ∣ q := by
+    rcases hp with rfl|rfl|rfl <;>
+      rcases hq with rfl|rfl|rfl <;> decide
+  have hn : ¬ p^2 ∣ q := by
+    rcases hp with rfl|rfl|rfl <;>
+      rcases hq with rfl|rfl|rfl <;> decide
+  have L := (padicValNat_dvd_iff_le hq0).mp hd
+  have H : ¬ 2≤padicValNat p q := by
+    intro h
+    exact hn ((padicValNat_dvd_iff_le hq0).mpr h)
+  omega
+
+-- Integer exponents include the inverse direction. This synchronizes
+-- valuations of the rational scale, not the roots of different interpolations.
+theorem shared_radix_signed_precision (p q : ℕ) (k : ℤ)
+    (hp : p=5 ∨ p=7 ∨ p=13)
+    (hq : q=455 ∨ q=12^12-1 ∨ q=60*(60^12-1)) :
+    padicValRat p ((q:ℚ)^k)=k := by
+  have hp' : p.Prime := by
+    rcases hp with rfl|rfl|rfl <;> decide
+  letI : Fact p.Prime := ⟨hp'⟩
+  have h : padicValRat p (q:ℚ)=1 := by
+    rw [padicValRat.of_nat, shared_radix_valuation p q hp hq]
+    rfl
+  rw [padicValRat.zpow,h,mul_one]
+
+end DOAMGalois
+#print axioms DOAMGalois.shared_radix_valuation
+#print axioms DOAMGalois.shared_radix_signed_precision
