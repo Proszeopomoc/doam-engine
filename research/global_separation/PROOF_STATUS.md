@@ -1019,3 +1019,99 @@ no proof of irrationality. Next genuinely useful step needs
 control of the exponent e (not merely p) or a simultaneous
 restriction for multiple distinct prime factors. Do not count
 the current prime-power reduction as an all-index exclusion.
+
+
+## Teichmuller correction and effective prime-multiplicity bound
+
+The owner's Gemini quotation distinguishes residue Frobenius and
+higher p-adic precision. Correct interpretation (see also FLINT
+documentation https://flintlib.org/doc/algorithms/p-adic/frobenius.html
+and Mathlib.RingTheory.Teichmuller):
+- On the unramified quadratic extension of Q_7 the actual arithmetic
+  Frobenius is conjugation, an automorphism at ALL precisions.
+  The power map x -> x^7 agrees with it only modulo 7 in general.
+- The limit x^(7^(2e)) is the Teichmuller component of a unit, not
+  the whole unit and not recovery of the original automorphism.
+  The principal-unit component is discarded by this limit.
+- At precision 7^k the unit GROUP ORDER is 48*49^(k-1);
+  the group EXPONENT is 48*7^(k-1), not its cardinality.
+  Individual periods can be smaller.
+- Our earlier verified rational-root gate n=100 mod336 implies
+  j=2 mod7. Thus 7 itself cannot divide an integral Mahler root.
+  We need a prime-power argument at arbitrary possible p, not
+  specifically a higher power of 7.
+
+Mathematical effective argument (new in this project; full analytic
+and number-field norm formalization is NOT yet in Lean):
+Suppose j=p^e*t, e=v_p(j)>=1, p odd, p not in {5,13}, p does
+not divide t, n=4+48*j, and u(n)=0. Work in an unramified quadratic
+p-adic field containing i, even if p splits. All four characteristic
+roots lambda are units there. Write lambda=omega(lambda)*<lambda>,
+where omega(lambda)^(p^2-1)=1 and <lambda> in 1+p*O.
+Let C be 4 plus the four terms c_lambda*lambda^4*
+omega(lambda)^(48*p^e*t). Then
+  u(n)=C+48*p^e*t+E,
+  v_p(E)>=e+v_p(48*t)+1.
+The latter follows by the principal-unit binomial lifting (LTE):
+<lambda>^(48*p^e*t)-1 is divisible by p^(e+v_p(48*t)+1).
+At a zero, C cannot vanish because the linear term has valuation
+exactly e+v_p(48*t), strictly below that of E. Moreover
+  v_p(C)=e+v_p(48*t)>=e.
+The element C is an algebraic integer in Q(zeta_(p^2-1)); i belongs
+to that field for odd p. Every complex conjugate has absolute value
+at most 4+(68+2*sqrt(17))*65^2 < 330000.
+For D=phi(p^2-1)<=p^2-1, the nonzero rational integer field norm
+satisfies
+  p^e <= abs(Norm(C)) <= 330000^D < p^(12*D)
+because p>=3 and 3^12=531441. To justify the first inequality,
+embed all conjugates into the unramified quadratic p-adic field
+(all (p^2-1)-th roots of unity are there); their valuations are
+nonnegative, and the selected conjugate has valuation >=e.
+Hence the unconditional mathematical necessary restriction is
+  e < 12*phi(p^2-1) <= 12*(p^2-1).
+This bounds e for a given p, and combined with the previous
+p<=82*65^(2+24*t) bounds all indices with a bounded prime-power
+cofactor t, although the resulting numerical bound is very large.
+It does not bound t globally or prove irrationality.
+
+Concrete exact phase certificates instead of assuming the analytic
+bound. For p odd, p not in {5,13}, put q=p-1 for split p and
+q=p^2-1 for inert p; phase length L=q/gcd(q,48).
+Using precision p^8 and iterated p^(16) powers of the unit bases,
+enumerated all 8936 phases for 43 primes from 3 to199, excluding
+5,13. No unresolved contact at precision p^8. For p=3 account
+for v3(48)=1. Every such p has e<=1 if it divides j.
+Independently checked the same result directly, using modular
+periods of the ORIGINAL recurrence: 17354 phase checks, including
+the p and p^2 tables. This bypasses the analytic construction.
+24 primes cannot divide j at all:
+3,7,11,17,23,29,37,41,47,53,61,71,73,79,89,97,101,109,113,
+137,173,181,193,197.
+For the remaining 19 primes, p^2 cannot divide j:
+19,31,43,59,67,83,103,107,127,131,139,149,151,157,163,167,
+179,191,199.
+The mandatory p=5 has e=1 by hard_zero_parameter_v5;
+13 is excluded by j=45 mod65. This is not a classification of
+all prime divisors. These finite exact checks are uniform in
+the index because the entire phase period is checked.
+
+Lean repair status:
+CI 49335833911 failed on the characteristic-p casts in the two
+prime/primepower divisibility proofs. The other new statements
+including hard_zero_parameter_mod25 and hard_zero_parameter_v5
+printed standard axioms only. CI 49337721547 also failed on casts.
+Latest fix uses explicit Int.castRingHom F for the readouts.
+Added teich_fast_readout_correct, teich_phase_certificate,
+teich_small_prime_exclusions, teich_small_prime_square_exclusions,
+teich_norm_exponent_bound, with 43 private phase checks used by
+the aggregate declarations. Uses existing FastModCore; added that
+dependency to galois-bridge.yml without changing strict audit.
+Commits c9109ae50adde6299afeaf90c1a33a551459dbfd (dependency),
+7c5ff456e309a6a056baf75e26503a5c75ebb0b3 (certificates),
+007c9b30bbcb11468fb0002477c9e5dfe9056678 (cast repair),
+source blob 16e90fcbce4c5b62c1e97f6ad0a3587845ce99f5.
+The norm adapter only proves the arithmetic implication from
+the explicit norm inequalities; the general Teichmuller expansion
+and number-field norm construction remain to be formalized.
+Latest strict CI must complete before accepting new certificates.
+Last full successful baseline is 156/156. No global proof claimed.
