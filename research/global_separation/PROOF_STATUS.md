@@ -1286,3 +1286,21 @@ The subsequent 183-theorem audit (run 49347165598, source
 at the time of this check, in the Galois lemma/axiom step.
 Separate DOAM checks 49347165724: both Python and Lean jobs success.
 No global proof or full prime-cap formalization claimed.
+
+
+## Verified baseline advances to 183/183
+
+CI 49347165598 job 151858102178, source 2d1366f, strict
+183/183 PASS. All five additional bit-budget/phase-link lemmas pass.
+
+## Global phase-order envelope and smooth-support closure
+
+See GLOBAL_PHASE_ORDER.md. Exact norm computation: 2025 cases,
+398 distinct nonzero norms, LCM 36102 bits. Initial and joint
+index envelopes 36844 and 36534 bits when all prime divisors
+above 997 have phase order <=9. The global norm implication is
+mathematical and not yet Lean-formalized. TeichSmoothClosure.lean
+and separate teich-smooth.yml are candidates for integrated
+smooth-support closure and arithmetic envelope, with explicit
+compiler-trusted finite certificates. Pending audit. Original
+strict audit unchanged. No global proof claimed.

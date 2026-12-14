@@ -1,0 +1,179 @@
+name: Teichmuller finite-support closure (explicit native certificates)
+on:
+  workflow_dispatch:
+  push:
+    branches: ['research/global-separation']
+    paths:
+      - 'research/global_separation/TeichSmoothClosure.lean'
+      - 'research/global_separation/GaloisTraceCandidate.lean'
+      - 'research/global_separation/ConcreteArchiveNative.lean'
+      - 'research/global_separation/ConcreteBridgeCore.lean'
+      - 'research/global_separation/ArchiveBoundCore.lean'
+      - 'research/global_separation/ArchiveCRTCore.lean'
+      - 'research/global_separation/PrimeLiftCore.lean'
+      - 'research/global_separation/JointAxisCore.lean'
+      - 'research/global_separation/NeighborAxisCore.lean'
+      - 'LiftingCore.lean'
+      - '.github/workflows/teich-smooth.yml'
+      - 'research/global_separation/GlobalSeparation.lean'
+      - 'research/global_separation/UpperRoutesCore.lean'
+      - 'research/global_separation/ConditionalUpperCore.lean'
+      - 'research/global_separation/EffectiveABCOrbitCore.lean'
+      - 'research/global_separation/HardABCBridge.lean'
+      - 'research/global_separation/FinitePrefixCore.lean'
+      - 'research/global_separation/FastModCore.lean'
+permissions:
+  contents: read
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+      - name: Fetch pinned Lean
+        run: |
+          set -euxo pipefail
+          curl --fail --location --retry 3 https://github.com/leanprover/lean4/releases/download/v4.34.1/lean-4.34.1-linux.tar.zst -o "$RUNNER_TEMP/lean.tar.zst"
+          tar --zstd -xf "$RUNNER_TEMP/lean.tar.zst" -C "$RUNNER_TEMP"
+          echo "$RUNNER_TEMP/lean-4.34.1-linux/bin" >> "$GITHUB_PATH"
+      - name: Prepare Mathlib project
+        run: |
+          set -euxo pipefail
+          mkdir "$RUNNER_TEMP/galois"
+          cd "$RUNNER_TEMP/galois"
+          cat > lakefile.toml <<'EOF'
+          name = "DOAMGalois"
+          version = "0.1.0"
+          [[require]]
+          name = "mathlib"
+          git = "https://github.com/leanprover-community/mathlib4.git"
+          rev = "d13f23b723b8a846827a245b89c10fc7d3f11612"
+          EOF
+          printf '%s\n' 'leanprover/lean4:v4.34.1' > lean-toolchain
+          cp "$GITHUB_WORKSPACE/research/global_separation/GaloisTraceCandidate.lean" .
+          cp "$GITHUB_WORKSPACE/research/global_separation/TeichSmoothClosure.lean" .
+          cp "$GITHUB_WORKSPACE/LiftingCore.lean" .
+          for module in PrimeLiftCore JointAxisCore NeighborAxisCore ArchiveCRTCore ArchiveBoundCore ConcreteBridgeCore ConcreteArchiveNative; do
+            cp "$GITHUB_WORKSPACE/research/global_separation/$module.lean" .
+          done
+          for module in GlobalSeparation UpperRoutesCore ConditionalUpperCore EffectiveABCOrbitCore HardABCBridge FinitePrefixCore FastModCore; do
+            cp "$GITHUB_WORKSPACE/research/global_separation/$module.lean" .
+          done
+          lake update
+          test "$(git -C .lake/packages/mathlib rev-parse HEAD)" = d13f23b723b8a846827a245b89c10fc7d3f11612
+      - name: Fetch required Mathlib cache
+        working-directory: ${{ runner.temp }}/galois
+        run: |
+          lake exe cache get Mathlib.RingTheory.Trace.Basic Mathlib.Analysis.Complex.Basic Mathlib.NumberTheory.Padics.PadicVal.Basic Mathlib.Tactic Mathlib.NumberTheory.Cyclotomic.Basic Mathlib.Analysis.Complex.Polynomial.Basic Mathlib.NumberTheory.Padics.MahlerBasis Mathlib.FieldTheory.AlgebraicClosure Mathlib.NumberTheory.Padics.Complex Mathlib.Topology.MetricSpace.Contracting Mathlib.Data.Nat.Factorization.Basic
+      - name: Compile original sequence and modular certificates
+        working-directory: ${{ runner.temp }}/galois
+        run: |
+          set -euo pipefail
+          for module in GlobalSeparation UpperRoutesCore ConditionalUpperCore EffectiveABCOrbitCore HardABCBridge FinitePrefixCore FastModCore; do
+            lake env env LEAN_PATH=".:$(lake env printenv LEAN_PATH)" lean -o "$module.olean" "$module.lean" | tee "$module.check.log"
+            if grep -F sorryAx "$module.check.log"; then exit 1; fi
+          done
+      - name: Check Galois lemmas and axioms
+        working-directory: ${{ runner.temp }}/galois
+        run: |
+          set -euo pipefail
+          lake env env LEAN_PATH=".:$(lake env printenv LEAN_PATH)" lean -o GaloisTraceCandidate.olean GaloisTraceCandidate.lean | tee galois.check.log
+          if grep -F sorryAx galois.check.log; then exit 1; fi
+          grep -F 'DOAMGalois.abelian_norm_denominator' galois.check.log
+          grep -F 'DOAMGalois.no_base_cancellation' galois.check.log
+          grep -F 'DOAMGalois.hard_no_nonintegral_cyclotomic_relation' galois.check.log
+          grep -F 'DOAMGalois.hard_no_nonintegral_without_embedding' galois.check.log
+          grep -F 'DOAMGalois.hard_mahler_power' galois.check.log
+          grep -F 'DOAMGalois.hard_no_nonintegral_intrinsic' galois.check.log
+          grep -F 'DOAMGalois.hard_mahler_no_nonintegral_zero' galois.check.log
+          grep -F 'DOAMGalois.hard_mahler_nat' galois.check.log
+          grep -F 'DOAMGalois.hard_mahler_integer_twists' galois.check.log
+          grep -F 'DOAMGalois.hard_mahler_no_negative_two' galois.check.log
+          grep -F 'DOAMGalois.root48_near_one_eq_one' galois.check.log
+          grep -F 'DOAMGalois.hard_mahler_positive_integer_zero' galois.check.log
+          grep -F 'DOAMGalois.exists_generator_lift' galois.check.log
+          grep -F 'DOAMGalois.hard_mahler_explicit_twists' galois.check.log
+          grep -F 'DOAMGalois.hard_mahler_common_twist' galois.check.log
+          grep -F 'DOAMGalois.hard_generator_order' galois.check.log
+          grep -F 'DOAMGalois.hard_mahler_primitive_twist24' galois.check.log
+          grep -F 'DOAMGalois.hard_twist24_polynomial' galois.check.log
+          grep -F 'DOAMGalois.hard_twist_const48_table' galois.check.log
+          grep -F 'DOAMGalois.hard_twist_gauss48_period' galois.check.log
+          grep -F 'DOAMGalois.hard_order_eval_injective' galois.check.log
+          grep -F 'DOAMGalois.hard_mahler_zero_reduces48' galois.check.log
+          grep -F 'DOAMGalois.hard_const48_relation' galois.check.log
+          grep -F 'DOAMGalois.hard_mahler_integer_mod48' galois.check.log
+          grep -F 'DOAMGalois.hard_closed_form' galois.check.log
+          grep -F 'DOAMGalois.hard_rational_zero_exists_iff' galois.check.log
+          grep -F 'DOAMGalois.hard_T_contracting' galois.check.log
+          grep -F 'DOAMGalois.hard_mahler_exists_unique_zero' galois.check.log
+          grep -F 'DOAMGalois.hard_C7_concrete_reduction' galois.check.log
+          grep -F 'DOAMGalois.hard_C7_rational_zero_exists_iff' galois.check.log
+          grep -F 'DOAMGalois.hard_C7_exists_unique_zero' galois.check.log
+          python3 - <<'PY'
+          import re
+          from pathlib import Path
+          source = Path("GaloisTraceCandidate.lean").read_text()
+          log = Path("galois.check.log").read_text()
+          declared = {"DOAMGalois." + x for x in re.findall(r"^theorem\s+(\w+)", source, re.M)}
+          requested = set(re.findall(r"^#print axioms\s+(\S+)", source, re.M))
+          reports = re.findall(r"'([^']+)' depends on axioms: \[([^\]]*)\]", log)
+          axiom_free = set(re.findall(r"'([^']+)' does not depend on any axioms", log))
+          reported = {name for name, _ in reports} | axiom_free
+          assert declared == requested == reported, (declared-requested, requested-reported, reported-declared)
+          print(f"AXIOM-FREE THEOREMS: {len(axiom_free)}")
+          allowed = {"propext", "Classical.choice", "Quot.sound"}
+          for name, axioms in reports:
+              assert {x.strip() for x in axioms.split(",") if x.strip()} <= allowed, (name, axioms)
+          assert len(reports) + len(axiom_free) == len(declared), "Duplicate or missing axiom report"
+          print(f"EXPLICIT AXIOM AUDIT: {len(declared)} / {len(declared)} PASS")
+          PY
+      - name: Compile archive dependencies and concrete lower certificate
+        working-directory: ${{ runner.temp }}/galois
+        run: |
+          set -euo pipefail
+          for module in LiftingCore PrimeLiftCore JointAxisCore NeighborAxisCore ArchiveCRTCore ArchiveBoundCore ConcreteBridgeCore ConcreteArchiveNative; do
+            lake env env LEAN_PATH=".:$(lake env printenv LEAN_PATH)" lean -o "$module.olean" "$module.lean" | tee "$module.check.log"
+            if grep -F sorryAx "$module.check.log"; then exit 1; fi
+          done
+      - name: Check finite support closure and explicit trust boundary
+        working-directory: ${{ runner.temp }}/galois
+        run: |
+          set -euo pipefail
+          lake env env LEAN_PATH=".:$(lake env printenv LEAN_PATH)" lean TeichSmoothClosure.lean | tee smooth.check.log
+          if grep -F sorryAx smooth.check.log; then exit 1; fi
+          python3 - <<'PY'
+          import re
+          from pathlib import Path
+          source = Path("TeichSmoothClosure.lean").read_text()
+          log = Path("smooth.check.log").read_text()
+          declared = {"DOAMTeichSmooth." + x for x in re.findall(r"^theorem\s+(\w+)", source, re.M)}
+          requested = set(re.findall(r"^#print axioms\s+(\S+)", source, re.M))
+          reports = re.findall(r"'([^']+)' depends on axioms: \[([^\]]*)\]", log)
+          axiom_free = set(re.findall(r"'([^']+)' does not depend on any axioms", log))
+          reported = {name for name, _ in reports} | axiom_free
+          assert declared == requested == reported, (declared-requested, requested-reported, reported-declared)
+          assert len(reports) + len(axiom_free) == len(declared)
+          allowed = {"propext", "Classical.choice", "Quot.sound"}
+          native = ("DOAMTeichSmooth.finite_phase_data._native.native_decide.",
+                    "DOAMTeichSmooth.finite_product_data._native.native_decide.",
+                    "DOAMTeichSmooth.finite_norm_lcm_data._native.native_decide.",
+                    *(f"DOAMConcreteArchive.{n}._native.native_decide." for n in
+                      ("base13","base5","data","ordinary2","ordinary3","ordinary7",
+                       "root13","root5","value13","value5","lower_bits")))
+          for name, axioms in reports:
+              for ax in (x.strip() for x in axioms.split(",") if x.strip()):
+                  assert ax in allowed or (ax.startswith(native) and "._native.native_decide." in ax), (name, ax)
+          print("EXPLICIT COMPILER-TRUSTED FINITE-SUPPORT AUDIT:", len(declared), "/", len(declared), "PASS")
+          print("Not a standard-axiom-only audit; only named finite certificates are allowed.")
+          PY
+      - name: Archive Lean output
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: teich-smooth-check
+          path: |
+            ${{ runner.temp }}/galois/galois.check.log
+            ${{ runner.temp }}/galois/smooth.check.log
+            ${{ runner.temp }}/galois/ConcreteArchiveNative.check.log
+          if-no-files-found: ignore
