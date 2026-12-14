@@ -1,0 +1,48 @@
+{
+  "coarse_matveev_exponent": 670,
+  "endgame_exponent": 775,
+  "field_degree_max_bits_exponent": 101,
+  "index_bound_exponent": 1024,
+  "log_coefficient_budget": "1267650600228229401496703205376",
+  "root_product_exponent": 771,
+  "scope": "Exact symbolic and integer checks only. Classical Matveev and height estimates are used in the written argument, not yet integrated in Lean. No arithmetic cut computed.",
+  "symbolic_checks": [
+    {
+      "G_factors_removed": 0,
+      "degree_x": 2,
+      "degree_y": 1,
+      "resultant_degree": 3
+    },
+    {
+      "G_factors_removed": 0,
+      "degree_x": 4,
+      "degree_y": 7,
+      "resultant_degree": 11
+    },
+    {
+      "G_factors_removed": 0,
+      "degree_x": 2,
+      "degree_y": 2,
+      "resultant_degree": 4
+    },
+    {
+      "G_factors_removed": 1,
+      "degree_x": 0,
+      "degree_y": 0,
+      "resultant_degree": 0
+    },
+    {
+      "G_factors_removed": 2,
+      "degree_x": 2,
+      "degree_y": 1,
+      "resultant_degree": 3
+    },
+    {
+      "G_factors_removed": 1,
+      "degree_x": 3,
+      "degree_y": 3,
+      "resultant_degree": 6
+    }
+  ],
+  "total_degree_budget": "1267650600228229401496703205376"
+}

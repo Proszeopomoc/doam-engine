@@ -1525,3 +1525,20 @@ shows sufficient n>=19. Exact budgets and 12 power-pair replays
 saved. Higher x-degree and actual arithmetic cut unknown. The
 old toric-height audit rerun failed on runner shutdown. No
 new axioms, no global nonvanishing claim.
+
+
+## Arbitrary-bidegree toric cut escape via classical Matveev
+
+See TORIC_RESULTANT_ESCAPE.md. At an actual zero of the sequence,
+G(x,y) has modulus 2n/65^(n/2). Remove G factors of any nonzero
+cut P, substitute y=-(x+68)/(x+1), obtaining nonzero R(x).
+Gaussian coprimality excludes R(x_n)=0; the small boundary value
+bounds |R(x_n)| above. Classical complex Matveev (BMS Thm9.4)
+bounds each algebraic root distance below. Explicit sufficient
+budget: deg_x P+deg_y P<=2^100, log max coefficient<=2^100;
+then no common zero for even n>=2^1024, below archive. Written
+mathematical proof, exact 6 symbolic and integer budget checks.
+Four candidate Lean integer lemmas only, da04ac7. The actual
+prescribed arithmetic cut and encoded geometry still missing.
+Public Matveev Lean source found, uses 4.36.0 not our 4.34.1;
+not imported or independently audited. No global proof claimed.
