@@ -232,3 +232,39 @@ It does not rule out a transformation using a different center,
 different index, or anisotropic map. No irrationality or upper
 bound proved. Do not equate any of these transfer obstructions with
 nonvanishing of the original full four-term sum.
+
+
+## Screenshot audit: shared radix and cyclotomic Frobenius
+
+Orbital CI 49289429492 completed: 9/9 PASS, standard axioms only.
+Added only two shared-radix statements to GaloisTraceCandidate.lean
+(commit 714e03f46626dfdc12874d15ee195fd2d191aa76), pending CI.
+They certify v_p(Q)=1 and v_p(Q^k)=k for signed integer k, for
+p in {5,7,13} and Q in {455,Q12,Q60}. The minimal positive scale
+455=5*7*13 already has this property. Synchronization alone gives
+no new relation between the different roots. For negative k the
+powers lie in Q_p, not Z_p.
+
+Corrections to screenshot claims:
+- Q12=12^12-1=5*7*11*13*19*29*157*20593. In particular 37 and 313
+  are not divisors of Q12. Zsigmondy does not say that extra primes
+  exclude every possible zero of an unrelated recurrence.
+- In Q(zeta60), Gal has order 16. Frob7 and Frob13 act by powers
+  7 and 13, each order 4, with square 49 mod60. Their restrictions
+  to Q(i) differ: conjugation for 7, identity for 13. Prime 5
+  ramifies in Q(zeta60); it does not have a global unramified
+  Frobenius there. In Q(sqrt5), 5 ramifies and 13 is inert.
+- Any automorphism over Q fixes rational integers; it cannot send
+  a prime over 7 to one over 5 or 13. The abelian cyclotomic Galois
+  group also has trivial conjugation action on its own elements.
+  Adding the 60th roots of unity does not erase the distinction.
+  The common cyclotomic conductor for the previously used 48th
+  roots and 60th roots is lcm(48,60)=240, not 60.
+- The full interpolation retains all four terms at 7; at 5,13 the
+  analytic unit parts have only two. Frobenius conjugation cannot
+  transform the finite contacts into exact zero equalities.
+
+Source: Bacik et al., On the p-adic Skolem Problem, STACS 2026,
+DOI 10.4230/LIPIcs.STACS.2026.8; this paper does not claim that
+the shared radix proves rationality or solves this instance.
+No new independent separation or global zero exclusion established.
