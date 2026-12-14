@@ -1,0 +1,10 @@
+{
+  "classes": 73247,
+  "method": "original integer correction at r=p^e*(angular_r*(p^e)^(-1) mod S)",
+  "primes": 1061,
+  "scope": "Replay of existing exact local certificates, not global zero exclusion.",
+  "valuation_histogram": {
+    "1": 73234,
+    "2": 13
+  }
+}

@@ -160,6 +160,90 @@ theorem hard_angular_fermat (p e S k r j : Nat) (hp : 2≤p)
     (s^(p^e*k)) (correction (4+48*r)) 4 hj'
     (scalar_scale_fermat p e k (by omega) s hs) H'
 
+
+-- Exact depth without invoking a p-adic valuation function.
+-- The explicit Bezout witness is the ordinary invertibility of 12*4^(p-1)
+-- modulo p^(e+1), automatic for primes p>3.
+theorem scaled_fermat_exact_depth (p e : Nat) (j T : Int)
+    (hj : (p:Int)^e ∣ j) (hn : ¬ (p:Int)^(e+1) ∣ j)
+    (hunit : ∃ a b : Int,
+      a*(12*(4:Int)^(p-1))+b*(p:Int)^(e+1)=1)
+    (hf : (p:Int)^(e+1) ∣ T^(p-1)-4^(p-1)*(1-12*j)) :
+    (p:Int)^e ∣ T^(p-1)-4^(p-1) ∧
+      ¬ (p:Int)^(e+1) ∣ T^(p-1)-4^(p-1) := by
+  let q : Int := (p:Int)^e
+  let m : Int := (p:Int)^(e+1)
+  let K : Int := 4^(p-1)
+  let F : Int := T^(p-1)-K
+  have hm : m=q*(p:Int) := by dsimp [m,q]; rw [Int.pow_succ]
+  obtain ⟨t,ht⟩ := hj
+  change j=q*t at ht
+  obtain ⟨z,hz⟩ := hf
+  have hf' : F+12*K*j=m*z := by dsimp [F,K,m]; grind
+  change q ∣ F ∧ ¬ m ∣ F
+  refine ⟨⟨(p:Int)*z-12*K*t,by grind⟩,?_⟩
+  intro H
+  obtain ⟨w,hw⟩ := H
+  obtain ⟨a,b,hab⟩ := hunit
+  change a*(12*K)+b*m=1 at hab
+  apply hn
+  change m ∣ j
+  exact ⟨a*(z-w)+b*j,by grind⟩
+
+-- Use the remainder of j/p^e modulo the angular period. This is
+-- an actual bounded representative, with no search over full indices.
+theorem hard_angular_small_representative
+    (p e S j : Nat) (hp : 2≤p) (hodd : p%2=1)
+    (he : 0<e) (hS : 0<S) (hj : p^e ∣ j)
+    (s : Int)
+    (ha : Cong (p:Int) (gp ⟨8,1⟩ (48*S)) ⟨s,0⟩)
+    (hb : Cong (p:Int) (gp ⟨-4,7⟩ (48*S)) ⟨s,0⟩)
+    (hs : (p:Int) ∣ s^(p-1)-1)
+    (hz : GlobalSeparation.hard (4+48*j)=0) :
+    ∃ r : Nat, r<S*p^e ∧ p^e ∣ r ∧
+      (p:Int)^(e+1) ∣
+        (correction (4+48*r))^(p-1)-4^(p-1)*(1-12*(j:Int)) := by
+  obtain ⟨t,ht⟩ := hj
+  let r := p^e*(t%S)
+  let k := t/S
+  have H := Nat.mod_add_div t S
+  have hi : j=r+S*p^e*k := by dsimp [r,k]; grind
+  have hpos : 0<p^e := Nat.pow_pos (by omega)
+  have hr : r<S*p^e := by
+    have Hlt := Nat.mul_lt_mul_of_pos_left (Nat.mod_lt t hS) hpos
+    simpa [r,Nat.mul_comm] using Hlt
+  exact ⟨r,hr,⟨t%S,rfl⟩,
+    hard_angular_fermat p e S k r j hp hodd he hi ⟨t,ht⟩ s ha hb hs hz⟩
+
+theorem hard_angular_exact_depth
+    (p e S j : Nat) (hp : 2≤p) (hodd : p%2=1)
+    (he : 0<e) (hS : 0<S) (hj : p^e ∣ j)
+    (hn : ¬ p^(e+1) ∣ j)
+    (s : Int)
+    (ha : Cong (p:Int) (gp ⟨8,1⟩ (48*S)) ⟨s,0⟩)
+    (hb : Cong (p:Int) (gp ⟨-4,7⟩ (48*S)) ⟨s,0⟩)
+    (hs : (p:Int) ∣ s^(p-1)-1)
+    (hunit : ∃ a b : Int,
+      a*(12*(4:Int)^(p-1))+b*(p:Int)^(e+1)=1)
+    (hz : GlobalSeparation.hard (4+48*j)=0) :
+    ∃ r : Nat, r<S*p^e ∧ p^e ∣ r ∧
+      (p:Int)^(e+1) ∣
+        (correction (4+48*r))^(p-1)-4^(p-1)*(1-12*(j:Int)) ∧
+      (p:Int)^e ∣ (correction (4+48*r))^(p-1)-4^(p-1) ∧
+      ¬ (p:Int)^(e+1) ∣ (correction (4+48*r))^(p-1)-4^(p-1) := by
+  obtain ⟨r,hr,hd,hf⟩ :=
+    hard_angular_small_representative p e S j hp hodd he hS hj s ha hb hs hz
+  have hj' : (p:Int)^e ∣ (j:Int) := by
+    have H := Int.ofNat_dvd.mpr hj
+    simpa only [Int.natCast_pow] using H
+  have hn' : ¬ (p:Int)^(e+1) ∣ (j:Int) := by
+    intro H
+    apply hn
+    apply Int.ofNat_dvd.mp
+    simpa only [Int.natCast_pow] using H
+  exact ⟨r,hr,hd,hf,scaled_fermat_exact_depth p e (j:Int)
+    (correction (4+48*r)) hj' hn' hunit hf⟩
+
 end DOAMAngularBridge
 
 #print axioms DOAMAngularBridge.hard_correction
@@ -170,3 +254,7 @@ end DOAMAngularBridge
 #print axioms DOAMAngularBridge.scalar_scale_fermat
 #print axioms DOAMAngularBridge.scaled_fermat_from_product
 #print axioms DOAMAngularBridge.hard_angular_fermat
+
+#print axioms DOAMAngularBridge.scaled_fermat_exact_depth
+#print axioms DOAMAngularBridge.hard_angular_small_representative
+#print axioms DOAMAngularBridge.hard_angular_exact_depth
