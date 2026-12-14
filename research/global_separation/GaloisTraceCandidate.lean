@@ -2627,24 +2627,6 @@ theorem hard_C7_rational_zero_exists_iff :
   @hard_rational_zero_property ℂ_[7] inferInstance inferInstance inferInstance
     hardC7Z7Algebra hardC7BoundedSMul inferInstance inferInstance inferInstance
 
-end DOAMGalois
-#print axioms DOAMGalois.hard_ultra_sum_le
-#print axioms DOAMGalois.hard_norm_seven
-#print axioms DOAMGalois.hard_norm_fortyeight
-#print axioms DOAMGalois.hard_principal_unit_le_seventh
-#print axioms DOAMGalois.hard_principal_pow_seven
-#print axioms DOAMGalois.hard_principal_pow_seven_iter
-#print axioms DOAMGalois.hard_interp_lipschitz_zero
-#print axioms DOAMGalois.hard_interp_lipschitz
-#print axioms DOAMGalois.hard_exp_part_lipschitz
-#print axioms DOAMGalois.hard_C7_exists_i
-#print axioms DOAMGalois.hard_rational_zero_property
-#print axioms DOAMGalois.hard_C7_rational_zero_exists_iff
-
-
-namespace DOAMGalois
-open scoped NNReal
-local instance : Fact (Nat.Prime 7) := ⟨by decide⟩
 
 noncomputable def hardPadicEmbed
     {L : Type*} [NormedField L] [NormedAlgebra ℚ_[7] L] : ℤ_[7] →+* L :=
@@ -2795,21 +2777,6 @@ theorem hard_unique_zero_irrational_iff
     obtain ⟨n,hz⟩ := (hard_rational_zero_exists_iff i hi).mp ⟨α,hα,hq⟩
     exact hn n hz
 
-end DOAMGalois
-#print axioms DOAMGalois.hard_embed_norm
-#print axioms DOAMGalois.hard_embed_isometry
-#print axioms DOAMGalois.hard_F_factor
-#print axioms DOAMGalois.hard_T_value_lipschitz
-#print axioms DOAMGalois.hard_T_range
-#print axioms DOAMGalois.hard_T_spec
-#print axioms DOAMGalois.hard_T_contracting
-#print axioms DOAMGalois.hard_zero_iff_fixed
-#print axioms DOAMGalois.hard_mahler_exists_unique_zero
-#print axioms DOAMGalois.hard_unique_zero_irrational_iff
-
-
-namespace DOAMGalois
-local instance : Fact (Nat.Prime 7) := ⟨by decide⟩
 -- These definitions are transparent propositions, not assumptions. All
 -- algebraic/normed-field reductions are checked with a generic field.
 def HardUniqueZeroProperty
@@ -2858,6 +2825,28 @@ theorem hard_C7_concrete_reduction :
     hardC7Z7Algebra hardC7BoundedSMul inferInstance inferInstance inferInstance
 
 end DOAMGalois
+#print axioms DOAMGalois.hard_ultra_sum_le
+#print axioms DOAMGalois.hard_norm_seven
+#print axioms DOAMGalois.hard_norm_fortyeight
+#print axioms DOAMGalois.hard_principal_unit_le_seventh
+#print axioms DOAMGalois.hard_principal_pow_seven
+#print axioms DOAMGalois.hard_principal_pow_seven_iter
+#print axioms DOAMGalois.hard_interp_lipschitz_zero
+#print axioms DOAMGalois.hard_interp_lipschitz
+#print axioms DOAMGalois.hard_exp_part_lipschitz
+#print axioms DOAMGalois.hard_C7_exists_i
+#print axioms DOAMGalois.hard_rational_zero_property
+#print axioms DOAMGalois.hard_C7_rational_zero_exists_iff
+#print axioms DOAMGalois.hard_embed_norm
+#print axioms DOAMGalois.hard_embed_isometry
+#print axioms DOAMGalois.hard_F_factor
+#print axioms DOAMGalois.hard_T_value_lipschitz
+#print axioms DOAMGalois.hard_T_range
+#print axioms DOAMGalois.hard_T_spec
+#print axioms DOAMGalois.hard_T_contracting
+#print axioms DOAMGalois.hard_zero_iff_fixed
+#print axioms DOAMGalois.hard_mahler_exists_unique_zero
+#print axioms DOAMGalois.hard_unique_zero_irrational_iff
 #print axioms DOAMGalois.hard_unique_zero_property
 #print axioms DOAMGalois.hard_concrete_reduction_property
 #print axioms DOAMGalois.hard_C7_exists_unique_zero
