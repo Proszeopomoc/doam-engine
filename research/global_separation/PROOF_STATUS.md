@@ -954,3 +954,68 @@ as verified. The calculation t<=261 is independent exact
 arithmetic and is not yet a separate integrated Lean theorem.
 Do not infer irrationality from these prime-factor restrictions.
 The all-composite case and global nonvanishing remain open.
+
+
+## Iterated Frobenius: prime-power descent and exact 5-factor
+
+CI 49334032201, job 151810757762, failed: the first four descent
+lemmas (eval_mul, eval_pow, eval_frobenius, eval_reduced) separately
+printed only standard axioms. The remaining errors were explicit
+Gaussian coefficient evaluation, distribution of casts in the
+characteristic-p field, and definitional unfolding of the readout
+(mul_one). Repair commit 20952ee90a65eda8a9a1d276743a2ea03e790f41,
+blob 4fba7a5ec3daef777792b03a0d143de1f07cf66d, CI 49335667746.
+The last complete verified baseline remains 156/156 until a
+successful strict audit of the repairs.
+
+For j=p^e*t, e>=1, the iterated Frobenius in characteristic p
+sends i to i or -i. Therefore, exactly as with the single prime,
+u(4+48*p^e*t)=0 implies p | F_+(t) or p | F_-(t).
+This removes the ENTIRE prime power from the exponent in the
+reduced integer; by the earlier nonvanishing and size bounds,
+  p <= 82*65^(2+24*t).
+Importantly this is a bound on p, NOT p^e. It does not bound e,
+so the earlier 261-cofactor exclusion for e=1 cannot be
+extended to arbitrary e without another argument. Frobenius
+in characteristic p does not preserve congruences modulo p^e.
+Explicit counterexample to that congruence upgrade:
+p=7, e=2, t=1, n=2356,
+u(n)=37 mod49, F_+(1)=16 mod49, both 2 mod7.
+This is a counterexample to the congruence upgrade, not a
+hypothetical true zero. One also cannot iterate over different
+prime factors merely by replacing p with another prime:
+the reduced equality has only been obtained in characteristic p.
+
+New exact factor-5 restriction: at a putative zero j is divisible
+by 5 from the earlier verified gate. Thus n=4+240*(j/5).
+In the Gaussian ring mod25, A^4=A^24=(13,16),
+B^4=B^24=(3,21), so the powers at all these indices repeat
+their fourth-power residues. The original readout reduces to
+  u(4+48*j) = 20+48*j mod25.
+Consequently j=10 mod25, i.e. v5(j)=1. Combining the already
+verified j=175 mod260 gives j=435 mod1300, and j/5=87 mod260.
+In particular the remaining cofactor is odd and coprime to 5,
+and is 3 mod4, so it has at least one prime factor 3 mod4 with
+odd multiplicity. These last combined CRT and elementary
+factorization consequences are ordinary mathematics; no
+additional Lean declaration is claimed for them.
+The exact factor-5 result is a necessary restriction at a zero,
+not an assertion that the 7-adic root is an integer.
+
+Independent modular diagnostic: 95 primes below500, e=1..4,
+t=1..50, 19000/19000 comparisons of the iterated descent with
+the original modular readout passed. For j=0,5,10,15,20 the
+readout modulo25 is 20,10,0,15,5, respectively.
+
+Six new candidate Lean statements:
+descent_eval_iterated, descent_eval_primepower,
+descent_primepower_divides_reduced, descent_primepower_cofactor_bound,
+hard_zero_parameter_mod25, hard_zero_parameter_v5.
+Commit b0bdb21b4b9485e0cf21f23d046dc3216738a505,
+blob ab882023b5df4882b7c64b11ca4b907d058918dc.
+CI 49335833911 pending (171 theorem reports expected).
+No global cutoff, no increase of the archived lower bound,
+no proof of irrationality. Next genuinely useful step needs
+control of the exponent e (not merely p) or a simultaneous
+restriction for multiple distinct prime factors. Do not count
+the current prime-power reduction as an all-index exclusion.
