@@ -268,3 +268,48 @@ Source: Bacik et al., On the p-adic Skolem Problem, STACS 2026,
 DOI 10.4230/LIPIcs.STACS.2026.8; this paper does not claim that
 the shared radix proves rationality or solves this instance.
 No new independent separation or global zero exclusion established.
+
+
+## Normalized contact and moving-center test (2026-12-14)
+
+Shared-radix CI 49290098317, job 151655007534, completed:
+124/124 PASS, standard axioms only. Both radix theorems verified.
+
+Following the owner's request, test the proposed normalized profile
+(1,infinity,0) rather than add another upper-bound method.
+There is an immediate countermodel to a contradiction based only
+on the three valuations: for any n and any allowed Q take
+e5=5*Q^n, e7=0, e13=Q^n (all rational).
+Before division their local valuations are (n+1,infinity,n);
+after division by Q^n the errors are (5,0,1).
+Thus the desired profile exists for every n. These are deliberately
+NOT claimed to be errors of the actual analytic roots. This proves
+only that the profile by itself has insufficient information.
+In Lean encode the infinite valuation as e7=0, not as the value
+of padicValRat at zero.
+
+For the actual Gaussian powers at n=2k, use either split-axis
+grouping W from the verified full_axis_decomposition. Put
+w=W/Q^(2k), c=-k/Q^(2k). Then the exact complex identity is
+  (2*c-w)-conj(w) = -u(2k)/Q^(2k).
+Point reflection about the moving real center agrees with conjugation
+if and only if the original sequence is zero. No additional
+independent equation arises from this reflection in either grouping.
+The normalization can be inverted because Q is nonzero.
+A rotation by a quarter turn of w-c merely moves its imaginary
+coordinate onto the real axis; it does not create an exact zero
+of either unit-part interpolation.
+
+Added two candidate Lean theorems in the existing
+GaloisTraceCandidate.lean:
+normalized_contact_profile_compatible,
+normalized_moving_center_reflection.
+Commit 5ac5c86d90f25b3c8a54f0194d26385843a76205,
+blob 04a77e504d2d005b3a83240f0afabc52b1ddbe8c.
+CI 49300568049 in progress at the time of this note.
+No new independent separation, no proof of irrationality or global
+upper bound. Do not treat the moving-center equivalence as progress
+toward closure; it is an explicit audit of the proposed mechanism.
+The next meaningful step would need a recurrence-specific constraint
+on the actual local errors, not an arbitrary permutation of their
+valuations. Preserve the verified baseline.
