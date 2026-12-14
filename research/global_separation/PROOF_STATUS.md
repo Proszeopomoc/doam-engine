@@ -1559,3 +1559,22 @@ four geometric exceptional rulings alone fail at (-2,-2);
 Exact decoder checks Q(i) normalization, degree/height budget
 and all 66 mandatory points. Bounded separate solver CI prepared;
 no actual output claimed. No relaxed axioms, no global proof.
+
+
+## Rational toric model and fixed-modulus obstruction review
+
+See TORIC_RATIONAL_REVIEW.md. Exact primitive Segre tuple
+(ac,bc,ad,bd) from U^n=a+bi,V^n=c+di. At even zero the
+homogeneous cubic B=(sum z_i^2)*(38z0-z1+z2-30z3)=-k*65^n.
+Alternative base Q, S empty, discriminant zero, epsilon=1/2,
+prescribed C=64. Height h/2>n-1/2, contact<=log(65*k), so
+valid cut contains every zero n>=256. Rational polynomial
+budget 2^97 maps via inverse Mobius to the old 2^100 budget.
+Exact checks PASS; nine Lean arithmetic candidates pending CI
+49392773959. Rational finite payload not yet upstream typed;
+old Q(i) payload typed, CI 49389365892 building solver.
+Adapted survey Proposition 53 to actual coefficients: any
+modulus m has arbitrarily large modular zeros by ascending
+prime lifts; four exact replay examples PASS, full universal
+Lean proof not yet done. Fixed modular certificates cannot
+close this sequence. No actual cut or global proof.
