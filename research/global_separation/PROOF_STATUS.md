@@ -882,3 +882,75 @@ The prime audit narrows the form of a hypothetical natural
 zero, not its existence. Retain the Galois irrationality
 route and the conditional effective-cutoff route; a proof
 must exclude the remaining composite integer parameters.
+
+
+## Verified primality checkpoint and Frobenius cofactor descent
+
+CI 49331877716, job 151803002865 completed:
+EXPLICIT AXIOM AUDIT 156/156 PASS, only propext, Classical.choice,
+Quot.sound. Verified source blob aacdd8a3028448381184863d9bd1845626e4af33.
+This includes the actual 7-adic rational-root classification.
+The three-fifths repair also passed 148/148 in CI 49331130339.
+
+New direction requested after primality audit: use a prime divisor
+of the parameter j itself rather than test whether j is prime.
+For j=p*t, p prime and t>=1, n=4+48*p*t, use Frobenius over
+an algebraic closure of F_p. If i^2=-1, its Frobenius image is
+i or -i, since Frobenius preserves its square. For a Gaussian
+integer z, (z mod p)^p is therefore z or conjugate(z).
+The same choice applies to both bases A=8+i and B=-4+7i.
+
+Define two ordinary integers
+  F_+(t)=4+68 Re(A^4*A^(48t))+2 Re((4+i)*B^4*B^(48t)),
+  F_-(t)=4+68 Re(A^4*conj(A)^(48t))
+           +2 Re((4+i)*B^4*conj(B)^(48t)).
+If u(4+48*p*t)=0 then p divides at least one of F_+,F_-.
+This is a descent on the exponent, not an assumed symmetry
+of different p-adic roots.
+
+For every t>=1:
+- F_+(t)=50 mod65 from the established phase mod65;
+- F_-(t)=4 mod65 because A*conj(A)=B*conj(B)=65 and
+  each mixed product includes four such factors.
+Both reduced integers are therefore NONZERO, independently
+of the hypothetical zero assumption.
+The norm of either twisted product is 65^(4+48t), so both
+coordinates have absolute value <=R=65^(2+24t).
+Triangle inequality gives |F_±(t)|<=4+78*R<=82*R.
+Thus p<=82*65^(2+24t). In particular
+  n<=4+48*t*82*65^(2+24t).
+This bounds indices with a bounded prime cofactor, not all
+composite parameters. For arbitrary t it grows exponentially
+in t, so no effective global bound follows.
+
+Exact independent calculation against the current archived
+L (11370 digits) shows the above upper expression at t=261
+has 11366 digits and is <L; at t=262 it has 11410 digits.
+The expression increases with t. Hence the archived lower
+certificate plus this descent excludes every j=p*t with
+1<=t<=261. Equivalently every prime divisor p of a hypothetical
+integral parameter j must have j/p>=262. This excludes an
+infinite family of indices (including j=5*p) without testing
+each p individually. The archive's concrete native_decide
+premises remain compiler-trusted, as previously documented.
+No complete factorization or new all-index lower bound claimed.
+
+Independent modular diagnostic: all 95 primes below500 and
+t=1..50, 4750/4750 Frobenius reduction comparisons PASS
+(including p=2, with conjugate equal to original modulo2).
+400/400 residue checks at t=1..200 for both signs PASS.
+
+Nine new candidate Lean declarations descent_eval_mul through
+descent_prime_cofactor_bound. They use the actual pinned
+Mathlib Frobenius and AlgebraicClosure APIs; characteristic
+transport is charP_of_injective_algebraMap in
+Mathlib/Algebra/CharP/Algebra.lean, and the root is supplied by
+IsAlgClosed.exists_pow_nat_eq. No independent Frobenius axiom.
+Source commit 1cf4cfbb8d6cfbde619314a536bb80cbcdcb8ed4;
+API repair ceb80bed666241a06e132e95b72976120285dc22,
+blob 84fd1a7ab16a44437709da17da8111739aedf708.
+Full CI still required before counting the new declarations
+as verified. The calculation t<=261 is independent exact
+arithmetic and is not yet a separate integrated Lean theorem.
+Do not infer irrationality from these prime-factor restrictions.
+The all-composite case and global nonvanishing remain open.
