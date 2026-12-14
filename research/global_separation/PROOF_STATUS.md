@@ -1578,3 +1578,16 @@ modulus m has arbitrarily large modular zeros by ascending
 prime lifts; four exact replay examples PASS, full universal
 Lean proof not yet done. Fixed modular certificates cannot
 close this sequence. No actual cut or global proof.
+
+
+## Vojta solver continuation, unchanged route
+
+Rational coordinate audit 9/9 strict PASS CI 49394387873.
+Original toric Vojta CI 49389365892: payload typed, partial
+cache saved, Main interrupted by runner shutdown exit 143
+before probe. New workflow uses three bounded 360s build
+slices with saved checkpoints; no probe until build succeeds.
+Explicit upstream and runtime config axiom audit added;
+self-test only, no theorem PASS claimed. See
+VOJTA_BUILD_CONTINUATION.md. No actual cut or full Encoded
+proof. Continue same prescribed-cut and Matveev route.

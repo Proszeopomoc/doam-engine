@@ -39,6 +39,8 @@ def probe : IO Unit := do
   IO.println "NO_CANDIDATE_IN_16_STEPS"
 
 #print axioms config_checked
+#print axioms OAI.NumberTheory.EffectiveVojta.algorithms_correct
+#print axioms OAI.NumberTheory.EffectiveVojta.prescribed_correct
 #eval probe
 
 end DOAMToricVojtaProbe

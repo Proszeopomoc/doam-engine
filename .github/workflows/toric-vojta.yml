@@ -7,6 +7,7 @@ on:
       - 'research/global_separation/ToricVojtaInput.lean'
       - 'research/global_separation/ToricVojtaProbe.lean'
       - 'research/global_separation/decode_toric_cut.py'
+      - 'research/global_separation/audit_vojta_probe.py'
       - '.github/workflows/toric-vojta.yml'
 permissions:
   contents: read
@@ -31,7 +32,7 @@ jobs:
           git -C "$RUNNER_TEMP/vojta-source" update-ref HEAD FETCH_HEAD
           python research/global_separation/prepare_vojta.py "$RUNNER_TEMP/vojta-source" "$RUNNER_TEMP/vojta-build"
           python -c "import json; d=json.load(open('$RUNNER_TEMP/vojta-build/source_manifest.json')); assert d['module_count']==1327"
-          cp research/global_separation/{ToricVojtaInput.lean,ToricVojtaProbe.lean,decode_toric_cut.py} "$RUNNER_TEMP/vojta-build/"
+          cp research/global_separation/{ToricVojtaInput.lean,ToricVojtaProbe.lean,decode_toric_cut.py,audit_vojta_probe.py} "$RUNNER_TEMP/vojta-build/"
       - name: Resolve pinned Mathlib
         working-directory: ${{ runner.temp }}/vojta-build
         run: |
@@ -46,6 +47,7 @@ jobs:
           path: ${{ runner.temp }}/vojta-build/.lake/build
           key: effective-vojta-linux-v4341-0a7d702-d13f23b-v1
           restore-keys: |
+            effective-vojta-linux-v4341-0a7d702-d13f23b-slice-
             effective-vojta-linux-v4341-0a7d702-d13f23b-toric-problem-v1
       - name: Type-check concrete toric payload
         working-directory: ${{ runner.temp }}/vojta-build
@@ -62,11 +64,81 @@ jobs:
         with:
           path: ${{ runner.temp }}/vojta-build/.lake/build
           key: effective-vojta-linux-v4341-0a7d702-d13f23b-toric-problem-v1
-      - name: Build actual solver
+      - name: Build actual solver slice 1
+        id: solver1
+        if: env.SOLVER_READY != '1'
         working-directory: ${{ runner.temp }}/vojta-build
         run: |
-          set -euxo pipefail
-          lake build OAI.NumberTheory.EffectiveVojta.Main
+          set -euo pipefail
+          set +e
+          timeout --signal=TERM --kill-after=20s 360s lake build OAI.NumberTheory.EffectiveVojta.Main 2>&1 | tee solver-slice-1.check.log
+          status=${PIPESTATUS[0]}
+          set -e
+          case "$status" in
+            0) echo 'SOLVER_READY=1' >> "$GITHUB_ENV"; echo SOLVER_BUILD_COMPLETE ;;
+            124) echo SOLVER_CHECKPOINT_ONLY ;;
+            *) echo "SOLVER_BUILD_ERROR $status"; exit "$status" ;;
+          esac
+          printf 'OAI olean files: '
+          find .lake/build/lib/lean/OAI -name '*.olean' -type f | wc -l
+      - name: Save solver checkpoint 1
+        if: steps.solver1.outcome == 'success'
+        uses: actions/cache/save@v4
+        with:
+          path: ${{ runner.temp }}/vojta-build/.lake/build
+          key: effective-vojta-linux-v4341-0a7d702-d13f23b-slice-${{ github.run_id }}-${{ github.run_attempt }}-1
+      - name: Build actual solver slice 2
+        id: solver2
+        if: env.SOLVER_READY != '1'
+        working-directory: ${{ runner.temp }}/vojta-build
+        run: |
+          set -euo pipefail
+          set +e
+          timeout --signal=TERM --kill-after=20s 360s lake build OAI.NumberTheory.EffectiveVojta.Main 2>&1 | tee solver-slice-2.check.log
+          status=${PIPESTATUS[0]}
+          set -e
+          case "$status" in
+            0) echo 'SOLVER_READY=1' >> "$GITHUB_ENV"; echo SOLVER_BUILD_COMPLETE ;;
+            124) echo SOLVER_CHECKPOINT_ONLY ;;
+            *) echo "SOLVER_BUILD_ERROR $status"; exit "$status" ;;
+          esac
+          printf 'OAI olean files: '
+          find .lake/build/lib/lean/OAI -name '*.olean' -type f | wc -l
+      - name: Save solver checkpoint 2
+        if: steps.solver2.outcome == 'success'
+        uses: actions/cache/save@v4
+        with:
+          path: ${{ runner.temp }}/vojta-build/.lake/build
+          key: effective-vojta-linux-v4341-0a7d702-d13f23b-slice-${{ github.run_id }}-${{ github.run_attempt }}-2
+      - name: Build actual solver slice 3
+        id: solver3
+        if: env.SOLVER_READY != '1'
+        working-directory: ${{ runner.temp }}/vojta-build
+        run: |
+          set -euo pipefail
+          set +e
+          timeout --signal=TERM --kill-after=20s 360s lake build OAI.NumberTheory.EffectiveVojta.Main 2>&1 | tee solver-slice-3.check.log
+          status=${PIPESTATUS[0]}
+          set -e
+          case "$status" in
+            0) echo 'SOLVER_READY=1' >> "$GITHUB_ENV"; echo SOLVER_BUILD_COMPLETE ;;
+            124) echo SOLVER_CHECKPOINT_ONLY ;;
+            *) echo "SOLVER_BUILD_ERROR $status"; exit "$status" ;;
+          esac
+          printf 'OAI olean files: '
+          find .lake/build/lib/lean/OAI -name '*.olean' -type f | wc -l
+      - name: Save solver checkpoint 3
+        if: steps.solver3.outcome == 'success'
+        uses: actions/cache/save@v4
+        with:
+          path: ${{ runner.temp }}/vojta-build/.lake/build
+          key: effective-vojta-linux-v4341-0a7d702-d13f23b-slice-${{ github.run_id }}-${{ github.run_attempt }}-3
+      - name: Require completed solver
+        run: |
+          if [ "${SOLVER_READY:-0}" != 1 ]; then
+            echo 'CHECKPOINT_ONLY: solver not yet compiled; no cut evaluated'
+            exit 75
+          fi
       - name: Save compiled Vojta dependencies
         if: steps.vojta-cache.outputs.cache-hit != 'true'
         uses: actions/cache/save@v4
@@ -79,6 +151,7 @@ jobs:
           set -euxo pipefail
           lake env bash -c 'export LEAN_PATH="$LEAN_PATH:$PWD"; timeout 180 lean ToricVojtaProbe.lean' | tee toric-probe.check.log
           if grep -F sorryAx toric-probe.check.log; then exit 1; fi
+          python audit_vojta_probe.py toric-probe.check.log
           grep -E 'NO_CANDIDATE_IN_16_STEPS|CANDIDATE_CUT at step' toric-probe.check.log
           if test -f toric_accepted_cut.txt; then
             python decode_toric_cut.py --cut-file toric_accepted_cut.txt --output toric_accepted_cut_report.json
