@@ -67,6 +67,10 @@ jobs:
           grep -F 'DOAMGalois.hard_twist24_polynomial' galois.check.log
           grep -F 'DOAMGalois.hard_twist_const48_table' galois.check.log
           grep -F 'DOAMGalois.hard_twist_gauss48_period' galois.check.log
+          grep -F 'DOAMGalois.hard_order_eval_injective' galois.check.log
+          grep -F 'DOAMGalois.hard_mahler_zero_reduces48' galois.check.log
+          grep -F 'DOAMGalois.hard_const48_relation' galois.check.log
+          grep -F 'DOAMGalois.hard_mahler_integer_mod48' galois.check.log
           python3 - <<'PY'
           import re
           from pathlib import Path
