@@ -3842,19 +3842,22 @@ theorem descent_prime_divides_reduced (p t : ℕ) (hp : Nat.Prime p)
         (2:F)*(mul ⟨4,1⟩ (parameterReducedG t r ⟨-4,7⟩)).re := by
     have H1 := descent_eval_reduced p i hi ⟨-4,7⟩ r t hr
     have H2 := descent_eval_reduced p (-i) hi' ⟨-4,7⟩ r t hr'
-    have M1 := congrArg (fun x : F => hardEvalG i ⟨4,1⟩*x) H1
-    have M2 := congrArg (fun x : F => hardEvalG (-i) ⟨4,1⟩*x) H2
-    simp only [← descent_eval_mul i hi,← descent_eval_mul (-i) hi',hardEvalG] at M1 M2
+    have M1 : hardEvalG i (mul ⟨4,1⟩ (gp ⟨-4,7⟩ (4+48*(p*t)))) =
+        hardEvalG i (mul ⟨4,1⟩ (parameterReducedG t r ⟨-4,7⟩)) := by
+      rw [descent_eval_mul i hi,descent_eval_mul i hi,H1]
+    have M2 : hardEvalG (-i) (mul ⟨4,1⟩ (gp ⟨-4,7⟩ (4+48*(p*t)))) =
+        hardEvalG (-i) (mul ⟨4,1⟩ (parameterReducedG t r ⟨-4,7⟩)) := by
+      rw [descent_eval_mul (-i) hi',descent_eval_mul (-i) hi',H2]
+    simp only [hardEvalG] at M1 M2
     linear_combination M1+M2
   have hcast := congrArg (fun x : ℤ => (x:F)) hz
-  simp only [hard,Int.cast_add,Int.cast_mul,Int.cast_natCast,Int.cast_ofNat,Int.cast_zero] at hcast
+  simp only [hard,Int.cast_add,Int.cast_mul,Int.cast_natCast,Int.cast_ofNat,
+    Int.cast_zero,Nat.cast_add,Nat.cast_mul,Nat.cast_ofNat] at hcast
   have hp0 : (p:F)=0 := CharP.cast_eq_zero F p
-  try push_cast at hcast
   rw [hp0] at hcast
   simp only [mul_zero,zero_mul,add_zero] at hcast
   refine ⟨r,(CharP.intCast_eq_zero_iff F p _).mp ?_⟩
-  unfold parameterReduced
-  push_cast
+  simp only [parameterReduced,Int.cast_add,Int.cast_mul,Int.cast_ofNat]
   linear_combination hcast-34*hRe ⟨8,1⟩-hReB
 
 theorem descent_reduced_mod65 (t : ℕ) (ht : 1≤t) (r : Bool) :
@@ -3887,9 +3890,7 @@ theorem descent_reduced_mod65 (t : ℕ) (ht : 1≤t) (r : Bool) :
     change (parameterReducedG t false ⟨8,1⟩).re%65=8 at A
     change (parameterReducedG t false ⟨-4,7⟩).re%65=33 at B
     change (parameterReducedG t false ⟨-4,7⟩).im%65=56 at C
-    change (4+68*(parameterReducedG t false ⟨8,1⟩).re+
-      2*(4*(parameterReducedG t false ⟨-4,7⟩).re-
-        (parameterReducedG t false ⟨-4,7⟩).im))%65=50
+    simp only [parameterReduced,GlobalSeparation.mul,mul_one,Bool.false_eq_true,if_false]
     omega
   · have ha := reflected ⟨8,1⟩ (by decide +kernel)
     have hb := reflected ⟨-4,7⟩ (by decide +kernel)
@@ -3899,9 +3900,7 @@ theorem descent_reduced_mod65 (t : ℕ) (ht : 1≤t) (r : Bool) :
     change (parameterReducedG t true ⟨8,1⟩).re%65=0 at A
     change (parameterReducedG t true ⟨-4,7⟩).re%65=0 at B
     change (parameterReducedG t true ⟨-4,7⟩).im%65=0 at C
-    change (4+68*(parameterReducedG t true ⟨8,1⟩).re+
-      2*(4*(parameterReducedG t true ⟨-4,7⟩).re-
-        (parameterReducedG t true ⟨-4,7⟩).im))%65=4
+    simp only [parameterReduced,GlobalSeparation.mul,mul_one,if_true]
     omega
 
 theorem descent_reduced_nonzero (t : ℕ) (ht : 1≤t) (r : Bool) :
@@ -3947,12 +3946,8 @@ theorem descent_reduced_bounds (t : ℕ) (r : Bool) :
       nlinarith only [P,H,hx]
   obtain ⟨a,b,c,d⟩ := hcoords ⟨8,1⟩ (by decide)
   obtain ⟨e,f,g,h⟩ := hcoords ⟨-4,7⟩ (by decide)
-  change -(82*R) ≤ 4+68*(parameterReducedG t r ⟨8,1⟩).re+
-    2*(4*(parameterReducedG t r ⟨-4,7⟩).re-
-      (parameterReducedG t r ⟨-4,7⟩).im) ∧
-    4+68*(parameterReducedG t r ⟨8,1⟩).re+
-    2*(4*(parameterReducedG t r ⟨-4,7⟩).re-
-      (parameterReducedG t r ⟨-4,7⟩).im) ≤ 82*R
+  change -(82*R) ≤ parameterReduced t r ∧ parameterReduced t r ≤ 82*R
+  simp only [parameterReduced,GlobalSeparation.mul,mul_one]
   constructor <;> omega
 
 -- Explicit upper bound for a prime divisor in terms of its cofactor.
