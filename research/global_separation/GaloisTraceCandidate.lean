@@ -3058,11 +3058,11 @@ theorem contact13_arch_margin (k : ℕ) (hk : 26≤k) :
   have hxhi : x≤39*R := by
     by_contra h
     have P := mul_pos (show 0<x-39*R by omega) (show 0<x+39*R by omega)
-    nlinarith only [P,H,sq_nonneg y]
+    nlinarith only [P,H,GlobalSeparation.sq_nonneg y]
   have hxlo : -39*R≤x := by
     by_contra h
     have P := mul_pos (show 0< -x-39*R by omega) (show 0< -x+39*R by omega)
-    nlinarith only [P,H,sq_nonneg y]
+    nlinarith only [P,H,GlobalSeparation.sq_nonneg y]
   have hkr : (k:ℤ)≤R := by
     dsimp [R]
     exact_mod_cast (Nat.le_of_lt (nat_lt_pow65 k))
@@ -3157,6 +3157,8 @@ theorem contact13_finite_norm_iff (k : ℕ) (hk : 26≤k) :
 -- valuation is encoded as equality of the index to its unique root.
 -- This closes the DISCRETE norm-to-root bridge, not the independent
 -- analytic construction of the split-prime roots gamma5 and gamma13.
+local instance : Fact (Nat.Prime 7) := ⟨by decide⟩
+
 theorem contact13_iff_exact7
     {L : Type*} [NormedField L] [CharZero L] [NormedAlgebra ℚ_[7] L]
     [Algebra ℤ_[7] L] [IsBoundedSMul ℤ_[7] L]
