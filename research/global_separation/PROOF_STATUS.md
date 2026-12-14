@@ -1115,3 +1115,78 @@ the explicit norm inequalities; the general Teichmuller expansion
 and number-field norm construction remain to be formalized.
 Latest strict CI must complete before accepting new certificates.
 Last full successful baseline is 156/156. No global proof claimed.
+
+
+## Continuation after context limit: exact smooth-support exclusion
+
+Previous head 6be1f80507f4d105f9d783183cc0f96a63960b12 was verified
+on PC D:/DOAM_ENGINE and GitHub research/global-separation.
+Strict CI 49339236134, job 151829522606, failed at lines 3870 and
+4077: 'change' could not identify integer ring hom applications
+of numerals with field numerals. All five teich_* public lemmas,
+hard_zero_parameter_mod25 and hard_zero_parameter_v5 separately
+printed standard axioms only. Four dependent descent reports had
+sorryAx due to those errors. No new complete audit PASS.
+Repair 6032bccfa2d72d465da4d0323c02d1d603eeda87 constructs the
+field-numeral equality by linear_combination, then uses
+simpa [castF] to normalize the ring-hom applications.
+No audit rule, theorem hypothesis or conclusion changed.
+Lean source SHA256:
+04237b424b3912abd7bacdbAA09cf4420faaf7a22e8e84160d5e198ad884944a
+Await strict CI on that commit before accepting.
+
+New exact independent calculation, no analytic Teichmuller or
+norm hypothesis: teich_smooth_support.py and results JSON.
+For each p <= 997 other than 2,5,13, test j=p^k*t. Use modulus
+m=p^k (m=3^(k+1) for p=3), step=48*p^k, q=p-1 for split
+p and q=p^2-1 for inert p, Lp=q/gcd(q,48).
+Both Gaussian bases raised to step*Lp equal 1 modulo m;
+m divides step*Lp. Thus u(4+step*t) mod m depends only on
+t mod Lp. Verify period separately in the quadratic quotient
+rings with X^2-16X+65 and X^2+8X+65 and compare every phase
+using the independent scalar recurrences. This proves an
+all-index modular necessary condition, not a sampled prefix.
+
+165 primes: 80 excluded entirely, 84 have exponent <=1, and
+263 alone has exponent <=2. 1,504,962 phases per method,
+3,009,924 total comparisons/readouts across the two methods,
+no discrepancy. First 43 primes reproduce the previous
+24/19 classification (special modulus 9 for p=3).
+At p=263, Lp=1441. Mod 263^2 the sole zero phase is t=1031
+for j=263^2*t; at 263^3 there is no zero phase.
+These are necessary modular restrictions, not actual zeros.
+
+Using j odd, v5(j)=1, and 13 excluded, any hypothetical j
+supported on primes <=997 satisfies
+j <= J = 5 * product(p^max_exponent).
+The exact J and N=4+48*J are in the JSON; N has 743 bits,
+and N < 2^37767 <= archived L. With the archived compiler-
+trusted concrete lower certificate (and prior independent
+replay), no actual zero can have a 997-smooth parameter.
+Therefore a hypothetical zero requires some prime divisor
+of j >997. This is a new excluded infinite class, not a global
+upper bound, not a proof of irrationality. The exact support
+bound has not been formalized in Lean. Keep the prior 156/156
+complete baseline until CI passes. Do not count Python as Lean.
+
+Executed locally on the assistant and independently repeated
+on owner PC; exact JSON byte identity after LF normalization.
+Reproducible command:
+  python teich_smooth_support.py --limit 997 --output teich_smooth_support_results.json
+SHA256 script: c1a04a045e28274743c43aa54eec5b38a76d70d57198cc678267def8cebd2399
+SHA256 JSON: cd28e769447b24d394c9f6059028f3d2293767480ebc495536f6df477a9245be
+
+Next work (in order):
+1. Verify complete strict axiom audit on repair 6032bcc; inspect
+   actual logs if it fails, do not relax allowed axioms.
+2. Formalize the p=263 cube certificate via teich_phase_certificate
+   (modulus 18191447, step 873189456, phase length 1441), then
+   integrate support bounds using exact certificates; do not
+   make a universal smoothness claim from a finite prime table.
+3. Seek simultaneous constraints on distinct prime factors
+   using their allowed phase classes and the existing index gates;
+   exclude more than just smooth supports, ideally all supports.
+   Do not simply increase a finite prime limit and call it a proof.
+4. Formalize the full local Teichmuller expansion and norm
+   divisibility construction. The current norm adapter is conditional
+   on explicit norm inequalities. Global irrationality remains open.
