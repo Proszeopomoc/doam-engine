@@ -1700,3 +1700,63 @@ end DOAMGalois
 #print axioms DOAMGalois.hard_mahler_primitive_twist
 #print axioms DOAMGalois.hard_mahler_primitive_twist24
 #print axioms DOAMGalois.hard_twist24_polynomial
+
+
+namespace DOAMGalois
+
+-- Finite arithmetic in (Z/48Z)[i], represented by its two coordinates.
+def twistG48Mul (a b : ZMod 48 × ZMod 48) : ZMod 48 × ZMod 48 :=
+  (a.1*b.1-a.2*b.2,a.1*b.2+a.2*b.1)
+
+-- Explicit six-bit square-and-multiply, valid for exponents below 64.
+def twistG48Pow (a : ZMod 48 × ZMod 48) (n : ℕ) : ZMod 48 × ZMod 48 :=
+  let a2 := twistG48Mul a a
+  let a4 := twistG48Mul a2 a2
+  let a8 := twistG48Mul a4 a4
+  let a16 := twistG48Mul a8 a8
+  let a32 := twistG48Mul a16 a16
+  let u0 := if n%2=1 then a else (1,0)
+  let u1 := if (n/2)%2=1 then a2 else (1,0)
+  let u2 := if (n/4)%2=1 then a4 else (1,0)
+  let u3 := if (n/8)%2=1 then a8 else (1,0)
+  let u4 := if (n/16)%2=1 then a16 else (1,0)
+  let u5 := if (n/32)%2=1 then a32 else (1,0)
+  twistG48Mul (twistG48Mul (twistG48Mul u0 u1) (twistG48Mul u2 u3))
+    (twistG48Mul u4 u5)
+
+-- Constant coordinate of X^k modulo X^8-X^4+1, using X^24=1.
+def twistCycloConst48 (k : ℕ) : ZMod 48 :=
+  if k%24=0 ∨ k%24=20 then 1
+  else if k%24=8 ∨ k%24=12 then -1 else 0
+
+def twistPhase24 (k n : ℕ) : ℕ := (k*(52-n%48))%24
+
+-- For i=-z^6 the constant coordinate of (a+b*i)*z^k
+-- is a*C(k)-b*C(k+6).
+def twistTermConst48 (ab : ZMod 48 × ZMod 48) (k : ℕ) : ZMod 48 :=
+  ab.1*twistCycloConst48 k-ab.2*twistCycloConst48 (k+6)
+
+def hardTwistConst48 (n : ℕ) : ZMod 48 :=
+  (n:ZMod 48) +
+  twistTermConst48 (twistG48Mul (34,0) (twistG48Pow (8,1) (n%48))) (twistPhase24 17 n) +
+  twistTermConst48 (twistG48Mul (34,0) (twistG48Pow (8,-1) (n%48))) (twistPhase24 23 n) +
+  twistTermConst48 (twistG48Mul (4,1) (twistG48Pow (-4,7) (n%48))) (twistPhase24 20 n) +
+  twistTermConst48 (twistG48Mul (4,-1) (twistG48Pow (-4,-7) (n%48))) (twistPhase24 20 n)
+
+-- These arithmetic certificates alone do not yet identify the
+-- quotient-ring reduction of the original algebraic relation.
+set_option maxHeartbeats 10000000 in
+theorem hard_twist_const48_table :
+    ∀ n : Fin 48, hardTwistConst48 n.val = 0 ↔ n.val = 4 := by
+  decide +kernel
+
+theorem hard_twist_gauss48_period :
+    twistG48Pow (8,1) 48 = (1,0) ∧
+    twistG48Pow (8,-1) 48 = (1,0) ∧
+    twistG48Pow (-4,7) 48 = (1,0) ∧
+    twistG48Pow (-4,-7) 48 = (1,0) := by
+  decide +kernel
+
+end DOAMGalois
+#print axioms DOAMGalois.hard_twist_const48_table
+#print axioms DOAMGalois.hard_twist_gauss48_period
