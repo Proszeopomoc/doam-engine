@@ -1494,3 +1494,19 @@ Finite 10-partition checks PASS. ToricSlopeArithmetic 3
 candidate lemmas, CI 49382757847 pending; prior six-lemma
 toric-height CI 49378129425 not yet completed. No new axioms,
 no global nonvanishing claim. No new prime search.
+
+
+## Two-orbit bilinear cut escape
+
+See TORIC_BILINEAR_ESCAPE.md. ToricSlopeArithmetic 3/3 strict
+PASS, CI 49383169655 job 151987023886; ToricHeightBridge
+49378129425 cancelled, rerun requested. Reuse U,V axes:
+X=2*(4+i)*U^n, D=conj(U)^n, Y=2*(4-i)*V^n, E=conj(V)^n.
+G_h=XY+XE+DY+68DE=2*(u(n)-n) for even n. At zero, Gaussian
+elimination of any bilinear cut with B=max coefficient norm
+<=2^(n/2), n>=2048 even, gives E*w=-2*n*(aX+cD).
+Norm gap 13^n>552*n^2*B*5^n forces zero row; explicit Bezout
+of X,D then forces all four cut coefficients zero. Mathematical
+proof and exact symbolic/257 even-index replay saved. Candidate
+13 Lean lemmas CI 49384172621 pending. No actual cut or Vojta
+constant obtained, higher bidegree not covered, no global proof.

@@ -1,0 +1,8 @@
+{
+  "exact_symbolic_elimination": true,
+  "gaussian_bezout_seeds": 2,
+  "homogeneous_readout_even_indices": 257,
+  "norm_cut_budget": "max N(a,b,c,d) <= 2^k, n=2k, k>=1024",
+  "radius_identity": true,
+  "scope": "Bilinear cuts only; no arithmetic height constant or global nonvanishing."
+}
