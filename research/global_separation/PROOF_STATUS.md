@@ -1444,3 +1444,18 @@ for arbitrary prime p>997. No new prime enumeration. The exact
 missing contact theorem is v13(norm(contactS13(2+24*j)))<4+48*j
 on the surviving tail, by the already verified equivalence
 hard_nonzero_iff_discrete_contact13. No global proof claimed.
+
+
+## Contact13 polynomial exclusion and universal seed repair
+
+See CONTACT13_POLYNOMIAL_AUDIT.md. Existing archived residue
+mod 13^2048 independently verified with the actual split13 phase.
+LLL and exact Gram determinants, then independent integer dual
+certificate T*R=mI and evaluation-column congruences, exclude all
+nonzero polynomials degree <=16, coefficients <=2^440. Pure
+standard-library replay PASS. No new root digits or prime tables.
+Not transcendence or global separation. Universal angular CI
+49374581288 failed at scalar nonzero branches after earlier cast
+repair; norm seed evaluation and Bezout reported standard axioms.
+Repair 8212103 pending strict CI. Integrated finite support
+49368966448 final step pending. No new full proof claimed.
