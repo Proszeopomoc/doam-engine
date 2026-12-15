@@ -1,0 +1,80 @@
+{
+  "scope": "CONDITIONAL QUOTIENT CUT ESCAPE, NOT A CERTIFIED CUT OR GLOBAL NONZERO",
+  "direct_identity_checks": [
+    {
+      "H": "r + 1",
+      "removed_boundary_power": 1,
+      "R": "1",
+      "W": "1"
+    },
+    {
+      "H": "(r + 1)**3*(t + 2)",
+      "removed_boundary_power": 3,
+      "R": "t + 2",
+      "W": "136*w**2 + 273*w + 136"
+    },
+    {
+      "H": "r**2 + 2*r + t",
+      "removed_boundary_power": 0,
+      "R": "t - 1",
+      "W": "-68*w**2 - 135*w - 68"
+    },
+    {
+      "H": "(r + 1)*(t**3*(r + 1) + 2*t - 7)",
+      "removed_boundary_power": 1,
+      "R": "2*t - 7",
+      "W": "-476*w**2 - 950*w - 476"
+    },
+    {
+      "H": "(r + 1)**2*(t**2 + I*t + 2)",
+      "removed_boundary_power": 2,
+      "R": "t**2 + I*t + 2",
+      "W": "9248*w**4 + w**3*(36992 + 68*I) + w**2*(55489 + 136*I) + w*(36992 + 68*I) + 9248"
+    },
+    {
+      "H": "68*r**2 + 69*r + 4489*t + 1",
+      "removed_boundary_power": 0,
+      "R": "4489*t",
+      "W": "4489*w"
+    }
+  ],
+  "quotient_norm_checks": [
+    {
+      "P": "x + 1",
+      "H": "68*r**2 + 69*r + 4489*t + 1",
+      "boundary_power": 0,
+      "W": "4489*w"
+    },
+    {
+      "P": "x*y + x + y + 68",
+      "H": "4624*r**4 + 18496*r**3 + 27744*r**2 + 18496*r + 4624",
+      "boundary_power": 4,
+      "W": "4624"
+    },
+    {
+      "P": "x - y",
+      "H": "4624*r**4 - 36992*r**2*t + 73984*t**2",
+      "boundary_power": 0,
+      "W": "21381376*w**4 + 83010048*w**3 + 123331328*w**2 + 83010048*w + 21381376"
+    },
+    {
+      "P": "x + I*y + 2",
+      "H": "-4624*r**4 + r**3*(-136 + 136*I) + 18496*r**2*t + 4*I*r**2 + r*t*(280 - 264*I) + t**2*(-18480 + 1088*I) - 8*I*t",
+      "boundary_power": 0,
+      "W": "w**4*(-20752512 - 610368*I) + w**3*(-81771360 - 2424064*I) + w**2*(-122056176 - 3626304*I) + w*(-81771360 - 2424064*I) - 20752512 - 610368*I"
+    },
+    {
+      "P": "(x + 1)*(y + 68)",
+      "H": "21381376*r**4 + 43391616*r**3 + 2822970496*r**2*t + 22643728*r**2 + 2864484768*r*t + 638112*r + 93178783504*t**2 + 41514272*t + 4624",
+      "boundary_power": 0,
+      "W": "93178783504*w**2"
+    }
+  ],
+  "parameter_budget": "2^100",
+  "tail_start": "2^1024",
+  "matveev_prefactor": "2^565",
+  "lower_log_R_coefficient": "2^668",
+  "upper_log_R_coefficient": "2^156",
+  "symbolic_and_integer_checks": "PASS",
+  "lean_audit": "not performed"
+}
