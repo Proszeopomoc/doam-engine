@@ -1,0 +1,20 @@
+{
+  "ToricCompactBridge.lean": {
+    "theorems": 10,
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "sha256": "c6b7baba9c115f670e59c8b155e2cd3db09511acdd5c245bbf261a5c96d5440b"
+  },
+  "ToricCompactBridgeAuto.lean": {
+    "theorems": 3,
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "sha256": "c4878ae41ad1ad44b9bf176fe1f93f20e5f577325d71d2e9e6125fd312c060fb"
+  }
+}

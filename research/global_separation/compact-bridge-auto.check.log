@@ -1,0 +1,4 @@
+ORIGINAL_LANGUAGE_DEMO PASS clauses=5 steps=5
+'DOAMCompactBridgeAuto.valid_of_generated' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DOAMCompactBridgeAuto.conditional_eq_clause' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DOAMCompactBridgeAuto.truth_congruence_clause' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,28 @@
+ToricCompactBridge.lean:139:43: warning: `if_false` has been deprecated: Use `ite_false` instead
+ToricCompactBridge.lean:144:23: warning: `if_true` has been deprecated: Use `ite_true` instead
+ToricCompactBridge.lean:149:43: warning: `if_false` has been deprecated: Use `ite_false` instead
+ToricCompactBridge.lean:149:53: warning: `if_true` has been deprecated: Use `ite_true` instead
+ToricCompactBridge.lean:154:43: warning: `if_false` has been deprecated: Use `ite_false` instead
+ToricCompactBridge.lean:154:53: warning: `if_true` has been deprecated: Use `ite_true` instead
+ToricCompactBridge.lean:159:67: warning: `if_false` has been deprecated: Use `ite_false` instead
+ToricCompactBridge.lean:159:77: warning: `if_true` has been deprecated: Use `ite_true` instead
+ToricCompactBridge.lean:164:43: warning: `if_false` has been deprecated: Use `ite_false` instead
+ToricCompactBridge.lean:164:53: warning: `if_true` has been deprecated: Use `ite_true` instead
+ToricCompactBridge.lean:171:69: warning: `if_false` has been deprecated: Use `ite_false` instead
+ToricCompactBridge.lean:171:79: warning: `if_true` has been deprecated: Use `ite_true` instead
+ToricCompactBridge.lean:176:69: warning: `if_false` has been deprecated: Use `ite_false` instead
+ToricCompactBridge.lean:176:79: warning: `if_true` has been deprecated: Use `ite_true` instead
+ToricCompactBridge.lean:181:69: warning: `if_false` has been deprecated: Use `ite_false` instead
+ToricCompactBridge.lean:181:79: warning: `if_true` has been deprecated: Use `ite_true` instead
+ToricCompactBridge.lean:186:69: warning: `if_false` has been deprecated: Use `ite_false` instead
+ToricCompactBridge.lean:186:79: warning: `if_true` has been deprecated: Use `ite_true` instead
+'DOAMCompactBridge.substTerm_sound' depends on axioms: [propext]
+'DOAMCompactBridge.atClaim' depends on axioms: [propext]
+'DOAMCompactBridge.clockEnv_sound' depends on axioms: [propext]
+'DOAMCompactBridge.sat_unit' depends on axioms: [propext]
+'DOAMCompactBridge.sat_pair' depends on axioms: [propext]
+'DOAMCompactBridge.sat_triple' depends on axioms: [propext]
+'DOAMCompactBridge.seed_sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DOAMCompactBridge.valid_of_checked' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DOAMCompactBridge.demo_checked' depends on axioms: [propext]
+'DOAMCompactBridge.demo_original_valid' depends on axioms: [propext, Classical.choice, Quot.sound]
