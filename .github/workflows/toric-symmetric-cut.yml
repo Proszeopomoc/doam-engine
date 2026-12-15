@@ -1,0 +1,35 @@
+name: Toric symmetric quotient construction (research)
+on:
+  push:
+    branches: [research/global-separation]
+    paths:
+      - 'research/global_separation/construct_symmetric_cut.py'
+      - '.github/workflows/toric-symmetric-cut.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  quotient:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    defaults:
+      run:
+        working-directory: research/global_separation
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python -m pip install sympy==1.14.0 numpy==2.2.6
+      - name: Construct shared symmetric factors and test reciprocal holdout
+        run: |
+          set -o pipefail
+          python construct_symmetric_cut.py | tee symmetric_cut.check.log
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: symmetric-cut-results
+          path: |
+            research/global_separation/symmetric_cut_report.json
+            research/global_separation/symmetric_cut.check.log
+          if-no-files-found: error
