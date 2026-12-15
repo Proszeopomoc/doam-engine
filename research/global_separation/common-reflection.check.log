@@ -1,0 +1,5 @@
+'DOAMCommonPoint.period' depends on axioms: [propext, Quot.sound]
+'DOAMCommonPoint.gate' depends on axioms: [propext, Quot.sound]
+'DOAMCommonPoint.actual_residues' depends on axioms: [propext, Quot.sound]
+'DOAMCommonPoint.distinct_reflections' depends on axioms: [propext, Quot.sound]
+'DOAMCommonPoint.difference_identity' depends on axioms: [propext, Quot.sound]
