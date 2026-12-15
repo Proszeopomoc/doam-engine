@@ -1,0 +1,10 @@
+{
+  "strict_theorems": 12,
+  "axioms": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "sha256": "9ea2d77fa0e4a5b03afaa0d6c636945e6994f020c47070944a6a1345de89a547",
+  "status": "Unconditional rotation obstruction on gate; no global zero exclusion"
+}
