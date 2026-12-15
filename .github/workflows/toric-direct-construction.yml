@@ -1,0 +1,35 @@
+name: Toric direct cut construction (research)
+on:
+  push:
+    branches: [research/global-separation]
+    paths:
+      - 'research/global_separation/construct_toric_cut.py'
+      - '.github/workflows/toric-direct-construction.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  construct:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    defaults:
+      run:
+        working-directory: research/global_separation
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python -m pip install sympy==1.14.0
+      - name: Exact construction and independent rejection tests
+        run: python construct_toric_cut.py | tee direct_cut.check.log
+      - name: Independent cut decoder (necessary conditions only)
+        run: python decode_toric_cut.py --cut-file direct_cut_candidate.json --output direct_cut_decoder_report.json
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: direct-cut-construction
+          path: |
+            research/global_separation/direct_cut*.json
+            research/global_separation/direct_cut.check.log
+          if-no-files-found: error
