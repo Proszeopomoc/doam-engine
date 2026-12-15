@@ -1,0 +1,7 @@
+'DOAMFourABC.phase13' depends on axioms: [propext, Quot.sound]
+'DOAMFourABC.grouped_residues' depends on axioms: [propext, Quot.sound]
+'DOAMFourABC.no_proper_mask' depends on axioms: [propext, Quot.sound]
+'DOAMFourABC.four_term_sum' depends on axioms: [propext]
+'DOAMFourABC.normalized_chart' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DOAMFourABC.chart_inverse' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DOAMFourABC.linear_cut_pullback' depends on axioms: [propext, Classical.choice, Quot.sound]

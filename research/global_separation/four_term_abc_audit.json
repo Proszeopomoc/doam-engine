@@ -1,0 +1,22 @@
+{
+  "FourTermABCCore.lean": {
+    "theorems": 7,
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "sha256": "54358c24e814e49ee7988911d9bb876e4f030f3f603e9ea5b95a26fe3423461a",
+    "exit": 0
+  },
+  "FourTermABCBridge.lean": {
+    "theorems": 3,
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "sha256": "9bbf711fd87d4f94e1aa6c0b27214bb6b9a93e4fbf4f1933fbc4b55bd4af5b10",
+    "exit": 0
+  }
+}
