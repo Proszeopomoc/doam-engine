@@ -1,0 +1,5 @@
+'DOAMMonomialLift.support_growth' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DOAMMonomialLift.dimension_lower_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DOAMMonomialLift.pow_margin' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DOAMMonomialLift.no_logarithmic_case' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DOAMMonomialLift.no_low_dimensional_cases' depends on axioms: [propext, Quot.sound]

@@ -1,0 +1,5 @@
+'DOAMSecondRow.coset_row_rigidity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DOAMSecondRow.mod7_index_gate' depends on axioms: [propext, Quot.sound]
+'DOAMSecondRow.mod7_row_rigidity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DOAMSecondRow.circle_section_rigidity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DOAMSecondRow.cancel_coordinate' depends on axioms: [propext, Quot.sound]
