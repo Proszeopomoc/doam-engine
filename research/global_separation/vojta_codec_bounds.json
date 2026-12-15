@@ -1,0 +1,81 @@
+{
+  "scope": "Source-level bit length interval, independent of concrete materialization",
+  "codec": "pinned Nat.pair, Encodable.encodeList, product, integer and Bool codecs",
+  "bounds": {
+    "field": {
+      "min_bits": 24,
+      "max_bits": 24,
+      "min_bytes": 3,
+      "max_bytes": 3
+    },
+    "segre": {
+      "min_bits": 5975,
+      "max_bits": 5977,
+      "min_bytes": 747,
+      "max_bytes": 748
+    },
+    "height": {
+      "min_bits": 11949,
+      "max_bits": 11954,
+      "min_bytes": 1494,
+      "max_bytes": 1495
+    },
+    "boundary": {
+      "min_bits": 908,
+      "max_bits": 908,
+      "min_bytes": 114,
+      "max_bytes": 114
+    },
+    "contact": {
+      "min_bits": 95585,
+      "max_bits": 95636,
+      "min_bytes": 11949,
+      "max_bytes": 11955
+    },
+    "packet": {
+      "min_bits": 382337,
+      "max_bits": 382544,
+      "min_bytes": 47793,
+      "max_bytes": 47818
+    },
+    "core": {
+      "min_bits": 3058689,
+      "max_bits": 3060354,
+      "min_bytes": 382337,
+      "max_bytes": 382545
+    },
+    "input": {
+      "min_bits": 6117377,
+      "max_bits": 6120708,
+      "min_bytes": 764673,
+      "max_bytes": 765089
+    },
+    "query": {
+      "min_bits": 6117377,
+      "max_bits": 6120708,
+      "min_bytes": 764673,
+      "max_bytes": 765089
+    },
+    "trial_cut": {
+      "min_bits": 53953,
+      "max_bits": 53983,
+      "min_bytes": 6745,
+      "max_bytes": 6748
+    },
+    "answer": {
+      "min_bits": 215809,
+      "max_bits": 215932,
+      "min_bytes": 26977,
+      "max_bytes": 26992
+    },
+    "index": {
+      "min_bits": 431617,
+      "max_bits": 431864,
+      "min_bytes": 53953,
+      "max_bytes": 53983
+    }
+  },
+  "clock_lower_bound": "if zero term >=2, successor numeral after m steps >=2^(4^m); at m=18 at least 8 GiB",
+  "query_code_lower_bound": "2^(min_bits-1), number of unary successor applications",
+  "not_a_cut": true
+}
