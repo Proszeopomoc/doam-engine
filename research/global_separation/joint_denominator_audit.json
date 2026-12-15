@@ -1,0 +1,6 @@
+{
+  "strict_theorems": 8,
+  "source_sha256": "cc1d679daa2570918fae9f64e2c09709029780b70e845ca51530ba4b59b45b7d",
+  "compiler": "4.34.1",
+  "status": "Conditional denominator bound; no new global zero exclusion"
+}

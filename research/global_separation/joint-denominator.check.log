@@ -1,0 +1,14 @@
+JointDenominator.lean:41:16: warning: Variable name `hE` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hE
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+'DOAMDenominator.reduced_denominator' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DOAMDenominator.exact_norm_factor' depends on axioms: [propext, Quot.sound]
+'DOAMDenominator.dual_norm_factor' depends on axioms: [propext, Quot.sound]
+'DOAMDenominator.dual_norm_margin' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DOAMDenominator.norm_upper' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DOAMDenominator.cancellation_divisibility' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DOAMDenominator.cancellation_size' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DOAMDenominator.orbital_cancellation_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
