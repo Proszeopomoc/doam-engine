@@ -1,0 +1,10 @@
+{
+  "strict_theorems": 16,
+  "axioms": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "sha256": "09cff894ad956fcfb2c42d45ff3eb35212186aa69a74860c5ea1d20434fe572c",
+  "status": "No global upper bound; uniqueness of integral intersection conditional on original zero"
+}
