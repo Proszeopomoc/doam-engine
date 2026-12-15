@@ -1,0 +1,12 @@
+{
+  "scope": "EXACT IDENTITIES AND ANALYTIC OBSTRUCTION; NO GLOBAL NONZERO PROOF",
+  "symbolic_checks": "PASS",
+  "even_readouts": 33,
+  "matveev_constant_majorant": "2^52",
+  "log_t_upper_coefficient": "2^53",
+  "boundary_witness": {
+    "r": -1,
+    "t": "1/4"
+  },
+  "proof_status": "Classical Matveev bound conditional only on cited standard theorem; density argument in accompanying note; not Lean audited."
+}
