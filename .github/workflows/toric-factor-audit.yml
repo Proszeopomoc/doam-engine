@@ -1,0 +1,35 @@
+name: Toric structural factor audit (research)
+on:
+  push:
+    branches: [research/global-separation]
+    paths:
+      - 'research/global_separation/analyze_toric_factors.py'
+      - '.github/workflows/toric-factor-audit.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  audit:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    defaults:
+      run:
+        working-directory: research/global_separation
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python -m pip install sympy==1.14.0 numpy==2.2.6
+      - name: Exact incidence and bounded-degree factor constraints
+        run: |
+          set -o pipefail
+          python analyze_toric_factors.py | tee toric_factor.check.log
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: toric-factor-certificates
+          path: |
+            research/global_separation/toric_factor_certificate.json
+            research/global_separation/toric_factor.check.log
+          if-no-files-found: error
