@@ -1,0 +1,21 @@
+ExceptionalThreeGap.lean:37:10: warning: `if_neg` has been deprecated: Use `ite_eq_right` instead
+ExceptionalThreeGap.lean:41:12: warning: `if_pos` has been deprecated: Use `ite_eq_left` instead
+ExceptionalThreeGap.lean:42:12: warning: `if_neg` has been deprecated: Use `ite_eq_right` instead
+'DOAMExceptionalThree.fast_correct' depends on axioms: [propext, Quot.sound]
+'DOAMExceptionalThree.readout_correct' depends on axioms: [propext, Quot.sound]
+'DOAMExceptionalThree.pattern0' depends on axioms: [propext, Quot.sound]
+'DOAMExceptionalThree.pattern1' depends on axioms: [propext, Quot.sound]
+'DOAMExceptionalThree.pattern2' depends on axioms: [propext, Quot.sound]
+'DOAMExceptionalThree.pattern3' depends on axioms: [propext, Quot.sound]
+'DOAMExceptionalThree.pattern4' depends on axioms: [propext, Quot.sound]
+'DOAMExceptionalThree.pattern5' depends on axioms: [propext, Quot.sound]
+'DOAMExceptionalThree.pattern6' depends on axioms: [propext, Quot.sound]
+'DOAMExceptionalThree.pattern7' depends on axioms: [propext, Quot.sound]
+'DOAMExceptionalThree.modulus_data' depends on axioms: [propext]
+'DOAMExceptionalThree.gap_keeps_class' depends on axioms: [propext]
+'DOAMExceptionalThree.period263' depends on axioms: [propext, Quot.sound]
+'DOAMExceptionalThree.period3659' depends on axioms: [propext, Quot.sound]
+'DOAMExceptionalThree.period5387' depends on axioms: [propext, Quot.sound]
+'DOAMExceptionalThree.period_step' depends on axioms: [propext, Quot.sound]
+'DOAMExceptionalThree.period_many' depends on axioms: [propext, Quot.sound]
+'DOAMExceptionalThree.all_three_preserved' depends on axioms: [propext, Quot.sound]
