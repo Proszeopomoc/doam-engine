@@ -48,7 +48,14 @@ jobs:
           key: effective-vojta-linux-v4341-0a7d702-d13f23b-v1
           restore-keys: |
             effective-vojta-linux-v4341-0a7d702-d13f23b-slice-
-            effective-vojta-linux-v4341-0a7d702-d13f23b-toric-problem-v1
+            effective-vojta-linux-v4341-0a7d702-d13f23b-slice-49397330919-2-3
+      - name: Verify recovered checkpoint before building
+        working-directory: ${{ runner.temp }}/vojta-build
+        run: |
+          set -euo pipefail
+          count=$(find .lake/build/lib/lean/OAI -name '*.olean' -type f | wc -l)
+          echo "RESTORED_OAI_MODULES=$count"
+          test "$count" -ge 377
       - name: Type-check concrete toric payload
         working-directory: ${{ runner.temp }}/vojta-build
         run: |

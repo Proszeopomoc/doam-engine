@@ -54,3 +54,15 @@ requested to avoid duplicate builds. Changed only concurrency
 namespace to recovery-v2. Saved problem cache verified via gh.
 Same pinned solver, concrete input, sliced build and audit.
 No mathematical result or actual cut claimed.
+
+## 2026-12-15 cache selection correction
+
+Attempt 2 of 49397330919 restored the exact old problem-v1
+fallback instead of the newest slice, despite the order of
+restore keys. Counts 188/287/377 (previous 180/275/370).
+Exit 75 checkpoint-only; no solver probe. Cache 12132766151
+(slice-49397330919-2-3, 97.66 MiB) confirmed present. Removed
+the obsolete exact problem-v1 restore fallback, retaining
+latest slice prefix and explicit 377-module checkpoint key.
+Added fail-closed recovered module count >=377 before build.
+No mathematical source changed. No solver result claimed.
