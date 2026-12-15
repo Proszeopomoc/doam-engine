@@ -1,0 +1,2 @@
+﻿# XY intersection experiment
+Chronological split: first seven primes define all pairwise lines; last three are held out. Intersect only disjoint pairs, retain points in simplex. Compute exact rational denominator and primality; test held-out collinearity. This is exploratory geometry, not an independent orbital equation. Near intersections require calibrated controls and multiple-testing correction. Do not use arbitrary lines as prime filters. Next derive independent congruences from actual orbital coefficients.
