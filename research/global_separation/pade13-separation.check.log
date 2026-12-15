@@ -1,0 +1,7 @@
+'DOAMPade13.two_approx' depends on axioms: [propext, Quot.sound]
+'DOAMPade13.transfer_contact' depends on axioms: [propext, Quot.sound]
+'DOAMPade13.residual_bound' depends on axioms: [propext]
+'DOAMPade13.certificate_excludes' depends on axioms: [propext, Quot.sound]
+'DOAMPade13.index_margin' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DOAMPade13.four_block_exclusion' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DOAMPade13.small_residue_forces_dependence' depends on axioms: [propext, Quot.sound]

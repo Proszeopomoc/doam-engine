@@ -1,0 +1,13 @@
+{
+  "strict_theorems": 7,
+  "axioms": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "sha256": {
+    "Pade13Separation.lean": "43a396d6d1abce1c792fd04f771bc6a1d438398dd77bc3369d02ebddedf166d7",
+    "pade13_experiment.py": "81a91e1ca6b919bcde047b809e54d0d9805e98c7139cde9b43ff3d7b765f4e5d",
+    "pade13_experiment_report.json": "cfb941a3b6e4953482a10be32785283276e74ea30bed6d8edd5e6d95dd6ea011"
+  }
+}
