@@ -1,0 +1,4 @@
+DEMO PASS; SHORT_FUEL REJECT; SATISFIABLE REJECT
+CHAIN_128 PASS clauses=130 steps=130
+ELAPSED_MS 4811
+'DOAMCompactUnit.verifiedGenerate_sound' depends on axioms: [propext, Classical.choice, Quot.sound]

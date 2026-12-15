@@ -1,0 +1,20 @@
+{
+  "ToricCompactResolution.lean": {
+    "theorems": 11,
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "sha256": "faa4f95614777f8fafb740ea65bf488f6e6641c12e4cfddf51eef6c28dd0abaf"
+  },
+  "ToricCompactUnit.lean": {
+    "theorems": 1,
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "sha256": "938f9639758b765022b6a3f5a8c99ff2060261ed7f9eb577dcb0bb3a3f8be57c"
+  }
+}
