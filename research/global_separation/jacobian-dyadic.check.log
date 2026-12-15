@@ -1,0 +1,52 @@
+JacobianDyadic.lean:108:33: warning: This simp argument is unused:
+  Int.cast_add
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [L13, PX, Int.cast_mul, Int.cast_sub, Int.cast_pow, Int.cast_ofNat, ha, hb, hc, hd]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+JacobianDyadic.lean:116:32: warning: This simp argument is unused:
+  Int.cast_add
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [L5, PX, Int.cast_mul, Int.cast_sub, Int.cast_pow, Int.cast_ofNat, ha, hb, hc, hd]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'DOAMJacobianDyadic.gp_norm' depends on axioms: [propext, Quot.sound]
+'DOAMJacobianDyadic.gp_cast' depends on axioms: [propext, Quot.sound]
+'DOAMJacobianDyadic.period' depends on axioms: [propext, Quot.sound]
+'DOAMJacobianDyadic.gate' depends on axioms: [propext, Quot.sound]
+'DOAMJacobianDyadic.phase5' depends on axioms: [propext, Quot.sound]
+'DOAMJacobianDyadic.phase7' depends on axioms: [propext, Quot.sound]
+'DOAMJacobianDyadic.phase13' depends on axioms: [propext, Quot.sound]
+'DOAMJacobianDyadic.det13_factor' depends on axioms: [propext, Quot.sound]
+'DOAMJacobianDyadic.det5_factor' depends on axioms: [propext, Quot.sound]
+'DOAMJacobianDyadic.units13' depends on axioms: [propext, Quot.sound]
+'DOAMJacobianDyadic.units5' depends on axioms: [propext, Quot.sound]
+'DOAMJacobianDyadic.units7' depends on axioms: [propext, Quot.sound]
+'DOAMJacobianDyadic.adjugate_kernel' depends on axioms: [propext, Quot.sound]
+'DOAMJacobianDyadic.adjugate_inverse' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DOAMJacobianDyadic.hessian_at_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DOAMJacobianDyadic.bounded_rational_cell' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DOAMJacobianDyadic.fixed_grid_cell' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DOAMJacobianDyadic.grid_scale' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DOAMJacobianDyadic.odd_denominator' depends on axioms: [propext]
+'DOAMJacobianDyadic.dyadic_target_impossible' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DOAMJacobianDyadic.cp_pow_right' depends on axioms: [propext]
+'DOAMJacobianDyadic.gate_coordinates' depends on axioms: [propext, Quot.sound]
+'DOAMJacobianDyadic.actual_det13' depends on axioms: [propext, Quot.sound]
+'DOAMJacobianDyadic.actual_det5' depends on axioms: [propext, Quot.sound]
+'DOAMJacobianDyadic.next_power_not_dvd' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DOAMJacobianDyadic.exact_depth13' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DOAMJacobianDyadic.exact_depth5' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DOAMJacobianDyadic.target_growth' depends on axioms: [propext, Quot.sound]
+'DOAMJacobianDyadic.actual_hessian7' depends on axioms: [propext, Quot.sound]
+'DOAMJacobianDyadic.sharp_kernel' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DOAMJacobianDyadic.recover_coordinate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DOAMJacobianDyadic.recover_both' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DOAMJacobianDyadic.unit_cp13' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DOAMJacobianDyadic.unit_cp5' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DOAMJacobianDyadic.actual_precision13' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DOAMJacobianDyadic.actual_precision5' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DOAMJacobianDyadic.orbital_grid_cell' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DOAMJacobianDyadic.no_dyadic_index_target' depends on axioms: [propext, Classical.choice, Quot.sound]

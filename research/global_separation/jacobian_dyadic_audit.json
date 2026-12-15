@@ -1,0 +1,11 @@
+{
+  "strict_theorems": 38,
+  "axioms": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "source_sha256": "1d76d4274dafe4fe8922a9fb93793a3feb52a97048b6e5dde404683768c92d84",
+  "compiler": "4.34.1",
+  "status": "Exact orbital Jacobian modular precision and dyadic grid separation; no global zero exclusion"
+}
