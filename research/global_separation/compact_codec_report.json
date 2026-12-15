@@ -1,0 +1,71 @@
+{
+  "scope": "Exact numerical codec replay; no actual Herbrand search or cut",
+  "flint": "0.9.0",
+  "all_bounds_pass": true,
+  "values": {
+    "field": {
+      "bits": 24,
+      "bytes": 3,
+      "sha256_big_endian": "1456e9774e6519c2d8eb6a27e92062d0577448e8f805328601f6bea6be671a14"
+    },
+    "segre": {
+      "bits": 5976,
+      "bytes": 747,
+      "sha256_big_endian": "e01da47f4f7410f7af376dd2bfe97a257bfba860973e60bc293fbe6f768e39db"
+    },
+    "height": {
+      "bits": 11951,
+      "bytes": 1494,
+      "sha256_big_endian": "f8dce2d8e3f95682b6e2fcbc5ad5642cf5cd5b24146868919b071d3150b92f38"
+    },
+    "boundary": {
+      "bits": 908,
+      "bytes": 114,
+      "sha256_big_endian": "5000c495f7d6b0993a177f5dcf44dd53c81deec1a6234ca444de1f2629f2af32"
+    },
+    "contact": {
+      "bits": 95605,
+      "bytes": 11951,
+      "sha256_big_endian": "2f0be541c83608badf248ff5fa3470de2c5ea111b60eb03d84263c85a31a73ed"
+    },
+    "packet": {
+      "bits": 382417,
+      "bytes": 47803,
+      "sha256_big_endian": "f3c816d45780614b02efe02662d99b587d9041e23d8f935af97e301fd82764f8"
+    },
+    "core": {
+      "bits": 3059335,
+      "bytes": 382417,
+      "sha256_big_endian": "3b7e23610ae5c3c17ecebe5c6e96b45d26cde7b7b46d395e0e01e277a0abb838"
+    },
+    "input": {
+      "bits": 6118670,
+      "bytes": 764834,
+      "sha256_big_endian": "2801186c4f03a009e4882173519e2007c989c527723da0aab46bbbbc91e183ab"
+    },
+    "query": {
+      "bits": 6118670,
+      "bytes": 764834,
+      "sha256_big_endian": "a094ef66be5a952d9a4bda217c6777cb4c6ff8b4b08af2b3d101a24229fb8aaf"
+    },
+    "trial_cut": {
+      "bits": 53965,
+      "bytes": 6746,
+      "sha256_big_endian": "e6f2ab421f0930bc046ec6fd96318ffbf12549444e767066222549b246494553"
+    },
+    "answer": {
+      "bits": 215860,
+      "bytes": 26983,
+      "sha256_big_endian": "94355519d8ddcd631c1780fe21b4866bd642a4ddf6215c0beb065f5170bbd177"
+    },
+    "index": {
+      "bits": 431719,
+      "bytes": 53965,
+      "sha256_big_endian": "54200ac4a335c736559e0a168136716373e63eb2c5226c77db10f08a83807b7b"
+    }
+  },
+  "compact_term_nodes": 2,
+  "counter_binary_roundtrip": "PASS",
+  "elapsed_seconds": 0.062,
+  "limitation": "Exact independent source replay, not a Lean proof that this concrete large codec value equals Encodable.encode. Clock tags not extracted."
+}

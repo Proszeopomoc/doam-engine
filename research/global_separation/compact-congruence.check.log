@@ -1,0 +1,3 @@
+'DOAMCompactCongruence.sound' depends on axioms: [propext]
+'DOAMCompactCongruence.instantiate' depends on axioms: [propext]
+'DOAMCompactCongruence.numeralMerge_sound' depends on axioms: [propext, Quot.sound]

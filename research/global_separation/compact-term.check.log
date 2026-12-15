@@ -1,0 +1,7 @@
+'DOAMCompactTerm.runEval_add' depends on axioms: [propext]
+'DOAMCompactTerm.runExpand_eval' depends on axioms: [propext]
+'DOAMCompactTerm.expand_eval' depends on axioms: [propext]
+'DOAMCompactTerm.push_eval' depends on axioms: [propext]
+'DOAMCompactTerm.compress_eval' depends on axioms: [propext]
+'DOAMCompactTerm.numeral_eval' depends on axioms: [propext]
+'DOAMCompactTerm.numeral_nodes' does not depend on any axioms

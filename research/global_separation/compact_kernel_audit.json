@@ -1,0 +1,17 @@
+{
+  "ToricCompactTerm.lean": {
+    "theorems": 7,
+    "axioms": [
+      "propext"
+    ],
+    "sha256": "2b17ece6e0b735163ae8a08d92889bb7612ef4fdf4dc59a21f249cec1919822e"
+  },
+  "ToricCompactCongruence.lean": {
+    "theorems": 3,
+    "axioms": [
+      "Quot.sound",
+      "propext"
+    ],
+    "sha256": "005b955bc490ab6913f8648300614a0c021c24b72169e8e2134138cda6280e63"
+  }
+}
