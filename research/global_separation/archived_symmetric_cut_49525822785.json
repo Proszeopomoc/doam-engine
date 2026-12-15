@@ -1,0 +1,1197 @@
+{
+  "scope": "FINITE CONSTRUCTION ONLY; NO GLOBAL VOJTA CERTIFICATE",
+  "original_residual_points": 623,
+  "quotient_points": 251,
+  "reduction_ratio": 2.4820717131474104,
+  "factor_count": 98,
+  "weighted_residual_degree": 139,
+  "total_degree_upper_bound": 143,
+  "log_height_upper_bound_bits": 448,
+  "factors": [
+    {
+      "family": "s",
+      "value": [
+        "4",
+        "0"
+      ],
+      "new_quotient_points": 10,
+      "weighted_degree": 1,
+      "polynomial": "s - 4"
+    },
+    {
+      "family": "s",
+      "value": [
+        "0",
+        "0"
+      ],
+      "new_quotient_points": 9,
+      "weighted_degree": 1,
+      "polynomial": "s"
+    },
+    {
+      "family": "s",
+      "value": [
+        "-8",
+        "0"
+      ],
+      "new_quotient_points": 7,
+      "weighted_degree": 1,
+      "polynomial": "s + 8"
+    },
+    {
+      "family": "discriminant",
+      "value": [
+        "4",
+        "0"
+      ],
+      "new_quotient_points": 13,
+      "weighted_degree": 2,
+      "polynomial": "-4*p + s**2 - 4"
+    },
+    {
+      "family": "s",
+      "value": [
+        "-4",
+        "0"
+      ],
+      "new_quotient_points": 6,
+      "weighted_degree": 1,
+      "polynomial": "s + 4"
+    },
+    {
+      "family": "s",
+      "value": [
+        "-2",
+        "0"
+      ],
+      "new_quotient_points": 6,
+      "weighted_degree": 1,
+      "polynomial": "s + 2"
+    },
+    {
+      "family": "G",
+      "value": [
+        "65",
+        "0"
+      ],
+      "new_quotient_points": 9,
+      "weighted_degree": 2,
+      "polynomial": "p + s + 3"
+    },
+    {
+      "family": "s",
+      "value": [
+        "-6",
+        "0"
+      ],
+      "new_quotient_points": 4,
+      "weighted_degree": 1,
+      "polynomial": "s + 6"
+    },
+    {
+      "family": "s",
+      "value": [
+        "2",
+        "0"
+      ],
+      "new_quotient_points": 4,
+      "weighted_degree": 1,
+      "polynomial": "s - 2"
+    },
+    {
+      "family": "s",
+      "value": [
+        "16/3",
+        "0"
+      ],
+      "new_quotient_points": 4,
+      "weighted_degree": 1,
+      "polynomial": "3*s - 16"
+    },
+    {
+      "family": "s",
+      "value": [
+        "7",
+        "0"
+      ],
+      "new_quotient_points": 4,
+      "weighted_degree": 1,
+      "polynomial": "s - 7"
+    },
+    {
+      "family": "G",
+      "value": [
+        "68",
+        "0"
+      ],
+      "new_quotient_points": 7,
+      "weighted_degree": 2,
+      "polynomial": "p + s"
+    },
+    {
+      "family": "discriminant",
+      "value": [
+        "784/9",
+        "0"
+      ],
+      "new_quotient_points": 7,
+      "weighted_degree": 2,
+      "polynomial": "-36*p + 9*s**2 - 784"
+    },
+    {
+      "family": "s",
+      "value": [
+        "-11",
+        "0"
+      ],
+      "new_quotient_points": 3,
+      "weighted_degree": 1,
+      "polynomial": "s + 11"
+    },
+    {
+      "family": "s",
+      "value": [
+        "-28/3",
+        "0"
+      ],
+      "new_quotient_points": 3,
+      "weighted_degree": 1,
+      "polynomial": "3*s + 28"
+    },
+    {
+      "family": "s",
+      "value": [
+        "-5",
+        "0"
+      ],
+      "new_quotient_points": 3,
+      "weighted_degree": 1,
+      "polynomial": "s + 5"
+    },
+    {
+      "family": "s",
+      "value": [
+        "-7/2",
+        "0"
+      ],
+      "new_quotient_points": 3,
+      "weighted_degree": 1,
+      "polynomial": "2*s + 7"
+    },
+    {
+      "family": "s",
+      "value": [
+        "-1/2",
+        "0"
+      ],
+      "new_quotient_points": 3,
+      "weighted_degree": 1,
+      "polynomial": "2*s + 1"
+    },
+    {
+      "family": "s",
+      "value": [
+        "1",
+        "0"
+      ],
+      "new_quotient_points": 3,
+      "weighted_degree": 1,
+      "polynomial": "s - 1"
+    },
+    {
+      "family": "s",
+      "value": [
+        "11/2",
+        "0"
+      ],
+      "new_quotient_points": 3,
+      "weighted_degree": 1,
+      "polynomial": "2*s - 11"
+    },
+    {
+      "family": "s",
+      "value": [
+        "13/2",
+        "0"
+      ],
+      "new_quotient_points": 3,
+      "weighted_degree": 1,
+      "polynomial": "2*s - 13"
+    },
+    {
+      "family": "s",
+      "value": [
+        "-2",
+        "-2"
+      ],
+      "new_quotient_points": 6,
+      "weighted_degree": 2,
+      "polynomial": "s**2 + 4*s + 8"
+    },
+    {
+      "family": "G",
+      "value": [
+        "54",
+        "0"
+      ],
+      "new_quotient_points": 5,
+      "weighted_degree": 2,
+      "polynomial": "p + s + 14"
+    },
+    {
+      "family": "G",
+      "value": [
+        "169/2",
+        "0"
+      ],
+      "new_quotient_points": 5,
+      "weighted_degree": 2,
+      "polynomial": "2*p + 2*s - 33"
+    },
+    {
+      "family": "s",
+      "value": [
+        "-39/4",
+        "0"
+      ],
+      "new_quotient_points": 2,
+      "weighted_degree": 1,
+      "polynomial": "4*s + 39"
+    },
+    {
+      "family": "s",
+      "value": [
+        "-11/2",
+        "0"
+      ],
+      "new_quotient_points": 2,
+      "weighted_degree": 1,
+      "polynomial": "2*s + 11"
+    },
+    {
+      "family": "s",
+      "value": [
+        "-17/4",
+        "0"
+      ],
+      "new_quotient_points": 2,
+      "weighted_degree": 1,
+      "polynomial": "4*s + 17"
+    },
+    {
+      "family": "s",
+      "value": [
+        "-3",
+        "0"
+      ],
+      "new_quotient_points": 2,
+      "weighted_degree": 1,
+      "polynomial": "s + 3"
+    },
+    {
+      "family": "s",
+      "value": [
+        "-11/6",
+        "0"
+      ],
+      "new_quotient_points": 2,
+      "weighted_degree": 1,
+      "polynomial": "6*s + 11"
+    },
+    {
+      "family": "s",
+      "value": [
+        "3",
+        "0"
+      ],
+      "new_quotient_points": 2,
+      "weighted_degree": 1,
+      "polynomial": "s - 3"
+    },
+    {
+      "family": "s",
+      "value": [
+        "13/4",
+        "0"
+      ],
+      "new_quotient_points": 2,
+      "weighted_degree": 1,
+      "polynomial": "4*s - 13"
+    },
+    {
+      "family": "s",
+      "value": [
+        "11/3",
+        "0"
+      ],
+      "new_quotient_points": 2,
+      "weighted_degree": 1,
+      "polynomial": "3*s - 11"
+    },
+    {
+      "family": "s",
+      "value": [
+        "6",
+        "0"
+      ],
+      "new_quotient_points": 2,
+      "weighted_degree": 1,
+      "polynomial": "s - 6"
+    },
+    {
+      "family": "s",
+      "value": [
+        "8",
+        "0"
+      ],
+      "new_quotient_points": 2,
+      "weighted_degree": 1,
+      "polynomial": "s - 8"
+    },
+    {
+      "family": "s",
+      "value": [
+        "29/2",
+        "0"
+      ],
+      "new_quotient_points": 2,
+      "weighted_degree": 1,
+      "polynomial": "2*s - 29"
+    },
+    {
+      "family": "G",
+      "value": [
+        "64",
+        "0"
+      ],
+      "new_quotient_points": 4,
+      "weighted_degree": 2,
+      "polynomial": "p + s + 4"
+    },
+    {
+      "family": "G",
+      "value": [
+        "208/3",
+        "0"
+      ],
+      "new_quotient_points": 4,
+      "weighted_degree": 2,
+      "polynomial": "3*p + 3*s - 4"
+    },
+    {
+      "family": "G",
+      "value": [
+        "100",
+        "0"
+      ],
+      "new_quotient_points": 4,
+      "weighted_degree": 2,
+      "polynomial": "p + s - 32"
+    },
+    {
+      "family": "G",
+      "value": [
+        "61",
+        "-6"
+      ],
+      "new_quotient_points": 8,
+      "weighted_degree": 4,
+      "polynomial": "p**2 + 2*p*s + 14*p + s**2 + 14*s + 85"
+    },
+    {
+      "family": "G",
+      "value": [
+        "72",
+        "0"
+      ],
+      "new_quotient_points": 3,
+      "weighted_degree": 2,
+      "polynomial": "p + s - 4"
+    },
+    {
+      "family": "G",
+      "value": [
+        "221/3",
+        "0"
+      ],
+      "new_quotient_points": 3,
+      "weighted_degree": 2,
+      "polynomial": "3*p + 3*s - 17"
+    },
+    {
+      "family": "discriminant",
+      "value": [
+        "625/16",
+        "0"
+      ],
+      "new_quotient_points": 3,
+      "weighted_degree": 2,
+      "polynomial": "-64*p + 16*s**2 - 625"
+    },
+    {
+      "family": "discriminant",
+      "value": [
+        "49",
+        "0"
+      ],
+      "new_quotient_points": 3,
+      "weighted_degree": 2,
+      "polynomial": "-4*p + s**2 - 49"
+    },
+    {
+      "family": "p",
+      "value": [
+        "-15",
+        "0"
+      ],
+      "new_quotient_points": 3,
+      "weighted_degree": 2,
+      "polynomial": "p + 15"
+    },
+    {
+      "family": "s",
+      "value": [
+        "-20",
+        "0"
+      ],
+      "new_quotient_points": 1,
+      "weighted_degree": 1,
+      "polynomial": "s + 20"
+    },
+    {
+      "family": "s",
+      "value": [
+        "-14",
+        "0"
+      ],
+      "new_quotient_points": 1,
+      "weighted_degree": 1,
+      "polynomial": "s + 14"
+    },
+    {
+      "family": "s",
+      "value": [
+        "-34/3",
+        "0"
+      ],
+      "new_quotient_points": 1,
+      "weighted_degree": 1,
+      "polynomial": "3*s + 34"
+    },
+    {
+      "family": "s",
+      "value": [
+        "-21/2",
+        "0"
+      ],
+      "new_quotient_points": 1,
+      "weighted_degree": 1,
+      "polynomial": "2*s + 21"
+    },
+    {
+      "family": "s",
+      "value": [
+        "-10",
+        "0"
+      ],
+      "new_quotient_points": 1,
+      "weighted_degree": 1,
+      "polynomial": "s + 10"
+    },
+    {
+      "family": "s",
+      "value": [
+        "-19/2",
+        "0"
+      ],
+      "new_quotient_points": 1,
+      "weighted_degree": 1,
+      "polynomial": "2*s + 19"
+    },
+    {
+      "family": "s",
+      "value": [
+        "-33/4",
+        "0"
+      ],
+      "new_quotient_points": 1,
+      "weighted_degree": 1,
+      "polynomial": "4*s + 33"
+    },
+    {
+      "family": "s",
+      "value": [
+        "-15/2",
+        "0"
+      ],
+      "new_quotient_points": 1,
+      "weighted_degree": 1,
+      "polynomial": "2*s + 15"
+    },
+    {
+      "family": "s",
+      "value": [
+        "-22/3",
+        "0"
+      ],
+      "new_quotient_points": 1,
+      "weighted_degree": 1,
+      "polynomial": "3*s + 22"
+    },
+    {
+      "family": "s",
+      "value": [
+        "-7",
+        "0"
+      ],
+      "new_quotient_points": 1,
+      "weighted_degree": 1,
+      "polynomial": "s + 7"
+    },
+    {
+      "family": "s",
+      "value": [
+        "-13/2",
+        "0"
+      ],
+      "new_quotient_points": 1,
+      "weighted_degree": 1,
+      "polynomial": "2*s + 13"
+    },
+    {
+      "family": "s",
+      "value": [
+        "-23/6",
+        "0"
+      ],
+      "new_quotient_points": 1,
+      "weighted_degree": 1,
+      "polynomial": "6*s + 23"
+    },
+    {
+      "family": "s",
+      "value": [
+        "-10/3",
+        "0"
+      ],
+      "new_quotient_points": 1,
+      "weighted_degree": 1,
+      "polynomial": "3*s + 10"
+    },
+    {
+      "family": "s",
+      "value": [
+        "-8/3",
+        "0"
+      ],
+      "new_quotient_points": 1,
+      "weighted_degree": 1,
+      "polynomial": "3*s + 8"
+    },
+    {
+      "family": "s",
+      "value": [
+        "-13/6",
+        "0"
+      ],
+      "new_quotient_points": 1,
+      "weighted_degree": 1,
+      "polynomial": "6*s + 13"
+    },
+    {
+      "family": "s",
+      "value": [
+        "-7/4",
+        "0"
+      ],
+      "new_quotient_points": 1,
+      "weighted_degree": 1,
+      "polynomial": "4*s + 7"
+    },
+    {
+      "family": "s",
+      "value": [
+        "-4/3",
+        "0"
+      ],
+      "new_quotient_points": 1,
+      "weighted_degree": 1,
+      "polynomial": "3*s + 4"
+    },
+    {
+      "family": "s",
+      "value": [
+        "-1",
+        "0"
+      ],
+      "new_quotient_points": 1,
+      "weighted_degree": 1,
+      "polynomial": "s + 1"
+    },
+    {
+      "family": "s",
+      "value": [
+        "-11/12",
+        "0"
+      ],
+      "new_quotient_points": 1,
+      "weighted_degree": 1,
+      "polynomial": "12*s + 11"
+    },
+    {
+      "family": "s",
+      "value": [
+        "-7/12",
+        "0"
+      ],
+      "new_quotient_points": 1,
+      "weighted_degree": 1,
+      "polynomial": "12*s + 7"
+    },
+    {
+      "family": "s",
+      "value": [
+        "1/4",
+        "0"
+      ],
+      "new_quotient_points": 1,
+      "weighted_degree": 1,
+      "polynomial": "4*s - 1"
+    },
+    {
+      "family": "s",
+      "value": [
+        "3/2",
+        "0"
+      ],
+      "new_quotient_points": 1,
+      "weighted_degree": 1,
+      "polynomial": "2*s - 3"
+    },
+    {
+      "family": "s",
+      "value": [
+        "7/3",
+        "0"
+      ],
+      "new_quotient_points": 1,
+      "weighted_degree": 1,
+      "polynomial": "3*s - 7"
+    },
+    {
+      "family": "s",
+      "value": [
+        "31/12",
+        "0"
+      ],
+      "new_quotient_points": 1,
+      "weighted_degree": 1,
+      "polynomial": "12*s - 31"
+    },
+    {
+      "family": "s",
+      "value": [
+        "9/2",
+        "0"
+      ],
+      "new_quotient_points": 1,
+      "weighted_degree": 1,
+      "polynomial": "2*s - 9"
+    },
+    {
+      "family": "s",
+      "value": [
+        "14/3",
+        "0"
+      ],
+      "new_quotient_points": 1,
+      "weighted_degree": 1,
+      "polynomial": "3*s - 14"
+    },
+    {
+      "family": "s",
+      "value": [
+        "21/4",
+        "0"
+      ],
+      "new_quotient_points": 1,
+      "weighted_degree": 1,
+      "polynomial": "4*s - 21"
+    },
+    {
+      "family": "s",
+      "value": [
+        "19/3",
+        "0"
+      ],
+      "new_quotient_points": 1,
+      "weighted_degree": 1,
+      "polynomial": "3*s - 19"
+    },
+    {
+      "family": "s",
+      "value": [
+        "20/3",
+        "0"
+      ],
+      "new_quotient_points": 1,
+      "weighted_degree": 1,
+      "polynomial": "3*s - 20"
+    },
+    {
+      "family": "s",
+      "value": [
+        "22/3",
+        "0"
+      ],
+      "new_quotient_points": 1,
+      "weighted_degree": 1,
+      "polynomial": "3*s - 22"
+    },
+    {
+      "family": "s",
+      "value": [
+        "28/3",
+        "0"
+      ],
+      "new_quotient_points": 1,
+      "weighted_degree": 1,
+      "polynomial": "3*s - 28"
+    },
+    {
+      "family": "s",
+      "value": [
+        "23/2",
+        "0"
+      ],
+      "new_quotient_points": 1,
+      "weighted_degree": 1,
+      "polynomial": "2*s - 23"
+    },
+    {
+      "family": "s",
+      "value": [
+        "35/3",
+        "0"
+      ],
+      "new_quotient_points": 1,
+      "weighted_degree": 1,
+      "polynomial": "3*s - 35"
+    },
+    {
+      "family": "s",
+      "value": [
+        "13",
+        "0"
+      ],
+      "new_quotient_points": 1,
+      "weighted_degree": 1,
+      "polynomial": "s - 13"
+    },
+    {
+      "family": "s",
+      "value": [
+        "16",
+        "0"
+      ],
+      "new_quotient_points": 1,
+      "weighted_degree": 1,
+      "polynomial": "s - 16"
+    },
+    {
+      "family": "G",
+      "value": [
+        "51",
+        "0"
+      ],
+      "new_quotient_points": 2,
+      "weighted_degree": 2,
+      "polynomial": "p + s + 17"
+    },
+    {
+      "family": "discriminant",
+      "value": [
+        "-36",
+        "0"
+      ],
+      "new_quotient_points": 2,
+      "weighted_degree": 2,
+      "polynomial": "-4*p + s**2 + 36"
+    },
+    {
+      "family": "discriminant",
+      "value": [
+        "-4",
+        "0"
+      ],
+      "new_quotient_points": 2,
+      "weighted_degree": 2,
+      "polynomial": "-4*p + s**2 + 4"
+    },
+    {
+      "family": "s",
+      "value": [
+        "-2",
+        "-7"
+      ],
+      "new_quotient_points": 2,
+      "weighted_degree": 2,
+      "polynomial": "s**2 + 4*s + 53"
+    },
+    {
+      "family": "s",
+      "value": [
+        "0",
+        "-5"
+      ],
+      "new_quotient_points": 2,
+      "weighted_degree": 2,
+      "polynomial": "s**2 + 25"
+    },
+    {
+      "family": "s",
+      "value": [
+        "3",
+        "-3"
+      ],
+      "new_quotient_points": 2,
+      "weighted_degree": 2,
+      "polynomial": "s**2 - 6*s + 18"
+    },
+    {
+      "family": "G",
+      "value": [
+        "63",
+        "-16"
+      ],
+      "new_quotient_points": 3,
+      "weighted_degree": 4,
+      "polynomial": "p**2 + 2*p*s + 10*p + s**2 + 10*s + 281"
+    },
+    {
+      "family": "G",
+      "value": [
+        "79",
+        "-3"
+      ],
+      "new_quotient_points": 3,
+      "weighted_degree": 4,
+      "polynomial": "p**2 + 2*p*s - 22*p + s**2 - 22*s + 130"
+    },
+    {
+      "family": "discriminant",
+      "value": [
+        "9",
+        "0"
+      ],
+      "new_quotient_points": 1,
+      "weighted_degree": 2,
+      "polynomial": "-4*p + s**2 - 9"
+    },
+    {
+      "family": "discriminant",
+      "value": [
+        "64",
+        "0"
+      ],
+      "new_quotient_points": 1,
+      "weighted_degree": 2,
+      "polynomial": "-4*p + s**2 - 64"
+    },
+    {
+      "family": "s",
+      "value": [
+        "-3",
+        "-6"
+      ],
+      "new_quotient_points": 1,
+      "weighted_degree": 2,
+      "polynomial": "s**2 + 6*s + 45"
+    },
+    {
+      "family": "s",
+      "value": [
+        "-1",
+        "-6"
+      ],
+      "new_quotient_points": 1,
+      "weighted_degree": 2,
+      "polynomial": "s**2 + 2*s + 37"
+    },
+    {
+      "family": "s",
+      "value": [
+        "0",
+        "-1"
+      ],
+      "new_quotient_points": 1,
+      "weighted_degree": 2,
+      "polynomial": "s**2 + 1"
+    },
+    {
+      "family": "s",
+      "value": [
+        "2",
+        "-6"
+      ],
+      "new_quotient_points": 1,
+      "weighted_degree": 2,
+      "polynomial": "s**2 - 4*s + 40"
+    },
+    {
+      "family": "s",
+      "value": [
+        "2",
+        "-1"
+      ],
+      "new_quotient_points": 1,
+      "weighted_degree": 2,
+      "polynomial": "s**2 - 4*s + 5"
+    },
+    {
+      "family": "s",
+      "value": [
+        "3",
+        "-7"
+      ],
+      "new_quotient_points": 1,
+      "weighted_degree": 2,
+      "polynomial": "s**2 - 6*s + 58"
+    },
+    {
+      "family": "s",
+      "value": [
+        "5",
+        "-6"
+      ],
+      "new_quotient_points": 1,
+      "weighted_degree": 2,
+      "polynomial": "s**2 - 10*s + 61"
+    },
+    {
+      "family": "s",
+      "value": [
+        "5",
+        "-3"
+      ],
+      "new_quotient_points": 1,
+      "weighted_degree": 2,
+      "polynomial": "s**2 - 10*s + 34"
+    },
+    {
+      "family": "s",
+      "value": [
+        "6",
+        "-2"
+      ],
+      "new_quotient_points": 1,
+      "weighted_degree": 2,
+      "polynomial": "s**2 - 12*s + 40"
+    }
+  ],
+  "reciprocal_holdout_points": 355,
+  "reciprocal_misses": 341,
+  "counterexamples": [
+    [
+      [
+        "-272",
+        "0"
+      ],
+      [
+        "-204",
+        "0"
+      ]
+    ],
+    [
+      [
+        "-272",
+        "0"
+      ],
+      [
+        "-68/5",
+        "0"
+      ]
+    ],
+    [
+      [
+        "-272",
+        "0"
+      ],
+      [
+        "34/3",
+        "0"
+      ]
+    ],
+    [
+      [
+        "-272",
+        "0"
+      ],
+      [
+        "204",
+        "0"
+      ]
+    ],
+    [
+      [
+        "-204",
+        "0"
+      ],
+      [
+        "-272",
+        "0"
+      ]
+    ],
+    [
+      [
+        "-204",
+        "0"
+      ],
+      [
+        "-136/3",
+        "0"
+      ]
+    ],
+    [
+      [
+        "-204",
+        "0"
+      ],
+      [
+        "-17",
+        "0"
+      ]
+    ],
+    [
+      [
+        "-204",
+        "0"
+      ],
+      [
+        "68/9",
+        "0"
+      ]
+    ],
+    [
+      [
+        "-204",
+        "0"
+      ],
+      [
+        "51/2",
+        "0"
+      ]
+    ],
+    [
+      [
+        "-204",
+        "0"
+      ],
+      [
+        "136/5",
+        "0"
+      ]
+    ],
+    [
+      [
+        "-136",
+        "0"
+      ],
+      [
+        "-204/5",
+        "0"
+      ]
+    ],
+    [
+      [
+        "-136",
+        "0"
+      ],
+      [
+        "-68/5",
+        "0"
+      ]
+    ],
+    [
+      [
+        "-136",
+        "0"
+      ],
+      [
+        "-34/5",
+        "0"
+      ]
+    ],
+    [
+      [
+        "-136",
+        "0"
+      ],
+      [
+        "68/9",
+        "0"
+      ]
+    ],
+    [
+      [
+        "-136",
+        "0"
+      ],
+      [
+        "68",
+        "0"
+      ]
+    ],
+    [
+      [
+        "-102",
+        "0"
+      ],
+      [
+        "-34/5",
+        "0"
+      ]
+    ],
+    [
+      [
+        "-102",
+        "0"
+      ],
+      [
+        "34/3",
+        "0"
+      ]
+    ],
+    [
+      [
+        "-272/3",
+        "0"
+      ],
+      [
+        "-68/9",
+        "0"
+      ]
+    ],
+    [
+      [
+        "-272/3",
+        "0"
+      ],
+      [
+        "68/3",
+        "0"
+      ]
+    ],
+    [
+      [
+        "-272/5",
+        "0"
+      ],
+      [
+        "-68/3",
+        "0"
+      ]
+    ]
+  ],
+  "status": "REFUTED"
+}

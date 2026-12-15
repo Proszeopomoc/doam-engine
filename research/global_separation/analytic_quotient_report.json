@@ -1,0 +1,13 @@
+{
+  "scope": "EXACT QUOTIENT IDENTITIES AND SYMMETRY CLOSURE ONLY; NOT GLOBAL CUT",
+  "symbolic_identities": "PASS",
+  "even_orbit_readouts": 33,
+  "old_candidate_total_degree_upper_bound": 143,
+  "reciprocal_product_degree_upper_bound": 429,
+  "original_covered_points": 814,
+  "reciprocal_points": 355,
+  "misses_before": 341,
+  "misses_after": 0,
+  "independent_validation": false,
+  "note": "All reciprocal holdout points are images of previously covered points; closure is analytic, not independent evidence. Global arithmetic inequality and certified cut remain open."
+}
