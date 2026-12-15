@@ -66,3 +66,17 @@ the obsolete exact problem-v1 restore fallback, retaining
 latest slice prefix and explicit 377-module checkpoint key.
 Added fail-closed recovered module count >=377 before build.
 No mathematical source changed. No solver result claimed.
+
+## 2026-12-15 second continuation checkpoint
+
+CI 49481422224 job 152325593312 restored exactly 377 OAI
+modules, compiled five more, including Geo.Log.Space (165s),
+and saved 382 modules in cache 12149443949,
+slice-49481422224-1-1 (98.95 MiB). Second slice interrupted
+by runner shutdown exit 143; no probe. Removed old exact
+slice fallback, keeping newest slice prefix and full-build
+cache. Require at least 382 restored modules. First slice
+now 540s to allow longer individual module elaboration;
+other slices unchanged. This may improve progress but is
+not a guarantee against runner termination. Build job counts
+are dynamic, not a percent-complete estimate. No new math.

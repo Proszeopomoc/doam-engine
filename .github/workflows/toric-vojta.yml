@@ -48,14 +48,13 @@ jobs:
           key: effective-vojta-linux-v4341-0a7d702-d13f23b-v1
           restore-keys: |
             effective-vojta-linux-v4341-0a7d702-d13f23b-slice-
-            effective-vojta-linux-v4341-0a7d702-d13f23b-slice-49397330919-2-3
       - name: Verify recovered checkpoint before building
         working-directory: ${{ runner.temp }}/vojta-build
         run: |
           set -euo pipefail
           count=$(find .lake/build/lib/lean/OAI -name '*.olean' -type f | wc -l)
           echo "RESTORED_OAI_MODULES=$count"
-          test "$count" -ge 377
+          test "$count" -ge 382
       - name: Type-check concrete toric payload
         working-directory: ${{ runner.temp }}/vojta-build
         run: |
@@ -78,7 +77,7 @@ jobs:
         run: |
           set -euo pipefail
           set +e
-          timeout --signal=TERM --kill-after=20s 360s lake build OAI.NumberTheory.EffectiveVojta.Main 2>&1 | tee solver-slice-1.check.log
+          timeout --signal=TERM --kill-after=20s 540s lake build OAI.NumberTheory.EffectiveVojta.Main 2>&1 | tee solver-slice-1.check.log
           status=${PIPESTATUS[0]}
           set -e
           case "$status" in
