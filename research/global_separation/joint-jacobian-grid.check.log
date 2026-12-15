@@ -1,0 +1,31 @@
+JointJacobianGrid.lean:167:5: warning: Variable name `hR` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hR
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+'DOAMJointGrid.cp_residue' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DOAMJointGrid.cp_modulus' depends on axioms: [propext]
+'DOAMJointGrid.cp_two' depends on axioms: [propext]
+'DOAMJointGrid.residue_frame5' depends on axioms: [propext, Quot.sound]
+'DOAMJointGrid.residue_frame7' depends on axioms: [propext, Quot.sound]
+'DOAMJointGrid.residue_frame13' depends on axioms: [propext, Quot.sound]
+'DOAMJointGrid.orbital_units' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DOAMJointGrid.stacked_inverse' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DOAMJointGrid.actual_stacked_inverse' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DOAMJointGrid.sum_difference_recovery' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DOAMJointGrid.finite_inverse' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DOAMJointGrid.actual_finite_inverse' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DOAMJointGrid.modular_grid_cell' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DOAMJointGrid.scalar_kernel' depends on axioms: [propext, Quot.sound]
+'DOAMJointGrid.norm_readout13' depends on axioms: [propext, Quot.sound]
+'DOAMJointGrid.norm_readout5' depends on axioms: [propext, Quot.sound]
+'DOAMJointGrid.radius_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DOAMJointGrid.radius_square' depends on axioms: [propext, Quot.sound]
+'DOAMJointGrid.orbit_norms' depends on axioms: [propext, Quot.sound]
+'DOAMJointGrid.coord_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DOAMJointGrid.radius_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DOAMJointGrid.bounded_dvd_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DOAMJointGrid.halfModulus_eq' depends on axioms: [propext]
+'DOAMJointGrid.unique_frame' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DOAMJointGrid.scalar_exact_test' depends on axioms: [propext, Classical.choice, Quot.sound]

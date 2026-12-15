@@ -1,0 +1,11 @@
+{
+  "strict_theorems": 25,
+  "axioms": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "source_sha256": "d340089792d7ac0bcd44ce347fbbc4be85526e464cc4617b076c53e9bbd4ad51",
+  "compiler": "4.34.1",
+  "status": "Joint modular reconstruction; exact per-index test; no global zero exclusion"
+}
