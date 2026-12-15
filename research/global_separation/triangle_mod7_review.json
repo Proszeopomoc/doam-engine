@@ -1,0 +1,52 @@
+{
+  "scope": "Archived triangle identity and mod-7 compatibility; no new nonzero proof",
+  "gate": "n=4 mod48, n=2 mod7",
+  "representative": 100,
+  "U": [
+    0,
+    4
+  ],
+  "V": [
+    0,
+    1
+  ],
+  "A": [
+    3,
+    0
+  ],
+  "B": [
+    4,
+    0
+  ],
+  "P": [
+    4,
+    0
+  ],
+  "Q": [
+    2,
+    4
+  ],
+  "W13": [
+    6,
+    3
+  ],
+  "W5": [
+    6,
+    4
+  ],
+  "norm_5_power": 2,
+  "norm_13_power": 1,
+  "q13": 3,
+  "q5": 5,
+  "norm_difference_mod7": 6,
+  "triangle_discriminant_mod7": 2,
+  "squares_mod7": [
+    0,
+    1,
+    2,
+    4
+  ],
+  "exact_lagrange_identity": "PASS",
+  "period_checks": "PASS",
+  "conclusion": "Artificial norm difference nonsquare does not imply actual triangle discriminant nonsquare. The actual reduced triangle discriminant is a square identically; reconstructed candidate q* remains an index-dependent test."
+}
