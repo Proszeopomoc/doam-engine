@@ -1,0 +1,172 @@
+{
+  "source_commit": "76b6916eef6018d5d56a274dd38c7b681d987c21",
+  "scope": "three archived prime controls, exact phase replay; no new prime scan or global separation",
+  "angular_positions": 14759,
+  "results": [
+    {
+      "p": 2731,
+      "S": 683,
+      "G": 455,
+      "rows": [
+        {
+          "r": 183,
+          "D": 1798,
+          "lift": 4868440,
+          "legendre": -1,
+          "scalar_power": 2730,
+          "pass_scalar": true,
+          "root": [
+            2091,
+            1296
+          ]
+        },
+        {
+          "r": 271,
+          "D": 2137,
+          "lift": 4472784,
+          "legendre": 1,
+          "scalar_power": 2284,
+          "pass_scalar": false,
+          "root": [
+            2548,
+            1402
+          ]
+        },
+        {
+          "r": 317,
+          "D": 1490,
+          "lift": 4357435,
+          "legendre": -1,
+          "scalar_power": 2285,
+          "pass_scalar": false,
+          "root": [
+            2630,
+            1163
+          ]
+        }
+      ],
+      "scalar_cubic": [
+        566,
+        2233,
+        37,
+        1
+      ],
+      "product": 2165,
+      "product_character": 1,
+      "discriminant": 2625,
+      "discriminant_character": 1,
+      "matrix_rank": 2,
+      "kernel_dimension": 1
+    },
+    {
+      "p": 67307,
+      "S": 5609,
+      "G": 33653,
+      "rows": [
+        {
+          "r": 1339,
+          "D": 57883,
+          "lift": 4504242323,
+          "legendre": 1,
+          "scalar_power": 1,
+          "pass_scalar": false,
+          "root": [
+            61323,
+            63347
+          ]
+        },
+        {
+          "r": 4017,
+          "D": 54742,
+          "lift": 1005284787,
+          "legendre": -1,
+          "scalar_power": 67306,
+          "pass_scalar": true,
+          "root": [
+            55524,
+            48620
+          ]
+        },
+        {
+          "r": 5495,
+          "D": 2458,
+          "lift": 3655176400,
+          "legendre": 1,
+          "scalar_power": 1,
+          "pass_scalar": false,
+          "root": [
+            5220,
+            54283
+          ]
+        }
+      ],
+      "scalar_cubic": [
+        10672,
+        18106,
+        19531,
+        1
+      ],
+      "product": 56635,
+      "product_character": 67306,
+      "discriminant": 47198,
+      "discriminant_character": 1,
+      "matrix_rank": 2,
+      "kernel_dimension": 1
+    },
+    {
+      "p": 101603,
+      "S": 8467,
+      "G": 50801,
+      "rows": [
+        {
+          "r": 3668,
+          "D": 86067,
+          "lift": 1095671216,
+          "legendre": -1,
+          "scalar_power": 101602,
+          "pass_scalar": true,
+          "root": [
+            22555,
+            24676
+          ]
+        },
+        {
+          "r": 5448,
+          "D": 15627,
+          "lift": 9336823312,
+          "legendre": -1,
+          "scalar_power": 101602,
+          "pass_scalar": true,
+          "root": [
+            82668,
+            34251
+          ]
+        },
+        {
+          "r": 6086,
+          "D": 39870,
+          "lift": 10128741337,
+          "legendre": -1,
+          "scalar_power": 101602,
+          "pass_scalar": true,
+          "root": [
+            98860,
+            49759
+          ]
+        }
+      ],
+      "scalar_cubic": [
+        6117,
+        20560,
+        61642,
+        1
+      ],
+      "product": 95486,
+      "product_character": 101602,
+      "discriminant": 74507,
+      "discriminant_character": 1,
+      "matrix_rank": 0,
+      "kernel_dimension": 3
+    }
+  ]
+}
