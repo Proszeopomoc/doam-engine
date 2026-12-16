@@ -39,3 +39,7 @@ OCO13PadicRoot.lean: five audited declarations strict PASS, Lean 4.34.1 exit 0. 
 ## Effective separation bridge
 
 OCO13EffectiveBridge.lean: strict PASS 2/2, Lean 4.34.1 exit 0, standard axioms only. For an actual orbital zero on the fixed index gate, the PadicInt norm contact is at most 13^(-n). Any integer polynomial P satisfying P(gamma13)=0 must satisfy 13^n | P(n) at that zero. This supplies a conditional arithmetic bridge, NOT a proof of algebraicity, an effective height bound, or a new zero exclusion. Audit count 120 unique declarations. The global separator remains open.
+
+## Exact analytic contact in PadicInt 13
+
+OCO13ExactAnalytic.lean: strict PASS 7/7, Lean 4.34.1 exit 0. For the actual gate n=4+48*j, projected_full includes the discarded nonunit term E13=(3+2*I)^n*C13, where C13=34*(2-I)^n+(4-I)*(2+I)^n. C13=2 mod13, and I^2+1=0 mod169 with I=5 mod13 implies v13(3+2*I)=1. Thus E13 is not divisible by 13^(n+1). At an actual zero this implies F_I is not divisible by 13^(n+1). The canonical gamma13 residue implies unit contact at each depth; hence at an actual zero gamma13 matches n modulo 13^n but not modulo 13^(n+1). actual_zero_exact_norm proves ||n-gamma13||_13=13^(-n), unconditionally as an implication from zeroAt. This closes the previously missing exact analytic contact bridge, NOT the independent effective separation estimate. No new excluded indices or improved global bound. Audit count 127 unique declarations. No new digit scan.
