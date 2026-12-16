@@ -1,0 +1,12329 @@
+{
+  "prime_limit": 1000,
+  "rows": [
+    {
+      "name": "Fibonacci",
+      "p": 3,
+      "projective_period": 4,
+      "order_bound": 8,
+      "return_valuation": 1,
+      "tests": [
+        [
+          1,
+          1
+        ],
+        [
+          2,
+          1
+        ],
+        [
+          3,
+          2
+        ],
+        [
+          3,
+          2
+        ],
+        [
+          9,
+          3
+        ],
+        [
+          27,
+          4
+        ],
+        [
+          54,
+          4
+        ]
+      ]
+    },
+    {
+      "name": "Fibonacci",
+      "p": 7,
+      "projective_period": 8,
+      "order_bound": 48,
+      "return_valuation": 1,
+      "tests": [
+        [
+          1,
+          1
+        ],
+        [
+          2,
+          1
+        ],
+        [
+          3,
+          1
+        ],
+        [
+          7,
+          2
+        ],
+        [
+          49,
+          3
+        ],
+        [
+          343,
+          4
+        ],
+        [
+          686,
+          4
+        ]
+      ]
+    },
+    {
+      "name": "Fibonacci",
+      "p": 11,
+      "projective_period": 10,
+      "order_bound": 10,
+      "return_valuation": 1,
+      "tests": [
+        [
+          1,
+          1
+        ],
+        [
+          2,
+          1
+        ],
+        [
+          3,
+          1
+        ],
+        [
+          11,
+          2
+        ],
+        [
+          121,
+          3
+        ],
+        [
+          1331,
+          4
+        ],
+        [
+          2662,
+          4
+        ]
+      ]
+    },
+    {
+      "name": "Fibonacci",
+      "p": 13,
+      "projective_period": 7,
+      "order_bound": 168,
+      "return_valuation": 1,
+      "tests": [
+        [
+          1,
+          1
+        ],
+        [
+          2,
+          1
+        ],
+        [
+          3,
+          1
+        ],
+        [
+          13,
+          2
+        ],
+        [
+          169,
+          3
+        ],
+        [
+          2197,
+          4
+        ],
+        [
+          4394,
+          4
+        ]
+      ]
+    },
+    {
+      "name": "Fibonacci",
+      "p": 17,
+      "projective_period": 9,
+      "order_bound": 288,
+      "return_valuation": 1,
+      "tests": [
+        [
+          1,
+          1
+        ],
+        [
+          2,
+          1
+        ],
+        [
+          3,
+          1
+        ],
+        [
+          17,
+          2
+        ],
+        [
+          289,
+          3
+        ],
+        [
+          4913,
+          4
+        ],
+        [
+          9826,
+          4
+        ]
+      ]
+    },
+    {
+      "name": "Fibonacci",
+      "p": 19,
+      "projective_period": 18,
+      "order_bound": 18,
+      "return_valuation": 1,
+      "tests": [
+        [
+          1,
+          1
+        ],
+        [
+          2,
+          1
+        ],
+        [
+          3,
+          1
+        ],
+        [
+          19,
+          2
+        ],
+        [
+          361,
+          3
+        ],
+        [
+          6859,
+          4
+        ],
+        [
+          13718,
+          4
+        ]
+      ]
+    },
+    {
+      "name": "Fibonacci",
+      "p": 23,
+      "projective_period": 24,
+      "order_bound": 528,
+      "return_valuation": 1,
+      "tests": [
+        [
+          1,
+          1
+        ],
+        [
+          2,
+          1
+        ],
+        [
+          3,
+          1
+        ],
+        [
+          23,
+          2
+        ],
+        [
+          529,
+          3
+        ],
+        [
+          12167,
+          4
+        ],
+        [
+          24334,
+          4
+        ]
+      ]
+    },
+    {
+      "name": "Fibonacci",
+      "p": 29,
+      "projective_period": 14,
+      "order_bound": 28,
+      "return_valuation": 1,
+      "tests": [
+        [
+          1,
+          1
+        ],
+        [
+          2,
+          1
+        ],
+        [
+          3,
+          1
+        ],
+        [
+          29,
+          2
+        ],
+        [
+          841,
+          3
+        ],
+        [
+          24389,
+          4
+        ],
+        [
+          48778,
+          4
+        ]
+      ]
+    },
+    {
+      "name": "Fibonacci",
+      "p": 31,
+      "projective_period": 30,
+      "order_bound": 30,
+      "return_valuation": 1,
+      "tests": [
+        [
+          1,
+          1
+        ],
+        [
+          2,
+          1
+        ],
+        [
+          3,
+          1
+        ],
+        [
+          31,
+          2
+        ],
+        [
+          961,
+          3
+        ],
+        [
+          29791,
+          4
+        ],
+        [
+          59582,
+          4
+        ]
+      ]
+    },
+    {
+      "name": "Fibonacci",
+      "p": 37,
+      "projective_period": 19,
+      "order_bound": 1368,
+      "return_valuation": 1,
+      "tests": [
+        [
+          1,
+          1
+        ],
+        [
+          2,
+          1
+        ],
+        [
+          3,
+          1
+        ],
+        [
+          37,
+          2
+        ],
+        [
+          1369,
+          3
+        ],
+        [
+          50653,
+          4
+        ],
+        [
+          101306,
+          4
+        ]
+      ]
+    },
+    {
+      "name": "Fibonacci",
+      "p": 41,
+      "projective_period": 20,
+      "order_bound": 40,
+      "return_valuation": 1,
+      "tests": [
+        [
+          1,
+          1
+        ],
+        [
+          2,
+          1
+        ],
+        [
+          3,
+          1
+        ],
+        [
+          41,
+          2
+        ],
+        [
+          1681,
+          3
+        ],
+        [
+          68921,
+          4
+        ],
+        [
+          137842,
+          4
+        ]
+      ]
+    },
+    {
+      "name": "Fibonacci",
+      "p": 43,
+      "projective_period": 44,
+      "order_bound": 1848,
+      "return_valuation": 1,
+      "tests": [
+        [
+          1,
+          1
+        ],
+        [
+          2,
+          1
+        ],
+        [
+          3,
+          1
+        ],
+        [
+          43,
+          2
+        ],
+        [
+          1849,
+          3
+        ],
+        [
+          79507,
+          4
+        ],
+        [
+          159014,
+          4
+        ]
+      ]
+    },
+    {
+      "name": "Fibonacci",
+      "p": 47,
+      "projective_period": 16,
+      "order_bound": 2208,
+      "return_valuation": 1,
+      "tests": [
+        [
+          1,
+          1
+        ],
+        [
+          2,
+          1
+        ],
+        [
+          3,
+          1
+        ],
+        [
+          47,
+          2
+        ],
+        [
+          2209,
+          3
+        ],
+        [
+          103823,
+          4
+        ],
+        [
+          207646,
+          4
+        ]
+      ]
+    },
+    {
+      "name": "Fibonacci",
+      "p": 53,
+      "projective_period": 27,
+      "order_bound": 2808,
+      "return_valuation": 1,
+      "tests": [
+        [
+          1,
+          1
+        ],
+        [
+          2,
+          1
+        ],
+        [
+          3,
+          1
+        ],
+        [
+          53,
+          2
+        ],
+        [
+          2809,
+          3
+        ],
+        [
+          148877,
+          4
+        ],
+        [
+          297754,
+          4
+        ]
+      ]
+    },
+    {
+      "name": "Fibonacci",
+      "p": 59,
+      "projective_period": 58,
+      "order_bound": 58,
+      "return_valuation": 1,
+      "tests": [
+        [
+          1,
+          1
+        ],
+        [
+          2,
+          1
+        ],
+        [
+          3,
+          1
+        ],
+        [
+          59,
+          2
+        ],
+        [
+          3481,
+          3
+        ],
+        [
+          205379,
+          4
+        ],
+        [
+          410758,
+          4
+        ]
+      ]
+    },
+    {
+      "name": "Fibonacci",
+      "p": 61,
+      "projective_period": 15,
+      "order_bound": 60,
+      "return_valuation": 1,
+      "tests": [
+        [
+          1,
+          1
+        ],
+        [
+          2,
+          1
+        ],
+        [
+          3,
+          1
+        ],
+        [
+          61,
+          2
+        ],
+        [
+          3721,
+          3
+        ],
+        [
+          226981,
+          4
+        ],
+        [
+          453962,
+          4
+        ]
+      ]
+    },
+    {
+      "name": "Fibonacci",
+      "p": 67,
+      "projective_period": 68,
+      "order_bound": 4488,
+      "return_valuation": 1,
+      "tests": [
+        [
+          1,
+          1
+        ],
+        [
+          2,
+          1
+        ],
+        [
+          3,
+          1
+        ],
+        [
+          67,
+          2
+        ],
+        [
+          4489,
+          3
+        ],
+        [
+          300763,
+          4
+        ],
+        [
+          601526,
+          4
+        ]
+      ]
+    },
+    {
+      "name": "Fibonacci",
+      "p": 71,
+      "projective_period": 70,
+      "order_bound": 70,
+      "return_valuation": 1,
+      "tests": [
+        [
+          1,
+          1
+        ],
+        [
+          2,
+          1
+        ],
+        [
+          3,
+          1
+        ],
+        [
+          71,
+          2
+        ],
+        [
+          5041,
+          3
+        ],
+        [
+          357911,
+          4
+        ],
+        [
+          715822,
+          4
+        ]
+      ]
+    },
+    {
+      "name": "Fibonacci",
+      "p": 73,
+      "projective_period": 37,
+      "order_bound": 5328,
+      "return_valuation": 1,
+      "tests": [
+        [
+          1,
+          1
+        ],
+        [
+          2,
+          1
+        ],
+        [
+          3,
+          1
+        ],
+        [
+          73,
+          2
+        ],
+        [
+          5329,
+          3
+        ],
+        [
+          389017,
+          4
+        ],
+        [
+          778034,
+          4
+        ]
+      ]
+    },
+    {
+      "name": "Fibonacci",
+      "p": 79,
+      "projective_period": 78,
+      "order_bound": 78,
+      "return_valuation": 1,
+      "tests": [
+        [
+          1,
+          1
+        ],
+        [
+          2,
+          1
+        ],
+        [
+          3,
+          1
+        ],
+        [
+          79,
+          2
+        ],
+        [
+          6241,
+          3
+        ],
+        [
+          493039,
+          4
+        ],
+        [
+          986078,
+          4
+        ]
+      ]
+    },
+    {
+      "name": "Fibonacci",
+      "p": 83,
+      "projective_period": 84,
+      "order_bound": 6888,
+      "return_valuation": 1,
+      "tests": [
+        [
+          1,
+          1
+        ],
+        [
+          2,
+          1
+        ],
+        [
+          3,
+          1
+        ],
+        [
+          83,
+          2
+        ],
+        [
+          6889,
+          3
+        ],
+        [
+          571787,
+          4
+        ],
+        [
+          1143574,
+          4
+        ]
+      ]
+    },
+    {
+      "name": "Fibonacci",
+      "p": 89,
+      "projective_period": 11,
+      "order_bound": 88,
+      "return_valuation": 1,
+      "tests": [
+        [
+          1,
+          1
+        ],
+        [
+          2,
+          1
+        ],
+        [
+          3,
+          1
+        ],
+        [
+          89,
+          2
+        ],
+        [
+          7921,
+          3
+        ],
+        [
+          704969,
+          4
+        ],
+        [
+          1409938,
+          4
+        ]
+      ]
+    },
+    {
+      "name": "Fibonacci",
+      "p": 97,
+      "projective_period": 49,
+      "order_bound": 9408,
+      "return_valuation": 1,
+      "tests": [
+        [
+          1,
+          1
+        ],
+        [
+          2,
+          1
+        ],
+        [
+          3,
+          1
+        ],
+        [
+          97,
+          2
+        ],
+        [
+          9409,
+          3
+        ],
+        [
+          912673,
+          4
+        ],
+        [
+          1825346,
+          4
+        ]
+      ]
+    },
+    {
+      "name": "Fibonacci",
+      "p": 101,
+      "projective_period": 50,
+      "order_bound": 100,
+      "return_valuation": 1,
+      "tests": [
+        [
+          1,
+          1
+        ],
+        [
+          2,
+          1
+        ],
+        [
+          3,
+          1
+        ],
+        [
+          101,
+          2
+        ],
+        [
+          10201,
+          3
+        ],
+        [
+          1030301,
+          4
+        ],
+        [
+          2060602,
+          4
+        ]
+      ]
+    },
+    {
+      "name": "Fibonacci",
+      "p": 103,
+      "projective_period": 104,
+      "order_bound": 10608,
+      "return_valuation": 1,
+      "tests": [
+        [
+          1,
+          1
+        ],
+        [
+          2,
+          1
+        ],
+        [
+          3,
+          1
+        ],
+        [
+          103,
+          2
+        ],
+        [
+          10609,
+          3
+        ],
+        [
+          1092727,
+          4
+        ],
+        [
+          2185454,
+          4
+        ]
+      ]
+    },
+    {
+      "name": "Fibonacci",
+      "p": 107,
+      "projective_period": 36,
+      "order_bound": 11448,
+      "return_valuation": 1,
+      "tests": [
+        [
+          1,
+          1
+        ],
+        [
+          2,
+          1
+        ],
+        [
+          3,
+          1
+        ],
+        [
+          107,
+          2
+        ],
+        [
+          11449,
+          3
+        ],
+        [
+          1225043,
+          4
+        ],
+        [
+          2450086,
+          4
+        ]
+      ]
+    },
+    {
+      "name": "Fibonacci",
+      "p": 109,
+      "projective_period": 27,
+      "order_bound": 108,
+      "return_valuation": 1,
+      "tests": [
+        [
+          1,
+          1
+        ],
+        [
+          2,
+          1
+        ],
+        [
+          3,
+          1
+        ],
+        [
+          109,
+          2
+        ],
+        [
+          11881,
+          3
+        ],
+        [
+          1295029,
+          4
+        ],
+        [
+          2590058,
+          4
+        ]
+      ]
+    },
+    {
+      "name": "Fibonacci",
+      "p": 113,
+      "projective_period": 19,
+      "order_bound": 12768,
+      "return_valuation": 1,
+      "tests": [
+        [
+          1,
+          1
+        ],
+        [
+          2,
+          1
+        ],
+        [
+          3,
+          1
+        ],
+        [
+          113,
+          2
+        ],
+        [
+          12769,
+          3
+        ],
+        [
+          1442897,
+          4
+        ],
+        [
+          2885794,
+          4
+        ]
+      ]
+    },
+    {
+      "name": "Fibonacci",
+      "p": 127,
+      "projective_period": 128,
+      "order_bound": 16128,
+      "return_valuation": 1,
+      "tests": [
+        [
+          1,
+          1
+        ],
+        [
+          2,
+          1
+        ],
+        [
+          3,
+          1
+        ],
+        [
+          127,
+          2
+        ],
+        [
+          16129,
+          3
+        ],
+        [
+          2048383,
+          4
+        ],
+        [
+          4096766,
+          4
+        ]
+      ]
+    },
+    {
+      "name": "Fibonacci",
+      "p": 131,
+      "projective_period": 130,
+      "order_bound": 130,
+      "return_valuation": 1,
+      "tests": [
+        [
+          1,
+          1
+        ],
+        [
+          2,
+          1
+        ],
+        [
+          3,
+          1
+        ],
+        [
+          131,
+          2
+        ],
+        [
+          17161,
+          3
+        ],
+        [
+          2248091,
+          4
+        ],
+        [
+          4496182,
+          4
+        ]
+      ]
+    },
+    {
+      "name": "Fibonacci",
+      "p": 137,
+      "projective_period": 69,
+      "order_bound": 18768,
+      "return_valuation": 1,
+      "tests": [
+        [
+          1,
+          1
+        ],
+        [
+          2,
+          1
+        ],
+        [
+          3,
+          1
+        ],
+        [
+          137,
+          2
+        ],
+        [
+          18769,
+          3
+        ],
+        [
+          2571353,
+          4
+        ],
+        [
+          5142706,
+          4
+        ]
+      ]
+    },
+    {
+      "name": "Fibonacci",
+      "p": 139,
+      "projective_period": 46,
+      "order_bound": 138,
+      "return_valuation": 1,
+      "tests": [
+        [
+          1,
+          1
+        ],
+        [
+          2,
+          1
+        ],
+        [
+          3,
+          1
+        ],
+        [
+          139,
+          2
+        ],
+        [
+          19321,
+          3
+        ],
+        [
+          2685619,
+          4
+        ],
+        [
+          5371238,
+          4
+        ]
+      ]
+    },
+    {
+      "name": "Fibonacci",
+      "p": 149,
+      "projective_period": 37,
+      "order_bound": 148,
+      "return_valuation": 1,
+      "tests": [
+        [
+          1,
+          1
+        ],
+        [
+          2,
+          1
+        ],
+        [
+          3,
+          1
+        ],
+        [
+          149,
+          2
+        ],
+        [
+          22201,
+          3
+        ],
+        [
+          3307949,
+          4
+        ],
+        [
+          6615898,
+          4
+        ]
+      ]
+    },
+    {
+      "name": "Fibonacci",
+      "p": 151,
+      "projective_period": 50,
+      "order_bound": 150,
+      "return_valuation": 1,
+      "tests": [
+        [
+          1,
+          1
+        ],
+        [
+          2,
+          1
+        ],
+        [
+          3,
+          1
+        ],
+        [
+          151,
+          2
+        ],
+        [
+          22801,
+          3
+        ],
+        [
+          3442951,
+          4
+        ],
+        [
+          6885902,
+          4
+        ]
+      ]
+    },
+    {
+      "name": "Fibonacci",
+      "p": 157,
+      "projective_period": 79,
+      "order_bound": 24648,
+      "return_valuation": 1,
+      "tests": [
+        [
+          1,
+          1
+        ],
+        [
+          2,
+          1
+        ],
+        [
+          3,
+          1
+        ],
+        [
+          157,
+          2
+        ],
+        [
+          24649,
+          3
+        ],
+        [
+          3869893,
+          4
+        ],
+        [
+          7739786,
+          4
+        ]
+      ]
+    },
+    {
+      "name": "Fibonacci",
+      "p": 163,
+      "projective_period": 164,
+      "order_bound": 26568,
+      "return_valuation": 1,
+      "tests": [
+        [
+          1,
+          1
+        ],
+        [
+          2,
+          1
+        ],
+        [
+          3,
+          1
+        ],
+        [
+          163,
+          2
+        ],
+        [
+          26569,
+          3
+        ],
+        [
+          4330747,
+          4
+        ],
+        [
+          8661494,
+          4
+        ]
+      ]
+    },
+    {
+      "name": "Fibonacci",
+      "p": 167,
+      "projective_period": 168,
+      "order_bound": 27888,
+      "return_valuation": 1,
+      "tests": [
+        [
+          1,
+          1
+        ],
+        [
+          2,
+          1
+        ],
+        [
+          3,
+          1
+        ],
+        [
+          167,
+          2
+        ],
+        [
+          27889,
+          3
+        ],
+        [
+          4657463,
+          4
+        ],
+        [
+          9314926,
+          4
+        ]
+      ]
+    },
+    {
+      "name": "Fibonacci",
+      "p": 173,
+      "projective_period": 87,
+      "order_bound": 29928,
+      "return_valuation": 1,
+      "tests": [
+        [
+          1,
+          1
+        ],
+        [
+          2,
+          1
+        ],
+        [
+          3,
+          1
+        ],
+        [
+          173,
+          2
+        ],
+        [
+          29929,
+          3
+        ],
+        [
+          5177717,
+          4
+        ],
+        [
+          10355434,
+          4
+        ]
+      ]
+    },
+    {
+      "name": "Fibonacci",
+      "p": 179,
+      "projective_period": 178,
+      "order_bound": 178,
+      "return_valuation": 1,
+      "tests": [
+        [
+          1,
+          1
+        ],
+        [
+          2,
+          1
+        ],
+        [
+          3,
+          1
+        ],
+        [
+          179,
+          2
+        ],
+        [
+          32041,
+          3
+        ],
+        [
+          5735339,
+          4
+        ],
+        [
+          11470678,
+          4
+        ]
+      ]
+    },
+    {
+      "name": "Fibonacci",
+      "p": 181,
+      "projective_period": 90,
+      "order_bound": 180,
+      "return_valuation": 1,
+      "tests": [
+        [
+          1,
+          1
+        ],
+        [
+          2,
+          1
+        ],
+        [
+          3,
+          1
+        ],
+        [
+          181,
+          2
+        ],
+        [
+          32761,
+          3
+        ],
+        [
+          5929741,
+          4
+        ],
+        [
+          11859482,
+          4
+        ]
+      ]
+    },
+    {
+      "name": "Fibonacci",
+      "p": 191,
+      "projective_period": 190,
+      "order_bound": 190,
+      "return_valuation": 1,
+      "tests": [
+        [
+          1,
+          1
+        ],
+        [
+          2,
+          1
+        ],
+        [
+          3,
+          1
+        ],
+        [
+          191,
+          2
+        ],
+        [
+          36481,
+          3
+        ],
+        [
+          6967871,
+          4
+        ],
+        [
+          13935742,
+          4
+        ]
+      ]
+    },
+    {
+      "name": "Fibonacci",
+      "p": 193,
+      "projective_period": 97,
+      "order_bound": 37248,
+      "return_valuation": 1,
+      "tests": [
+        [
+          1,
+          1
+        ],
+        [
+          2,
+          1
+        ],
+        [
+          3,
+          1
+        ],
+        [
+          193,
+          2
+        ],
+        [
+          37249,
+          3
+        ],
+        [
+          7189057,
+          4
+        ],
+        [
+          14378114,
+          4
+        ]
+      ]
+    },
+    {
+      "name": "Fibonacci",
+      "p": 197,
+      "projective_period": 99,
+      "order_bound": 38808,
+      "return_valuation": 1,
+      "tests": [
+        [
+          1,
+          1
+        ],
+        [
+          2,
+          1
+        ],
+        [
+          3,
+          1
+        ],
+        [
+          197,
+          2
+        ],
+        [
+          38809,
+          3
+        ],
+        [
+          7645373,
+          4
+        ],
+        [
+          15290746,
+          4
+        ]
+      ]
+    },
+    {
+      "name": "Fibonacci",
+      "p": 199,
+      "projective_period": 22,
+      "order_bound": 198,
+      "return_valuation": 1,
+      "tests": [
+        [
+          1,
+          1
+        ],
+        [
+          2,
+          1
+        ],
+        [
+          3,
+          1
+        ],
+        [
+          199,
+          2
+        ],
+        [
+          39601,
+          3
+        ],
+        [
+          7880599,
+          4
+        ],
+        [
+          15761198,
+          4
+        ]
+      ]
+    },
+    {
+      "name": "Fibonacci",
+      "p": 211,
+      "projective_period": 42,
+      "order_bound": 210,
+      "return_valuation": 1,
+      "tests": [
+        [
+          1,
+          1
+        ],
+        [
+          2,
+          1
+        ],
+        [
+          3,
+          1
+        ],
+        [
+          211,
+          2
+        ],
+        [
+          44521,
+          3
+        ],
+        [
+          9393931,
+          4
+        ],
+        [
+          18787862,
+          4
+        ]
+      ]
+    },
+    {
+      "name": "Fibonacci",
+      "p": 223,
+      "projective_period": 224,
+      "order_bound": 49728,
+      "return_valuation": 1,
+      "tests": [
+        [
+          1,
+          1
+        ],
+        [
+          2,
+          1
+        ],
+        [
+          3,
+          1
+        ],
+        [
+          223,
+          2
+        ],
+        [
+          49729,
+          3
+        ],
+        [
+          11089567,
+          4
+        ],
+        [
+          22179134,
+          4
+        ]
+      ]
+    },
+    {
+      "name": "Fibonacci",
+      "p": 227,
+      "projective_period": 228,
+      "order_bound": 51528,
+      "return_valuation": 1,
+      "tests": [
+        [
+          1,
+          1
+        ],
+        [
+          2,
+          1
+        ],
+        [
+          3,
+          1
+        ],
+        [
+          227,
+          2
+        ],
+        [
+          51529,
+          3
+        ],
+        [
+          11697083,
+          4
+        ],
+        [
+          23394166,
+          4
+        ]
+      ]
+    },
+    {
+      "name": "Fibonacci",
+      "p": 229,
+      "projective_period": 114,
+      "order_bound": 228,
+      "return_valuation": 1,
+      "tests": [
+        [
+          1,
+          1
+        ],
+        [
+          2,
+          1
+        ],
+        [
+          3,
+          1
+        ],
+        [
+          229,
+          2
+        ],
+        [
+          52441,
+          3
+        ],
+        [
+          12008989,
+          4
+        ],
+        [
+          24017978,
+          4
+        ]
+      ]
+    },
+    {
+      "name": "Fibonacci",
+      "p": 233,
+      "projective_period": 13,
+      "order_bound": 54288,
+      "return_valuation": 1,
+      "tests": [
+        [
+          1,
+          1
+        ],
+        [
+          2,
+          1
+        ],
+        [
+          3,
+          1
+        ],
+        [
+          233,
+          2
+        ],
+        [
+          54289,
+          3
+        ],
+        [
+          12649337,
+          4
+        ],
+        [
+          25298674,
+          4
+        ]
+      ]
+    },
+    {
+      "name": "Fibonacci",
+      "p": 239,
+      "projective_period": 238,
+      "order_bound": 238,
+      "return_valuation": 1,
+      "tests": [
+        [
+          1,
+          1
+        ],
+        [
+          2,
+          1
+        ],
+        [
+          3,
+          1
+        ],
+        [
+          239,
+          2
+        ],
+        [
+          57121,
+          3
+        ],
+        [
+          13651919,
+          4
+        ],
+        [
+          27303838,
+          4
+        ]
+      ]
+    },
+    {
+      "name": "Fibonacci",
+      "p": 241,
+      "projective_period": 120,
+      "order_bound": 240,
+      "return_valuation": 1,
+      "tests": [
+        [
+          1,
+          1
+        ],
+        [
+          2,
+          1
+        ],
+        [
+          3,
+          1
+        ],
+        [
+          241,
+          2
+        ],
+        [
+          58081,
+          3
+        ],
+        [
+          13997521,
+          4
+        ],
+        [
+          27995042,
+          4
+        ]
+      ]
+    },
+    {
+      "name": "Fibonacci",
+      "p": 251,
+      "projective_period": 250,
+      "order_bound": 250,
+      "return_valuation": 1,
+      "tests": [
+        [
+          1,
+          1
+        ],
+        [
+          2,
+          1
+        ],
+        [
+          3,
+          1
+        ],
+        [
+          251,
+          2
+        ],
+        [
+          63001,
+          3
+        ],
+        [
+          15813251,
+          4
+        ],
+        [
+          31626502,
+          4
+        ]
+      ]
+    },
+    {
+      "name": "Fibonacci",
+      "p": 257,
+      "projective_period": 129,
+      "order_bound": 66048,
+      "return_valuation": 1,
+      "tests": [
+        [
+          1,
+          1
+        ],
+        [
+          2,
+          1
+        ],
+        [
+          3,
+          1
+        ],
+        [
+          257,
+          2
+        ],
+        [
+          66049,
+          3
+        ],
+        [
+          16974593,
+          4
+        ],
+        [
+          33949186,
+          4
+        ]
+      ]
+    },
+    {
+      "name": "Fibonacci",
+      "p": 263,
+      "projective_period": 88,
+      "order_bound": 69168,
+      "return_valuation": 1,
+      "tests": [
+        [
+          1,
+          1
+        ],
+        [
+          2,
+          1
+        ],
+        [
+          3,
+          1
+        ],
+        [
+          263,
+          2
+        ],
+        [
+          69169,
+          3
+        ],
+        [
+          18191447,
+          4
+        ],
+        [
+          36382894,
+          4
+        ]
+      ]
+    },
+    {
+      "name": "Fibonacci",
+      "p": 269,
+      "projective_period": 67,
+      "order_bound": 268,
+      "return_valuation": 1,
+      "tests": [
+        [
+          1,
+          1
+        ],
+        [
+          2,
+          1
+        ],
+        [
+          3,
+          1
+        ],
+        [
+          269,
+          2
+        ],
+        [
+          72361,
+          3
+        ],
+        [
+          19465109,
+          4
+        ],
+        [
+          38930218,
+          4
+        ]
+      ]
+    },
+    {
+      "name": "Fibonacci",
+      "p": 271,
+      "projective_period": 270,
+      "order_bound": 270,
+      "return_valuation": 1,
+      "tests": [
+        [
+          1,
+          1
+        ],
+        [
+          2,
+          1
+        ],
+        [
+          3,
+          1
+        ],
+        [
+          271,
+          2
+        ],
+        [
+          73441,
+          3
+        ],
+        [
+          19902511,
+          4
+        ],
+        [
+          39805022,
+          4
+        ]
+      ]
+    },
+    {
+      "name": "Fibonacci",
+      "p": 277,
+      "projective_period": 139,
+      "order_bound": 76728,
+      "return_valuation": 1,
+      "tests": [
+        [
+          1,
+          1
+        ],
+        [
+          2,
+          1
+        ],
+        [
+          3,
+          1
+        ],
+        [
+          277,
+          2
+        ],
+        [
+          76729,
+          3
+        ],
+        [
+          21253933,
+          4
+        ],
+        [
+          42507866,
+          4
+        ]
+      ]
+    },
+    {
+      "name": "Fibonacci",
+      "p": 281,
+      "projective_period": 28,
+      "order_bound": 280,
+      "return_valuation": 1,
+      "tests": [
+        [
+          1,
+          1
+        ],
+        [
+          2,
+          1
+        ],
+        [
+          3,
+          1
+        ],
+        [
+          281,
+          2
+        ],
+        [
+          78961,
+          3
+        ],
+        [
+          22188041,
+          4
+        ],
+        [
+          44376082,
+          4
+        ]
+      ]
+    },
+    {
+      "name": "Fibonacci",
+      "p": 283,
+      "projective_period": 284,
+      "order_bound": 80088,
+      "return_valuation": 1,
+      "tests": [
+        [
+          1,
+          1
+        ],
+        [
+          2,
+          1
+        ],
+        [
+          3,
+          1
+        ],
+        [
+          283,
+          2
+        ],
+        [
+          80089,
+          3
+        ],
+        [
+          22665187,
+          4
+        ],
+        [
+          45330374,
+          4
+        ]
+      ]
+    },
+    {
+      "name": "Fibonacci",
+      "p": 293,
+      "projective_period": 147,
+      "order_bound": 85848,
+      "return_valuation": 1,
+      "tests": [
+        [
+          1,
+          1
+        ],
+        [
+          2,
+          1
+        ],
+        [
+          3,
+          1
+        ],
+        [
+          293,
+          2
+        ],
+        [
+          85849,
+          3
+        ],
+        [
+          25153757,
+          4
+        ],
+        [
+          50307514,
+          4
+        ]
+      ]
+    },
+    {
+      "name": "Fibonacci",
+      "p": 307,
+      "projective_period": 44,
+      "order_bound": 94248,
+      "return_valuation": 1,
+      "tests": [
+        [
+          1,
+          1
+        ],
+        [
+          2,
+          1
+        ],
+        [
+          3,
+          1
+        ],
+        [
+          307,
+          2
+        ],
+        [
+          94249,
+          3
+        ],
+        [
+          28934443,
+          4
+        ],
+        [
+          57868886,
+          4
+        ]
+      ]
+    },
+    {
+      "name": "Fibonacci",
+      "p": 311,
+      "projective_period": 310,
+      "order_bound": 310,
+      "return_valuation": 1,
+      "tests": [
+        [
+          1,
+          1
+        ],
+        [
+          2,
+          1
+        ],
+        [
+          3,
+          1
+        ],
+        [
+          311,
+          2
+        ],
+        [
+          96721,
+          3
+        ],
+        [
+          30080231,
+          4
+        ],
+        [
+          60160462,
+          4
+        ]
+      ]
+    },
+    {
+      "name": "Fibonacci",
+      "p": 313,
+      "projective_period": 157,
+      "order_bound": 97968,
+      "return_valuation": 1,
+      "tests": [
+        [
+          1,
+          1
+        ],
+        [
+          2,
+          1
+        ],
+        [
+          3,
+          1
+        ],
+        [
+          313,
+          2
+        ],
+        [
+          97969,
+          3
+        ],
+        [
+          30664297,
+          4
+        ],
+        [
+          61328594,
+          4
+        ]
+      ]
+    },
+    {
+      "name": "Fibonacci",
+      "p": 317,
+      "projective_period": 159,
+      "order_bound": 100488,
+      "return_valuation": 1,
+      "tests": [
+        [
+          1,
+          1
+        ],
+        [
+          2,
+          1
+        ],
+        [
+          3,
+          1
+        ],
+        [
+          317,
+          2
+        ],
+        [
+          100489,
+          3
+        ],
+        [
+          31855013,
+          4
+        ],
+        [
+          63710026,
+          4
+        ]
+      ]
+    },
+    {
+      "name": "Fibonacci",
+      "p": 331,
+      "projective_period": 110,
+      "order_bound": 330,
+      "return_valuation": 1,
+      "tests": [
+        [
+          1,
+          1
+        ],
+        [
+          2,
+          1
+        ],
+        [
+          3,
+          1
+        ],
+        [
+          331,
+          2
+        ],
+        [
+          109561,
+          3
+        ],
+        [
+          36264691,
+          4
+        ],
+        [
+          72529382,
+          4
+        ]
+      ]
+    },
+    {
+      "name": "Fibonacci",
+      "p": 337,
+      "projective_period": 169,
+      "order_bound": 113568,
+      "return_valuation": 1,
+      "tests": [
+        [
+          1,
+          1
+        ],
+        [
+          2,
+          1
+        ],
+        [
+          3,
+          1
+        ],
+        [
+          337,
+          2
+        ],
+        [
+          113569,
+          3
+        ],
+        [
+          38272753,
+          4
+        ],
+        [
+          76545506,
+          4
+        ]
+      ]
+    },
+    {
+      "name": "Fibonacci",
+      "p": 347,
+      "projective_period": 116,
+      "order_bound": 120408,
+      "return_valuation": 1,
+      "tests": [
+        [
+          1,
+          1
+        ],
+        [
+          2,
+          1
+        ],
+        [
+          3,
+          1
+        ],
+        [
+          347,
+          2
+        ],
+        [
+          120409,
+          3
+        ],
+        [
+          41781923,
+          4
+        ],
+        [
+          83563846,
+          4
+        ]
+      ]
+    },
+    {
+      "name": "Fibonacci",
+      "p": 349,
+      "projective_period": 174,
+      "order_bound": 348,
+      "return_valuation": 1,
+      "tests": [
+        [
+          1,
+          1
+        ],
+        [
+          2,
+          1
+        ],
+        [
+          3,
+          1
+        ],
+        [
+          349,
+          2
+        ],
+        [
+          121801,
+          3
+        ],
+        [
+          42508549,
+          4
+        ],
+        [
+          85017098,
+          4
+        ]
+      ]
+    },
+    {
+      "name": "Fibonacci",
+      "p": 353,
+      "projective_period": 59,
+      "order_bound": 124608,
+      "return_valuation": 1,
+      "tests": [
+        [
+          1,
+          1
+        ],
+        [
+          2,
+          1
+        ],
+        [
+          3,
+          1
+        ],
+        [
+          353,
+          2
+        ],
+        [
+          124609,
+          3
+        ],
+        [
+          43986977,
+          4
+        ],
+        [
+          87973954,
+          4
+        ]
+      ]
+    },
+    {
+      "name": "Fibonacci",
+      "p": 359,
+      "projective_period": 358,
+      "order_bound": 358,
+      "return_valuation": 1,
+      "tests": [
+        [
+          1,
+          1
+        ],
+        [
+          2,
+          1
+        ],
+        [
+          3,
+          1
+        ],
+        [
+          359,
+          2
+        ],
+        [
+          128881,
+          3
+        ],
+        [
+          46268279,
+          4
+        ],
+        [
+          92536558,
+          4
+        ]
+      ]
+    },
+    {
+      "name": "Fibonacci",
+      "p": 367,
+      "projective_period": 368,
+      "order_bound": 134688,
+      "return_valuation": 1,
+      "tests": [
+        [
+          1,
+          1
+        ],
+        [
+          2,
+          1
+        ],
+        [
+          3,
+          1
+        ],
+        [
+          367,
+          2
+        ],
+        [
+          134689,
+          3
+        ],
+        [
+          49430863,
+          4
+        ],
+        [
+          98861726,
+          4
+        ]
+      ]
+    },
+    {
+      "name": "Fibonacci",
+      "p": 373,
+      "projective_period": 187,
+      "order_bound": 139128,
+      "return_valuation": 1,
+      "tests": [
+        [
+          1,
+          1
+        ],
+        [
+          2,
+          1
+        ],
+        [
+          3,
+          1
+        ],
+        [
+          373,
+          2
+        ],
+        [
+          139129,
+          3
+        ],
+        [
+          51895117,
+          4
+        ],
+        [
+          103790234,
+          4
+        ]
+      ]
+    },
+    {
+      "name": "Fibonacci",
+      "p": 379,
+      "projective_period": 378,
+      "order_bound": 378,
+      "return_valuation": 1,
+      "tests": [
+        [
+          1,
+          1
+        ],
+        [
+          2,
+          1
+        ],
+        [
+          3,
+          1
+        ],
+        [
+          379,
+          2
+        ],
+        [
+          143641,
+          3
+        ],
+        [
+          54439939,
+          4
+        ],
+        [
+          108879878,
+          4
+        ]
+      ]
+    },
+    {
+      "name": "Fibonacci",
+      "p": 383,
+      "projective_period": 384,
+      "order_bound": 146688,
+      "return_valuation": 1,
+      "tests": [
+        [
+          1,
+          1
+        ],
+        [
+          2,
+          1
+        ],
+        [
+          3,
+          1
+        ],
+        [
+          383,
+          2
+        ],
+        [
+          146689,
+          3
+        ],
+        [
+          56181887,
+          4
+        ],
+        [
+          112363774,
+          4
+        ]
+      ]
+    },
+    {
+      "name": "Fibonacci",
+      "p": 389,
+      "projective_period": 97,
+      "order_bound": 388,
+      "return_valuation": 1,
+      "tests": [
+        [
+          1,
+          1
+        ],
+        [
+          2,
+          1
+        ],
+        [
+          3,
+          1
+        ],
+        [
+          389,
+          2
+        ],
+        [
+          151321,
+          3
+        ],
+        [
+          58863869,
+          4
+        ],
+        [
+          117727738,
+          4
+        ]
+      ]
+    },
+    {
+      "name": "Fibonacci",
+      "p": 397,
+      "projective_period": 199,
+      "order_bound": 157608,
+      "return_valuation": 1,
+      "tests": [
+        [
+          1,
+          1
+        ],
+        [
+          2,
+          1
+        ],
+        [
+          3,
+          1
+        ],
+        [
+          397,
+          2
+        ],
+        [
+          157609,
+          3
+        ],
+        [
+          62570773,
+          4
+        ],
+        [
+          125141546,
+          4
+        ]
+      ]
+    },
+    {
+      "name": "Fibonacci",
+      "p": 401,
+      "projective_period": 100,
+      "order_bound": 400,
+      "return_valuation": 1,
+      "tests": [
+        [
+          1,
+          1
+        ],
+        [
+          2,
+          1
+        ],
+        [
+          3,
+          1
+        ],
+        [
+          401,
+          2
+        ],
+        [
+          160801,
+          3
+        ],
+        [
+          64481201,
+          4
+        ],
+        [
+          128962402,
+          4
+        ]
+      ]
+    },
+    {
+      "name": "Fibonacci",
+      "p": 409,
+      "projective_period": 204,
+      "order_bound": 408,
+      "return_valuation": 1,
+      "tests": [
+        [
+          1,
+          1
+        ],
+        [
+          2,
+          1
+        ],
+        [
+          3,
+          1
+        ],
+        [
+          409,
+          2
+        ],
+        [
+          167281,
+          3
+        ],
+        [
+          68417929,
+          4
+        ],
+        [
+          136835858,
+          4
+        ]
+      ]
+    },
+    {
+      "name": "Fibonacci",
+      "p": 419,
+      "projective_period": 418,
+      "order_bound": 418,
+      "return_valuation": 1,
+      "tests": [
+        [
+          1,
+          1
+        ],
+        [
+          2,
+          1
+        ],
+        [
+          3,
+          1
+        ],
+        [
+          419,
+          2
+        ],
+        [
+          175561,
+          3
+        ],
+        [
+          73560059,
+          4
+        ],
+        [
+          147120118,
+          4
+        ]
+      ]
+    },
+    {
+      "name": "Fibonacci",
+      "p": 421,
+      "projective_period": 21,
+      "order_bound": 420,
+      "return_valuation": 1,
+      "tests": [
+        [
+          1,
+          1
+        ],
+        [
+          2,
+          1
+        ],
+        [
+          3,
+          1
+        ],
+        [
+          421,
+          2
+        ],
+        [
+          177241,
+          3
+        ],
+        [
+          74618461,
+          4
+        ],
+        [
+          149236922,
+          4
+        ]
+      ]
+    },
+    {
+      "name": "Fibonacci",
+      "p": 431,
+      "projective_period": 430,
+      "order_bound": 430,
+      "return_valuation": 1,
+      "tests": [
+        [
+          1,
+          1
+        ],
+        [
+          2,
+          1
+        ],
+        [
+          3,
+          1
+        ],
+        [
+          431,
+          2
+        ],
+        [
+          185761,
+          3
+        ],
+        [
+          80062991,
+          4
+        ],
+        [
+          160125982,
+          4
+        ]
+      ]
+    },
+    {
+      "name": "Fibonacci",
+      "p": 433,
+      "projective_period": 217,
+      "order_bound": 187488,
+      "return_valuation": 1,
+      "tests": [
+        [
+          1,
+          1
+        ],
+        [
+          2,
+          1
+        ],
+        [
+          3,
+          1
+        ],
+        [
+          433,
+          2
+        ],
+        [
+          187489,
+          3
+        ],
+        [
+          81182737,
+          4
+        ],
+        [
+          162365474,
+          4
+        ]
+      ]
+    },
+    {
+      "name": "Fibonacci",
+      "p": 439,
+      "projective_period": 438,
+      "order_bound": 438,
+      "return_valuation": 1,
+      "tests": [
+        [
+          1,
+          1
+        ],
+        [
+          2,
+          1
+        ],
+        [
+          3,
+          1
+        ],
+        [
+          439,
+          2
+        ],
+        [
+          192721,
+          3
+        ],
+        [
+          84604519,
+          4
+        ],
+        [
+          169209038,
+          4
+        ]
+      ]
+    },
+    {
+      "name": "Fibonacci",
+      "p": 443,
+      "projective_period": 444,
+      "order_bound": 196248,
+      "return_valuation": 1,
+      "tests": [
+        [
+          1,
+          1
+        ],
+        [
+          2,
+          1
+        ],
+        [
+          3,
+          1
+        ],
+        [
+          443,
+          2
+        ],
+        [
+          196249,
+          3
+        ],
+        [
+          86938307,
+          4
+        ],
+        [
+          173876614,
+          4
+        ]
+      ]
+    },
+    {
+      "name": "Fibonacci",
+      "p": 449,
+      "projective_period": 224,
+      "order_bound": 448,
+      "return_valuation": 1,
+      "tests": [
+        [
+          1,
+          1
+        ],
+        [
+          2,
+          1
+        ],
+        [
+          3,
+          1
+        ],
+        [
+          449,
+          2
+        ],
+        [
+          201601,
+          3
+        ],
+        [
+          90518849,
+          4
+        ],
+        [
+          181037698,
+          4
+        ]
+      ]
+    },
+    {
+      "name": "Fibonacci",
+      "p": 457,
+      "projective_period": 229,
+      "order_bound": 208848,
+      "return_valuation": 1,
+      "tests": [
+        [
+          1,
+          1
+        ],
+        [
+          2,
+          1
+        ],
+        [
+          3,
+          1
+        ],
+        [
+          457,
+          2
+        ],
+        [
+          208849,
+          3
+        ],
+        [
+          95443993,
+          4
+        ],
+        [
+          190887986,
+          4
+        ]
+      ]
+    },
+    {
+      "name": "Fibonacci",
+      "p": 461,
+      "projective_period": 46,
+      "order_bound": 460,
+      "return_valuation": 1,
+      "tests": [
+        [
+          1,
+          1
+        ],
+        [
+          2,
+          1
+        ],
+        [
+          3,
+          1
+        ],
+        [
+          461,
+          2
+        ],
+        [
+          212521,
+          3
+        ],
+        [
+          97972181,
+          4
+        ],
+        [
+          195944362,
+          4
+        ]
+      ]
+    },
+    {
+      "name": "Fibonacci",
+      "p": 463,
+      "projective_period": 464,
+      "order_bound": 214368,
+      "return_valuation": 1,
+      "tests": [
+        [
+          1,
+          1
+        ],
+        [
+          2,
+          1
+        ],
+        [
+          3,
+          1
+        ],
+        [
+          463,
+          2
+        ],
+        [
+          214369,
+          3
+        ],
+        [
+          99252847,
+          4
+        ],
+        [
+          198505694,
+          4
+        ]
+      ]
+    },
+    {
+      "name": "Fibonacci",
+      "p": 467,
+      "projective_period": 468,
+      "order_bound": 218088,
+      "return_valuation": 1,
+      "tests": [
+        [
+          1,
+          1
+        ],
+        [
+          2,
+          1
+        ],
+        [
+          3,
+          1
+        ],
+        [
+          467,
+          2
+        ],
+        [
+          218089,
+          3
+        ],
+        [
+          101847563,
+          4
+        ],
+        [
+          203695126,
+          4
+        ]
+      ]
+    },
+    {
+      "name": "Fibonacci",
+      "p": 479,
+      "projective_period": 478,
+      "order_bound": 478,
+      "return_valuation": 1,
+      "tests": [
+        [
+          1,
+          1
+        ],
+        [
+          2,
+          1
+        ],
+        [
+          3,
+          1
+        ],
+        [
+          479,
+          2
+        ],
+        [
+          229441,
+          3
+        ],
+        [
+          109902239,
+          4
+        ],
+        [
+          219804478,
+          4
+        ]
+      ]
+    },
+    {
+      "name": "Fibonacci",
+      "p": 487,
+      "projective_period": 488,
+      "order_bound": 237168,
+      "return_valuation": 1,
+      "tests": [
+        [
+          1,
+          1
+        ],
+        [
+          2,
+          1
+        ],
+        [
+          3,
+          1
+        ],
+        [
+          487,
+          2
+        ],
+        [
+          237169,
+          3
+        ],
+        [
+          115501303,
+          4
+        ],
+        [
+          231002606,
+          4
+        ]
+      ]
+    },
+    {
+      "name": "Fibonacci",
+      "p": 491,
+      "projective_period": 490,
+      "order_bound": 490,
+      "return_valuation": 1,
+      "tests": [
+        [
+          1,
+          1
+        ],
+        [
+          2,
+          1
+        ],
+        [
+          3,
+          1
+        ],
+        [
+          491,
+          2
+        ],
+        [
+          241081,
+          3
+        ],
+        [
+          118370771,
+          4
+        ],
+        [
+          236741542,
+          4
+        ]
+      ]
+    },
+    {
+      "name": "Fibonacci",
+      "p": 499,
+      "projective_period": 498,
+      "order_bound": 498,
+      "return_valuation": 1,
+      "tests": [
+        [
+          1,
+          1
+        ],
+        [
+          2,
+          1
+        ],
+        [
+          3,
+          1
+        ],
+        [
+          499,
+          2
+        ],
+        [
+          249001,
+          3
+        ],
+        [
+          124251499,
+          4
+        ],
+        [
+          248502998,
+          4
+        ]
+      ]
+    },
+    {
+      "name": "Fibonacci",
+      "p": 503,
+      "projective_period": 504,
+      "order_bound": 253008,
+      "return_valuation": 1,
+      "tests": [
+        [
+          1,
+          1
+        ],
+        [
+          2,
+          1
+        ],
+        [
+          3,
+          1
+        ],
+        [
+          503,
+          2
+        ],
+        [
+          253009,
+          3
+        ],
+        [
+          127263527,
+          4
+        ],
+        [
+          254527054,
+          4
+        ]
+      ]
+    },
+    {
+      "name": "Fibonacci",
+      "p": 509,
+      "projective_period": 254,
+      "order_bound": 508,
+      "return_valuation": 1,
+      "tests": [
+        [
+          1,
+          1
+        ],
+        [
+          2,
+          1
+        ],
+        [
+          3,
+          1
+        ],
+        [
+          509,
+          2
+        ],
+        [
+          259081,
+          3
+        ],
+        [
+          131872229,
+          4
+        ],
+        [
+          263744458,
+          4
+        ]
+      ]
+    },
+    {
+      "name": "Fibonacci",
+      "p": 521,
+      "projective_period": 26,
+      "order_bound": 520,
+      "return_valuation": 1,
+      "tests": [
+        [
+          1,
+          1
+        ],
+        [
+          2,
+          1
+        ],
+        [
+          3,
+          1
+        ],
+        [
+          521,
+          2
+        ],
+        [
+          271441,
+          3
+        ],
+        [
+          141420761,
+          4
+        ],
+        [
+          282841522,
+          4
+        ]
+      ]
+    },
+    {
+      "name": "Fibonacci",
+      "p": 523,
+      "projective_period": 524,
+      "order_bound": 273528,
+      "return_valuation": 1,
+      "tests": [
+        [
+          1,
+          1
+        ],
+        [
+          2,
+          1
+        ],
+        [
+          3,
+          1
+        ],
+        [
+          523,
+          2
+        ],
+        [
+          273529,
+          3
+        ],
+        [
+          143055667,
+          4
+        ],
+        [
+          286111334,
+          4
+        ]
+      ]
+    },
+    {
+      "name": "Fibonacci",
+      "p": 541,
+      "projective_period": 90,
+      "order_bound": 540,
+      "return_valuation": 1,
+      "tests": [
+        [
+          1,
+          1
+        ],
+        [
+          2,
+          1
+        ],
+        [
+          3,
+          1
+        ],
+        [
+          541,
+          2
+        ],
+        [
+          292681,
+          3
+        ],
+        [
+          158340421,
+          4
+        ],
+        [
+          316680842,
+          4
+        ]
+      ]
+    },
+    {
+      "name": "Fibonacci",
+      "p": 547,
+      "projective_period": 548,
+      "order_bound": 299208,
+      "return_valuation": 1,
+      "tests": [
+        [
+          1,
+          1
+        ],
+        [
+          2,
+          1
+        ],
+        [
+          3,
+          1
+        ],
+        [
+          547,
+          2
+        ],
+        [
+          299209,
+          3
+        ],
+        [
+          163667323,
+          4
+        ],
+        [
+          327334646,
+          4
+        ]
+      ]
+    },
+    {
+      "name": "Fibonacci",
+      "p": 557,
+      "projective_period": 31,
+      "order_bound": 310248,
+      "return_valuation": 1,
+      "tests": [
+        [
+          1,
+          1
+        ],
+        [
+          2,
+          1
+        ],
+        [
+          3,
+          1
+        ],
+        [
+          557,
+          2
+        ],
+        [
+          310249,
+          3
+        ],
+        [
+          172808693,
+          4
+        ],
+        [
+          345617386,
+          4
+        ]
+      ]
+    },
+    {
+      "name": "Fibonacci",
+      "p": 563,
+      "projective_period": 188,
+      "order_bound": 316968,
+      "return_valuation": 1,
+      "tests": [
+        [
+          1,
+          1
+        ],
+        [
+          2,
+          1
+        ],
+        [
+          3,
+          1
+        ],
+        [
+          563,
+          2
+        ],
+        [
+          316969,
+          3
+        ],
+        [
+          178453547,
+          4
+        ],
+        [
+          356907094,
+          4
+        ]
+      ]
+    },
+    {
+      "name": "Fibonacci",
+      "p": 569,
+      "projective_period": 284,
+      "order_bound": 568,
+      "return_valuation": 1,
+      "tests": [
+        [
+          1,
+          1
+        ],
+        [
+          2,
+          1
+        ],
+        [
+          3,
+          1
+        ],
+        [
+          569,
+          2
+        ],
+        [
+          323761,
+          3
+        ],
+        [
+          184220009,
+          4
+        ],
+        [
+          368440018,
+          4
+        ]
+      ]
+    },
+    {
+      "name": "Fibonacci",
+      "p": 571,
+      "projective_period": 570,
+      "order_bound": 570,
+      "return_valuation": 1,
+      "tests": [
+        [
+          1,
+          1
+        ],
+        [
+          2,
+          1
+        ],
+        [
+          3,
+          1
+        ],
+        [
+          571,
+          2
+        ],
+        [
+          326041,
+          3
+        ],
+        [
+          186169411,
+          4
+        ],
+        [
+          372338822,
+          4
+        ]
+      ]
+    },
+    {
+      "name": "Fibonacci",
+      "p": 577,
+      "projective_period": 289,
+      "order_bound": 332928,
+      "return_valuation": 1,
+      "tests": [
+        [
+          1,
+          1
+        ],
+        [
+          2,
+          1
+        ],
+        [
+          3,
+          1
+        ],
+        [
+          577,
+          2
+        ],
+        [
+          332929,
+          3
+        ],
+        [
+          192100033,
+          4
+        ],
+        [
+          384200066,
+          4
+        ]
+      ]
+    },
+    {
+      "name": "Fibonacci",
+      "p": 587,
+      "projective_period": 588,
+      "order_bound": 344568,
+      "return_valuation": 1,
+      "tests": [
+        [
+          1,
+          1
+        ],
+        [
+          2,
+          1
+        ],
+        [
+          3,
+          1
+        ],
+        [
+          587,
+          2
+        ],
+        [
+          344569,
+          3
+        ],
+        [
+          202262003,
+          4
+        ],
+        [
+          404524006,
+          4
+        ]
+      ]
+    },
+    {
+      "name": "Fibonacci",
+      "p": 593,
+      "projective_period": 297,
+      "order_bound": 351648,
+      "return_valuation": 1,
+      "tests": [
+        [
+          1,
+          1
+        ],
+        [
+          2,
+          1
+        ],
+        [
+          3,
+          1
+        ],
+        [
+          593,
+          2
+        ],
+        [
+          351649,
+          3
+        ],
+        [
+          208527857,
+          4
+        ],
+        [
+          417055714,
+          4
+        ]
+      ]
+    },
+    {
+      "name": "Fibonacci",
+      "p": 599,
+      "projective_period": 598,
+      "order_bound": 598,
+      "return_valuation": 1,
+      "tests": [
+        [
+          1,
+          1
+        ],
+        [
+          2,
+          1
+        ],
+        [
+          3,
+          1
+        ],
+        [
+          599,
+          2
+        ],
+        [
+          358801,
+          3
+        ],
+        [
+          214921799,
+          4
+        ],
+        [
+          429843598,
+          4
+        ]
+      ]
+    },
+    {
+      "name": "Fibonacci",
+      "p": 601,
+      "projective_period": 300,
+      "order_bound": 600,
+      "return_valuation": 1,
+      "tests": [
+        [
+          1,
+          1
+        ],
+        [
+          2,
+          1
+        ],
+        [
+          3,
+          1
+        ],
+        [
+          601,
+          2
+        ],
+        [
+          361201,
+          3
+        ],
+        [
+          217081801,
+          4
+        ],
+        [
+          434163602,
+          4
+        ]
+      ]
+    },
+    {
+      "name": "Fibonacci",
+      "p": 607,
+      "projective_period": 608,
+      "order_bound": 368448,
+      "return_valuation": 1,
+      "tests": [
+        [
+          1,
+          1
+        ],
+        [
+          2,
+          1
+        ],
+        [
+          3,
+          1
+        ],
+        [
+          607,
+          2
+        ],
+        [
+          368449,
+          3
+        ],
+        [
+          223648543,
+          4
+        ],
+        [
+          447297086,
+          4
+        ]
+      ]
+    },
+    {
+      "name": "Fibonacci",
+      "p": 613,
+      "projective_period": 307,
+      "order_bound": 375768,
+      "return_valuation": 1,
+      "tests": [
+        [
+          1,
+          1
+        ],
+        [
+          2,
+          1
+        ],
+        [
+          3,
+          1
+        ],
+        [
+          613,
+          2
+        ],
+        [
+          375769,
+          3
+        ],
+        [
+          230346397,
+          4
+        ],
+        [
+          460692794,
+          4
+        ]
+      ]
+    },
+    {
+      "name": "Fibonacci",
+      "p": 617,
+      "projective_period": 309,
+      "order_bound": 380688,
+      "return_valuation": 1,
+      "tests": [
+        [
+          1,
+          1
+        ],
+        [
+          2,
+          1
+        ],
+        [
+          3,
+          1
+        ],
+        [
+          617,
+          2
+        ],
+        [
+          380689,
+          3
+        ],
+        [
+          234885113,
+          4
+        ],
+        [
+          469770226,
+          4
+        ]
+      ]
+    },
+    {
+      "name": "Fibonacci",
+      "p": 619,
+      "projective_period": 206,
+      "order_bound": 618,
+      "return_valuation": 1,
+      "tests": [
+        [
+          1,
+          1
+        ],
+        [
+          2,
+          1
+        ],
+        [
+          3,
+          1
+        ],
+        [
+          619,
+          2
+        ],
+        [
+          383161,
+          3
+        ],
+        [
+          237176659,
+          4
+        ],
+        [
+          474353318,
+          4
+        ]
+      ]
+    },
+    {
+      "name": "Fibonacci",
+      "p": 631,
+      "projective_period": 630,
+      "order_bound": 630,
+      "return_valuation": 1,
+      "tests": [
+        [
+          1,
+          1
+        ],
+        [
+          2,
+          1
+        ],
+        [
+          3,
+          1
+        ],
+        [
+          631,
+          2
+        ],
+        [
+          398161,
+          3
+        ],
+        [
+          251239591,
+          4
+        ],
+        [
+          502479182,
+          4
+        ]
+      ]
+    },
+    {
+      "name": "Fibonacci",
+      "p": 641,
+      "projective_period": 320,
+      "order_bound": 640,
+      "return_valuation": 1,
+      "tests": [
+        [
+          1,
+          1
+        ],
+        [
+          2,
+          1
+        ],
+        [
+          3,
+          1
+        ],
+        [
+          641,
+          2
+        ],
+        [
+          410881,
+          3
+        ],
+        [
+          263374721,
+          4
+        ],
+        [
+          526749442,
+          4
+        ]
+      ]
+    },
+    {
+      "name": "Fibonacci",
+      "p": 643,
+      "projective_period": 644,
+      "order_bound": 413448,
+      "return_valuation": 1,
+      "tests": [
+        [
+          1,
+          1
+        ],
+        [
+          2,
+          1
+        ],
+        [
+          3,
+          1
+        ],
+        [
+          643,
+          2
+        ],
+        [
+          413449,
+          3
+        ],
+        [
+          265847707,
+          4
+        ],
+        [
+          531695414,
+          4
+        ]
+      ]
+    },
+    {
+      "name": "Fibonacci",
+      "p": 647,
+      "projective_period": 648,
+      "order_bound": 418608,
+      "return_valuation": 1,
+      "tests": [
+        [
+          1,
+          1
+        ],
+        [
+          2,
+          1
+        ],
+        [
+          3,
+          1
+        ],
+        [
+          647,
+          2
+        ],
+        [
+          418609,
+          3
+        ],
+        [
+          270840023,
+          4
+        ],
+        [
+          541680046,
+          4
+        ]
+      ]
+    },
+    {
+      "name": "Fibonacci",
+      "p": 653,
+      "projective_period": 327,
+      "order_bound": 426408,
+      "return_valuation": 1,
+      "tests": [
+        [
+          1,
+          1
+        ],
+        [
+          2,
+          1
+        ],
+        [
+          3,
+          1
+        ],
+        [
+          653,
+          2
+        ],
+        [
+          426409,
+          3
+        ],
+        [
+          278445077,
+          4
+        ],
+        [
+          556890154,
+          4
+        ]
+      ]
+    },
+    {
+      "name": "Fibonacci",
+      "p": 659,
+      "projective_period": 658,
+      "order_bound": 658,
+      "return_valuation": 1,
+      "tests": [
+        [
+          1,
+          1
+        ],
+        [
+          2,
+          1
+        ],
+        [
+          3,
+          1
+        ],
+        [
+          659,
+          2
+        ],
+        [
+          434281,
+          3
+        ],
+        [
+          286191179,
+          4
+        ],
+        [
+          572382358,
+          4
+        ]
+      ]
+    },
+    {
+      "name": "Fibonacci",
+      "p": 661,
+      "projective_period": 55,
+      "order_bound": 660,
+      "return_valuation": 1,
+      "tests": [
+        [
+          1,
+          1
+        ],
+        [
+          2,
+          1
+        ],
+        [
+          3,
+          1
+        ],
+        [
+          661,
+          2
+        ],
+        [
+          436921,
+          3
+        ],
+        [
+          288804781,
+          4
+        ],
+        [
+          577609562,
+          4
+        ]
+      ]
+    },
+    {
+      "name": "Fibonacci",
+      "p": 673,
+      "projective_period": 337,
+      "order_bound": 452928,
+      "return_valuation": 1,
+      "tests": [
+        [
+          1,
+          1
+        ],
+        [
+          2,
+          1
+        ],
+        [
+          3,
+          1
+        ],
+        [
+          673,
+          2
+        ],
+        [
+          452929,
+          3
+        ],
+        [
+          304821217,
+          4
+        ],
+        [
+          609642434,
+          4
+        ]
+      ]
+    },
+    {
+      "name": "Fibonacci",
+      "p": 677,
+      "projective_period": 113,
+      "order_bound": 458328,
+      "return_valuation": 1,
+      "tests": [
+        [
+          1,
+          1
+        ],
+        [
+          2,
+          1
+        ],
+        [
+          3,
+          1
+        ],
+        [
+          677,
+          2
+        ],
+        [
+          458329,
+          3
+        ],
+        [
+          310288733,
+          4
+        ],
+        [
+          620577466,
+          4
+        ]
+      ]
+    },
+    {
+      "name": "Fibonacci",
+      "p": 683,
+      "projective_period": 684,
+      "order_bound": 466488,
+      "return_valuation": 1,
+      "tests": [
+        [
+          1,
+          1
+        ],
+        [
+          2,
+          1
+        ],
+        [
+          3,
+          1
+        ],
+        [
+          683,
+          2
+        ],
+        [
+          466489,
+          3
+        ],
+        [
+          318611987,
+          4
+        ],
+        [
+          637223974,
+          4
+        ]
+      ]
+    },
+    {
+      "name": "Fibonacci",
+      "p": 691,
+      "projective_period": 138,
+      "order_bound": 690,
+      "return_valuation": 1,
+      "tests": [
+        [
+          1,
+          1
+        ],
+        [
+          2,
+          1
+        ],
+        [
+          3,
+          1
+        ],
+        [
+          691,
+          2
+        ],
+        [
+          477481,
+          3
+        ],
+        [
+          329939371,
+          4
+        ],
+        [
+          659878742,
+          4
+        ]
+      ]
+    },
+    {
+      "name": "Fibonacci",
+      "p": 701,
+      "projective_period": 175,
+      "order_bound": 700,
+      "return_valuation": 1,
+      "tests": [
+        [
+          1,
+          1
+        ],
+        [
+          2,
+          1
+        ],
+        [
+          3,
+          1
+        ],
+        [
+          701,
+          2
+        ],
+        [
+          491401,
+          3
+        ],
+        [
+          344472101,
+          4
+        ],
+        [
+          688944202,
+          4
+        ]
+      ]
+    },
+    {
+      "name": "Fibonacci",
+      "p": 709,
+      "projective_period": 118,
+      "order_bound": 708,
+      "return_valuation": 1,
+      "tests": [
+        [
+          1,
+          1
+        ],
+        [
+          2,
+          1
+        ],
+        [
+          3,
+          1
+        ],
+        [
+          709,
+          2
+        ],
+        [
+          502681,
+          3
+        ],
+        [
+          356400829,
+          4
+        ],
+        [
+          712801658,
+          4
+        ]
+      ]
+    },
+    {
+      "name": "Fibonacci",
+      "p": 719,
+      "projective_period": 718,
+      "order_bound": 718,
+      "return_valuation": 1,
+      "tests": [
+        [
+          1,
+          1
+        ],
+        [
+          2,
+          1
+        ],
+        [
+          3,
+          1
+        ],
+        [
+          719,
+          2
+        ],
+        [
+          516961,
+          3
+        ],
+        [
+          371694959,
+          4
+        ],
+        [
+          743389918,
+          4
+        ]
+      ]
+    },
+    {
+      "name": "Fibonacci",
+      "p": 727,
+      "projective_period": 728,
+      "order_bound": 528528,
+      "return_valuation": 1,
+      "tests": [
+        [
+          1,
+          1
+        ],
+        [
+          2,
+          1
+        ],
+        [
+          3,
+          1
+        ],
+        [
+          727,
+          2
+        ],
+        [
+          528529,
+          3
+        ],
+        [
+          384240583,
+          4
+        ],
+        [
+          768481166,
+          4
+        ]
+      ]
+    },
+    {
+      "name": "Fibonacci",
+      "p": 733,
+      "projective_period": 367,
+      "order_bound": 537288,
+      "return_valuation": 1,
+      "tests": [
+        [
+          1,
+          1
+        ],
+        [
+          2,
+          1
+        ],
+        [
+          3,
+          1
+        ],
+        [
+          733,
+          2
+        ],
+        [
+          537289,
+          3
+        ],
+        [
+          393832837,
+          4
+        ],
+        [
+          787665674,
+          4
+        ]
+      ]
+    },
+    {
+      "name": "Fibonacci",
+      "p": 739,
+      "projective_period": 738,
+      "order_bound": 738,
+      "return_valuation": 1,
+      "tests": [
+        [
+          1,
+          1
+        ],
+        [
+          2,
+          1
+        ],
+        [
+          3,
+          1
+        ],
+        [
+          739,
+          2
+        ],
+        [
+          546121,
+          3
+        ],
+        [
+          403583419,
+          4
+        ],
+        [
+          807166838,
+          4
+        ]
+      ]
+    },
+    {
+      "name": "Fibonacci",
+      "p": 743,
+      "projective_period": 248,
+      "order_bound": 552048,
+      "return_valuation": 1,
+      "tests": [
+        [
+          1,
+          1
+        ],
+        [
+          2,
+          1
+        ],
+        [
+          3,
+          1
+        ],
+        [
+          743,
+          2
+        ],
+        [
+          552049,
+          3
+        ],
+        [
+          410172407,
+          4
+        ],
+        [
+          820344814,
+          4
+        ]
+      ]
+    },
+    {
+      "name": "Fibonacci",
+      "p": 751,
+      "projective_period": 750,
+      "order_bound": 750,
+      "return_valuation": 1,
+      "tests": [
+        [
+          1,
+          1
+        ],
+        [
+          2,
+          1
+        ],
+        [
+          3,
+          1
+        ],
+        [
+          751,
+          2
+        ],
+        [
+          564001,
+          3
+        ],
+        [
+          423564751,
+          4
+        ],
+        [
+          847129502,
+          4
+        ]
+      ]
+    },
+    {
+      "name": "Fibonacci",
+      "p": 757,
+      "projective_period": 379,
+      "order_bound": 573048,
+      "return_valuation": 1,
+      "tests": [
+        [
+          1,
+          1
+        ],
+        [
+          2,
+          1
+        ],
+        [
+          3,
+          1
+        ],
+        [
+          757,
+          2
+        ],
+        [
+          573049,
+          3
+        ],
+        [
+          433798093,
+          4
+        ],
+        [
+          867596186,
+          4
+        ]
+      ]
+    },
+    {
+      "name": "Fibonacci",
+      "p": 761,
+      "projective_period": 95,
+      "order_bound": 760,
+      "return_valuation": 1,
+      "tests": [
+        [
+          1,
+          1
+        ],
+        [
+          2,
+          1
+        ],
+        [
+          3,
+          1
+        ],
+        [
+          761,
+          2
+        ],
+        [
+          579121,
+          3
+        ],
+        [
+          440711081,
+          4
+        ],
+        [
+          881422162,
+          4
+        ]
+      ]
+    },
+    {
+      "name": "Fibonacci",
+      "p": 769,
+      "projective_period": 96,
+      "order_bound": 768,
+      "return_valuation": 1,
+      "tests": [
+        [
+          1,
+          1
+        ],
+        [
+          2,
+          1
+        ],
+        [
+          3,
+          1
+        ],
+        [
+          769,
+          2
+        ],
+        [
+          591361,
+          3
+        ],
+        [
+          454756609,
+          4
+        ],
+        [
+          909513218,
+          4
+        ]
+      ]
+    },
+    {
+      "name": "Fibonacci",
+      "p": 773,
+      "projective_period": 387,
+      "order_bound": 597528,
+      "return_valuation": 1,
+      "tests": [
+        [
+          1,
+          1
+        ],
+        [
+          2,
+          1
+        ],
+        [
+          3,
+          1
+        ],
+        [
+          773,
+          2
+        ],
+        [
+          597529,
+          3
+        ],
+        [
+          461889917,
+          4
+        ],
+        [
+          923779834,
+          4
+        ]
+      ]
+    },
+    {
+      "name": "Fibonacci",
+      "p": 787,
+      "projective_period": 788,
+      "order_bound": 619368,
+      "return_valuation": 1,
+      "tests": [
+        [
+          1,
+          1
+        ],
+        [
+          2,
+          1
+        ],
+        [
+          3,
+          1
+        ],
+        [
+          787,
+          2
+        ],
+        [
+          619369,
+          3
+        ],
+        [
+          487443403,
+          4
+        ],
+        [
+          974886806,
+          4
+        ]
+      ]
+    },
+    {
+      "name": "Fibonacci",
+      "p": 797,
+      "projective_period": 57,
+      "order_bound": 635208,
+      "return_valuation": 1,
+      "tests": [
+        [
+          1,
+          1
+        ],
+        [
+          2,
+          1
+        ],
+        [
+          3,
+          1
+        ],
+        [
+          797,
+          2
+        ],
+        [
+          635209,
+          3
+        ],
+        [
+          506261573,
+          4
+        ],
+        [
+          1012523146,
+          4
+        ]
+      ]
+    },
+    {
+      "name": "Fibonacci",
+      "p": 809,
+      "projective_period": 202,
+      "order_bound": 808,
+      "return_valuation": 1,
+      "tests": [
+        [
+          1,
+          1
+        ],
+        [
+          2,
+          1
+        ],
+        [
+          3,
+          1
+        ],
+        [
+          809,
+          2
+        ],
+        [
+          654481,
+          3
+        ],
+        [
+          529475129,
+          4
+        ],
+        [
+          1058950258,
+          4
+        ]
+      ]
+    },
+    {
+      "name": "Fibonacci",
+      "p": 811,
+      "projective_period": 270,
+      "order_bound": 810,
+      "return_valuation": 1,
+      "tests": [
+        [
+          1,
+          1
+        ],
+        [
+          2,
+          1
+        ],
+        [
+          3,
+          1
+        ],
+        [
+          811,
+          2
+        ],
+        [
+          657721,
+          3
+        ],
+        [
+          533411731,
+          4
+        ],
+        [
+          1066823462,
+          4
+        ]
+      ]
+    },
+    {
+      "name": "Fibonacci",
+      "p": 821,
+      "projective_period": 205,
+      "order_bound": 820,
+      "return_valuation": 1,
+      "tests": [
+        [
+          1,
+          1
+        ],
+        [
+          2,
+          1
+        ],
+        [
+          3,
+          1
+        ],
+        [
+          821,
+          2
+        ],
+        [
+          674041,
+          3
+        ],
+        [
+          553387661,
+          4
+        ],
+        [
+          1106775322,
+          4
+        ]
+      ]
+    },
+    {
+      "name": "Fibonacci",
+      "p": 823,
+      "projective_period": 824,
+      "order_bound": 677328,
+      "return_valuation": 1,
+      "tests": [
+        [
+          1,
+          1
+        ],
+        [
+          2,
+          1
+        ],
+        [
+          3,
+          1
+        ],
+        [
+          823,
+          2
+        ],
+        [
+          677329,
+          3
+        ],
+        [
+          557441767,
+          4
+        ],
+        [
+          1114883534,
+          4
+        ]
+      ]
+    },
+    {
+      "name": "Fibonacci",
+      "p": 827,
+      "projective_period": 828,
+      "order_bound": 683928,
+      "return_valuation": 1,
+      "tests": [
+        [
+          1,
+          1
+        ],
+        [
+          2,
+          1
+        ],
+        [
+          3,
+          1
+        ],
+        [
+          827,
+          2
+        ],
+        [
+          683929,
+          3
+        ],
+        [
+          565609283,
+          4
+        ],
+        [
+          1131218566,
+          4
+        ]
+      ]
+    },
+    {
+      "name": "Fibonacci",
+      "p": 829,
+      "projective_period": 69,
+      "order_bound": 828,
+      "return_valuation": 1,
+      "tests": [
+        [
+          1,
+          1
+        ],
+        [
+          2,
+          1
+        ],
+        [
+          3,
+          1
+        ],
+        [
+          829,
+          2
+        ],
+        [
+          687241,
+          3
+        ],
+        [
+          569722789,
+          4
+        ],
+        [
+          1139445578,
+          4
+        ]
+      ]
+    },
+    {
+      "name": "Fibonacci",
+      "p": 839,
+      "projective_period": 838,
+      "order_bound": 838,
+      "return_valuation": 1,
+      "tests": [
+        [
+          1,
+          1
+        ],
+        [
+          2,
+          1
+        ],
+        [
+          3,
+          1
+        ],
+        [
+          839,
+          2
+        ],
+        [
+          703921,
+          3
+        ],
+        [
+          590589719,
+          4
+        ],
+        [
+          1181179438,
+          4
+        ]
+      ]
+    },
+    {
+      "name": "Fibonacci",
+      "p": 853,
+      "projective_period": 427,
+      "order_bound": 727608,
+      "return_valuation": 1,
+      "tests": [
+        [
+          1,
+          1
+        ],
+        [
+          2,
+          1
+        ],
+        [
+          3,
+          1
+        ],
+        [
+          853,
+          2
+        ],
+        [
+          727609,
+          3
+        ],
+        [
+          620650477,
+          4
+        ],
+        [
+          1241300954,
+          4
+        ]
+      ]
+    },
+    {
+      "name": "Fibonacci",
+      "p": 857,
+      "projective_period": 429,
+      "order_bound": 734448,
+      "return_valuation": 1,
+      "tests": [
+        [
+          1,
+          1
+        ],
+        [
+          2,
+          1
+        ],
+        [
+          3,
+          1
+        ],
+        [
+          857,
+          2
+        ],
+        [
+          734449,
+          3
+        ],
+        [
+          629422793,
+          4
+        ],
+        [
+          1258845586,
+          4
+        ]
+      ]
+    },
+    {
+      "name": "Fibonacci",
+      "p": 859,
+      "projective_period": 78,
+      "order_bound": 858,
+      "return_valuation": 1,
+      "tests": [
+        [
+          1,
+          1
+        ],
+        [
+          2,
+          1
+        ],
+        [
+          3,
+          1
+        ],
+        [
+          859,
+          2
+        ],
+        [
+          737881,
+          3
+        ],
+        [
+          633839779,
+          4
+        ],
+        [
+          1267679558,
+          4
+        ]
+      ]
+    },
+    {
+      "name": "Fibonacci",
+      "p": 863,
+      "projective_period": 864,
+      "order_bound": 744768,
+      "return_valuation": 1,
+      "tests": [
+        [
+          1,
+          1
+        ],
+        [
+          2,
+          1
+        ],
+        [
+          3,
+          1
+        ],
+        [
+          863,
+          2
+        ],
+        [
+          744769,
+          3
+        ],
+        [
+          642735647,
+          4
+        ],
+        [
+          1285471294,
+          4
+        ]
+      ]
+    },
+    {
+      "name": "Fibonacci",
+      "p": 877,
+      "projective_period": 439,
+      "order_bound": 769128,
+      "return_valuation": 1,
+      "tests": [
+        [
+          1,
+          1
+        ],
+        [
+          2,
+          1
+        ],
+        [
+          3,
+          1
+        ],
+        [
+          877,
+          2
+        ],
+        [
+          769129,
+          3
+        ],
+        [
+          674526133,
+          4
+        ],
+        [
+          1349052266,
+          4
+        ]
+      ]
+    },
+    {
+      "name": "Fibonacci",
+      "p": 881,
+      "projective_period": 88,
+      "order_bound": 880,
+      "return_valuation": 1,
+      "tests": [
+        [
+          1,
+          1
+        ],
+        [
+          2,
+          1
+        ],
+        [
+          3,
+          1
+        ],
+        [
+          881,
+          2
+        ],
+        [
+          776161,
+          3
+        ],
+        [
+          683797841,
+          4
+        ],
+        [
+          1367595682,
+          4
+        ]
+      ]
+    },
+    {
+      "name": "Fibonacci",
+      "p": 883,
+      "projective_period": 884,
+      "order_bound": 779688,
+      "return_valuation": 1,
+      "tests": [
+        [
+          1,
+          1
+        ],
+        [
+          2,
+          1
+        ],
+        [
+          3,
+          1
+        ],
+        [
+          883,
+          2
+        ],
+        [
+          779689,
+          3
+        ],
+        [
+          688465387,
+          4
+        ],
+        [
+          1376930774,
+          4
+        ]
+      ]
+    },
+    {
+      "name": "Fibonacci",
+      "p": 887,
+      "projective_period": 888,
+      "order_bound": 786768,
+      "return_valuation": 1,
+      "tests": [
+        [
+          1,
+          1
+        ],
+        [
+          2,
+          1
+        ],
+        [
+          3,
+          1
+        ],
+        [
+          887,
+          2
+        ],
+        [
+          786769,
+          3
+        ],
+        [
+          697864103,
+          4
+        ],
+        [
+          1395728206,
+          4
+        ]
+      ]
+    },
+    {
+      "name": "Fibonacci",
+      "p": 907,
+      "projective_period": 908,
+      "order_bound": 822648,
+      "return_valuation": 1,
+      "tests": [
+        [
+          1,
+          1
+        ],
+        [
+          2,
+          1
+        ],
+        [
+          3,
+          1
+        ],
+        [
+          907,
+          2
+        ],
+        [
+          822649,
+          3
+        ],
+        [
+          746142643,
+          4
+        ],
+        [
+          1492285286,
+          4
+        ]
+      ]
+    },
+    {
+      "name": "Fibonacci",
+      "p": 911,
+      "projective_period": 70,
+      "order_bound": 910,
+      "return_valuation": 1,
+      "tests": [
+        [
+          1,
+          1
+        ],
+        [
+          2,
+          1
+        ],
+        [
+          3,
+          1
+        ],
+        [
+          911,
+          2
+        ],
+        [
+          829921,
+          3
+        ],
+        [
+          756058031,
+          4
+        ],
+        [
+          1512116062,
+          4
+        ]
+      ]
+    },
+    {
+      "name": "Fibonacci",
+      "p": 919,
+      "projective_period": 102,
+      "order_bound": 918,
+      "return_valuation": 1,
+      "tests": [
+        [
+          1,
+          1
+        ],
+        [
+          2,
+          1
+        ],
+        [
+          3,
+          1
+        ],
+        [
+          919,
+          2
+        ],
+        [
+          844561,
+          3
+        ],
+        [
+          776151559,
+          4
+        ],
+        [
+          1552303118,
+          4
+        ]
+      ]
+    },
+    {
+      "name": "Fibonacci",
+      "p": 929,
+      "projective_period": 464,
+      "order_bound": 928,
+      "return_valuation": 1,
+      "tests": [
+        [
+          1,
+          1
+        ],
+        [
+          2,
+          1
+        ],
+        [
+          3,
+          1
+        ],
+        [
+          929,
+          2
+        ],
+        [
+          863041,
+          3
+        ],
+        [
+          801765089,
+          4
+        ],
+        [
+          1603530178,
+          4
+        ]
+      ]
+    },
+    {
+      "name": "Fibonacci",
+      "p": 937,
+      "projective_period": 469,
+      "order_bound": 877968,
+      "return_valuation": 1,
+      "tests": [
+        [
+          1,
+          1
+        ],
+        [
+          2,
+          1
+        ],
+        [
+          3,
+          1
+        ],
+        [
+          937,
+          2
+        ],
+        [
+          877969,
+          3
+        ],
+        [
+          822656953,
+          4
+        ],
+        [
+          1645313906,
+          4
+        ]
+      ]
+    },
+    {
+      "name": "Fibonacci",
+      "p": 941,
+      "projective_period": 470,
+      "order_bound": 940,
+      "return_valuation": 1,
+      "tests": [
+        [
+          1,
+          1
+        ],
+        [
+          2,
+          1
+        ],
+        [
+          3,
+          1
+        ],
+        [
+          941,
+          2
+        ],
+        [
+          885481,
+          3
+        ],
+        [
+          833237621,
+          4
+        ],
+        [
+          1666475242,
+          4
+        ]
+      ]
+    },
+    {
+      "name": "Fibonacci",
+      "p": 947,
+      "projective_period": 948,
+      "order_bound": 896808,
+      "return_valuation": 1,
+      "tests": [
+        [
+          1,
+          1
+        ],
+        [
+          2,
+          1
+        ],
+        [
+          3,
+          1
+        ],
+        [
+          947,
+          2
+        ],
+        [
+          896809,
+          3
+        ],
+        [
+          849278123,
+          4
+        ],
+        [
+          1698556246,
+          4
+        ]
+      ]
+    },
+    {
+      "name": "Fibonacci",
+      "p": 953,
+      "projective_period": 53,
+      "order_bound": 908208,
+      "return_valuation": 1,
+      "tests": [
+        [
+          1,
+          1
+        ],
+        [
+          2,
+          1
+        ],
+        [
+          3,
+          1
+        ],
+        [
+          953,
+          2
+        ],
+        [
+          908209,
+          3
+        ],
+        [
+          865523177,
+          4
+        ],
+        [
+          1731046354,
+          4
+        ]
+      ]
+    },
+    {
+      "name": "Fibonacci",
+      "p": 967,
+      "projective_period": 88,
+      "order_bound": 935088,
+      "return_valuation": 1,
+      "tests": [
+        [
+          1,
+          1
+        ],
+        [
+          2,
+          1
+        ],
+        [
+          3,
+          1
+        ],
+        [
+          967,
+          2
+        ],
+        [
+          935089,
+          3
+        ],
+        [
+          904231063,
+          4
+        ],
+        [
+          1808462126,
+          4
+        ]
+      ]
+    },
+    {
+      "name": "Fibonacci",
+      "p": 971,
+      "projective_period": 970,
+      "order_bound": 970,
+      "return_valuation": 1,
+      "tests": [
+        [
+          1,
+          1
+        ],
+        [
+          2,
+          1
+        ],
+        [
+          3,
+          1
+        ],
+        [
+          971,
+          2
+        ],
+        [
+          942841,
+          3
+        ],
+        [
+          915498611,
+          4
+        ],
+        [
+          1830997222,
+          4
+        ]
+      ]
+    },
+    {
+      "name": "Fibonacci",
+      "p": 977,
+      "projective_period": 163,
+      "order_bound": 954528,
+      "return_valuation": 1,
+      "tests": [
+        [
+          1,
+          1
+        ],
+        [
+          2,
+          1
+        ],
+        [
+          3,
+          1
+        ],
+        [
+          977,
+          2
+        ],
+        [
+          954529,
+          3
+        ],
+        [
+          932574833,
+          4
+        ],
+        [
+          1865149666,
+          4
+        ]
+      ]
+    },
+    {
+      "name": "Fibonacci",
+      "p": 983,
+      "projective_period": 984,
+      "order_bound": 966288,
+      "return_valuation": 1,
+      "tests": [
+        [
+          1,
+          1
+        ],
+        [
+          2,
+          1
+        ],
+        [
+          3,
+          1
+        ],
+        [
+          983,
+          2
+        ],
+        [
+          966289,
+          3
+        ],
+        [
+          949862087,
+          4
+        ],
+        [
+          1899724174,
+          4
+        ]
+      ]
+    },
+    {
+      "name": "Fibonacci",
+      "p": 991,
+      "projective_period": 198,
+      "order_bound": 990,
+      "return_valuation": 1,
+      "tests": [
+        [
+          1,
+          1
+        ],
+        [
+          2,
+          1
+        ],
+        [
+          3,
+          1
+        ],
+        [
+          991,
+          2
+        ],
+        [
+          982081,
+          3
+        ],
+        [
+          973242271,
+          4
+        ],
+        [
+          1946484542,
+          4
+        ]
+      ]
+    },
+    {
+      "name": "Fibonacci",
+      "p": 997,
+      "projective_period": 499,
+      "order_bound": 994008,
+      "return_valuation": 1,
+      "tests": [
+        [
+          1,
+          1
+        ],
+        [
+          2,
+          1
+        ],
+        [
+          3,
+          1
+        ],
+        [
+          997,
+          2
+        ],
+        [
+          994009,
+          3
+        ],
+        [
+          991026973,
+          4
+        ],
+        [
+          1982053946,
+          4
+        ]
+      ]
+    },
+    {
+      "name": "Tribonacci",
+      "p": 3,
+      "projective_period": 13,
+      "order_bound": 26,
+      "return_valuation": 2,
+      "tests": [
+        [
+          1,
+          2
+        ],
+        [
+          2,
+          2
+        ],
+        [
+          3,
+          3
+        ],
+        [
+          3,
+          3
+        ],
+        [
+          9,
+          4
+        ],
+        [
+          27,
+          5
+        ],
+        [
+          54,
+          5
+        ]
+      ],
+      "zero_phases": [
+        0,
+        7,
+        9,
+        12
+      ]
+    },
+    {
+      "name": "Tribonacci",
+      "p": 5,
+      "projective_period": 31,
+      "order_bound": 124,
+      "return_valuation": 1,
+      "tests": [
+        [
+          1,
+          1
+        ],
+        [
+          2,
+          1
+        ],
+        [
+          3,
+          1
+        ],
+        [
+          5,
+          2
+        ],
+        [
+          25,
+          3
+        ],
+        [
+          125,
+          4
+        ],
+        [
+          250,
+          4
+        ]
+      ],
+      "zero_phases": [
+        0,
+        14,
+        19,
+        21,
+        27,
+        30
+      ]
+    },
+    {
+      "name": "Tribonacci",
+      "p": 7,
+      "projective_period": 16,
+      "order_bound": 48,
+      "return_valuation": 1,
+      "tests": [
+        [
+          1,
+          1
+        ],
+        [
+          2,
+          1
+        ],
+        [
+          3,
+          1
+        ],
+        [
+          7,
+          2
+        ],
+        [
+          49,
+          3
+        ],
+        [
+          343,
+          4
+        ],
+        [
+          686,
+          4
+        ]
+      ],
+      "zero_phases": [
+        0,
+        5,
+        12,
+        15
+      ]
+    },
+    {
+      "name": "Tribonacci",
+      "p": 13,
+      "projective_period": 56,
+      "order_bound": 168,
+      "return_valuation": 1,
+      "tests": [
+        [
+          1,
+          1
+        ],
+        [
+          2,
+          1
+        ],
+        [
+          3,
+          1
+        ],
+        [
+          13,
+          2
+        ],
+        [
+          169,
+          3
+        ],
+        [
+          2197,
+          4
+        ],
+        [
+          4394,
+          4
+        ]
+      ],
+      "zero_phases": [
+        0,
+        6,
+        18,
+        39,
+        52,
+        55
+      ]
+    },
+    {
+      "name": "Tribonacci",
+      "p": 17,
+      "projective_period": 96,
+      "order_bound": 288,
+      "return_valuation": 1,
+      "tests": [
+        [
+          1,
+          1
+        ],
+        [
+          2,
+          1
+        ],
+        [
+          3,
+          1
+        ],
+        [
+          17,
+          2
+        ],
+        [
+          289,
+          3
+        ],
+        [
+          4913,
+          4
+        ],
+        [
+          9826,
+          4
+        ]
+      ]
+    },
+    {
+      "name": "Tribonacci",
+      "p": 19,
+      "projective_period": 120,
+      "order_bound": 360,
+      "return_valuation": 1,
+      "tests": [
+        [
+          1,
+          1
+        ],
+        [
+          2,
+          1
+        ],
+        [
+          3,
+          1
+        ],
+        [
+          19,
+          2
+        ],
+        [
+          361,
+          3
+        ],
+        [
+          6859,
+          4
+        ],
+        [
+          13718,
+          4
+        ]
+      ],
+      "zero_phases": [
+        0,
+        18,
+        28,
+        55,
+        62,
+        70,
+        103,
+        116,
+        119
+      ]
+    },
+    {
+      "name": "Tribonacci",
+      "p": 23,
+      "projective_period": 553,
+      "order_bound": 12166,
+      "return_valuation": 1,
+      "tests": [
+        [
+          1,
+          1
+        ],
+        [
+          2,
+          1
+        ],
+        [
+          3,
+          1
+        ],
+        [
+          23,
+          2
+        ],
+        [
+          529,
+          3
+        ],
+        [
+          12167,
+          4
+        ],
+        [
+          24334,
+          4
+        ]
+      ]
+    },
+    {
+      "name": "Tribonacci",
+      "p": 29,
+      "projective_period": 140,
+      "order_bound": 840,
+      "return_valuation": 1,
+      "tests": [
+        [
+          1,
+          1
+        ],
+        [
+          2,
+          1
+        ],
+        [
+          3,
+          1
+        ],
+        [
+          29,
+          2
+        ],
+        [
+          841,
+          3
+        ],
+        [
+          24389,
+          4
+        ],
+        [
+          48778,
+          4
+        ]
+      ]
+    },
+    {
+      "name": "Tribonacci",
+      "p": 31,
+      "projective_period": 331,
+      "order_bound": 29790,
+      "return_valuation": 1,
+      "tests": [
+        [
+          1,
+          1
+        ],
+        [
+          2,
+          1
+        ],
+        [
+          3,
+          1
+        ],
+        [
+          31,
+          2
+        ],
+        [
+          961,
+          3
+        ],
+        [
+          29791,
+          4
+        ],
+        [
+          59582,
+          4
+        ]
+      ]
+    },
+    {
+      "name": "Tribonacci",
+      "p": 37,
+      "projective_period": 469,
+      "order_bound": 50652,
+      "return_valuation": 1,
+      "tests": [
+        [
+          1,
+          1
+        ],
+        [
+          2,
+          1
+        ],
+        [
+          3,
+          1
+        ],
+        [
+          37,
+          2
+        ],
+        [
+          1369,
+          3
+        ],
+        [
+          50653,
+          4
+        ],
+        [
+          101306,
+          4
+        ]
+      ]
+    },
+    {
+      "name": "Tribonacci",
+      "p": 41,
+      "projective_period": 560,
+      "order_bound": 1680,
+      "return_valuation": 1,
+      "tests": [
+        [
+          1,
+          1
+        ],
+        [
+          2,
+          1
+        ],
+        [
+          3,
+          1
+        ],
+        [
+          41,
+          2
+        ],
+        [
+          1681,
+          3
+        ],
+        [
+          68921,
+          4
+        ],
+        [
+          137842,
+          4
+        ]
+      ]
+    },
+    {
+      "name": "Tribonacci",
+      "p": 43,
+      "projective_period": 308,
+      "order_bound": 1848,
+      "return_valuation": 1,
+      "tests": [
+        [
+          1,
+          1
+        ],
+        [
+          2,
+          1
+        ],
+        [
+          3,
+          1
+        ],
+        [
+          43,
+          2
+        ],
+        [
+          1849,
+          3
+        ],
+        [
+          79507,
+          4
+        ],
+        [
+          159014,
+          4
+        ]
+      ]
+    },
+    {
+      "name": "Tribonacci",
+      "p": 47,
+      "projective_period": 46,
+      "order_bound": 46,
+      "return_valuation": 1,
+      "tests": [
+        [
+          1,
+          1
+        ],
+        [
+          2,
+          1
+        ],
+        [
+          3,
+          1
+        ],
+        [
+          47,
+          2
+        ],
+        [
+          2209,
+          3
+        ],
+        [
+          103823,
+          4
+        ],
+        [
+          207646,
+          4
+        ]
+      ]
+    },
+    {
+      "name": "Tribonacci",
+      "p": 53,
+      "projective_period": 52,
+      "order_bound": 52,
+      "return_valuation": 1,
+      "tests": [
+        [
+          1,
+          1
+        ],
+        [
+          2,
+          1
+        ],
+        [
+          3,
+          1
+        ],
+        [
+          53,
+          2
+        ],
+        [
+          2809,
+          3
+        ],
+        [
+          148877,
+          4
+        ],
+        [
+          297754,
+          4
+        ]
+      ]
+    },
+    {
+      "name": "Tribonacci",
+      "p": 59,
+      "projective_period": 3541,
+      "order_bound": 205378,
+      "return_valuation": 1,
+      "tests": [
+        [
+          1,
+          1
+        ],
+        [
+          2,
+          1
+        ],
+        [
+          3,
+          1
+        ],
+        [
+          59,
+          2
+        ],
+        [
+          3481,
+          3
+        ],
+        [
+          205379,
+          4
+        ],
+        [
+          410758,
+          4
+        ]
+      ]
+    },
+    {
+      "name": "Tribonacci",
+      "p": 61,
+      "projective_period": 620,
+      "order_bound": 3720,
+      "return_valuation": 1,
+      "tests": [
+        [
+          1,
+          1
+        ],
+        [
+          2,
+          1
+        ],
+        [
+          3,
+          1
+        ],
+        [
+          61,
+          2
+        ],
+        [
+          3721,
+          3
+        ],
+        [
+          226981,
+          4
+        ],
+        [
+          453962,
+          4
+        ]
+      ]
+    },
+    {
+      "name": "Tribonacci",
+      "p": 67,
+      "projective_period": 1519,
+      "order_bound": 300762,
+      "return_valuation": 1,
+      "tests": [
+        [
+          1,
+          1
+        ],
+        [
+          2,
+          1
+        ],
+        [
+          3,
+          1
+        ],
+        [
+          67,
+          2
+        ],
+        [
+          4489,
+          3
+        ],
+        [
+          300763,
+          4
+        ],
+        [
+          601526,
+          4
+        ]
+      ]
+    },
+    {
+      "name": "Tribonacci",
+      "p": 71,
+      "projective_period": 5113,
+      "order_bound": 357910,
+      "return_valuation": 1,
+      "tests": [
+        [
+          1,
+          1
+        ],
+        [
+          2,
+          1
+        ],
+        [
+          3,
+          1
+        ],
+        [
+          71,
+          2
+        ],
+        [
+          5041,
+          3
+        ],
+        [
+          357911,
+          4
+        ],
+        [
+          715822,
+          4
+        ]
+      ]
+    },
+    {
+      "name": "Tribonacci",
+      "p": 73,
+      "projective_period": 1776,
+      "order_bound": 5328,
+      "return_valuation": 1,
+      "tests": [
+        [
+          1,
+          1
+        ],
+        [
+          2,
+          1
+        ],
+        [
+          3,
+          1
+        ],
+        [
+          73,
+          2
+        ],
+        [
+          5329,
+          3
+        ],
+        [
+          389017,
+          4
+        ],
+        [
+          778034,
+          4
+        ]
+      ]
+    },
+    {
+      "name": "Tribonacci",
+      "p": 79,
+      "projective_period": 1040,
+      "order_bound": 6240,
+      "return_valuation": 1,
+      "tests": [
+        [
+          1,
+          1
+        ],
+        [
+          2,
+          1
+        ],
+        [
+          3,
+          1
+        ],
+        [
+          79,
+          2
+        ],
+        [
+          6241,
+          3
+        ],
+        [
+          493039,
+          4
+        ],
+        [
+          986078,
+          4
+        ]
+      ]
+    },
+    {
+      "name": "Tribonacci",
+      "p": 83,
+      "projective_period": 287,
+      "order_bound": 6888,
+      "return_valuation": 1,
+      "tests": [
+        [
+          1,
+          1
+        ],
+        [
+          2,
+          1
+        ],
+        [
+          3,
+          1
+        ],
+        [
+          83,
+          2
+        ],
+        [
+          6889,
+          3
+        ],
+        [
+          571787,
+          4
+        ],
+        [
+          1143574,
+          4
+        ]
+      ]
+    },
+    {
+      "name": "Tribonacci",
+      "p": 89,
+      "projective_period": 8011,
+      "order_bound": 704968,
+      "return_valuation": 1,
+      "tests": [
+        [
+          1,
+          1
+        ],
+        [
+          2,
+          1
+        ],
+        [
+          3,
+          1
+        ],
+        [
+          89,
+          2
+        ],
+        [
+          7921,
+          3
+        ],
+        [
+          704969,
+          4
+        ],
+        [
+          1409938,
+          4
+        ]
+      ]
+    },
+    {
+      "name": "Tribonacci",
+      "p": 97,
+      "projective_period": 3169,
+      "order_bound": 912672,
+      "return_valuation": 1,
+      "tests": [
+        [
+          1,
+          1
+        ],
+        [
+          2,
+          1
+        ],
+        [
+          3,
+          1
+        ],
+        [
+          97,
+          2
+        ],
+        [
+          9409,
+          3
+        ],
+        [
+          912673,
+          4
+        ],
+        [
+          1825346,
+          4
+        ]
+      ]
+    },
+    {
+      "name": "Tribonacci",
+      "p": 101,
+      "projective_period": 680,
+      "order_bound": 10200,
+      "return_valuation": 1,
+      "tests": [
+        [
+          1,
+          1
+        ],
+        [
+          2,
+          1
+        ],
+        [
+          3,
+          1
+        ],
+        [
+          101,
+          2
+        ],
+        [
+          10201,
+          3
+        ],
+        [
+          1030301,
+          4
+        ],
+        [
+          2060602,
+          4
+        ]
+      ]
+    },
+    {
+      "name": "Tribonacci",
+      "p": 103,
+      "projective_period": 17,
+      "order_bound": 102,
+      "return_valuation": 2,
+      "tests": [
+        [
+          1,
+          2
+        ],
+        [
+          2,
+          2
+        ],
+        [
+          3,
+          2
+        ],
+        [
+          103,
+          3
+        ],
+        [
+          10609,
+          4
+        ],
+        [
+          1092727,
+          5
+        ],
+        [
+          2185454,
+          5
+        ]
+      ]
+    },
+    {
+      "name": "Tribonacci",
+      "p": 107,
+      "projective_period": 1272,
+      "order_bound": 11448,
+      "return_valuation": 1,
+      "tests": [
+        [
+          1,
+          1
+        ],
+        [
+          2,
+          1
+        ],
+        [
+          3,
+          1
+        ],
+        [
+          107,
+          2
+        ],
+        [
+          11449,
+          3
+        ],
+        [
+          1225043,
+          4
+        ],
+        [
+          2450086,
+          4
+        ]
+      ]
+    },
+    {
+      "name": "Tribonacci",
+      "p": 109,
+      "projective_period": 330,
+      "order_bound": 11880,
+      "return_valuation": 1,
+      "tests": [
+        [
+          1,
+          1
+        ],
+        [
+          2,
+          1
+        ],
+        [
+          3,
+          1
+        ],
+        [
+          109,
+          2
+        ],
+        [
+          11881,
+          3
+        ],
+        [
+          1295029,
+          4
+        ],
+        [
+          2590058,
+          4
+        ]
+      ]
+    },
+    {
+      "name": "Tribonacci",
+      "p": 113,
+      "projective_period": 12883,
+      "order_bound": 1442896,
+      "return_valuation": 1,
+      "tests": [
+        [
+          1,
+          1
+        ],
+        [
+          2,
+          1
+        ],
+        [
+          3,
+          1
+        ],
+        [
+          113,
+          2
+        ],
+        [
+          12769,
+          3
+        ],
+        [
+          1442897,
+          4
+        ],
+        [
+          2885794,
+          4
+        ]
+      ]
+    },
+    {
+      "name": "Tribonacci",
+      "p": 127,
+      "projective_period": 1792,
+      "order_bound": 16128,
+      "return_valuation": 1,
+      "tests": [
+        [
+          1,
+          1
+        ],
+        [
+          2,
+          1
+        ],
+        [
+          3,
+          1
+        ],
+        [
+          127,
+          2
+        ],
+        [
+          16129,
+          3
+        ],
+        [
+          2048383,
+          4
+        ],
+        [
+          4096766,
+          4
+        ]
+      ]
+    },
+    {
+      "name": "Tribonacci",
+      "p": 131,
+      "projective_period": 5720,
+      "order_bound": 17160,
+      "return_valuation": 1,
+      "tests": [
+        [
+          1,
+          1
+        ],
+        [
+          2,
+          1
+        ],
+        [
+          3,
+          1
+        ],
+        [
+          131,
+          2
+        ],
+        [
+          17161,
+          3
+        ],
+        [
+          2248091,
+          4
+        ],
+        [
+          4496182,
+          4
+        ]
+      ]
+    },
+    {
+      "name": "Tribonacci",
+      "p": 137,
+      "projective_period": 18907,
+      "order_bound": 2571352,
+      "return_valuation": 1,
+      "tests": [
+        [
+          1,
+          1
+        ],
+        [
+          2,
+          1
+        ],
+        [
+          3,
+          1
+        ],
+        [
+          137,
+          2
+        ],
+        [
+          18769,
+          3
+        ],
+        [
+          2571353,
+          4
+        ],
+        [
+          5142706,
+          4
+        ]
+      ]
+    },
+    {
+      "name": "Tribonacci",
+      "p": 139,
+      "projective_period": 1288,
+      "order_bound": 19320,
+      "return_valuation": 1,
+      "tests": [
+        [
+          1,
+          1
+        ],
+        [
+          2,
+          1
+        ],
+        [
+          3,
+          1
+        ],
+        [
+          139,
+          2
+        ],
+        [
+          19321,
+          3
+        ],
+        [
+          2685619,
+          4
+        ],
+        [
+          5371238,
+          4
+        ]
+      ]
+    },
+    {
+      "name": "Tribonacci",
+      "p": 149,
+      "projective_period": 7400,
+      "order_bound": 22200,
+      "return_valuation": 1,
+      "tests": [
+        [
+          1,
+          1
+        ],
+        [
+          2,
+          1
+        ],
+        [
+          3,
+          1
+        ],
+        [
+          149,
+          2
+        ],
+        [
+          22201,
+          3
+        ],
+        [
+          3307949,
+          4
+        ],
+        [
+          6615898,
+          4
+        ]
+      ]
+    },
+    {
+      "name": "Tribonacci",
+      "p": 151,
+      "projective_period": 950,
+      "order_bound": 22800,
+      "return_valuation": 1,
+      "tests": [
+        [
+          1,
+          1
+        ],
+        [
+          2,
+          1
+        ],
+        [
+          3,
+          1
+        ],
+        [
+          151,
+          2
+        ],
+        [
+          22801,
+          3
+        ],
+        [
+          3442951,
+          4
+        ],
+        [
+          6885902,
+          4
+        ]
+      ]
+    },
+    {
+      "name": "Tribonacci",
+      "p": 157,
+      "projective_period": 8269,
+      "order_bound": 3869892,
+      "return_valuation": 1,
+      "tests": [
+        [
+          1,
+          1
+        ],
+        [
+          2,
+          1
+        ],
+        [
+          3,
+          1
+        ],
+        [
+          157,
+          2
+        ],
+        [
+          24649,
+          3
+        ],
+        [
+          3869893,
+          4
+        ],
+        [
+          7739786,
+          4
+        ]
+      ]
+    },
+    {
+      "name": "Tribonacci",
+      "p": 163,
+      "projective_period": 54,
+      "order_bound": 162,
+      "return_valuation": 1,
+      "tests": [
+        [
+          1,
+          1
+        ],
+        [
+          2,
+          1
+        ],
+        [
+          3,
+          1
+        ],
+        [
+          163,
+          2
+        ],
+        [
+          26569,
+          3
+        ],
+        [
+          4330747,
+          4
+        ],
+        [
+          8661494,
+          4
+        ]
+      ]
+    },
+    {
+      "name": "Tribonacci",
+      "p": 167,
+      "projective_period": 9296,
+      "order_bound": 27888,
+      "return_valuation": 1,
+      "tests": [
+        [
+          1,
+          1
+        ],
+        [
+          2,
+          1
+        ],
+        [
+          3,
+          1
+        ],
+        [
+          167,
+          2
+        ],
+        [
+          27889,
+          3
+        ],
+        [
+          4657463,
+          4
+        ],
+        [
+          9314926,
+          4
+        ]
+      ]
+    },
+    {
+      "name": "Tribonacci",
+      "p": 173,
+      "projective_period": 2494,
+      "order_bound": 29928,
+      "return_valuation": 1,
+      "tests": [
+        [
+          1,
+          1
+        ],
+        [
+          2,
+          1
+        ],
+        [
+          3,
+          1
+        ],
+        [
+          173,
+          2
+        ],
+        [
+          29929,
+          3
+        ],
+        [
+          5177717,
+          4
+        ],
+        [
+          10355434,
+          4
+        ]
+      ]
+    },
+    {
+      "name": "Tribonacci",
+      "p": 179,
+      "projective_period": 32221,
+      "order_bound": 5735338,
+      "return_valuation": 1,
+      "tests": [
+        [
+          1,
+          1
+        ],
+        [
+          2,
+          1
+        ],
+        [
+          3,
+          1
+        ],
+        [
+          179,
+          2
+        ],
+        [
+          32041,
+          3
+        ],
+        [
+          5735339,
+          4
+        ],
+        [
+          11470678,
+          4
+        ]
+      ]
+    },
+    {
+      "name": "Tribonacci",
+      "p": 181,
+      "projective_period": 10981,
+      "order_bound": 5929740,
+      "return_valuation": 1,
+      "tests": [
+        [
+          1,
+          1
+        ],
+        [
+          2,
+          1
+        ],
+        [
+          3,
+          1
+        ],
+        [
+          181,
+          2
+        ],
+        [
+          32761,
+          3
+        ],
+        [
+          5929741,
+          4
+        ],
+        [
+          11859482,
+          4
+        ]
+      ]
+    },
+    {
+      "name": "Tribonacci",
+      "p": 191,
+      "projective_period": 36673,
+      "order_bound": 6967870,
+      "return_valuation": 1,
+      "tests": [
+        [
+          1,
+          1
+        ],
+        [
+          2,
+          1
+        ],
+        [
+          3,
+          1
+        ],
+        [
+          191,
+          2
+        ],
+        [
+          36481,
+          3
+        ],
+        [
+          6967871,
+          4
+        ],
+        [
+          13935742,
+          4
+        ]
+      ]
+    },
+    {
+      "name": "Tribonacci",
+      "p": 193,
+      "projective_period": 1552,
+      "order_bound": 37248,
+      "return_valuation": 1,
+      "tests": [
+        [
+          1,
+          1
+        ],
+        [
+          2,
+          1
+        ],
+        [
+          3,
+          1
+        ],
+        [
+          193,
+          2
+        ],
+        [
+          37249,
+          3
+        ],
+        [
+          7189057,
+          4
+        ],
+        [
+          14378114,
+          4
+        ]
+      ]
+    },
+    {
+      "name": "Tribonacci",
+      "p": 197,
+      "projective_period": 3234,
+      "order_bound": 38808,
+      "return_valuation": 1,
+      "tests": [
+        [
+          1,
+          1
+        ],
+        [
+          2,
+          1
+        ],
+        [
+          3,
+          1
+        ],
+        [
+          197,
+          2
+        ],
+        [
+          38809,
+          3
+        ],
+        [
+          7645373,
+          4
+        ],
+        [
+          15290746,
+          4
+        ]
+      ]
+    },
+    {
+      "name": "Tribonacci",
+      "p": 199,
+      "projective_period": 66,
+      "order_bound": 198,
+      "return_valuation": 1,
+      "tests": [
+        [
+          1,
+          1
+        ],
+        [
+          2,
+          1
+        ],
+        [
+          3,
+          1
+        ],
+        [
+          199,
+          2
+        ],
+        [
+          39601,
+          3
+        ],
+        [
+          7880599,
+          4
+        ],
+        [
+          15761198,
+          4
+        ]
+      ]
+    },
+    {
+      "name": "Tribonacci",
+      "p": 211,
+      "projective_period": 1855,
+      "order_bound": 44520,
+      "return_valuation": 1,
+      "tests": [
+        [
+          1,
+          1
+        ],
+        [
+          2,
+          1
+        ],
+        [
+          3,
+          1
+        ],
+        [
+          211,
+          2
+        ],
+        [
+          44521,
+          3
+        ],
+        [
+          9393931,
+          4
+        ],
+        [
+          18787862,
+          4
+        ]
+      ]
+    },
+    {
+      "name": "Tribonacci",
+      "p": 223,
+      "projective_period": 16651,
+      "order_bound": 11089566,
+      "return_valuation": 1,
+      "tests": [
+        [
+          1,
+          1
+        ],
+        [
+          2,
+          1
+        ],
+        [
+          3,
+          1
+        ],
+        [
+          223,
+          2
+        ],
+        [
+          49729,
+          3
+        ],
+        [
+          11089567,
+          4
+        ],
+        [
+          22179134,
+          4
+        ]
+      ]
+    },
+    {
+      "name": "Tribonacci",
+      "p": 227,
+      "projective_period": 17176,
+      "order_bound": 51528,
+      "return_valuation": 1,
+      "tests": [
+        [
+          1,
+          1
+        ],
+        [
+          2,
+          1
+        ],
+        [
+          3,
+          1
+        ],
+        [
+          227,
+          2
+        ],
+        [
+          51529,
+          3
+        ],
+        [
+          11697083,
+          4
+        ],
+        [
+          23394166,
+          4
+        ]
+      ]
+    },
+    {
+      "name": "Tribonacci",
+      "p": 229,
+      "projective_period": 17557,
+      "order_bound": 12008988,
+      "return_valuation": 1,
+      "tests": [
+        [
+          1,
+          1
+        ],
+        [
+          2,
+          1
+        ],
+        [
+          3,
+          1
+        ],
+        [
+          229,
+          2
+        ],
+        [
+          52441,
+          3
+        ],
+        [
+          12008989,
+          4
+        ],
+        [
+          24017978,
+          4
+        ]
+      ]
+    },
+    {
+      "name": "Tribonacci",
+      "p": 233,
+      "projective_period": 9048,
+      "order_bound": 54288,
+      "return_valuation": 1,
+      "tests": [
+        [
+          1,
+          1
+        ],
+        [
+          2,
+          1
+        ],
+        [
+          3,
+          1
+        ],
+        [
+          233,
+          2
+        ],
+        [
+          54289,
+          3
+        ],
+        [
+          12649337,
+          4
+        ],
+        [
+          25298674,
+          4
+        ]
+      ]
+    },
+    {
+      "name": "Tribonacci",
+      "p": 239,
+      "projective_period": 4760,
+      "order_bound": 57120,
+      "return_valuation": 1,
+      "tests": [
+        [
+          1,
+          1
+        ],
+        [
+          2,
+          1
+        ],
+        [
+          3,
+          1
+        ],
+        [
+          239,
+          2
+        ],
+        [
+          57121,
+          3
+        ],
+        [
+          13651919,
+          4
+        ],
+        [
+          27303838,
+          4
+        ]
+      ]
+    },
+    {
+      "name": "Tribonacci",
+      "p": 241,
+      "projective_period": 9680,
+      "order_bound": 58080,
+      "return_valuation": 1,
+      "tests": [
+        [
+          1,
+          1
+        ],
+        [
+          2,
+          1
+        ],
+        [
+          3,
+          1
+        ],
+        [
+          241,
+          2
+        ],
+        [
+          58081,
+          3
+        ],
+        [
+          13997521,
+          4
+        ],
+        [
+          27995042,
+          4
+        ]
+      ]
+    },
+    {
+      "name": "Tribonacci",
+      "p": 251,
+      "projective_period": 63253,
+      "order_bound": 15813250,
+      "return_valuation": 1,
+      "tests": [
+        [
+          1,
+          1
+        ],
+        [
+          2,
+          1
+        ],
+        [
+          3,
+          1
+        ],
+        [
+          251,
+          2
+        ],
+        [
+          63001,
+          3
+        ],
+        [
+          15813251,
+          4
+        ],
+        [
+          31626502,
+          4
+        ]
+      ]
+    },
+    {
+      "name": "Tribonacci",
+      "p": 257,
+      "projective_period": 256,
+      "order_bound": 256,
+      "return_valuation": 1,
+      "tests": [
+        [
+          1,
+          1
+        ],
+        [
+          2,
+          1
+        ],
+        [
+          3,
+          1
+        ],
+        [
+          257,
+          2
+        ],
+        [
+          66049,
+          3
+        ],
+        [
+          16974593,
+          4
+        ],
+        [
+          33949186,
+          4
+        ]
+      ]
+    },
+    {
+      "name": "Tribonacci",
+      "p": 263,
+      "projective_period": 23056,
+      "order_bound": 69168,
+      "return_valuation": 1,
+      "tests": [
+        [
+          1,
+          1
+        ],
+        [
+          2,
+          1
+        ],
+        [
+          3,
+          1
+        ],
+        [
+          263,
+          2
+        ],
+        [
+          69169,
+          3
+        ],
+        [
+          18191447,
+          4
+        ],
+        [
+          36382894,
+          4
+        ]
+      ]
+    },
+    {
+      "name": "Tribonacci",
+      "p": 269,
+      "projective_period": 268,
+      "order_bound": 268,
+      "return_valuation": 1,
+      "tests": [
+        [
+          1,
+          1
+        ],
+        [
+          2,
+          1
+        ],
+        [
+          3,
+          1
+        ],
+        [
+          269,
+          2
+        ],
+        [
+          72361,
+          3
+        ],
+        [
+          19465109,
+          4
+        ],
+        [
+          38930218,
+          4
+        ]
+      ]
+    },
+    {
+      "name": "Tribonacci",
+      "p": 271,
+      "projective_period": 24480,
+      "order_bound": 73440,
+      "return_valuation": 1,
+      "tests": [
+        [
+          1,
+          1
+        ],
+        [
+          2,
+          1
+        ],
+        [
+          3,
+          1
+        ],
+        [
+          271,
+          2
+        ],
+        [
+          73441,
+          3
+        ],
+        [
+          19902511,
+          4
+        ],
+        [
+          39805022,
+          4
+        ]
+      ]
+    },
+    {
+      "name": "Tribonacci",
+      "p": 277,
+      "projective_period": 12788,
+      "order_bound": 76728,
+      "return_valuation": 1,
+      "tests": [
+        [
+          1,
+          1
+        ],
+        [
+          2,
+          1
+        ],
+        [
+          3,
+          1
+        ],
+        [
+          277,
+          2
+        ],
+        [
+          76729,
+          3
+        ],
+        [
+          21253933,
+          4
+        ],
+        [
+          42507866,
+          4
+        ]
+      ]
+    },
+    {
+      "name": "Tribonacci",
+      "p": 281,
+      "projective_period": 13160,
+      "order_bound": 78960,
+      "return_valuation": 1,
+      "tests": [
+        [
+          1,
+          1
+        ],
+        [
+          2,
+          1
+        ],
+        [
+          3,
+          1
+        ],
+        [
+          281,
+          2
+        ],
+        [
+          78961,
+          3
+        ],
+        [
+          22188041,
+          4
+        ],
+        [
+          44376082,
+          4
+        ]
+      ]
+    },
+    {
+      "name": "Tribonacci",
+      "p": 283,
+      "projective_period": 13348,
+      "order_bound": 80088,
+      "return_valuation": 1,
+      "tests": [
+        [
+          1,
+          1
+        ],
+        [
+          2,
+          1
+        ],
+        [
+          3,
+          1
+        ],
+        [
+          283,
+          2
+        ],
+        [
+          80089,
+          3
+        ],
+        [
+          22665187,
+          4
+        ],
+        [
+          45330374,
+          4
+        ]
+      ]
+    },
+    {
+      "name": "Tribonacci",
+      "p": 293,
+      "projective_period": 28616,
+      "order_bound": 85848,
+      "return_valuation": 1,
+      "tests": [
+        [
+          1,
+          1
+        ],
+        [
+          2,
+          1
+        ],
+        [
+          3,
+          1
+        ],
+        [
+          293,
+          2
+        ],
+        [
+          85849,
+          3
+        ],
+        [
+          25153757,
+          4
+        ],
+        [
+          50307514,
+          4
+        ]
+      ]
+    },
+    {
+      "name": "Tribonacci",
+      "p": 307,
+      "projective_period": 10472,
+      "order_bound": 94248,
+      "return_valuation": 1,
+      "tests": [
+        [
+          1,
+          1
+        ],
+        [
+          2,
+          1
+        ],
+        [
+          3,
+          1
+        ],
+        [
+          307,
+          2
+        ],
+        [
+          94249,
+          3
+        ],
+        [
+          28934443,
+          4
+        ],
+        [
+          57868886,
+          4
+        ]
+      ]
+    },
+    {
+      "name": "Tribonacci",
+      "p": 311,
+      "projective_period": 310,
+      "order_bound": 310,
+      "return_valuation": 1,
+      "tests": [
+        [
+          1,
+          1
+        ],
+        [
+          2,
+          1
+        ],
+        [
+          3,
+          1
+        ],
+        [
+          311,
+          2
+        ],
+        [
+          96721,
+          3
+        ],
+        [
+          30080231,
+          4
+        ],
+        [
+          60160462,
+          4
+        ]
+      ]
+    },
+    {
+      "name": "Tribonacci",
+      "p": 313,
+      "projective_period": 32761,
+      "order_bound": 30664296,
+      "return_valuation": 1,
+      "tests": [
+        [
+          1,
+          1
+        ],
+        [
+          2,
+          1
+        ],
+        [
+          3,
+          1
+        ],
+        [
+          313,
+          2
+        ],
+        [
+          97969,
+          3
+        ],
+        [
+          30664297,
+          4
+        ],
+        [
+          61328594,
+          4
+        ]
+      ]
+    },
+    {
+      "name": "Tribonacci",
+      "p": 317,
+      "projective_period": 100807,
+      "order_bound": 31855012,
+      "return_valuation": 1,
+      "tests": [
+        [
+          1,
+          1
+        ],
+        [
+          2,
+          1
+        ],
+        [
+          3,
+          1
+        ],
+        [
+          317,
+          2
+        ],
+        [
+          100489,
+          3
+        ],
+        [
+          31855013,
+          4
+        ],
+        [
+          63710026,
+          4
+        ]
+      ]
+    },
+    {
+      "name": "Tribonacci",
+      "p": 331,
+      "projective_period": 36631,
+      "order_bound": 36264690,
+      "return_valuation": 1,
+      "tests": [
+        [
+          1,
+          1
+        ],
+        [
+          2,
+          1
+        ],
+        [
+          3,
+          1
+        ],
+        [
+          331,
+          2
+        ],
+        [
+          109561,
+          3
+        ],
+        [
+          36264691,
+          4
+        ],
+        [
+          72529382,
+          4
+        ]
+      ]
+    },
+    {
+      "name": "Tribonacci",
+      "p": 337,
+      "projective_period": 5408,
+      "order_bound": 113568,
+      "return_valuation": 1,
+      "tests": [
+        [
+          1,
+          1
+        ],
+        [
+          2,
+          1
+        ],
+        [
+          3,
+          1
+        ],
+        [
+          337,
+          2
+        ],
+        [
+          113569,
+          3
+        ],
+        [
+          38272753,
+          4
+        ],
+        [
+          76545506,
+          4
+        ]
+      ]
+    },
+    {
+      "name": "Tribonacci",
+      "p": 347,
+      "projective_period": 40136,
+      "order_bound": 120408,
+      "return_valuation": 1,
+      "tests": [
+        [
+          1,
+          1
+        ],
+        [
+          2,
+          1
+        ],
+        [
+          3,
+          1
+        ],
+        [
+          347,
+          2
+        ],
+        [
+          120409,
+          3
+        ],
+        [
+          41781923,
+          4
+        ],
+        [
+          83563846,
+          4
+        ]
+      ]
+    },
+    {
+      "name": "Tribonacci",
+      "p": 349,
+      "projective_period": 5800,
+      "order_bound": 121800,
+      "return_valuation": 1,
+      "tests": [
+        [
+          1,
+          1
+        ],
+        [
+          2,
+          1
+        ],
+        [
+          3,
+          1
+        ],
+        [
+          349,
+          2
+        ],
+        [
+          121801,
+          3
+        ],
+        [
+          42508549,
+          4
+        ],
+        [
+          85017098,
+          4
+        ]
+      ]
+    },
+    {
+      "name": "Tribonacci",
+      "p": 353,
+      "projective_period": 124963,
+      "order_bound": 43986976,
+      "return_valuation": 1,
+      "tests": [
+        [
+          1,
+          1
+        ],
+        [
+          2,
+          1
+        ],
+        [
+          3,
+          1
+        ],
+        [
+          353,
+          2
+        ],
+        [
+          124609,
+          3
+        ],
+        [
+          43986977,
+          4
+        ],
+        [
+          87973954,
+          4
+        ]
+      ]
+    },
+    {
+      "name": "Tribonacci",
+      "p": 359,
+      "projective_period": 42960,
+      "order_bound": 128880,
+      "return_valuation": 1,
+      "tests": [
+        [
+          1,
+          1
+        ],
+        [
+          2,
+          1
+        ],
+        [
+          3,
+          1
+        ],
+        [
+          359,
+          2
+        ],
+        [
+          128881,
+          3
+        ],
+        [
+          46268279,
+          4
+        ],
+        [
+          92536558,
+          4
+        ]
+      ]
+    },
+    {
+      "name": "Tribonacci",
+      "p": 367,
+      "projective_period": 45019,
+      "order_bound": 49430862,
+      "return_valuation": 1,
+      "tests": [
+        [
+          1,
+          1
+        ],
+        [
+          2,
+          1
+        ],
+        [
+          3,
+          1
+        ],
+        [
+          367,
+          2
+        ],
+        [
+          134689,
+          3
+        ],
+        [
+          49430863,
+          4
+        ],
+        [
+          98861726,
+          4
+        ]
+      ]
+    },
+    {
+      "name": "Tribonacci",
+      "p": 373,
+      "projective_period": 46376,
+      "order_bound": 139128,
+      "return_valuation": 1,
+      "tests": [
+        [
+          1,
+          1
+        ],
+        [
+          2,
+          1
+        ],
+        [
+          3,
+          1
+        ],
+        [
+          373,
+          2
+        ],
+        [
+          139129,
+          3
+        ],
+        [
+          51895117,
+          4
+        ],
+        [
+          103790234,
+          4
+        ]
+      ]
+    },
+    {
+      "name": "Tribonacci",
+      "p": 379,
+      "projective_period": 48007,
+      "order_bound": 54439938,
+      "return_valuation": 1,
+      "tests": [
+        [
+          1,
+          1
+        ],
+        [
+          2,
+          1
+        ],
+        [
+          3,
+          1
+        ],
+        [
+          379,
+          2
+        ],
+        [
+          143641,
+          3
+        ],
+        [
+          54439939,
+          4
+        ],
+        [
+          108879878,
+          4
+        ]
+      ]
+    },
+    {
+      "name": "Tribonacci",
+      "p": 383,
+      "projective_period": 147073,
+      "order_bound": 56181886,
+      "return_valuation": 1,
+      "tests": [
+        [
+          1,
+          1
+        ],
+        [
+          2,
+          1
+        ],
+        [
+          3,
+          1
+        ],
+        [
+          383,
+          2
+        ],
+        [
+          146689,
+          3
+        ],
+        [
+          56181887,
+          4
+        ],
+        [
+          112363774,
+          4
+        ]
+      ]
+    },
+    {
+      "name": "Tribonacci",
+      "p": 389,
+      "projective_period": 151711,
+      "order_bound": 58863868,
+      "return_valuation": 1,
+      "tests": [
+        [
+          1,
+          1
+        ],
+        [
+          2,
+          1
+        ],
+        [
+          3,
+          1
+        ],
+        [
+          389,
+          2
+        ],
+        [
+          151321,
+          3
+        ],
+        [
+          58863869,
+          4
+        ],
+        [
+          117727738,
+          4
+        ]
+      ]
+    },
+    {
+      "name": "Tribonacci",
+      "p": 397,
+      "projective_period": 132,
+      "order_bound": 396,
+      "return_valuation": 1,
+      "tests": [
+        [
+          1,
+          1
+        ],
+        [
+          2,
+          1
+        ],
+        [
+          3,
+          1
+        ],
+        [
+          397,
+          2
+        ],
+        [
+          157609,
+          3
+        ],
+        [
+          62570773,
+          4
+        ],
+        [
+          125141546,
+          4
+        ]
+      ]
+    },
+    {
+      "name": "Tribonacci",
+      "p": 401,
+      "projective_period": 400,
+      "order_bound": 400,
+      "return_valuation": 1,
+      "tests": [
+        [
+          1,
+          1
+        ],
+        [
+          2,
+          1
+        ],
+        [
+          3,
+          1
+        ],
+        [
+          401,
+          2
+        ],
+        [
+          160801,
+          3
+        ],
+        [
+          64481201,
+          4
+        ],
+        [
+          128962402,
+          4
+        ]
+      ]
+    },
+    {
+      "name": "Tribonacci",
+      "p": 409,
+      "projective_period": 13940,
+      "order_bound": 167280,
+      "return_valuation": 1,
+      "tests": [
+        [
+          1,
+          1
+        ],
+        [
+          2,
+          1
+        ],
+        [
+          3,
+          1
+        ],
+        [
+          409,
+          2
+        ],
+        [
+          167281,
+          3
+        ],
+        [
+          68417929,
+          4
+        ],
+        [
+          136835858,
+          4
+        ]
+      ]
+    },
+    {
+      "name": "Tribonacci",
+      "p": 419,
+      "projective_period": 418,
+      "order_bound": 418,
+      "return_valuation": 1,
+      "tests": [
+        [
+          1,
+          1
+        ],
+        [
+          2,
+          1
+        ],
+        [
+          3,
+          1
+        ],
+        [
+          419,
+          2
+        ],
+        [
+          175561,
+          3
+        ],
+        [
+          73560059,
+          4
+        ],
+        [
+          147120118,
+          4
+        ]
+      ]
+    },
+    {
+      "name": "Tribonacci",
+      "p": 421,
+      "projective_period": 140,
+      "order_bound": 420,
+      "return_valuation": 1,
+      "tests": [
+        [
+          1,
+          1
+        ],
+        [
+          2,
+          1
+        ],
+        [
+          3,
+          1
+        ],
+        [
+          421,
+          2
+        ],
+        [
+          177241,
+          3
+        ],
+        [
+          74618461,
+          4
+        ],
+        [
+          149236922,
+          4
+        ]
+      ]
+    },
+    {
+      "name": "Tribonacci",
+      "p": 431,
+      "projective_period": 61920,
+      "order_bound": 185760,
+      "return_valuation": 1,
+      "tests": [
+        [
+          1,
+          1
+        ],
+        [
+          2,
+          1
+        ],
+        [
+          3,
+          1
+        ],
+        [
+          431,
+          2
+        ],
+        [
+          185761,
+          3
+        ],
+        [
+          80062991,
+          4
+        ],
+        [
+          160125982,
+          4
+        ]
+      ]
+    },
+    {
+      "name": "Tribonacci",
+      "p": 433,
+      "projective_period": 62641,
+      "order_bound": 81182736,
+      "return_valuation": 1,
+      "tests": [
+        [
+          1,
+          1
+        ],
+        [
+          2,
+          1
+        ],
+        [
+          3,
+          1
+        ],
+        [
+          433,
+          2
+        ],
+        [
+          187489,
+          3
+        ],
+        [
+          81182737,
+          4
+        ],
+        [
+          162365474,
+          4
+        ]
+      ]
+    },
+    {
+      "name": "Tribonacci",
+      "p": 439,
+      "projective_period": 6424,
+      "order_bound": 192720,
+      "return_valuation": 1,
+      "tests": [
+        [
+          1,
+          1
+        ],
+        [
+          2,
+          1
+        ],
+        [
+          3,
+          1
+        ],
+        [
+          439,
+          2
+        ],
+        [
+          192721,
+          3
+        ],
+        [
+          84604519,
+          4
+        ],
+        [
+          169209038,
+          4
+        ]
+      ]
+    },
+    {
+      "name": "Tribonacci",
+      "p": 443,
+      "projective_period": 196693,
+      "order_bound": 86938306,
+      "return_valuation": 1,
+      "tests": [
+        [
+          1,
+          1
+        ],
+        [
+          2,
+          1
+        ],
+        [
+          3,
+          1
+        ],
+        [
+          443,
+          2
+        ],
+        [
+          196249,
+          3
+        ],
+        [
+          86938307,
+          4
+        ],
+        [
+          173876614,
+          4
+        ]
+      ]
+    },
+    {
+      "name": "Tribonacci",
+      "p": 449,
+      "projective_period": 202051,
+      "order_bound": 90518848,
+      "return_valuation": 1,
+      "tests": [
+        [
+          1,
+          1
+        ],
+        [
+          2,
+          1
+        ],
+        [
+          3,
+          1
+        ],
+        [
+          449,
+          2
+        ],
+        [
+          201601,
+          3
+        ],
+        [
+          90518849,
+          4
+        ],
+        [
+          181037698,
+          4
+        ]
+      ]
+    },
+    {
+      "name": "Tribonacci",
+      "p": 457,
+      "projective_period": 34808,
+      "order_bound": 208848,
+      "return_valuation": 1,
+      "tests": [
+        [
+          1,
+          1
+        ],
+        [
+          2,
+          1
+        ],
+        [
+          3,
+          1
+        ],
+        [
+          457,
+          2
+        ],
+        [
+          208849,
+          3
+        ],
+        [
+          95443993,
+          4
+        ],
+        [
+          190887986,
+          4
+        ]
+      ]
+    },
+    {
+      "name": "Tribonacci",
+      "p": 461,
+      "projective_period": 35420,
+      "order_bound": 212520,
+      "return_valuation": 1,
+      "tests": [
+        [
+          1,
+          1
+        ],
+        [
+          2,
+          1
+        ],
+        [
+          3,
+          1
+        ],
+        [
+          461,
+          2
+        ],
+        [
+          212521,
+          3
+        ],
+        [
+          97972181,
+          4
+        ],
+        [
+          195944362,
+          4
+        ]
+      ]
+    },
+    {
+      "name": "Tribonacci",
+      "p": 463,
+      "projective_period": 71611,
+      "order_bound": 99252846,
+      "return_valuation": 1,
+      "tests": [
+        [
+          1,
+          1
+        ],
+        [
+          2,
+          1
+        ],
+        [
+          3,
+          1
+        ],
+        [
+          463,
+          2
+        ],
+        [
+          214369,
+          3
+        ],
+        [
+          99252847,
+          4
+        ],
+        [
+          198505694,
+          4
+        ]
+      ]
+    },
+    {
+      "name": "Tribonacci",
+      "p": 467,
+      "projective_period": 218557,
+      "order_bound": 101847562,
+      "return_valuation": 1,
+      "tests": [
+        [
+          1,
+          1
+        ],
+        [
+          2,
+          1
+        ],
+        [
+          3,
+          1
+        ],
+        [
+          467,
+          2
+        ],
+        [
+          218089,
+          3
+        ],
+        [
+          101847563,
+          4
+        ],
+        [
+          203695126,
+          4
+        ]
+      ]
+    },
+    {
+      "name": "Tribonacci",
+      "p": 479,
+      "projective_period": 76480,
+      "order_bound": 229440,
+      "return_valuation": 1,
+      "tests": [
+        [
+          1,
+          1
+        ],
+        [
+          2,
+          1
+        ],
+        [
+          3,
+          1
+        ],
+        [
+          479,
+          2
+        ],
+        [
+          229441,
+          3
+        ],
+        [
+          109902239,
+          4
+        ],
+        [
+          219804478,
+          4
+        ]
+      ]
+    },
+    {
+      "name": "Tribonacci",
+      "p": 487,
+      "projective_period": 79219,
+      "order_bound": 115501302,
+      "return_valuation": 1,
+      "tests": [
+        [
+          1,
+          1
+        ],
+        [
+          2,
+          1
+        ],
+        [
+          3,
+          1
+        ],
+        [
+          487,
+          2
+        ],
+        [
+          237169,
+          3
+        ],
+        [
+          115501303,
+          4
+        ],
+        [
+          231002606,
+          4
+        ]
+      ]
+    },
+    {
+      "name": "Tribonacci",
+      "p": 491,
+      "projective_period": 10045,
+      "order_bound": 241080,
+      "return_valuation": 1,
+      "tests": [
+        [
+          1,
+          1
+        ],
+        [
+          2,
+          1
+        ],
+        [
+          3,
+          1
+        ],
+        [
+          491,
+          2
+        ],
+        [
+          241081,
+          3
+        ],
+        [
+          118370771,
+          4
+        ],
+        [
+          236741542,
+          4
+        ]
+      ]
+    },
+    {
+      "name": "Tribonacci",
+      "p": 499,
+      "projective_period": 166,
+      "order_bound": 498,
+      "return_valuation": 1,
+      "tests": [
+        [
+          1,
+          1
+        ],
+        [
+          2,
+          1
+        ],
+        [
+          3,
+          1
+        ],
+        [
+          499,
+          2
+        ],
+        [
+          249001,
+          3
+        ],
+        [
+          124251499,
+          4
+        ],
+        [
+          248502998,
+          4
+        ]
+      ]
+    },
+    {
+      "name": "Tribonacci",
+      "p": 503,
+      "projective_period": 42168,
+      "order_bound": 253008,
+      "return_valuation": 1,
+      "tests": [
+        [
+          1,
+          1
+        ],
+        [
+          2,
+          1
+        ],
+        [
+          3,
+          1
+        ],
+        [
+          503,
+          2
+        ],
+        [
+          253009,
+          3
+        ],
+        [
+          127263527,
+          4
+        ],
+        [
+          254527054,
+          4
+        ]
+      ]
+    },
+    {
+      "name": "Tribonacci",
+      "p": 509,
+      "projective_period": 259591,
+      "order_bound": 131872228,
+      "return_valuation": 1,
+      "tests": [
+        [
+          1,
+          1
+        ],
+        [
+          2,
+          1
+        ],
+        [
+          3,
+          1
+        ],
+        [
+          509,
+          2
+        ],
+        [
+          259081,
+          3
+        ],
+        [
+          131872229,
+          4
+        ],
+        [
+          263744458,
+          4
+        ]
+      ]
+    },
+    {
+      "name": "Tribonacci",
+      "p": 521,
+      "projective_period": 271963,
+      "order_bound": 141420760,
+      "return_valuation": 1,
+      "tests": [
+        [
+          1,
+          1
+        ],
+        [
+          2,
+          1
+        ],
+        [
+          3,
+          1
+        ],
+        [
+          521,
+          2
+        ],
+        [
+          271441,
+          3
+        ],
+        [
+          141420761,
+          4
+        ],
+        [
+          282841522,
+          4
+        ]
+      ]
+    },
+    {
+      "name": "Tribonacci",
+      "p": 523,
+      "projective_period": 91176,
+      "order_bound": 273528,
+      "return_valuation": 1,
+      "tests": [
+        [
+          1,
+          1
+        ],
+        [
+          2,
+          1
+        ],
+        [
+          3,
+          1
+        ],
+        [
+          523,
+          2
+        ],
+        [
+          273529,
+          3
+        ],
+        [
+          143055667,
+          4
+        ],
+        [
+          286111334,
+          4
+        ]
+      ]
+    },
+    {
+      "name": "Tribonacci",
+      "p": 541,
+      "projective_period": 19512,
+      "order_bound": 292680,
+      "return_valuation": 1,
+      "tests": [
+        [
+          1,
+          1
+        ],
+        [
+          2,
+          1
+        ],
+        [
+          3,
+          1
+        ],
+        [
+          541,
+          2
+        ],
+        [
+          292681,
+          3
+        ],
+        [
+          158340421,
+          4
+        ],
+        [
+          316680842,
+          4
+        ]
+      ]
+    },
+    {
+      "name": "Tribonacci",
+      "p": 547,
+      "projective_period": 49868,
+      "order_bound": 299208,
+      "return_valuation": 1,
+      "tests": [
+        [
+          1,
+          1
+        ],
+        [
+          2,
+          1
+        ],
+        [
+          3,
+          1
+        ],
+        [
+          547,
+          2
+        ],
+        [
+          299209,
+          3
+        ],
+        [
+          163667323,
+          4
+        ],
+        [
+          327334646,
+          4
+        ]
+      ]
+    },
+    {
+      "name": "Tribonacci",
+      "p": 557,
+      "projective_period": 103416,
+      "order_bound": 310248,
+      "return_valuation": 1,
+      "tests": [
+        [
+          1,
+          1
+        ],
+        [
+          2,
+          1
+        ],
+        [
+          3,
+          1
+        ],
+        [
+          557,
+          2
+        ],
+        [
+          310249,
+          3
+        ],
+        [
+          172808693,
+          4
+        ],
+        [
+          345617386,
+          4
+        ]
+      ]
+    },
+    {
+      "name": "Tribonacci",
+      "p": 563,
+      "projective_period": 52828,
+      "order_bound": 316968,
+      "return_valuation": 1,
+      "tests": [
+        [
+          1,
+          1
+        ],
+        [
+          2,
+          1
+        ],
+        [
+          3,
+          1
+        ],
+        [
+          563,
+          2
+        ],
+        [
+          316969,
+          3
+        ],
+        [
+          178453547,
+          4
+        ],
+        [
+          356907094,
+          4
+        ]
+      ]
+    },
+    {
+      "name": "Tribonacci",
+      "p": 569,
+      "projective_period": 53960,
+      "order_bound": 323760,
+      "return_valuation": 1,
+      "tests": [
+        [
+          1,
+          1
+        ],
+        [
+          2,
+          1
+        ],
+        [
+          3,
+          1
+        ],
+        [
+          569,
+          2
+        ],
+        [
+          323761,
+          3
+        ],
+        [
+          184220009,
+          4
+        ],
+        [
+          368440018,
+          4
+        ]
+      ]
+    },
+    {
+      "name": "Tribonacci",
+      "p": 571,
+      "projective_period": 13585,
+      "order_bound": 326040,
+      "return_valuation": 1,
+      "tests": [
+        [
+          1,
+          1
+        ],
+        [
+          2,
+          1
+        ],
+        [
+          3,
+          1
+        ],
+        [
+          571,
+          2
+        ],
+        [
+          326041,
+          3
+        ],
+        [
+          186169411,
+          4
+        ],
+        [
+          372338822,
+          4
+        ]
+      ]
+    },
+    {
+      "name": "Tribonacci",
+      "p": 577,
+      "projective_period": 111169,
+      "order_bound": 192100032,
+      "return_valuation": 1,
+      "tests": [
+        [
+          1,
+          1
+        ],
+        [
+          2,
+          1
+        ],
+        [
+          3,
+          1
+        ],
+        [
+          577,
+          2
+        ],
+        [
+          332929,
+          3
+        ],
+        [
+          192100033,
+          4
+        ],
+        [
+          384200066,
+          4
+        ]
+      ]
+    },
+    {
+      "name": "Tribonacci",
+      "p": 587,
+      "projective_period": 293,
+      "order_bound": 586,
+      "return_valuation": 1,
+      "tests": [
+        [
+          1,
+          1
+        ],
+        [
+          2,
+          1
+        ],
+        [
+          3,
+          1
+        ],
+        [
+          587,
+          2
+        ],
+        [
+          344569,
+          3
+        ],
+        [
+          202262003,
+          4
+        ],
+        [
+          404524006,
+          4
+        ]
+      ]
+    },
+    {
+      "name": "Tribonacci",
+      "p": 593,
+      "projective_period": 3256,
+      "order_bound": 351648,
+      "return_valuation": 1,
+      "tests": [
+        [
+          1,
+          1
+        ],
+        [
+          2,
+          1
+        ],
+        [
+          3,
+          1
+        ],
+        [
+          593,
+          2
+        ],
+        [
+          351649,
+          3
+        ],
+        [
+          208527857,
+          4
+        ],
+        [
+          417055714,
+          4
+        ]
+      ]
+    },
+    {
+      "name": "Tribonacci",
+      "p": 599,
+      "projective_period": 598,
+      "order_bound": 598,
+      "return_valuation": 1,
+      "tests": [
+        [
+          1,
+          1
+        ],
+        [
+          2,
+          1
+        ],
+        [
+          3,
+          1
+        ],
+        [
+          599,
+          2
+        ],
+        [
+          358801,
+          3
+        ],
+        [
+          214921799,
+          4
+        ],
+        [
+          429843598,
+          4
+        ]
+      ]
+    },
+    {
+      "name": "Tribonacci",
+      "p": 601,
+      "projective_period": 24080,
+      "order_bound": 361200,
+      "return_valuation": 1,
+      "tests": [
+        [
+          1,
+          1
+        ],
+        [
+          2,
+          1
+        ],
+        [
+          3,
+          1
+        ],
+        [
+          601,
+          2
+        ],
+        [
+          361201,
+          3
+        ],
+        [
+          217081801,
+          4
+        ],
+        [
+          434163602,
+          4
+        ]
+      ]
+    },
+    {
+      "name": "Tribonacci",
+      "p": 607,
+      "projective_period": 61408,
+      "order_bound": 368448,
+      "return_valuation": 1,
+      "tests": [
+        [
+          1,
+          1
+        ],
+        [
+          2,
+          1
+        ],
+        [
+          3,
+          1
+        ],
+        [
+          607,
+          2
+        ],
+        [
+          368449,
+          3
+        ],
+        [
+          223648543,
+          4
+        ],
+        [
+          447297086,
+          4
+        ]
+      ]
+    },
+    {
+      "name": "Tribonacci",
+      "p": 613,
+      "projective_period": 15657,
+      "order_bound": 375768,
+      "return_valuation": 1,
+      "tests": [
+        [
+          1,
+          1
+        ],
+        [
+          2,
+          1
+        ],
+        [
+          3,
+          1
+        ],
+        [
+          613,
+          2
+        ],
+        [
+          375769,
+          3
+        ],
+        [
+          230346397,
+          4
+        ],
+        [
+          460692794,
+          4
+        ]
+      ]
+    },
+    {
+      "name": "Tribonacci",
+      "p": 617,
+      "projective_period": 616,
+      "order_bound": 616,
+      "return_valuation": 1,
+      "tests": [
+        [
+          1,
+          1
+        ],
+        [
+          2,
+          1
+        ],
+        [
+          3,
+          1
+        ],
+        [
+          617,
+          2
+        ],
+        [
+          380689,
+          3
+        ],
+        [
+          234885113,
+          4
+        ],
+        [
+          469770226,
+          4
+        ]
+      ]
+    },
+    {
+      "name": "Tribonacci",
+      "p": 619,
+      "projective_period": 127927,
+      "order_bound": 237176658,
+      "return_valuation": 1,
+      "tests": [
+        [
+          1,
+          1
+        ],
+        [
+          2,
+          1
+        ],
+        [
+          3,
+          1
+        ],
+        [
+          619,
+          2
+        ],
+        [
+          383161,
+          3
+        ],
+        [
+          237176659,
+          4
+        ],
+        [
+          474353318,
+          4
+        ]
+      ]
+    },
+    {
+      "name": "Tribonacci",
+      "p": 631,
+      "projective_period": 132931,
+      "order_bound": 251239590,
+      "return_valuation": 1,
+      "tests": [
+        [
+          1,
+          1
+        ],
+        [
+          2,
+          1
+        ],
+        [
+          3,
+          1
+        ],
+        [
+          631,
+          2
+        ],
+        [
+          398161,
+          3
+        ],
+        [
+          251239591,
+          4
+        ],
+        [
+          502479182,
+          4
+        ]
+      ]
+    },
+    {
+      "name": "Tribonacci",
+      "p": 641,
+      "projective_period": 411523,
+      "order_bound": 263374720,
+      "return_valuation": 1,
+      "tests": [
+        [
+          1,
+          1
+        ],
+        [
+          2,
+          1
+        ],
+        [
+          3,
+          1
+        ],
+        [
+          641,
+          2
+        ],
+        [
+          410881,
+          3
+        ],
+        [
+          263374721,
+          4
+        ],
+        [
+          526749442,
+          4
+        ]
+      ]
+    },
+    {
+      "name": "Tribonacci",
+      "p": 643,
+      "projective_period": 138031,
+      "order_bound": 265847706,
+      "return_valuation": 1,
+      "tests": [
+        [
+          1,
+          1
+        ],
+        [
+          2,
+          1
+        ],
+        [
+          3,
+          1
+        ],
+        [
+          643,
+          2
+        ],
+        [
+          413449,
+          3
+        ],
+        [
+          265847707,
+          4
+        ],
+        [
+          531695414,
+          4
+        ]
+      ]
+    },
+    {
+      "name": "Tribonacci",
+      "p": 647,
+      "projective_period": 419257,
+      "order_bound": 270840022,
+      "return_valuation": 1,
+      "tests": [
+        [
+          1,
+          1
+        ],
+        [
+          2,
+          1
+        ],
+        [
+          3,
+          1
+        ],
+        [
+          647,
+          2
+        ],
+        [
+          418609,
+          3
+        ],
+        [
+          270840023,
+          4
+        ],
+        [
+          541680046,
+          4
+        ]
+      ]
+    },
+    {
+      "name": "Tribonacci",
+      "p": 653,
+      "projective_period": 22477,
+      "order_bound": 278445076,
+      "return_valuation": 1,
+      "tests": [
+        [
+          1,
+          1
+        ],
+        [
+          2,
+          1
+        ],
+        [
+          3,
+          1
+        ],
+        [
+          653,
+          2
+        ],
+        [
+          426409,
+          3
+        ],
+        [
+          278445077,
+          4
+        ],
+        [
+          556890154,
+          4
+        ]
+      ]
+    },
+    {
+      "name": "Tribonacci",
+      "p": 659,
+      "projective_period": 72380,
+      "order_bound": 434280,
+      "return_valuation": 1,
+      "tests": [
+        [
+          1,
+          1
+        ],
+        [
+          2,
+          1
+        ],
+        [
+          3,
+          1
+        ],
+        [
+          659,
+          2
+        ],
+        [
+          434281,
+          3
+        ],
+        [
+          286191179,
+          4
+        ],
+        [
+          572382358,
+          4
+        ]
+      ]
+    },
+    {
+      "name": "Tribonacci",
+      "p": 661,
+      "projective_period": 145861,
+      "order_bound": 288804780,
+      "return_valuation": 1,
+      "tests": [
+        [
+          1,
+          1
+        ],
+        [
+          2,
+          1
+        ],
+        [
+          3,
+          1
+        ],
+        [
+          661,
+          2
+        ],
+        [
+          436921,
+          3
+        ],
+        [
+          288804781,
+          4
+        ],
+        [
+          577609562,
+          4
+        ]
+      ]
+    },
+    {
+      "name": "Tribonacci",
+      "p": 673,
+      "projective_period": 37744,
+      "order_bound": 452928,
+      "return_valuation": 1,
+      "tests": [
+        [
+          1,
+          1
+        ],
+        [
+          2,
+          1
+        ],
+        [
+          3,
+          1
+        ],
+        [
+          673,
+          2
+        ],
+        [
+          452929,
+          3
+        ],
+        [
+          304821217,
+          4
+        ],
+        [
+          609642434,
+          4
+        ]
+      ]
+    },
+    {
+      "name": "Tribonacci",
+      "p": 677,
+      "projective_period": 11752,
+      "order_bound": 458328,
+      "return_valuation": 1,
+      "tests": [
+        [
+          1,
+          1
+        ],
+        [
+          2,
+          1
+        ],
+        [
+          3,
+          1
+        ],
+        [
+          677,
+          2
+        ],
+        [
+          458329,
+          3
+        ],
+        [
+          310288733,
+          4
+        ],
+        [
+          620577466,
+          4
+        ]
+      ]
+    },
+    {
+      "name": "Tribonacci",
+      "p": 683,
+      "projective_period": 682,
+      "order_bound": 682,
+      "return_valuation": 1,
+      "tests": [
+        [
+          1,
+          1
+        ],
+        [
+          2,
+          1
+        ],
+        [
+          3,
+          1
+        ],
+        [
+          683,
+          2
+        ],
+        [
+          466489,
+          3
+        ],
+        [
+          318611987,
+          4
+        ],
+        [
+          637223974,
+          4
+        ]
+      ]
+    },
+    {
+      "name": "Tribonacci",
+      "p": 691,
+      "projective_period": 159391,
+      "order_bound": 329939370,
+      "return_valuation": 1,
+      "tests": [
+        [
+          1,
+          1
+        ],
+        [
+          2,
+          1
+        ],
+        [
+          3,
+          1
+        ],
+        [
+          691,
+          2
+        ],
+        [
+          477481,
+          3
+        ],
+        [
+          329939371,
+          4
+        ],
+        [
+          659878742,
+          4
+        ]
+      ]
+    },
+    {
+      "name": "Tribonacci",
+      "p": 701,
+      "projective_period": 54600,
+      "order_bound": 491400,
+      "return_valuation": 1,
+      "tests": [
+        [
+          1,
+          1
+        ],
+        [
+          2,
+          1
+        ],
+        [
+          3,
+          1
+        ],
+        [
+          701,
+          2
+        ],
+        [
+          491401,
+          3
+        ],
+        [
+          344472101,
+          4
+        ],
+        [
+          688944202,
+          4
+        ]
+      ]
+    },
+    {
+      "name": "Tribonacci",
+      "p": 709,
+      "projective_period": 167797,
+      "order_bound": 356400828,
+      "return_valuation": 1,
+      "tests": [
+        [
+          1,
+          1
+        ],
+        [
+          2,
+          1
+        ],
+        [
+          3,
+          1
+        ],
+        [
+          709,
+          2
+        ],
+        [
+          502681,
+          3
+        ],
+        [
+          356400829,
+          4
+        ],
+        [
+          712801658,
+          4
+        ]
+      ]
+    },
+    {
+      "name": "Tribonacci",
+      "p": 719,
+      "projective_period": 517681,
+      "order_bound": 371694958,
+      "return_valuation": 1,
+      "tests": [
+        [
+          1,
+          1
+        ],
+        [
+          2,
+          1
+        ],
+        [
+          3,
+          1
+        ],
+        [
+          719,
+          2
+        ],
+        [
+          516961,
+          3
+        ],
+        [
+          371694959,
+          4
+        ],
+        [
+          743389918,
+          4
+        ]
+      ]
+    },
+    {
+      "name": "Tribonacci",
+      "p": 727,
+      "projective_period": 176419,
+      "order_bound": 384240582,
+      "return_valuation": 1,
+      "tests": [
+        [
+          1,
+          1
+        ],
+        [
+          2,
+          1
+        ],
+        [
+          3,
+          1
+        ],
+        [
+          727,
+          2
+        ],
+        [
+          528529,
+          3
+        ],
+        [
+          384240583,
+          4
+        ],
+        [
+          768481166,
+          4
+        ]
+      ]
+    },
+    {
+      "name": "Tribonacci",
+      "p": 733,
+      "projective_period": 89548,
+      "order_bound": 537288,
+      "return_valuation": 1,
+      "tests": [
+        [
+          1,
+          1
+        ],
+        [
+          2,
+          1
+        ],
+        [
+          3,
+          1
+        ],
+        [
+          733,
+          2
+        ],
+        [
+          537289,
+          3
+        ],
+        [
+          393832837,
+          4
+        ],
+        [
+          787665674,
+          4
+        ]
+      ]
+    },
+    {
+      "name": "Tribonacci",
+      "p": 739,
+      "projective_period": 7585,
+      "order_bound": 546120,
+      "return_valuation": 1,
+      "tests": [
+        [
+          1,
+          1
+        ],
+        [
+          2,
+          1
+        ],
+        [
+          3,
+          1
+        ],
+        [
+          739,
+          2
+        ],
+        [
+          546121,
+          3
+        ],
+        [
+          403583419,
+          4
+        ],
+        [
+          807166838,
+          4
+        ]
+      ]
+    },
+    {
+      "name": "Tribonacci",
+      "p": 743,
+      "projective_period": 46004,
+      "order_bound": 552048,
+      "return_valuation": 1,
+      "tests": [
+        [
+          1,
+          1
+        ],
+        [
+          2,
+          1
+        ],
+        [
+          3,
+          1
+        ],
+        [
+          743,
+          2
+        ],
+        [
+          552049,
+          3
+        ],
+        [
+          410172407,
+          4
+        ],
+        [
+          820344814,
+          4
+        ]
+      ]
+    },
+    {
+      "name": "Tribonacci",
+      "p": 751,
+      "projective_period": 188251,
+      "order_bound": 423564750,
+      "return_valuation": 1,
+      "tests": [
+        [
+          1,
+          1
+        ],
+        [
+          2,
+          1
+        ],
+        [
+          3,
+          1
+        ],
+        [
+          751,
+          2
+        ],
+        [
+          564001,
+          3
+        ],
+        [
+          423564751,
+          4
+        ],
+        [
+          847129502,
+          4
+        ]
+      ]
+    },
+    {
+      "name": "Tribonacci",
+      "p": 757,
+      "projective_period": 252,
+      "order_bound": 756,
+      "return_valuation": 1,
+      "tests": [
+        [
+          1,
+          1
+        ],
+        [
+          2,
+          1
+        ],
+        [
+          3,
+          1
+        ],
+        [
+          757,
+          2
+        ],
+        [
+          573049,
+          3
+        ],
+        [
+          433798093,
+          4
+        ],
+        [
+          867596186,
+          4
+        ]
+      ]
+    },
+    {
+      "name": "Tribonacci",
+      "p": 761,
+      "projective_period": 193040,
+      "order_bound": 579120,
+      "return_valuation": 1,
+      "tests": [
+        [
+          1,
+          1
+        ],
+        [
+          2,
+          1
+        ],
+        [
+          3,
+          1
+        ],
+        [
+          761,
+          2
+        ],
+        [
+          579121,
+          3
+        ],
+        [
+          440711081,
+          4
+        ],
+        [
+          881422162,
+          4
+        ]
+      ]
+    },
+    {
+      "name": "Tribonacci",
+      "p": 769,
+      "projective_period": 197120,
+      "order_bound": 591360,
+      "return_valuation": 1,
+      "tests": [
+        [
+          1,
+          1
+        ],
+        [
+          2,
+          1
+        ],
+        [
+          3,
+          1
+        ],
+        [
+          769,
+          2
+        ],
+        [
+          591361,
+          3
+        ],
+        [
+          454756609,
+          4
+        ],
+        [
+          909513218,
+          4
+        ]
+      ]
+    },
+    {
+      "name": "Tribonacci",
+      "p": 773,
+      "projective_period": 386,
+      "order_bound": 772,
+      "return_valuation": 1,
+      "tests": [
+        [
+          1,
+          1
+        ],
+        [
+          2,
+          1
+        ],
+        [
+          3,
+          1
+        ],
+        [
+          773,
+          2
+        ],
+        [
+          597529,
+          3
+        ],
+        [
+          461889917,
+          4
+        ],
+        [
+          923779834,
+          4
+        ]
+      ]
+    },
+    {
+      "name": "Tribonacci",
+      "p": 787,
+      "projective_period": 103228,
+      "order_bound": 619368,
+      "return_valuation": 1,
+      "tests": [
+        [
+          1,
+          1
+        ],
+        [
+          2,
+          1
+        ],
+        [
+          3,
+          1
+        ],
+        [
+          787,
+          2
+        ],
+        [
+          619369,
+          3
+        ],
+        [
+          487443403,
+          4
+        ],
+        [
+          974886806,
+          4
+        ]
+      ]
+    },
+    {
+      "name": "Tribonacci",
+      "p": 797,
+      "projective_period": 636007,
+      "order_bound": 506261572,
+      "return_valuation": 1,
+      "tests": [
+        [
+          1,
+          1
+        ],
+        [
+          2,
+          1
+        ],
+        [
+          3,
+          1
+        ],
+        [
+          797,
+          2
+        ],
+        [
+          635209,
+          3
+        ],
+        [
+          506261573,
+          4
+        ],
+        [
+          1012523146,
+          4
+        ]
+      ]
+    },
+    {
+      "name": "Tribonacci",
+      "p": 809,
+      "projective_period": 218160,
+      "order_bound": 654480,
+      "return_valuation": 1,
+      "tests": [
+        [
+          1,
+          1
+        ],
+        [
+          2,
+          1
+        ],
+        [
+          3,
+          1
+        ],
+        [
+          809,
+          2
+        ],
+        [
+          654481,
+          3
+        ],
+        [
+          529475129,
+          4
+        ],
+        [
+          1058950258,
+          4
+        ]
+      ]
+    },
+    {
+      "name": "Tribonacci",
+      "p": 811,
+      "projective_period": 12180,
+      "order_bound": 657720,
+      "return_valuation": 1,
+      "tests": [
+        [
+          1,
+          1
+        ],
+        [
+          2,
+          1
+        ],
+        [
+          3,
+          1
+        ],
+        [
+          811,
+          2
+        ],
+        [
+          657721,
+          3
+        ],
+        [
+          533411731,
+          4
+        ],
+        [
+          1066823462,
+          4
+        ]
+      ]
+    },
+    {
+      "name": "Tribonacci",
+      "p": 821,
+      "projective_period": 28085,
+      "order_bound": 674040,
+      "return_valuation": 1,
+      "tests": [
+        [
+          1,
+          1
+        ],
+        [
+          2,
+          1
+        ],
+        [
+          3,
+          1
+        ],
+        [
+          821,
+          2
+        ],
+        [
+          674041,
+          3
+        ],
+        [
+          553387661,
+          4
+        ],
+        [
+          1106775322,
+          4
+        ]
+      ]
+    },
+    {
+      "name": "Tribonacci",
+      "p": 823,
+      "projective_period": 226051,
+      "order_bound": 557441766,
+      "return_valuation": 1,
+      "tests": [
+        [
+          1,
+          1
+        ],
+        [
+          2,
+          1
+        ],
+        [
+          3,
+          1
+        ],
+        [
+          823,
+          2
+        ],
+        [
+          677329,
+          3
+        ],
+        [
+          557441767,
+          4
+        ],
+        [
+          1114883534,
+          4
+        ]
+      ]
+    },
+    {
+      "name": "Tribonacci",
+      "p": 827,
+      "projective_period": 227976,
+      "order_bound": 683928,
+      "return_valuation": 1,
+      "tests": [
+        [
+          1,
+          1
+        ],
+        [
+          2,
+          1
+        ],
+        [
+          3,
+          1
+        ],
+        [
+          827,
+          2
+        ],
+        [
+          683929,
+          3
+        ],
+        [
+          565609283,
+          4
+        ],
+        [
+          1131218566,
+          4
+        ]
+      ]
+    },
+    {
+      "name": "Tribonacci",
+      "p": 829,
+      "projective_period": 229357,
+      "order_bound": 569722788,
+      "return_valuation": 1,
+      "tests": [
+        [
+          1,
+          1
+        ],
+        [
+          2,
+          1
+        ],
+        [
+          3,
+          1
+        ],
+        [
+          829,
+          2
+        ],
+        [
+          687241,
+          3
+        ],
+        [
+          569722789,
+          4
+        ],
+        [
+          1139445578,
+          4
+        ]
+      ]
+    },
+    {
+      "name": "Tribonacci",
+      "p": 839,
+      "projective_period": 704761,
+      "order_bound": 590589718,
+      "return_valuation": 1,
+      "tests": [
+        [
+          1,
+          1
+        ],
+        [
+          2,
+          1
+        ],
+        [
+          3,
+          1
+        ],
+        [
+          839,
+          2
+        ],
+        [
+          703921,
+          3
+        ],
+        [
+          590589719,
+          4
+        ],
+        [
+          1181179438,
+          4
+        ]
+      ]
+    },
+    {
+      "name": "Tribonacci",
+      "p": 853,
+      "projective_period": 60634,
+      "order_bound": 727608,
+      "return_valuation": 1,
+      "tests": [
+        [
+          1,
+          1
+        ],
+        [
+          2,
+          1
+        ],
+        [
+          3,
+          1
+        ],
+        [
+          853,
+          2
+        ],
+        [
+          727609,
+          3
+        ],
+        [
+          620650477,
+          4
+        ],
+        [
+          1241300954,
+          4
+        ]
+      ]
+    },
+    {
+      "name": "Tribonacci",
+      "p": 857,
+      "projective_period": 61204,
+      "order_bound": 734448,
+      "return_valuation": 1,
+      "tests": [
+        [
+          1,
+          1
+        ],
+        [
+          2,
+          1
+        ],
+        [
+          3,
+          1
+        ],
+        [
+          857,
+          2
+        ],
+        [
+          734449,
+          3
+        ],
+        [
+          629422793,
+          4
+        ],
+        [
+          1258845586,
+          4
+        ]
+      ]
+    },
+    {
+      "name": "Tribonacci",
+      "p": 859,
+      "projective_period": 246247,
+      "order_bound": 633839778,
+      "return_valuation": 1,
+      "tests": [
+        [
+          1,
+          1
+        ],
+        [
+          2,
+          1
+        ],
+        [
+          3,
+          1
+        ],
+        [
+          859,
+          2
+        ],
+        [
+          737881,
+          3
+        ],
+        [
+          633839779,
+          4
+        ],
+        [
+          1267679558,
+          4
+        ]
+      ]
+    },
+    {
+      "name": "Tribonacci",
+      "p": 863,
+      "projective_period": 862,
+      "order_bound": 862,
+      "return_valuation": 1,
+      "tests": [
+        [
+          1,
+          1
+        ],
+        [
+          2,
+          1
+        ],
+        [
+          3,
+          1
+        ],
+        [
+          863,
+          2
+        ],
+        [
+          744769,
+          3
+        ],
+        [
+          642735647,
+          4
+        ],
+        [
+          1285471294,
+          4
+        ]
+      ]
+    },
+    {
+      "name": "Tribonacci",
+      "p": 877,
+      "projective_period": 256376,
+      "order_bound": 769128,
+      "return_valuation": 1,
+      "tests": [
+        [
+          1,
+          1
+        ],
+        [
+          2,
+          1
+        ],
+        [
+          3,
+          1
+        ],
+        [
+          877,
+          2
+        ],
+        [
+          769129,
+          3
+        ],
+        [
+          674526133,
+          4
+        ],
+        [
+          1349052266,
+          4
+        ]
+      ]
+    },
+    {
+      "name": "Tribonacci",
+      "p": 881,
+      "projective_period": 777043,
+      "order_bound": 683797840,
+      "return_valuation": 1,
+      "tests": [
+        [
+          1,
+          1
+        ],
+        [
+          2,
+          1
+        ],
+        [
+          3,
+          1
+        ],
+        [
+          881,
+          2
+        ],
+        [
+          776161,
+          3
+        ],
+        [
+          683797841,
+          4
+        ],
+        [
+          1367595682,
+          4
+        ]
+      ]
+    },
+    {
+      "name": "Tribonacci",
+      "p": 883,
+      "projective_period": 147,
+      "order_bound": 882,
+      "return_valuation": 1,
+      "tests": [
+        [
+          1,
+          1
+        ],
+        [
+          2,
+          1
+        ],
+        [
+          3,
+          1
+        ],
+        [
+          883,
+          2
+        ],
+        [
+          779689,
+          3
+        ],
+        [
+          688465387,
+          4
+        ],
+        [
+          1376930774,
+          4
+        ]
+      ]
+    },
+    {
+      "name": "Tribonacci",
+      "p": 887,
+      "projective_period": 131128,
+      "order_bound": 786768,
+      "return_valuation": 1,
+      "tests": [
+        [
+          1,
+          1
+        ],
+        [
+          2,
+          1
+        ],
+        [
+          3,
+          1
+        ],
+        [
+          887,
+          2
+        ],
+        [
+          786769,
+          3
+        ],
+        [
+          697864103,
+          4
+        ],
+        [
+          1395728206,
+          4
+        ]
+      ]
+    },
+    {
+      "name": "Tribonacci",
+      "p": 907,
+      "projective_period": 302,
+      "order_bound": 906,
+      "return_valuation": 1,
+      "tests": [
+        [
+          1,
+          1
+        ],
+        [
+          2,
+          1
+        ],
+        [
+          3,
+          1
+        ],
+        [
+          907,
+          2
+        ],
+        [
+          822649,
+          3
+        ],
+        [
+          746142643,
+          4
+        ],
+        [
+          1492285286,
+          4
+        ]
+      ]
+    },
+    {
+      "name": "Tribonacci",
+      "p": 911,
+      "projective_period": 910,
+      "order_bound": 910,
+      "return_valuation": 1,
+      "tests": [
+        [
+          1,
+          1
+        ],
+        [
+          2,
+          1
+        ],
+        [
+          3,
+          1
+        ],
+        [
+          911,
+          2
+        ],
+        [
+          829921,
+          3
+        ],
+        [
+          756058031,
+          4
+        ],
+        [
+          1512116062,
+          4
+        ]
+      ]
+    },
+    {
+      "name": "Tribonacci",
+      "p": 919,
+      "projective_period": 15640,
+      "order_bound": 844560,
+      "return_valuation": 1,
+      "tests": [
+        [
+          1,
+          1
+        ],
+        [
+          2,
+          1
+        ],
+        [
+          3,
+          1
+        ],
+        [
+          919,
+          2
+        ],
+        [
+          844561,
+          3
+        ],
+        [
+          776151559,
+          4
+        ],
+        [
+          1552303118,
+          4
+        ]
+      ]
+    },
+    {
+      "name": "Tribonacci",
+      "p": 929,
+      "projective_period": 928,
+      "order_bound": 928,
+      "return_valuation": 1,
+      "tests": [
+        [
+          1,
+          1
+        ],
+        [
+          2,
+          1
+        ],
+        [
+          3,
+          1
+        ],
+        [
+          929,
+          2
+        ],
+        [
+          863041,
+          3
+        ],
+        [
+          801765089,
+          4
+        ],
+        [
+          1603530178,
+          4
+        ]
+      ]
+    },
+    {
+      "name": "Tribonacci",
+      "p": 937,
+      "projective_period": 292656,
+      "order_bound": 877968,
+      "return_valuation": 1,
+      "tests": [
+        [
+          1,
+          1
+        ],
+        [
+          2,
+          1
+        ],
+        [
+          3,
+          1
+        ],
+        [
+          937,
+          2
+        ],
+        [
+          877969,
+          3
+        ],
+        [
+          822656953,
+          4
+        ],
+        [
+          1645313906,
+          4
+        ]
+      ]
+    },
+    {
+      "name": "Tribonacci",
+      "p": 941,
+      "projective_period": 147580,
+      "order_bound": 885480,
+      "return_valuation": 1,
+      "tests": [
+        [
+          1,
+          1
+        ],
+        [
+          2,
+          1
+        ],
+        [
+          3,
+          1
+        ],
+        [
+          941,
+          2
+        ],
+        [
+          885481,
+          3
+        ],
+        [
+          833237621,
+          4
+        ],
+        [
+          1666475242,
+          4
+        ]
+      ]
+    },
+    {
+      "name": "Tribonacci",
+      "p": 947,
+      "projective_period": 897757,
+      "order_bound": 849278122,
+      "return_valuation": 1,
+      "tests": [
+        [
+          1,
+          1
+        ],
+        [
+          2,
+          1
+        ],
+        [
+          3,
+          1
+        ],
+        [
+          947,
+          2
+        ],
+        [
+          896809,
+          3
+        ],
+        [
+          849278123,
+          4
+        ],
+        [
+          1698556246,
+          4
+        ]
+      ]
+    },
+    {
+      "name": "Tribonacci",
+      "p": 953,
+      "projective_period": 302736,
+      "order_bound": 908208,
+      "return_valuation": 1,
+      "tests": [
+        [
+          1,
+          1
+        ],
+        [
+          2,
+          1
+        ],
+        [
+          3,
+          1
+        ],
+        [
+          953,
+          2
+        ],
+        [
+          908209,
+          3
+        ],
+        [
+          865523177,
+          4
+        ],
+        [
+          1731046354,
+          4
+        ]
+      ]
+    },
+    {
+      "name": "Tribonacci",
+      "p": 967,
+      "projective_period": 155848,
+      "order_bound": 935088,
+      "return_valuation": 1,
+      "tests": [
+        [
+          1,
+          1
+        ],
+        [
+          2,
+          1
+        ],
+        [
+          3,
+          1
+        ],
+        [
+          967,
+          2
+        ],
+        [
+          935089,
+          3
+        ],
+        [
+          904231063,
+          4
+        ],
+        [
+          1808462126,
+          4
+        ]
+      ]
+    },
+    {
+      "name": "Tribonacci",
+      "p": 971,
+      "projective_period": 943813,
+      "order_bound": 915498610,
+      "return_valuation": 1,
+      "tests": [
+        [
+          1,
+          1
+        ],
+        [
+          2,
+          1
+        ],
+        [
+          3,
+          1
+        ],
+        [
+          971,
+          2
+        ],
+        [
+          942841,
+          3
+        ],
+        [
+          915498611,
+          4
+        ],
+        [
+          1830997222,
+          4
+        ]
+      ]
+    },
+    {
+      "name": "Tribonacci",
+      "p": 977,
+      "projective_period": 136501,
+      "order_bound": 932574832,
+      "return_valuation": 1,
+      "tests": [
+        [
+          1,
+          1
+        ],
+        [
+          2,
+          1
+        ],
+        [
+          3,
+          1
+        ],
+        [
+          977,
+          2
+        ],
+        [
+          954529,
+          3
+        ],
+        [
+          932574833,
+          4
+        ],
+        [
+          1865149666,
+          4
+        ]
+      ]
+    },
+    {
+      "name": "Tribonacci",
+      "p": 983,
+      "projective_period": 967273,
+      "order_bound": 949862086,
+      "return_valuation": 1,
+      "tests": [
+        [
+          1,
+          1
+        ],
+        [
+          2,
+          1
+        ],
+        [
+          3,
+          1
+        ],
+        [
+          983,
+          2
+        ],
+        [
+          966289,
+          3
+        ],
+        [
+          949862087,
+          4
+        ],
+        [
+          1899724174,
+          4
+        ]
+      ]
+    },
+    {
+      "name": "Tribonacci",
+      "p": 991,
+      "projective_period": 330,
+      "order_bound": 990,
+      "return_valuation": 1,
+      "tests": [
+        [
+          1,
+          1
+        ],
+        [
+          2,
+          1
+        ],
+        [
+          3,
+          1
+        ],
+        [
+          991,
+          2
+        ],
+        [
+          982081,
+          3
+        ],
+        [
+          973242271,
+          4
+        ],
+        [
+          1946484542,
+          4
+        ]
+      ]
+    },
+    {
+      "name": "Tribonacci",
+      "p": 997,
+      "projective_period": 331336,
+      "order_bound": 994008,
+      "return_valuation": 1,
+      "tests": [
+        [
+          1,
+          1
+        ],
+        [
+          2,
+          1
+        ],
+        [
+          3,
+          1
+        ],
+        [
+          997,
+          2
+        ],
+        [
+          994009,
+          3
+        ],
+        [
+          991026973,
+          4
+        ],
+        [
+          1982053946,
+          4
+        ]
+      ]
+    }
+  ],
+  "scope": "projective return at known exact zero n=0; not full Skolem solver; order by factor reduction not index enumeration, except explicitly labelled small phase controls; no Wall-Sun-Sun claim outside tested primes"
+}
