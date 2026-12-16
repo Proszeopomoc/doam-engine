@@ -1,0 +1,88 @@
+{
+  "source_commit": "fd627c5d04dacb1aabaac3364bd9b678c8183df7",
+  "scope": "Fixed original constant, Gaussian rotation and cyclotomic norm; no new root digits, finite diagnostic only",
+  "archive_precision": 64,
+  "rows": [
+    {
+      "variant": "Gaussian rotation",
+      "order": 1,
+      "degree": 1,
+      "coefficients": [
+        [
+          "-12126997943164947",
+          "-3660660781833468"
+        ],
+        [
+          "-243855589066",
+          "-210940961183"
+        ]
+      ],
+      "residual_valuation": 3,
+      "max_coefficient_norm_bits": 107,
+      "useful_norm_bound": false
+    },
+    {
+      "variant": "Gaussian rotation",
+      "order": 2,
+      "degree": 1,
+      "coefficients": [
+        [
+          "80133524352773561422734688076508879533985",
+          "167519350136258611599424883773099628945108"
+        ],
+        [
+          "720625332119159449836319216730966246",
+          "10258781571153625510713692337674207029"
+        ]
+      ],
+      "residual_valuation": 5,
+      "max_coefficient_norm_bits": 275,
+      "useful_norm_bound": false
+    },
+    {
+      "variant": "Cyclotomic normalization",
+      "order": 1,
+      "degree": 2,
+      "coefficients": [
+        [
+          "1995634690002793400852662158",
+          "849145828807845243260647385"
+        ],
+        [
+          "80257838431995968691952",
+          "86841449479842049697906"
+        ],
+        [
+          "481439659244078396",
+          "1554992146178325153"
+        ]
+      ],
+      "residual_valuation": 3,
+      "max_coefficient_norm_bits": 182,
+      "useful_norm_bound": false
+    },
+    {
+      "variant": "Cyclotomic normalization",
+      "order": 2,
+      "degree": 2,
+      "coefficients": [
+        [
+          "-6001549368827688594068955199472223780002424939049918133631961425476113",
+          "745331643677308125879983247384726898442805963653825259380902130541348"
+        ],
+        [
+          "-786049602907720044130977688161633559617524389269842861551911080890",
+          "-87999034130257779681918452467754154160878745376665947508557452932"
+        ],
+        [
+          "-23132432665963295513913488960973136317101809280094167418935037",
+          "-14629161544355660773333306128357299346850486040559021019203518"
+        ]
+      ],
+      "residual_valuation": 5,
+      "max_coefficient_norm_bits": 464,
+      "useful_norm_bound": false
+    }
+  ],
+  "global_bound": false
+}
