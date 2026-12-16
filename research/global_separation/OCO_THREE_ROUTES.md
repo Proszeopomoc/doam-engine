@@ -35,3 +35,7 @@ OCO13Tower.lean: strict PASS 4/4, Lean 4.34.1 exit 0. Hensel representatives of 
 ## PadicInt construction of split-13 root
 
 OCO13PadicRoot.lean: five audited declarations strict PASS, Lean 4.34.1 exit 0. Constructs tau13 as a Cauchy limit of compatible canonical residues, gamma13=4+48*tau13 in PadicInt 13. For zeroAt(j), n=4+48*j, and h<=n, gamma13 and n have equal reductions modulo 13^h. This is a lower bound on contact depth, not yet exact depth for gamma13 itself. No effective separation or new excluded zero index. Audit count 118. Next mathematical target is an independent effective separation estimate; constructing the root is not its proof.
+
+## Effective separation bridge
+
+OCO13EffectiveBridge.lean: strict PASS 2/2, Lean 4.34.1 exit 0, standard axioms only. For an actual orbital zero on the fixed index gate, the PadicInt norm contact is at most 13^(-n). Any integer polynomial P satisfying P(gamma13)=0 must satisfy 13^n | P(n) at that zero. This supplies a conditional arithmetic bridge, NOT a proof of algebraicity, an effective height bound, or a new zero exclusion. Audit count 120 unique declarations. The global separator remains open.

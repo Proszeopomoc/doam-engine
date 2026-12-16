@@ -53,3 +53,5 @@ OCO_RESEARCH_SYNTHESIS.md records scope, matched benchmarks, formal status and c
 2026-12-16: split13 compatible inverse system PASS 4/4; 113 declarations. Effective separation remains open.
 
 2026-12-16: actual PadicInt gamma13 and necessary zero contact PASS 5/5, 118 audited declarations. Effective separation open.
+
+2026-12-16: PadicInt norm and polynomial divisibility bridges PASS 2/2; 120 declarations. Algebraicity/height or alternative independent separation still open.
