@@ -12,3 +12,6 @@ Canonical branch: research/global-separation. PC: D:\DOAM_ENGINE\research\global
 
 ## Separate chat handoff
 Use one chat per queue ID if desired. Starter: Read research/global_separation/RESEARCH_QUEUE.md and MASTER_RESEARCH_PROTOCOL.md in Proszeopomoc/doam-engine branch research/global-separation, then relevant topic files. Continue task [ID] only, inspect current PC state and latest commits, do not change other tracks, save results and update queue. Shared queue is source of truth; avoid simultaneous edits to same files. No task is marked complete without evidence. Current priority DATA; other tasks queued, not automatically running.
+
+## Geoorbital concept hypothesis
+See GEOORBITAL_NOVELTY_HYPOTHESIS.md for attribution, novelty hypothesis, falsification criteria, prior-art review and benchmarks. Integrate with GEOMETRY, SYNTHESIS and FORMAL after DATA; no claim of novelty or speed until verified. Existing search unchanged.
