@@ -1,0 +1,55 @@
+{
+  "scope": "Necessary at a hypothetical zero; low residue and slope controls, no new zero exclusion",
+  "baseline": "e216f2e",
+  "conditional_digits_little_endian": [
+    45,
+    23
+  ],
+  "controls": [
+    {
+      "n": 142564,
+      "H5": 3,
+      "E13": 110,
+      "D13": 66,
+      "H13": 58,
+      "mod25": 15,
+      "mod169": 19,
+      "q": 1540,
+      "digits": [
+        45,
+        23
+      ],
+      "projection_and_slope": "PASS"
+    },
+    {
+      "n": 513844,
+      "H5": 3,
+      "E13": 110,
+      "D13": 66,
+      "H13": 58,
+      "mod25": 15,
+      "mod169": 19,
+      "q": 1540,
+      "digits": [
+        45,
+        23
+      ],
+      "projection_and_slope": "PASS"
+    },
+    {
+      "n": 885124,
+      "H5": 3,
+      "E13": 110,
+      "D13": 66,
+      "H13": 58,
+      "mod25": 15,
+      "mod169": 19,
+      "q": 1540,
+      "digits": [
+        45,
+        23
+      ],
+      "projection_and_slope": "PASS"
+    }
+  ]
+}

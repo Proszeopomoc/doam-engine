@@ -1,0 +1,10 @@
+'DOAMJoint65.split_roots' does not depend on any axioms
+'DOAMJoint65.residues5' does not depend on any axioms
+'DOAMJoint65.residues13' does not depend on any axioms
+'DOAMJoint65.periods13' does not depend on any axioms
+'DOAMJoint65.periods5' does not depend on any axioms
+'DOAMJoint65.correction13' does not depend on any axioms
+'DOAMJoint65.periodic' depends on axioms: [propext]
+'DOAMJoint65.normalized_crt' depends on axioms: [propext, Quot.sound]
+'DOAMJoint65.joint_digits' depends on axioms: [propext, Quot.sound]
+exit_code=0
