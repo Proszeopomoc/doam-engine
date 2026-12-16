@@ -1,0 +1,116 @@
+{
+  "last_prime": 121021,
+  "phase_count": 40,
+  "prime_count": 38,
+  "baseline_cutoff": 52963,
+  "improved_cutoff": 53017,
+  "improved_upper_bits": 37754,
+  "next_prime": 53047,
+  "square_witness": [
+    47779,
+    43543,
+    41047,
+    40127,
+    38707,
+    34843,
+    33547,
+    19463,
+    5387
+  ],
+  "weighted_product": "16255076470582530151736373535501802651651",
+  "crt_witness_residue": "5416458278854209864720611340528652213623067320239944072611585382117326018613860760006087723665083671558849919723127853517836358781138909682843620862810571110037301360148385156587585799215",
+  "crt_witness_modulus": "8949579985082831544795036158107614464237192113049897453460439438807434100033385104161969632865606656791697528885671477328514904825712461696678798850488769982427021905737615151369969380120",
+  "checks": [
+    {
+      "p": 56167,
+      "bits": 39878,
+      "nodes": 56
+    },
+    {
+      "p": 25903,
+      "bits": 17720,
+      "nodes": 5
+    },
+    {
+      "p": 40823,
+      "bits": 28754,
+      "nodes": 17
+    },
+    {
+      "p": 48479,
+      "bits": 34300,
+      "nodes": 47
+    },
+    {
+      "p": 52253,
+      "bits": 37220,
+      "nodes": 47
+    },
+    {
+      "p": 54269,
+      "bits": 38539,
+      "nodes": 47
+    },
+    {
+      "p": 53233,
+      "bits": 37848,
+      "nodes": 47
+    },
+    {
+      "p": 52769,
+      "bits": 37565,
+      "nodes": 47
+    },
+    {
+      "p": 53003,
+      "bits": 37754,
+      "nodes": 47
+    },
+    {
+      "p": 53117,
+      "bits": 37801,
+      "nodes": 47
+    },
+    {
+      "p": 53087,
+      "bits": 37801,
+      "nodes": 47
+    },
+    {
+      "p": 53051,
+      "bits": 37785,
+      "nodes": 47
+    },
+    {
+      "p": 53047,
+      "bits": 37769,
+      "nodes": 47
+    },
+    {
+      "p": 53017,
+      "bits": 37754,
+      "nodes": 47
+    }
+  ],
+  "conflicts_101603_111667": [
+    {
+      "phase": 426833605,
+      "gcd": 37,
+      "residueA": 14,
+      "residueB": 5
+    },
+    {
+      "phase": 283743085,
+      "gcd": 37,
+      "residueA": 1,
+      "residueB": 5
+    },
+    {
+      "phase": 342335363,
+      "gcd": 37,
+      "residueA": 4,
+      "residueB": 5
+    }
+  ],
+  "scope": "Conditional on archived lower bound and validity/completeness of recorded caps and phase classes including archived 263. Exact finite arithmetic, not end-to-end Lean proof. CRT witness is not a zero and does not guarantee factor support."
+}
