@@ -47,3 +47,5 @@ OCO_RESEARCH_SYNTHESIS.md records scope, matched benchmarks, formal status and c
 2026-12-16: exact contact dichotomy and nonzero branch PASS; 101 unique declarations. Strict inequality remains open.
 
 2026-12-16: OCO contact gap 7/8 strict PASS, 105 declarations. Equality n remains open.
+
+2026-12-16: split13 finite isometry and unique root lift PASS 4/4; 109 declarations. Cross-level branch compatibility and effective separation remain open.

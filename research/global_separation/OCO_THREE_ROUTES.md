@@ -23,3 +23,7 @@ OCOContactDichotomy.lean: strict PASS exit 0. Two additional declarations (the e
 ## Contact valuation gap
 
 OCOContactGap.lean: four declarations strict PASS, Lean 4.34.1 exit 0, standard axioms only. For even n=2*k>=256 on the nonzero branch, 8*v13(N)<7*n follows from the integer scalar bound and exact exponential margin. For n=4+48*j, j>=6, the dichotomy 8*v13(N)<7*n or v13(N)=n uses the explicit exact-depth premise already proved in OCOExactZeroDepth.lean. Thus the interval [7*n/8,n) is excluded, but equality n is not. This does not exclude any new zero indices or improve the existing index bounds. Audit count 105 unique declarations. No new scan.
+
+## Split-13 finite root isometry
+
+OCO13RootLift.lean: four declarations strict PASS, Lean 4.34.1 exit 0. For fixed integer I=5 mod13, the actual split-unit expression F_I preserves all congruence depths: 13^h divides F_I(l)-F_I(j) iff 13^h divides l-j (j<=l). Each level has exactly one residue j<13^h with F_I(j)=0 mod13^h, constructed by lifting one digit, no enumeration. Hard13ContactGap dependency rebuilt successfully. Remaining analytic step: compatibility across Hensel choices I_h and identification with gamma13. Finite root existence/uniqueness is not an upper bound on zero blocks and does not exclude any new actual zero. Audit count 109 unique declarations. No new scan or global index bound.
