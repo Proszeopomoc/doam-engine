@@ -41,3 +41,5 @@ See cross_order_prime_atlas/torsion_drift/README.md. 78 known-zero controls,512 
 OCO_RESEARCH_SYNTHESIS.md records scope, matched benchmarks, formal status and conditional algebraic-height separator for n. Algebraicity/height not established; no global closure. No new scan.
 
 2026-12-16: OCO three-route scaffolding and numerical obstruction compiled, 98 declarations. See OCO_THREE_ROUTES.md for exact outstanding obligations. No new scan or global bound.
+
+2026-12-16: exact 13-adic zero depth verified, 99 declarations. Stronger 39/40 target remains open; see OCO_THREE_ROUTES.md.

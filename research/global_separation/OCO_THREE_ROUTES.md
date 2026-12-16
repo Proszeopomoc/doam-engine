@@ -11,3 +11,7 @@ OCOThreeRoutes.joint_contact: product divisibility from two local divisibilities
 OCOThreeRoutes.norm_separator: a positive integer divisible by 13^n cannot be smaller than 13^n. Next obligation: construct a nonzero norm satisfying both inequalities for the actual orbit.
 
 No new upper bound, no zero exclusion beyond the existing certificates, no new prime scan. Original proof unchanged. These are scaffolding lemmas, not completion of the three routes.
+
+## Exact 13-adic zero depth
+
+OCOExactZeroDepth.lean: strict PASS Lean 4.34.1, exit 0, standard axioms only. At a hypothetical zero on n=4+48*j, hard_zero_parameter_mod25 implies 5|j. The archived match_cross_cofactors then gives q13=133 mod325, hence 13 does not divide q13. The existing norm identity gives N=13^n*q13, so v13(N)=n exactly. Audit count 99. This does not exclude that equality and does not prove a global separator. The stronger 40*v<=39*n target and apply? search did not close; apply? emitted sorryAx, not a certificate. No new upper bound.
