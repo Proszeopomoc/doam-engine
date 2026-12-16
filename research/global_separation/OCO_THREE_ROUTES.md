@@ -27,3 +27,7 @@ OCOContactGap.lean: four declarations strict PASS, Lean 4.34.1 exit 0, standard 
 ## Split-13 finite root isometry
 
 OCO13RootLift.lean: four declarations strict PASS, Lean 4.34.1 exit 0. For fixed integer I=5 mod13, the actual split-unit expression F_I preserves all congruence depths: 13^h divides F_I(l)-F_I(j) iff 13^h divides l-j (j<=l). Each level has exactly one residue j<13^h with F_I(j)=0 mod13^h, constructed by lifting one digit, no enumeration. Hard13ContactGap dependency rebuilt successfully. Remaining analytic step: compatibility across Hensel choices I_h and identification with gamma13. Finite root existence/uniqueness is not an upper bound on zero blocks and does not exclude any new actual zero. Audit count 109 unique declarations. No new scan or global index bound.
+
+## Compatible split-13 root tower
+
+OCO13Tower.lean: strict PASS 4/4, Lean 4.34.1 exit 0. Hensel representatives of i=5 mod13 agree at common precision; polynomial readout is independent of the lift; roots reduce to the unique canonical residue; higher root residues reduce to lower ones. These give a coherent inverse system (not yet a separately constructed PadicInt object). No bound on zero-block lengths, no new exclusion of actual zero indices. Audit count 113 unique declarations. Next: construct the PadicInt root and derive an independent effective separation estimate, rather than repeat finite digit scans.
