@@ -1,0 +1,266 @@
+[
+  {
+    "p": 263,
+    "r": 8,
+    "quartic_lift_digit": 208,
+    "actual_x": 45607
+  },
+  {
+    "p": 3659,
+    "r": 230,
+    "quartic_lift_digit": 2971,
+    "actual_x": 8166752
+  },
+  {
+    "p": 5387,
+    "r": 132,
+    "quartic_lift_digit": 1216,
+    "actual_x": 26627355
+  },
+  {
+    "p": 15467,
+    "r": 896,
+    "quartic_lift_digit": 6249,
+    "actual_x": 225018882
+  },
+  {
+    "p": 19463,
+    "r": 805,
+    "quartic_lift_digit": 2858,
+    "actual_x": 367225884
+  },
+  {
+    "p": 33547,
+    "r": 1037,
+    "quartic_lift_digit": 23239,
+    "actual_x": 105351755
+  },
+  {
+    "p": 34843,
+    "r": 3060,
+    "quartic_lift_digit": 1478,
+    "actual_x": 850257304
+  },
+  {
+    "p": 37507,
+    "r": 4864,
+    "quartic_lift_digit": 35321,
+    "actual_x": 1244411902
+  },
+  {
+    "p": 38707,
+    "r": 4274,
+    "quartic_lift_digit": 823,
+    "actual_x": 980077979
+  },
+  {
+    "p": 40127,
+    "r": 959,
+    "quartic_lift_digit": 1479,
+    "actual_x": 1337419423
+  },
+  {
+    "p": 41047,
+    "r": 2634,
+    "quartic_lift_digit": 3800,
+    "actual_x": 679658193
+  },
+  {
+    "p": 43543,
+    "r": 1632,
+    "quartic_lift_digit": 26085,
+    "actual_x": 1094249054
+  },
+  {
+    "p": 47779,
+    "r": 2490,
+    "quartic_lift_digit": 42922,
+    "actual_x": 1190700817
+  },
+  {
+    "p": 56087,
+    "r": 1888,
+    "quartic_lift_digit": 33242,
+    "actual_x": 2943125996
+  },
+  {
+    "p": 57587,
+    "r": 2006,
+    "quartic_lift_digit": 5775,
+    "actual_x": 2140046826
+  },
+  {
+    "p": 58067,
+    "r": 2465,
+    "quartic_lift_digit": 47756,
+    "actual_x": 1414180440
+  },
+  {
+    "p": 58963,
+    "r": 14260,
+    "quartic_lift_digit": 46439,
+    "actual_x": 2597362382
+  },
+  {
+    "p": 59083,
+    "r": 4422,
+    "quartic_lift_digit": 32382,
+    "actual_x": 3088484984
+  },
+  {
+    "p": 61843,
+    "r": 12642,
+    "quartic_lift_digit": 15850,
+    "actual_x": 3174822352
+  },
+  {
+    "p": 63703,
+    "r": 6451,
+    "quartic_lift_digit": 45460,
+    "actual_x": 1567576524
+  },
+  {
+    "p": 64591,
+    "r": 213,
+    "quartic_lift_digit": 49880,
+    "actual_x": 3561043640
+  },
+  {
+    "p": 67307,
+    "r": 4017,
+    "quartic_lift_digit": 8636,
+    "actual_x": 2575938127
+  },
+  {
+    "p": 70627,
+    "r": 3009,
+    "quartic_lift_digit": 7967,
+    "actual_x": 4410647659
+  },
+  {
+    "p": 71563,
+    "r": 15192,
+    "quartic_lift_digit": 8629,
+    "actual_x": 2122266448
+  },
+  {
+    "p": 73091,
+    "r": 6068,
+    "quartic_lift_digit": 2985,
+    "actual_x": 1139238475
+  },
+  {
+    "p": 75527,
+    "r": 457,
+    "quartic_lift_digit": 62613,
+    "actual_x": 2540663799
+  },
+  {
+    "p": 76403,
+    "r": 1729,
+    "quartic_lift_digit": 71768,
+    "actual_x": 3430058075
+  },
+  {
+    "p": 84247,
+    "r": 8167,
+    "quartic_lift_digit": 48542,
+    "actual_x": 4080238116
+  },
+  {
+    "p": 85027,
+    "r": 12003,
+    "quartic_lift_digit": 28860,
+    "actual_x": 5095456884
+  },
+  {
+    "p": 87523,
+    "r": 18951,
+    "quartic_lift_digit": 9749,
+    "actual_x": 4069839502
+  },
+  {
+    "p": 90803,
+    "r": 7471,
+    "quartic_lift_digit": 53424,
+    "actual_x": 6390967167
+  },
+  {
+    "p": 91283,
+    "r": 6142,
+    "quartic_lift_digit": 47737,
+    "actual_x": 122334201
+  },
+  {
+    "p": 91331,
+    "r": 316,
+    "quartic_lift_digit": 69408,
+    "actual_x": 2605889517
+  },
+  {
+    "p": 91691,
+    "r": 5300,
+    "quartic_lift_digit": 89108,
+    "actual_x": 6208626110
+  },
+  {
+    "p": 98347,
+    "r": 5151,
+    "quartic_lift_digit": 23211,
+    "actual_x": 1969940195
+  },
+  {
+    "p": 101363,
+    "r": 8276,
+    "quartic_lift_digit": 45863,
+    "actual_x": 4906027556
+  },
+  {
+    "p": 101603,
+    "r": 3668,
+    "quartic_lift_digit": 97976,
+    "actual_x": 6598629390
+  },
+  {
+    "p": 101603,
+    "r": 5448,
+    "quartic_lift_digit": 25812,
+    "actual_x": 6870985543
+  },
+  {
+    "p": 101603,
+    "r": 6086,
+    "quartic_lift_digit": 52616,
+    "actual_x": 5860356694
+  },
+  {
+    "p": 111667,
+    "r": 4045,
+    "quartic_lift_digit": 475,
+    "actual_x": 4886150632
+  },
+  {
+    "p": 134039,
+    "r": 2285,
+    "quartic_lift_digit": 90562,
+    "actual_x": 15363416949
+  },
+  {
+    "p": 137363,
+    "r": 10620,
+    "quartic_lift_digit": 65934,
+    "actual_x": 11596599686
+  },
+  {
+    "p": 137587,
+    "r": 34047,
+    "quartic_lift_digit": 40544,
+    "actual_x": 10786057761
+  },
+  {
+    "p": 139747,
+    "r": 20988,
+    "quartic_lift_digit": 120224,
+    "actual_x": 17415219214
+  }
+]
