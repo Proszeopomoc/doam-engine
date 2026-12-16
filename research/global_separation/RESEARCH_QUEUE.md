@@ -59,3 +59,5 @@ OCO_RESEARCH_SYNTHESIS.md records scope, matched benchmarks, formal status and c
 2026-12-16: exact analytic PadicInt contact PASS 7/7; 127 declarations. Independent global separation remains open.
 
 2026-12-16: exact leading digit gamma13= n+6*13^n mod13^(n+1) at a zero, PASS 3/3, total 130. Independent separator remains open. See OCO_THREE_ROUTES for literature scope.
+
+2026-12-16: Mahler exact valuation and constant-shift obstruction PASS 7/7; 137 declarations. Fixed-coefficient inverse and independent separation open.
