@@ -12,3 +12,6 @@ PolynomialContactLogic.lean compiled locally (Lean4.34.1 exit0), six declaration
 
 ## Single contact simplification
 SingleContact.lean:4 checked declarations, exit0, standard axioms, total88. Combined congruence mathematically replaces W and K on inert torsion angles; concrete full code bridge pending. See ../COEFFICIENT_SCALE_SINGLE_CONTACT.md. No global proof.
+
+## General drift transfer
+GeneralDrift.lean:6 declarations, local exit0, standard axioms only, total94. Arbitrary-order general shift and nonvanishing theorem under explicit common congruence premises. See ../../cross_order_prime_atlas/torsion_drift/README.md (relative from exceptional_primes/lean_audit_20261216). New Hard smaller-exponent exact-depth replay61/61, no global closure. No CI.

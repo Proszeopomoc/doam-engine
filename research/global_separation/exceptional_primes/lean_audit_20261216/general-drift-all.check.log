@@ -1,0 +1,15 @@
+GeneralDrift.lean:42:20: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+GeneralDrift.lean:42:33: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+GeneralDrift.lean:42:47: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+'DOAMGeneralDrift.power_return' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DOAMGeneralDrift.additive_readout' depends on axioms: [propext]
+'DOAMGeneralDrift.drift_return' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DOAMGeneralDrift.coefficient_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DOAMGeneralDrift.separator' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DOAMGeneralDrift.separator_all' depends on axioms: [propext, Classical.choice, Quot.sound]

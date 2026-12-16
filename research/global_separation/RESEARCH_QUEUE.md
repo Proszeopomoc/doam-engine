@@ -33,3 +33,6 @@ See exceptional_primes/POLYNOMIAL_PROOF_HOLDOUT.md. Total84 checked declarations
 
 ## Coefficient signature and single-contact operator
 See exceptional_primes/COEFFICIENT_SCALE_SINGLE_CONTACT.md. All182 selected/replay cases agree with D^G=-1 mod p^2; G=ord(R), gcd(S,G)=1, w=0. Matched coefficient controls show dependence on readout, not characteristic polynomial. Total88 Lean declarations. Need stronger degree bound and eventual constancy, still open. No new scan.
+
+## Cross-order drift transfer
+See cross_order_prime_atlas/torsion_drift/README.md. 78 known-zero controls,512 phase checks, orders3..10, plus8 constructed globally zero-free controls via general Lean separator. Total94 checked declarations. New Hard exact G-depth replay61/61 does not give global bound. Prior angular Fermat bridge and scalar/cofactor descent already archived; avoid repetition. Global issue remains 13-adic contact bound or rationality / quantitative separation. No new scan.
