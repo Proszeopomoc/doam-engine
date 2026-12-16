@@ -1,0 +1,30 @@
+{
+  "scope": "Necessary conditions only, conditional on archived cap and lower certificates; not end-to-end Lean",
+  "baseline": "5d0d002",
+  "sources": {
+    "angular_fermat_joint_results.json": "644b84157d3e80ae7c84618538dc6df290b8e2ebf2ed29882eeb23085615fed4",
+    "teich_joint_phase_results.json": "8923c4a9e35c66e1ab84c22855f27969e2409fb6493716491f0a1011eb6bb3fb",
+    "cofactor_sparse_results.json": "7781e3937488c0b33dbf4bc361ca15b829bdb78d5db8734c647667ba5570ae65"
+  },
+  "min_et_previous": 255,
+  "min_et_new": 295,
+  "nontrivial_cofactor_min": 295,
+  "sparse_previous_min_e": 53,
+  "sparse_new_min_e": 61,
+  "sparse_p_residues": [
+    11423,
+    15707,
+    28083,
+    29987
+  ],
+  "sparse_R_bits": 664,
+  "sparse_e55_n_upper_bits": 36486,
+  "sparse_e59_p_min": "4514088660592403016791740198161110670049189349047148304155011791089687166282504733534759130300139208100879416342812958754782791373217168126276227194393443333655537041334738513495047449961428569",
+  "sparse_e59_complement_max": 9999254,
+  "sparse_e59_p_residue": 28083,
+  "sparse_e59_complement_residue": 30603,
+  "sparse_e59_complements_checked": 323,
+  "sparse_e59_divisors_found": 0,
+  "smooth_moduli_verified": 535,
+  "finite_filter_limitation": "Any nonempty bounded-prime constraint fiber has arbitrary large rough prime extensions by Dirichlet; not actual zeros."
+}
