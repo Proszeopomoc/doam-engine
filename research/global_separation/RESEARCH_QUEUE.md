@@ -91,3 +91,5 @@ OCO_RESEARCH_SYNTHESIS.md records scope, matched benchmarks, formal status and c
 2026-12-16: OCO_TRIG_ARCHIVE.md reuses final 44 contacts; exact triple-angle identity, no equality to +/-1, triple prime not closest to 1. No new scan. Need independent W,K bridge; no Lean or global exclusion.
 
 2026-12-16: OCO_OPERATOR_STRUCTURE.md, five core Lean proofs PASS on extensional root predicate; actual polynomial inversion specialization remains open. No new scan.
+
+2026-12-16: OCO_INVERSE_READOUT.md, inverse W fails 44/44, K passes17/44; Lean integer reflection identities 4/4 PASS. No universal exclusion.
