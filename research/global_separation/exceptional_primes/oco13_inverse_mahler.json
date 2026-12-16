@@ -1,0 +1,332 @@
+{
+  "precision": 80,
+  "inverse_differences": [
+    {
+      "m": 0,
+      "valuation_capped_at_H": 0,
+      "unit_mod13": 6
+    },
+    {
+      "m": 1,
+      "valuation_capped_at_H": 0,
+      "unit_mod13": 3
+    },
+    {
+      "m": 2,
+      "valuation_capped_at_H": 2,
+      "unit_mod13": 3
+    },
+    {
+      "m": 3,
+      "valuation_capped_at_H": 3,
+      "unit_mod13": 6
+    },
+    {
+      "m": 4,
+      "valuation_capped_at_H": 4,
+      "unit_mod13": 10
+    },
+    {
+      "m": 5,
+      "valuation_capped_at_H": 5,
+      "unit_mod13": 4
+    },
+    {
+      "m": 6,
+      "valuation_capped_at_H": 6,
+      "unit_mod13": 5
+    },
+    {
+      "m": 7,
+      "valuation_capped_at_H": 7,
+      "unit_mod13": 11
+    },
+    {
+      "m": 8,
+      "valuation_capped_at_H": 8,
+      "unit_mod13": 3
+    },
+    {
+      "m": 9,
+      "valuation_capped_at_H": 9,
+      "unit_mod13": 6
+    },
+    {
+      "m": 10,
+      "valuation_capped_at_H": 10,
+      "unit_mod13": 10
+    },
+    {
+      "m": 11,
+      "valuation_capped_at_H": 11,
+      "unit_mod13": 4
+    },
+    {
+      "m": 12,
+      "valuation_capped_at_H": 12,
+      "unit_mod13": 5
+    },
+    {
+      "m": 13,
+      "valuation_capped_at_H": 13,
+      "unit_mod13": 11
+    },
+    {
+      "m": 14,
+      "valuation_capped_at_H": 14,
+      "unit_mod13": 3
+    },
+    {
+      "m": 15,
+      "valuation_capped_at_H": 15,
+      "unit_mod13": 6
+    },
+    {
+      "m": 16,
+      "valuation_capped_at_H": 16,
+      "unit_mod13": 10
+    },
+    {
+      "m": 17,
+      "valuation_capped_at_H": 17,
+      "unit_mod13": 4
+    },
+    {
+      "m": 18,
+      "valuation_capped_at_H": 18,
+      "unit_mod13": 5
+    },
+    {
+      "m": 19,
+      "valuation_capped_at_H": 19,
+      "unit_mod13": 11
+    },
+    {
+      "m": 20,
+      "valuation_capped_at_H": 20,
+      "unit_mod13": 3
+    },
+    {
+      "m": 21,
+      "valuation_capped_at_H": 21,
+      "unit_mod13": 6
+    },
+    {
+      "m": 22,
+      "valuation_capped_at_H": 22,
+      "unit_mod13": 10
+    },
+    {
+      "m": 23,
+      "valuation_capped_at_H": 23,
+      "unit_mod13": 4
+    },
+    {
+      "m": 24,
+      "valuation_capped_at_H": 24,
+      "unit_mod13": 5
+    },
+    {
+      "m": 25,
+      "valuation_capped_at_H": 25,
+      "unit_mod13": 11
+    },
+    {
+      "m": 26,
+      "valuation_capped_at_H": 26,
+      "unit_mod13": 3
+    },
+    {
+      "m": 27,
+      "valuation_capped_at_H": 27,
+      "unit_mod13": 6
+    },
+    {
+      "m": 28,
+      "valuation_capped_at_H": 28,
+      "unit_mod13": 10
+    },
+    {
+      "m": 29,
+      "valuation_capped_at_H": 29,
+      "unit_mod13": 4
+    },
+    {
+      "m": 30,
+      "valuation_capped_at_H": 30,
+      "unit_mod13": 5
+    },
+    {
+      "m": 31,
+      "valuation_capped_at_H": 31,
+      "unit_mod13": 11
+    },
+    {
+      "m": 32,
+      "valuation_capped_at_H": 32,
+      "unit_mod13": 3
+    },
+    {
+      "m": 33,
+      "valuation_capped_at_H": 33,
+      "unit_mod13": 6
+    },
+    {
+      "m": 34,
+      "valuation_capped_at_H": 34,
+      "unit_mod13": 10
+    },
+    {
+      "m": 35,
+      "valuation_capped_at_H": 35,
+      "unit_mod13": 4
+    },
+    {
+      "m": 36,
+      "valuation_capped_at_H": 36,
+      "unit_mod13": 5
+    },
+    {
+      "m": 37,
+      "valuation_capped_at_H": 37,
+      "unit_mod13": 11
+    },
+    {
+      "m": 38,
+      "valuation_capped_at_H": 38,
+      "unit_mod13": 3
+    },
+    {
+      "m": 39,
+      "valuation_capped_at_H": 39,
+      "unit_mod13": 6
+    },
+    {
+      "m": 40,
+      "valuation_capped_at_H": 40,
+      "unit_mod13": 10
+    },
+    {
+      "m": 41,
+      "valuation_capped_at_H": 41,
+      "unit_mod13": 4
+    },
+    {
+      "m": 42,
+      "valuation_capped_at_H": 42,
+      "unit_mod13": 5
+    },
+    {
+      "m": 43,
+      "valuation_capped_at_H": 43,
+      "unit_mod13": 11
+    },
+    {
+      "m": 44,
+      "valuation_capped_at_H": 44,
+      "unit_mod13": 3
+    },
+    {
+      "m": 45,
+      "valuation_capped_at_H": 45,
+      "unit_mod13": 6
+    },
+    {
+      "m": 46,
+      "valuation_capped_at_H": 46,
+      "unit_mod13": 10
+    },
+    {
+      "m": 47,
+      "valuation_capped_at_H": 47,
+      "unit_mod13": 4
+    },
+    {
+      "m": 48,
+      "valuation_capped_at_H": 48,
+      "unit_mod13": 5
+    },
+    {
+      "m": 49,
+      "valuation_capped_at_H": 49,
+      "unit_mod13": 11
+    },
+    {
+      "m": 50,
+      "valuation_capped_at_H": 50,
+      "unit_mod13": 3
+    },
+    {
+      "m": 51,
+      "valuation_capped_at_H": 51,
+      "unit_mod13": 6
+    },
+    {
+      "m": 52,
+      "valuation_capped_at_H": 52,
+      "unit_mod13": 10
+    },
+    {
+      "m": 53,
+      "valuation_capped_at_H": 53,
+      "unit_mod13": 4
+    },
+    {
+      "m": 54,
+      "valuation_capped_at_H": 54,
+      "unit_mod13": 5
+    },
+    {
+      "m": 55,
+      "valuation_capped_at_H": 55,
+      "unit_mod13": 11
+    },
+    {
+      "m": 56,
+      "valuation_capped_at_H": 56,
+      "unit_mod13": 3
+    },
+    {
+      "m": 57,
+      "valuation_capped_at_H": 57,
+      "unit_mod13": 6
+    },
+    {
+      "m": 58,
+      "valuation_capped_at_H": 58,
+      "unit_mod13": 10
+    },
+    {
+      "m": 59,
+      "valuation_capped_at_H": 59,
+      "unit_mod13": 4
+    },
+    {
+      "m": 60,
+      "valuation_capped_at_H": 60,
+      "unit_mod13": 5
+    },
+    {
+      "m": 61,
+      "valuation_capped_at_H": 61,
+      "unit_mod13": 11
+    },
+    {
+      "m": 62,
+      "valuation_capped_at_H": 62,
+      "unit_mod13": 3
+    },
+    {
+      "m": 63,
+      "valuation_capped_at_H": 63,
+      "unit_mod13": 6
+    },
+    {
+      "m": 64,
+      "valuation_capped_at_H": 64,
+      "unit_mod13": 10
+    }
+  ],
+  "all_inverse_values_verified": true,
+  "scope": "finite experiment; no bound on zero blocks of tau13 or gamma13"
+}
