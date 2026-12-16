@@ -51,3 +51,5 @@ OCO_RESEARCH_SYNTHESIS.md records scope, matched benchmarks, formal status and c
 2026-12-16: split13 finite isometry and unique root lift PASS 4/4; 109 declarations. Cross-level branch compatibility and effective separation remain open.
 
 2026-12-16: split13 compatible inverse system PASS 4/4; 113 declarations. Effective separation remains open.
+
+2026-12-16: actual PadicInt gamma13 and necessary zero contact PASS 5/5, 118 audited declarations. Effective separation open.
