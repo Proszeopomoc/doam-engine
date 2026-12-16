@@ -1,0 +1,442 @@
+[
+  {
+    "p": 263,
+    "r": 8,
+    "d": 245,
+    "e": 126,
+    "delta_mod_p": 144,
+    "required_delta": 15924,
+    "actual_delta": 54322,
+    "lift_error": 146
+  },
+  {
+    "p": 3659,
+    "r": 230,
+    "d": 1289,
+    "e": 603,
+    "delta_mod_p": 2973,
+    "required_delta": 1104332,
+    "actual_delta": 10566506,
+    "lift_error": 2586
+  },
+  {
+    "p": 5387,
+    "r": 132,
+    "d": 4543,
+    "e": 57,
+    "delta_mod_p": 901,
+    "required_delta": 6524558,
+    "actual_delta": 9778306,
+    "lift_error": 604
+  },
+  {
+    "p": 15467,
+    "r": 896,
+    "d": 8015,
+    "e": 6740,
+    "delta_mod_p": 14192,
+    "required_delta": 57814371,
+    "actual_delta": 183731218,
+    "lift_error": 8141
+  },
+  {
+    "p": 19463,
+    "r": 805,
+    "d": 5423,
+    "e": 905,
+    "delta_mod_p": 14945,
+    "required_delta": 367651552,
+    "actual_delta": 65293847,
+    "lift_error": 3928
+  },
+  {
+    "p": 33547,
+    "r": 1037,
+    "d": 7357,
+    "e": 20318,
+    "delta_mod_p": 12961,
+    "required_delta": 249132983,
+    "actual_delta": 15578769,
+    "lift_error": 26585
+  },
+  {
+    "p": 34843,
+    "r": 3060,
+    "d": 22446,
+    "e": 29105,
+    "delta_mod_p": 6659,
+    "required_delta": 217008863,
+    "actual_delta": 720385684,
+    "lift_error": 14447
+  },
+  {
+    "p": 37507,
+    "r": 4864,
+    "d": 16861,
+    "e": 11422,
+    "delta_mod_p": 32068,
+    "required_delta": 1046027284,
+    "actual_delta": 535256958,
+    "lift_error": 23889
+  },
+  {
+    "p": 38707,
+    "r": 4274,
+    "d": 18693,
+    "e": 12756,
+    "delta_mod_p": 32770,
+    "required_delta": 987603168,
+    "actual_delta": 802777243,
+    "lift_error": 33932
+  },
+  {
+    "p": 40127,
+    "r": 959,
+    "d": 21397,
+    "e": 10549,
+    "delta_mod_p": 29279,
+    "required_delta": 1064237446,
+    "actual_delta": 1294325664,
+    "lift_error": 5734
+  },
+  {
+    "p": 41047,
+    "r": 2634,
+    "d": 19980,
+    "e": 21805,
+    "delta_mod_p": 1825,
+    "required_delta": 605075652,
+    "actual_delta": 1107039415,
+    "lift_error": 12229
+  },
+  {
+    "p": 43543,
+    "r": 1632,
+    "d": 14891,
+    "e": 21199,
+    "delta_mod_p": 6308,
+    "required_delta": 1232142579,
+    "actual_delta": 98108687,
+    "lift_error": 17499
+  },
+  {
+    "p": 47779,
+    "r": 2490,
+    "d": 30353,
+    "e": 637,
+    "delta_mod_p": 18063,
+    "required_delta": 1088471462,
+    "actual_delta": 393669244,
+    "lift_error": 33237
+  },
+  {
+    "p": 56087,
+    "r": 1888,
+    "d": 49281,
+    "e": 8369,
+    "delta_mod_p": 15175,
+    "required_delta": 3071563643,
+    "actual_delta": 54756087,
+    "lift_error": 2299
+  },
+  {
+    "p": 57587,
+    "r": 2006,
+    "d": 21981,
+    "e": 34213,
+    "delta_mod_p": 12232,
+    "required_delta": 983252670,
+    "actual_delta": 2530960882,
+    "lift_error": 26876
+  },
+  {
+    "p": 58067,
+    "r": 2465,
+    "d": 33719,
+    "e": 24328,
+    "delta_mod_p": 48676,
+    "required_delta": 1277464609,
+    "actual_delta": 1963352013,
+    "lift_error": 11812
+  },
+  {
+    "p": 58963,
+    "r": 14260,
+    "d": 51353,
+    "e": 33472,
+    "delta_mod_p": 41082,
+    "required_delta": 1708435044,
+    "actual_delta": 3130032974,
+    "lift_error": 24110
+  },
+  {
+    "p": 59083,
+    "r": 4422,
+    "d": 8103,
+    "e": 56454,
+    "delta_mod_p": 48351,
+    "required_delta": 2953016691,
+    "actual_delta": 2250047157,
+    "lift_error": 47185
+  },
+  {
+    "p": 61843,
+    "r": 12642,
+    "d": 58866,
+    "e": 20554,
+    "delta_mod_p": 23531,
+    "required_delta": 3799471922,
+    "actual_delta": 1660879139,
+    "lift_error": 27262
+  },
+  {
+    "p": 63703,
+    "r": 6451,
+    "d": 2380,
+    "e": 1050,
+    "delta_mod_p": 62373,
+    "required_delta": 3962516379,
+    "actual_delta": 1527542,
+    "lift_error": 1524
+  },
+  {
+    "p": 64591,
+    "r": 213,
+    "d": 39372,
+    "e": 26237,
+    "delta_mod_p": 51456,
+    "required_delta": 2749109007,
+    "actual_delta": 2836952767,
+    "lift_error": 1360
+  },
+  {
+    "p": 67307,
+    "r": 4017,
+    "d": 54742,
+    "e": 22847,
+    "delta_mod_p": 35412,
+    "required_delta": 2520413334,
+    "actual_delta": 213062067,
+    "lift_error": 33026
+  },
+  {
+    "p": 70627,
+    "r": 3009,
+    "d": 28508,
+    "e": 65271,
+    "delta_mod_p": 36763,
+    "required_delta": 1855266799,
+    "actual_delta": 4001621329,
+    "lift_error": 30390
+  },
+  {
+    "p": 71563,
+    "r": 15192,
+    "d": 56221,
+    "e": 56916,
+    "delta_mod_p": 695,
+    "required_delta": 640990486,
+    "actual_delta": 837717173,
+    "lift_error": 2749
+  },
+  {
+    "p": 73091,
+    "r": 6068,
+    "d": 71120,
+    "e": 31428,
+    "delta_mod_p": 33399,
+    "required_delta": 2229966718,
+    "actual_delta": 2052721043,
+    "lift_error": 70666
+  },
+  {
+    "p": 75527,
+    "r": 457,
+    "d": 68582,
+    "e": 18761,
+    "delta_mod_p": 25706,
+    "required_delta": 4289959306,
+    "actual_delta": 2923826930,
+    "lift_error": 57439
+  },
+  {
+    "p": 76403,
+    "r": 1729,
+    "d": 9816,
+    "e": 59777,
+    "delta_mod_p": 49961,
+    "required_delta": 777144874,
+    "actual_delta": 3380347890,
+    "lift_error": 34072
+  },
+  {
+    "p": 84247,
+    "r": 8167,
+    "d": 74919,
+    "e": 14928,
+    "delta_mod_p": 24256,
+    "required_delta": 1818832739,
+    "actual_delta": 3329802684,
+    "lift_error": 17935
+  },
+  {
+    "p": 85027,
+    "r": 12003,
+    "d": 55163,
+    "e": 42582,
+    "delta_mod_p": 72446,
+    "required_delta": 6145143790,
+    "actual_delta": 5483548703,
+    "lift_error": 77246
+  },
+  {
+    "p": 87523,
+    "r": 18951,
+    "d": 78656,
+    "e": 85035,
+    "delta_mod_p": 6379,
+    "required_delta": 4588049562,
+    "actual_delta": 1928050546,
+    "lift_error": 57131
+  },
+  {
+    "p": 90803,
+    "r": 7471,
+    "d": 66386,
+    "e": 84615,
+    "delta_mod_p": 18229,
+    "required_delta": 1391665007,
+    "actual_delta": 6867176710,
+    "lift_error": 60301
+  },
+  {
+    "p": 91283,
+    "r": 6142,
+    "d": 18056,
+    "e": 75666,
+    "delta_mod_p": 57610,
+    "required_delta": 7618445507,
+    "actual_delta": 6278228501,
+    "lift_error": 76601
+  },
+  {
+    "p": 91331,
+    "r": 316,
+    "d": 15710,
+    "e": 41415,
+    "delta_mod_p": 25705,
+    "required_delta": 7922441969,
+    "actual_delta": 7315182150,
+    "lift_error": 84682
+  },
+  {
+    "p": 91691,
+    "r": 5300,
+    "d": 64971,
+    "e": 12141,
+    "delta_mod_p": 38861,
+    "required_delta": 5012235685,
+    "actual_delta": 5769603345,
+    "lift_error": 8260
+  },
+  {
+    "p": 98347,
+    "r": 5151,
+    "d": 97186,
+    "e": 3238,
+    "delta_mod_p": 4399,
+    "required_delta": 7444478911,
+    "actual_delta": 8525902523,
+    "lift_error": 10996
+  },
+  {
+    "p": 101363,
+    "r": 8276,
+    "d": 64772,
+    "e": 67737,
+    "delta_mod_p": 2965,
+    "required_delta": 6878496145,
+    "actual_delta": 4185382598,
+    "lift_error": 74794
+  },
+  {
+    "p": 101603,
+    "r": 3668,
+    "d": 86067,
+    "e": 81735,
+    "delta_mod_p": 97271,
+    "required_delta": 3246821136,
+    "actual_delta": 6015299680,
+    "lift_error": 27248
+  },
+  {
+    "p": 101603,
+    "r": 5448,
+    "d": 15627,
+    "e": 30552,
+    "delta_mod_p": 14925,
+    "required_delta": 3799052698,
+    "actual_delta": 4578246105,
+    "lift_error": 7669
+  },
+  {
+    "p": 101603,
+    "r": 6086,
+    "d": 39870,
+    "e": 33944,
+    "delta_mod_p": 95677,
+    "required_delta": 3388860536,
+    "actual_delta": 8240505389,
+    "lift_error": 47751
+  },
+  {
+    "p": 111667,
+    "r": 4045,
+    "d": 11919,
+    "e": 76712,
+    "delta_mod_p": 64793,
+    "required_delta": 4272220879,
+    "actual_delta": 9116447006,
+    "lift_error": 43381
+  },
+  {
+    "p": 134039,
+    "r": 2285,
+    "d": 90617,
+    "e": 56068,
+    "delta_mod_p": 99490,
+    "required_delta": 1900504432,
+    "actual_delta": 5994323570,
+    "lift_error": 30542
+  },
+  {
+    "p": 137363,
+    "r": 10620,
+    "d": 27945,
+    "e": 134308,
+    "delta_mod_p": 106363,
+    "required_delta": 13173904878,
+    "actual_delta": 14062231399,
+    "lift_error": 6467
+  },
+  {
+    "p": 137587,
+    "r": 34047,
+    "d": 69480,
+    "e": 73815,
+    "delta_mod_p": 4335,
+    "required_delta": 16402576127,
+    "actual_delta": 12588664487,
+    "lift_error": 109867
+  },
+  {
+    "p": 139747,
+    "r": 20988,
+    "d": 32520,
+    "e": 55752,
+    "delta_mod_p": 23232,
+    "required_delta": 18106343287,
+    "actual_delta": 7832563088,
+    "lift_error": 66230
+  }
+]

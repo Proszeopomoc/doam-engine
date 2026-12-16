@@ -93,3 +93,5 @@ OCO_RESEARCH_SYNTHESIS.md records scope, matched benchmarks, formal status and c
 2026-12-16: OCO_OPERATOR_STRUCTURE.md, five core Lean proofs PASS on extensional root predicate; actual polynomial inversion specialization remains open. No new scan.
 
 2026-12-16: OCO_INVERSE_READOUT.md, inverse W fails 44/44, K passes17/44; Lean integer reflection identities 4/4 PASS. No universal exclusion.
+
+2026-12-16: OCO_INVERSE_LIFT.md, same-residue uniqueness Lean 3/3 PASS; all 44 inverse readouts have distinct residues; generic counterexample rules out Frobenius-only argument. No scan or global exclusion.
