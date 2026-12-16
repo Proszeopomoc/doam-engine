@@ -99,3 +99,5 @@ OCO_RESEARCH_SYNTHESIS.md records scope, matched benchmarks, formal status and c
 2026-12-16: OCO_REFLECTION_NORM.md, two-circle elimination quartic Lean 2/2 PASS; fixed-x canonical reflected lift fails 44/44, not independent or universal. No scan.
 
 2026-12-16: OCO_QUARTIC_REGULAR.md: 44/44 regular, all relaxed quartic lifts exist; Lean 3/3 PASS. No singularity explanation or global exclusion. Next independent cyclic constraint, not more fixed archive transformations.
+
+2026-12-16: OCO_COMMON_PHASE.md, exact cyclic reconstruction and uniqueness Lean 2/2 PASS. Equivalent to existing OCO parametrization, no new exclusion. Need independent cross-prime or index constraint.
