@@ -1,0 +1,46 @@
+{
+  "prefix": [
+    263,
+    3659,
+    5387,
+    15467,
+    19463,
+    33547,
+    34843,
+    37507,
+    38707,
+    40127
+  ],
+  "tests": [
+    {
+      "order": 1,
+      "rank": 1,
+      "augmented_rank": 2,
+      "solutions": "EmptySet"
+    },
+    {
+      "order": 2,
+      "rank": 2,
+      "augmented_rank": 3,
+      "solutions": "EmptySet"
+    },
+    {
+      "order": 3,
+      "rank": 3,
+      "augmented_rank": 4,
+      "solutions": "EmptySet"
+    },
+    {
+      "order": 4,
+      "rank": 4,
+      "augmented_rank": 5,
+      "solutions": "EmptySet"
+    },
+    {
+      "order": 5,
+      "rank": 5,
+      "augmented_rank": 5,
+      "solutions": "{(383741399245080231/211335271587571816, 953565812431252551/422670543175143632, -2393685773072514609/422670543175143632, -961942970470074233/422670543175143632, 3450734496197737497/422670543175143632)}"
+    }
+  ]
+}
