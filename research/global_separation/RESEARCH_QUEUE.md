@@ -1,0 +1,14 @@
+﻿# Research queue and chat handoff — 2026-12-16
+Canonical branch: research/global-separation. PC: D:\DOAM_ENGINE\research\global_separation. Read this file and MASTER_RESEARCH_PROTOCOL.md at the start of every new chat. Preserve assumptions, do not repeat completed scans, no CI, commit and push explicit files only. Update this queue after each completed task with evidence, paths, commit, blockers and next action.
+
+## Ordered queue
+1. DATA: finish existing four-hour hard6 search (PID 396 at creation); inspect witt_long_checkpoint.json, archive results and eligibility/exclusion counts, preserve higher valuations. Do not restart or interrupt. Extend exceptional_primes population and exact p24 data for new cases.
+2. ATLAS: consolidate cross_order_prime_atlas controls for orders 1–10, 100 recurrences, distinguish period nonlift from hard6 contact; add comparable quadratic/orbital controls and negative cases.
+3. SEQUENCES: derived_prime_sequence; full E and carry subsets E1/E2. Existing exact homogeneous rational tests exclude orders 1–4 for ten-point prefix; order 5 interpolation only. Test affine/nonlinear, Hankel, differences, generating functions, Fibonacci-like relations; freeze predictions before new data. Unknown finite/infinite population.
+4. GEOMETRY: exceptional_primes; folded/unfolded XY, intersections, matched pairs, real vs modular angles, compare against matched controls. Test carry branches and shifted triplets: green 263,3659,5387 gaps 3396,1728; orange 34843,38707,40127 gaps 3864,1420; spans 5124,5284; offsets 34580,35048,34740. Similarity descriptive only; no exclusion based on carry.
+5. DENSITY: DENSITY_ZETA_HYPOTHESIS.md; gaps, exposure-normalized density, residue classes, restricted Euler product; no asserted relation to Riemann zeros.
+6. SYNTHESIS: compare all tracks, search invariants, classification and inverse operators; test on unseen data, report negative results and multiple testing.
+7. FORMAL: Lean4 only for established claims; original hard6 global separation remains open between archived bounds. Read BILANS_BADAN_20261215.md and existing certificates before attempting closure.
+
+## Separate chat handoff
+Use one chat per queue ID if desired. Starter: Read research/global_separation/RESEARCH_QUEUE.md and MASTER_RESEARCH_PROTOCOL.md in Proszeopomoc/doam-engine branch research/global-separation, then relevant topic files. Continue task [ID] only, inspect current PC state and latest commits, do not change other tracks, save results and update queue. Shared queue is source of truth; avoid simultaneous edits to same files. No task is marked complete without evidence. Current priority DATA; other tasks queued, not automatically running.
