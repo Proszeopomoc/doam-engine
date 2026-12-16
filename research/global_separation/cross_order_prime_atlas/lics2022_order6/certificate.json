@@ -1,0 +1,37 @@
+{
+  "mod19_state_period_certificate": 180,
+  "zero_residues": [
+    0,
+    20,
+    40,
+    60,
+    80,
+    100,
+    120,
+    140,
+    160
+  ],
+  "unit_roots_mod125": [
+    12,
+    93,
+    96
+  ],
+  "fourth_powers_mod125": [
+    111,
+    76,
+    31
+  ],
+  "unit_coefficients_mod25": [
+    22,
+    15,
+    6
+  ],
+  "angles_deg": [
+    63.43494882292201,
+    47.86958523863339,
+    77.07903361841643
+  ],
+  "exact_valuation_replays": 500,
+  "finite_replay_limit": 10000,
+  "proof": "see README; no Lean yet"
+}
