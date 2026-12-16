@@ -36,3 +36,6 @@ See exceptional_primes/COEFFICIENT_SCALE_SINGLE_CONTACT.md. All182 selected/repl
 
 ## Cross-order drift transfer
 See cross_order_prime_atlas/torsion_drift/README.md. 78 known-zero controls,512 phase checks, orders3..10, plus8 constructed globally zero-free controls via general Lean separator. Total94 checked declarations. New Hard exact G-depth replay61/61 does not give global bound. Prior angular Fermat bridge and scalar/cofactor descent already archived; avoid repetition. Global issue remains 13-adic contact bound or rationality / quantitative separation. No new scan.
+
+## OCO synthesis
+OCO_RESEARCH_SYNTHESIS.md records scope, matched benchmarks, formal status and conditional algebraic-height separator for n. Algebraicity/height not established; no global closure. No new scan.
