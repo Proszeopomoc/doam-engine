@@ -1,0 +1,36 @@
+{
+  "p": 263,
+  "period": 1441,
+  "phase_order": 1441,
+  "cyclotomic_order": 5764,
+  "fixed_field_degree": 1300,
+  "histogram": {
+    "2": 1,
+    "0": 1296,
+    "1": 3
+  },
+  "norm_valuation": 5,
+  "positive": [
+    {
+      "k": 1,
+      "phase": 1031,
+      "valuation": 2
+    },
+    {
+      "k": 1253,
+      "phase": 707,
+      "valuation": 1
+    },
+    {
+      "k": 3841,
+      "phase": 203,
+      "valuation": 1
+    },
+    {
+      "k": 4277,
+      "phase": 127,
+      "valuation": 1
+    }
+  ],
+  "method": "direct original recurrence modulo p^3; mathematical norm identification not Lean formalized"
+}
