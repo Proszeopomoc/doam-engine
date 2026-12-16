@@ -1,0 +1,43 @@
+{
+  "scope": "Sparse j=5*p^e, p>997 only; inherited CRT and torsion-norm premises; no global or Lean claim",
+  "baseline": "0ecf1c3",
+  "crt_modulus_bits": 37752,
+  "inverse_modulus_bits": 664,
+  "forbidden_exponent_prime_divisors": {
+    "3": {
+      "modulus_prime": 3,
+      "modulus_exponent": 2047,
+      "method": "Euler power obstruction"
+    },
+    "2": {
+      "modulus_prime": 5,
+      "modulus_exponent": 4095,
+      "method": "Euler power obstruction"
+    },
+    "5": {
+      "modulus_prime": 5,
+      "modulus_exponent": 4095,
+      "method": "Euler power obstruction"
+    },
+    "13": {
+      "modulus_prime": 13,
+      "modulus_exponent": 4096,
+      "method": "Euler power obstruction"
+    }
+  },
+  "exponent_limit": 65536,
+  "exponents_tested": 16131,
+  "excluded_by_power_obstructions": 49405,
+  "rejected_candidate_range": 6712,
+  "rejected_nondivisors": 9419,
+  "survivors": [],
+  "elapsed_seconds": 4.592,
+  "minimum_e": 65537,
+  "v2_target_plus_one": 4,
+  "full_2adic_exponent_period_power": 4088,
+  "prior_torsion_exponent_upper_power": 1330,
+  "sources": {
+    "ConcreteArchiveNative.lean": "53868a483dfb0319f41e67853e6c0263801429c1d17182a8f737025b3e48a084",
+    "cofactor_sparse_results.json": "7781e3937488c0b33dbf4bc361ca15b829bdb78d5db8734c647667ba5570ae65"
+  }
+}
