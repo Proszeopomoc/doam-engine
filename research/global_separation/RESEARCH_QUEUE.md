@@ -57,3 +57,5 @@ OCO_RESEARCH_SYNTHESIS.md records scope, matched benchmarks, formal status and c
 2026-12-16: PadicInt norm and polynomial divisibility bridges PASS 2/2; 120 declarations. Algebraicity/height or alternative independent separation still open.
 
 2026-12-16: exact analytic PadicInt contact PASS 7/7; 127 declarations. Independent global separation remains open.
+
+2026-12-16: exact leading digit gamma13= n+6*13^n mod13^(n+1) at a zero, PASS 3/3, total 130. Independent separator remains open. See OCO_THREE_ROUTES for literature scope.
