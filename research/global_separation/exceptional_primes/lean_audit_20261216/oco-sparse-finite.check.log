@@ -1,0 +1,16 @@
+OCOSparseFinite.lean:31:6: warning: `if_neg` has been deprecated: Use `ite_eq_right` instead
+OCOSparseFinite.lean:33:29: warning: exponent 38272525864510487788655081260950309410329935801733327822136058989190002861848048793862592256319392263154317107227530633921701753935367770195646260767912323717284188541295913442384799112073398408183808 exceeds the threshold 1000, exponentiation operation was not evaluated, use `set_option exponentiation.threshold <num>` to set a new threshold
+'OCOCheckpoint.residual_pos' does not depend on any axioms
+'OCOCheckpoint.residual_lt' depends on axioms: [residual_lt._native.native_decide.ax_1_1]
+'OCOCheckpoint.period_pos' does not depend on any axioms
+'OCOCheckpoint.inv_lt' does not depend on any axioms
+'OCOCheckpoint.finite_check' depends on axioms: [finite_check._native.native_decide.ax_1_1]
+'OCOCheckpoint.sparse_exclusion' depends on axioms: [propext,
+ Quot.sound,
+ finite_check._native.native_decide.ax_1_1,
+ residual_lt._native.native_decide.ax_1_1]
+'OCOCheckpoint.sparse_lower' depends on axioms: [propext,
+ Quot.sound,
+ finite_check._native.native_decide.ax_1_1,
+ residual_lt._native.native_decide.ax_1_1]
+exit_code=0

@@ -1,0 +1,13 @@
+'OCOCheckpoint.r_mul' depends on axioms: [propext]
+'OCOCheckpoint.r_pow' depends on axioms: [propext]
+'OCOCheckpoint.r_of_factor' depends on axioms: [propext]
+'OCOCheckpoint.r_small' depends on axioms: [propext]
+'OCOCheckpoint.inverse_power' depends on axioms: [propext]
+'OCOCheckpoint.crt_divide' depends on axioms: [propext, Quot.sound]
+'OCOCheckpoint.bound_factor' depends on axioms: [propext]
+'OCOCheckpoint.sparse_candidate' depends on axioms: [propext]
+'OCOCheckpoint.cofactor_bound' does not depend on any axioms
+'OCOCheckpoint.index_exclusion' depends on axioms: [propext, Quot.sound]
+'OCOCheckpoint.unique_exponent' depends on axioms: [propext]
+'OCOCheckpoint.cross_product' depends on axioms: [propext]
+exit_code=0

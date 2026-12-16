@@ -1,0 +1,10 @@
+'OCOCheckpointNumbers.branch_factors' depends on axioms: [branch_factors._native.native_decide.ax_1_1]
+'OCOCheckpointNumbers.pairwise_coprime' depends on axioms: [pairwise_coprime._native.native_decide.ax_1_1]
+'OCOCheckpointNumbers.envelope_product' depends on axioms: [envelope_product._native.native_decide.ax_1_1]
+'OCOCheckpointNumbers.envelope_bits' depends on axioms: [envelope_bits._native.native_decide.ax_1_1]
+'OCOCheckpointNumbers.cap8' depends on axioms: [cap8._native.native_decide.ax_1_1]
+'OCOCheckpointNumbers.cap25_positive' depends on axioms: [cap25_positive._native.native_decide.ax_1_1]
+'OCOCheckpointNumbers.cap8_excludes' depends on axioms: [propext, Quot.sound, cap8._native.native_decide.ax_1_1]
+'OCOCheckpointNumbers.min_et' depends on axioms: [propext, Quot.sound]
+'OCOCheckpointNumbers.projection_bits' depends on axioms: [projection_bits._native.native_decide.ax_1_1]
+exit_code=0

@@ -1,0 +1,19 @@
+'OCOCheckpoint.archive_multiple' depends on axioms: [archive_multiple._native.native_decide.ax_1_1]
+'OCOCheckpoint.archive_residue' depends on axioms: [archive_residue._native.native_decide.ax_1_1]
+'OCOCheckpoint.target_mod4' does not depend on any axioms
+'OCOCheckpoint.modulus_factor' depends on axioms: [modulus_factor._native.native_decide.ax_1_1]
+'OCOCheckpoint.archive_to_power' depends on axioms: [propext,
+ Quot.sound,
+ archive_multiple._native.native_decide.ax_1_1,
+ archive_residue._native.native_decide.ax_1_1]
+'OCOCheckpoint.odd_exponent_from_target' depends on axioms: [propext,
+ Quot.sound,
+ modulus_factor._native.native_decide.ax_1_1]
+'OCOCheckpoint.sparse_lower_from_archive' depends on axioms: [propext,
+ Quot.sound,
+ archive_multiple._native.native_decide.ax_1_1,
+ archive_residue._native.native_decide.ax_1_1,
+ finite_check._native.native_decide.ax_1_1,
+ modulus_factor._native.native_decide.ax_1_1,
+ residual_lt._native.native_decide.ax_1_1]
+exit_code=0

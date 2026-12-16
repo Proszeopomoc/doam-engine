@@ -1,0 +1,7 @@
+OCOPowerArithmetic.lean:25:24: warning: `if_true` has been deprecated: Use `ite_true` instead
+OCOPowerArithmetic.lean:29:24: warning: `if_false` has been deprecated: Use `ite_false` instead
+'OCOCheckpoint.mp_correct' depends on axioms: [propext, Quot.sound]
+'OCOCheckpoint.square_lift' depends on axioms: [propext, Quot.sound]
+'OCOCheckpoint.odd_period' depends on axioms: [propext, Quot.sound]
+'OCOCheckpoint.inverse_witness' depends on axioms: [propext]
+exit_code=0
