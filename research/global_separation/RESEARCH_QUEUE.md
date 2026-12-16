@@ -27,3 +27,6 @@ Final p140123:42 primes/44 phases, see exceptional_primes/final_population_14012
 
 ## Polynomial spectral operator
 All44 recorded phases on42 primes replayed plus12 controls (22694da). PolynomialContactLogic.lean adds6 checked lemmas (total69); remaining ring Frobenius and degree/phase bijection formalization pending. Next use frozen out-of-sample primes and equal-task benchmark, not another uncontrolled scan. Finiteness remains open.
+
+## Polynomial proof and fixed holdout
+See exceptional_primes/POLYNOMIAL_PROOF_HOLDOUT.md. Total84 checked declarations. New inert holdout128 (140143..143287) gives raw degree2 counterexample141539 (both gate-rejected), new green140443 survives archived joint filter. Old checkpoint unchanged; augmented known43 primes45 phases. Next formalize concrete quotient/field/lift/code bridge, seek degree bound stronger than S and eventual constancy. Finiteness open.

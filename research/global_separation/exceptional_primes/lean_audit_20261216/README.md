@@ -6,3 +6,6 @@ Final scan p=140123, elapsed=14447.093 s, checkpoint 2026-12-16 10:56:26 local. 
 
 ## Polynomial contact logic
 PolynomialContactLogic.lean compiled locally (Lean4.34.1 exit0), six declarations: root_criterion, common_root, no_root_of_unit_gcd, divided_defect, frobenius_digit, unit_cancel_square. All standard axioms only, no sorryAx. Generic field gcd root equivalence and scalar divisibility/cancellation are verified; still missing the full cyclic-ring Frobenius coefficient identity, construction of the exact norm-one subgroup and scale-phase bijection, completeness of the spectral root scan in Lean, and proof that H_p has the asserted degree for each actual prime. The 42-prime spectral replay is computational evidence, not full Lean certification of this operator. Total audit now69 checked declarations, excluding duplicates. See ../POLYNOMIAL_SPECTRAL_TEST.md and commit22694da. Original sequence unchanged, no new interval scan or CI.
+
+## Polynomial proof bridge and holdout
+15 new declarations (12 PolynomialContactBridge,3 CyclicReduction), clean exit0, standard axioms only, total84. See ../POLYNOMIAL_PROOF_HOLDOUT.md for mathematical scope, remaining concrete code bridge, degree bound and fixed 128-prime test. No global proof.
