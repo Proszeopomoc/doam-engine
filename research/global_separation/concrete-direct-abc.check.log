@@ -1,0 +1,13 @@
+Lean 4.34.1; direct local replay, output recorded from completed process 21596.
+ConcreteDirectABC.lean:57:31: warning: exponent 5571 exceeds the threshold 2000, exponentiation operation was not evaluated, use `set_option exponentiation.threshold <num>` to set a new threshold
+'DOAMConcreteDirectABC.growth_le' depends on axioms: [propext]
+'DOAMConcreteDirectABC.depth9' does not depend on any axioms
+'DOAMConcreteDirectABC.d9_large' does not depend on any axioms
+'DOAMConcreteDirectABC.K9_value' does not depend on any axioms
+'DOAMConcreteDirectABC.E9_value' does not depend on any axioms
+'DOAMConcreteDirectABC.E9_range' does not depend on any axioms
+'DOAMConcreteDirectABC.gap9' depends on axioms: [propext]
+'DOAMConcreteDirectABC.hard_nonzero_direct' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DOAMConcreteDirectABC.lift_cutoff' depends on axioms: [propext, Classical.choice, Quot.sound]
+exit_code=0
+runtime_seconds=23.60
