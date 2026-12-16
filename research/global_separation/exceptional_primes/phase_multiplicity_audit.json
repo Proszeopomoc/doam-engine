@@ -1,0 +1,842 @@
+{
+  "last_prime": 108011,
+  "rows": [
+    {
+      "p": 263,
+      "raw": 1,
+      "gate": 1,
+      "live": 0,
+      "recorded": 1,
+      "raw_phases": [
+        {
+          "phase": 1031,
+          "e": 2,
+          "gate": true,
+          "j": 23893047670,
+          "modulus": 26213875127
+        }
+      ],
+      "recorded_phases": [
+        {
+          "phase": 1031,
+          "carry": 2
+        }
+      ]
+    },
+    {
+      "p": 3659,
+      "raw": 1,
+      "gate": 1,
+      "live": 1,
+      "recorded": 1,
+      "raw_phases": [
+        {
+          "phase": 271985,
+          "e": 2,
+          "gate": true,
+          "j": 1235958037991210,
+          "modulus": 27327554763254255
+        }
+      ],
+      "recorded_phases": [
+        {
+          "phase": 271985,
+          "carry": 2
+        }
+      ]
+    },
+    {
+      "p": 5387,
+      "raw": 1,
+      "gate": 1,
+      "live": 1,
+      "recorded": 1,
+      "raw_phases": [
+        {
+          "phase": 692490,
+          "e": 2,
+          "gate": true,
+          "j": 84059344995070345,
+          "modulus": 189026903914836671
+        }
+      ],
+      "recorded_phases": [
+        {
+          "phase": 692490,
+          "carry": 2
+        }
+      ]
+    },
+    {
+      "p": 15467,
+      "raw": 1,
+      "gate": 1,
+      "live": 1,
+      "recorded": 1,
+      "raw_phases": [
+        {
+          "phase": 6034705,
+          "e": 2,
+          "gate": true,
+          "j": 8905490024043851607,
+          "modulus": 36882400895389016231
+        }
+      ],
+      "recorded_phases": [
+        {
+          "phase": 6034705,
+          "carry": 2
+        }
+      ]
+    },
+    {
+      "p": 19463,
+      "raw": 1,
+      "gate": 1,
+      "live": 1,
+      "recorded": 1,
+      "raw_phases": [
+        {
+          "phase": 4800303,
+          "e": 2,
+          "gate": true,
+          "j": 46554241038087182995,
+          "modulus": 58184549313086074327
+        }
+      ],
+      "recorded_phases": [
+        {
+          "phase": 4800303,
+          "carry": 2
+        }
+      ]
+    },
+    {
+      "p": 33547,
+      "raw": 1,
+      "gate": 1,
+      "live": 1,
+      "recorded": 1,
+      "raw_phases": [
+        {
+          "phase": 12036382,
+          "e": 2,
+          "gate": true,
+          "j": 290523378255246406603,
+          "modulus": 1770342116395358710591
+        }
+      ],
+      "recorded_phases": [
+        {
+          "phase": 12036382,
+          "carry": 2
+        }
+      ]
+    },
+    {
+      "p": 34843,
+      "raw": 1,
+      "gate": 1,
+      "live": 1,
+      "recorded": 1,
+      "raw_phases": [
+        {
+          "phase": 7860382,
+          "e": 2,
+          "gate": true,
+          "j": 298163210287252691333,
+          "modulus": 2139766887145419246139
+        }
+      ],
+      "recorded_phases": [
+        {
+          "phase": 7860382,
+          "carry": 1
+        }
+      ]
+    },
+    {
+      "p": 37507,
+      "raw": 1,
+      "gate": 1,
+      "live": 1,
+      "recorded": 1,
+      "raw_phases": [
+        {
+          "phase": 27957701,
+          "e": 2,
+          "gate": true,
+          "j": 2994043217296893263756,
+          "modulus": 3092789770951717747561
+        }
+      ],
+      "recorded_phases": [
+        {
+          "phase": 27957701,
+          "carry": 2
+        }
+      ]
+    },
+    {
+      "p": 38707,
+      "raw": 1,
+      "gate": 1,
+      "live": 1,
+      "recorded": 1,
+      "raw_phases": [
+        {
+          "phase": 24109681,
+          "e": 2,
+          "gate": true,
+          "j": 781378317921783386711,
+          "modulus": 3620231312153102130461
+        }
+      ],
+      "recorded_phases": [
+        {
+          "phase": 24109681,
+          "carry": 1
+        }
+      ]
+    },
+    {
+      "p": 40127,
+      "raw": 1,
+      "gate": 1,
+      "live": 1,
+      "recorded": 1,
+      "raw_phases": [
+        {
+          "phase": 12564367,
+          "e": 2,
+          "gate": true,
+          "j": 1962237163396662644175,
+          "modulus": 2167415735866217271688
+        }
+      ],
+      "recorded_phases": [
+        {
+          "phase": 12564367,
+          "carry": 1
+        }
+      ]
+    },
+    {
+      "p": 41047,
+      "raw": 1,
+      "gate": 1,
+      "live": 1,
+      "recorded": 1,
+      "raw_phases": [
+        {
+          "phase": 15313538,
+          "e": 2,
+          "gate": true,
+          "j": 162011427656585361563,
+          "modulus": 2427537062020768773733
+        }
+      ],
+      "recorded_phases": [
+        {
+          "phase": 15313538,
+          "carry": 2
+        }
+      ]
+    },
+    {
+      "p": 43543,
+      "raw": 1,
+      "gate": 1,
+      "live": 1,
+      "recorded": 1,
+      "raw_phases": [
+        {
+          "phase": 12683822,
+          "e": 2,
+          "gate": true,
+          "j": 833141335549746121587,
+          "modulus": 1086999251874333174319
+        }
+      ],
+      "recorded_phases": [
+        {
+          "phase": 12683822,
+          "carry": 2
+        }
+      ]
+    },
+    {
+      "p": 47779,
+      "raw": 1,
+      "gate": 1,
+      "live": 1,
+      "recorded": 1,
+      "raw_phases": [
+        {
+          "phase": 6679745,
+          "e": 2,
+          "gate": true,
+          "j": 419309835269242642530,
+          "modulus": 10374663930461262256865
+        }
+      ],
+      "recorded_phases": [
+        {
+          "phase": 6679745,
+          "carry": 1
+        }
+      ]
+    },
+    {
+      "p": 56087,
+      "raw": 1,
+      "gate": 1,
+      "live": 1,
+      "recorded": 1,
+      "raw_phases": [
+        {
+          "phase": 59013475,
+          "e": 2,
+          "gate": true,
+          "j": 1373633683907782565173,
+          "modulus": 11562981138027175604973
+        }
+      ],
+      "recorded_phases": [
+        {
+          "phase": 59013475,
+          "carry": 2
+        }
+      ]
+    },
+    {
+      "p": 57587,
+      "raw": 1,
+      "gate": 1,
+      "live": 1,
+      "recorded": 1,
+      "raw_phases": [
+        {
+          "phase": 40582350,
+          "e": 2,
+          "gate": true,
+          "j": 7807512285772625078704,
+          "modulus": 26388276783824536059821
+        }
+      ],
+      "recorded_phases": [
+        {
+          "phase": 40582350,
+          "carry": 1
+        }
+      ]
+    },
+    {
+      "p": 58067,
+      "raw": 1,
+      "gate": 1,
+      "live": 1,
+      "recorded": 1,
+      "raw_phases": [
+        {
+          "phase": 103107038,
+          "e": 2,
+          "gate": true,
+          "j": 3363640340871990224882,
+          "modulus": 27506523444391814576181
+        }
+      ],
+      "recorded_phases": [
+        {
+          "phase": 103107038,
+          "carry": 2
+        }
+      ]
+    },
+    {
+      "p": 58963,
+      "raw": 1,
+      "gate": 1,
+      "live": 1,
+      "recorded": 1,
+      "raw_phases": [
+        {
+          "phase": 21418192,
+          "e": 2,
+          "gate": true,
+          "j": 732848443302595787113,
+          "modulus": 29695224870243292787029
+        }
+      ],
+      "recorded_phases": [
+        {
+          "phase": 21418192,
+          "carry": 2
+        }
+      ]
+    },
+    {
+      "p": 59083,
+      "raw": 1,
+      "gate": 1,
+      "live": 1,
+      "recorded": 1,
+      "raw_phases": [
+        {
+          "phase": 133105903,
+          "e": 2,
+          "gate": true,
+          "j": 14574043157496316625546,
+          "modulus": 29998632170248859367119
+        }
+      ],
+      "recorded_phases": [
+        {
+          "phase": 133105903,
+          "carry": 1
+        }
+      ]
+    },
+    {
+      "p": 61843,
+      "raw": 1,
+      "gate": 1,
+      "live": 1,
+      "recorded": 1,
+      "raw_phases": [
+        {
+          "phase": 22075489,
+          "e": 2,
+          "gate": true,
+          "j": 31219476585364999206513,
+          "modulus": 37691333537573471936389
+        }
+      ],
+      "recorded_phases": [
+        {
+          "phase": 22075489,
+          "carry": 2
+        }
+      ]
+    },
+    {
+      "p": 63703,
+      "raw": 1,
+      "gate": 1,
+      "live": 1,
+      "recorded": 1,
+      "raw_phases": [
+        {
+          "phase": 71060300,
+          "e": 2,
+          "gate": true,
+          "j": 13736274120491728648043,
+          "modulus": 21855371291602760378517
+        }
+      ],
+      "recorded_phases": [
+        {
+          "phase": 71060300,
+          "carry": 2
+        }
+      ]
+    },
+    {
+      "p": 64591,
+      "raw": 1,
+      "gate": 1,
+      "live": 1,
+      "recorded": 1,
+      "raw_phases": [
+        {
+          "phase": 12159657,
+          "e": 2,
+          "gate": true,
+          "j": 4565819553963808369409,
+          "modulus": 4684344210322018609862
+        }
+      ],
+      "recorded_phases": [
+        {
+          "phase": 12159657,
+          "carry": 1
+        }
+      ]
+    },
+    {
+      "p": 67307,
+      "raw": 1,
+      "gate": 1,
+      "live": 1,
+      "recorded": 1,
+      "raw_phases": [
+        {
+          "phase": 107859478,
+          "e": 2,
+          "gate": true,
+          "j": 32598715464924894732355,
+          "modulus": 57555910224816240027911
+        }
+      ],
+      "recorded_phases": [
+        {
+          "phase": 107859478,
+          "carry": 2
+        }
+      ]
+    },
+    {
+      "p": 70627,
+      "raw": 1,
+      "gate": 1,
+      "live": 1,
+      "recorded": 1,
+      "raw_phases": [
+        {
+          "phase": 130082128,
+          "e": 2,
+          "gate": true,
+          "j": 56081276232671348865871,
+          "modulus": 73222163100396422010001
+        }
+      ],
+      "recorded_phases": [
+        {
+          "phase": 130082128,
+          "carry": 2
+        }
+      ]
+    },
+    {
+      "p": 71563,
+      "raw": 1,
+      "gate": 1,
+      "live": 1,
+      "recorded": 1,
+      "raw_phases": [
+        {
+          "phase": 74549098,
+          "e": 2,
+          "gate": true,
+          "j": 26127178062893028921326,
+          "modulus": 78204447130524322568479
+        }
+      ],
+      "recorded_phases": [
+        {
+          "phase": 74549098,
+          "carry": 2
+        }
+      ]
+    },
+    {
+      "p": 73091,
+      "raw": 1,
+      "gate": 1,
+      "live": 1,
+      "recorded": 1,
+      "raw_phases": [
+        {
+          "phase": 13686454,
+          "e": 2,
+          "gate": true,
+          "j": 6444429543987679632718,
+          "modulus": 17383542057876092164949
+        }
+      ],
+      "recorded_phases": [
+        {
+          "phase": 13686454,
+          "carry": 2
+        }
+      ]
+    },
+    {
+      "p": 75527,
+      "raw": 1,
+      "gate": 1,
+      "live": 1,
+      "recorded": 1,
+      "raw_phases": [
+        {
+          "phase": 64186669,
+          "e": 2,
+          "gate": true,
+          "j": 6731945173107273828871,
+          "modulus": 51199996928284090217463
+        }
+      ],
+      "recorded_phases": [
+        {
+          "phase": 64186669,
+          "carry": 2
+        }
+      ]
+    },
+    {
+      "p": 76403,
+      "raw": 1,
+      "gate": 1,
+      "live": 1,
+      "recorded": 1,
+      "raw_phases": [
+        {
+          "phase": 178315931,
+          "e": 2,
+          "gate": true,
+          "j": 59026825724196955511598,
+          "modulus": 108477786966640862143309
+        }
+      ],
+      "recorded_phases": [
+        {
+          "phase": 178315931,
+          "carry": 1
+        }
+      ]
+    },
+    {
+      "p": 84247,
+      "raw": 1,
+      "gate": 1,
+      "live": 1,
+      "recorded": 1,
+      "raw_phases": [
+        {
+          "phase": 91743708,
+          "e": 2,
+          "gate": true,
+          "j": 41500465747403331414249,
+          "modulus": 88416025083208073893933
+        }
+      ],
+      "recorded_phases": [
+        {
+          "phase": 91743708,
+          "carry": 1
+        }
+      ]
+    },
+    {
+      "p": 85027,
+      "raw": 1,
+      "gate": 1,
+      "live": 1,
+      "recorded": 1,
+      "raw_phases": [
+        {
+          "phase": 288086867,
+          "e": 2,
+          "gate": true,
+          "j": 44056615289040002691170,
+          "modulus": 185171028631410925660801
+        }
+      ],
+      "recorded_phases": [
+        {
+          "phase": 288086867,
+          "carry": 2
+        }
+      ]
+    },
+    {
+      "p": 87523,
+      "raw": 1,
+      "gate": 1,
+      "live": 1,
+      "recorded": 1,
+      "raw_phases": [
+        {
+          "phase": 310575984,
+          "e": 2,
+          "gate": true,
+          "j": 62777562789479323085561,
+          "modulus": 213993082853494347052049
+        }
+      ],
+      "recorded_phases": [
+        {
+          "phase": 310575984,
+          "carry": 2
+        }
+      ]
+    },
+    {
+      "p": 90803,
+      "raw": 1,
+      "gate": 1,
+      "live": 1,
+      "recorded": 1,
+      "raw_phases": [
+        {
+          "phase": 135638379,
+          "e": 2,
+          "gate": true,
+          "j": 113564008390696311201784,
+          "modulus": 257211122275306693890109
+        }
+      ],
+      "recorded_phases": [
+        {
+          "phase": 135638379,
+          "carry": 1
+        }
+      ]
+    },
+    {
+      "p": 91283,
+      "raw": 1,
+      "gate": 1,
+      "live": 1,
+      "recorded": 1,
+      "raw_phases": [
+        {
+          "phase": 121672500,
+          "e": 2,
+          "gate": true,
+          "j": 55916910535977304277204,
+          "modulus": 264081684473208335427269
+        }
+      ],
+      "recorded_phases": [
+        {
+          "phase": 121672500,
+          "carry": 1
+        }
+      ]
+    },
+    {
+      "p": 91331,
+      "raw": 1,
+      "gate": 1,
+      "live": 1,
+      "recorded": 1,
+      "raw_phases": [
+        {
+          "phase": 220940035,
+          "e": 2,
+          "gate": true,
+          "j": 72119591118100355962975,
+          "modulus": 264776734965048529768665
+        }
+      ],
+      "recorded_phases": [
+        {
+          "phase": 220940035,
+          "carry": 1
+        }
+      ]
+    },
+    {
+      "p": 91691,
+      "raw": 1,
+      "gate": 1,
+      "live": 1,
+      "recorded": 1,
+      "raw_phases": [
+        {
+          "phase": 217850210,
+          "e": 2,
+          "gate": true,
+          "j": 8212686177334306672070,
+          "modulus": 270036396875086751450295
+        }
+      ],
+      "recorded_phases": [
+        {
+          "phase": 217850210,
+          "carry": 1
+        }
+      ]
+    },
+    {
+      "p": 98347,
+      "raw": 1,
+      "gate": 1,
+      "live": 1,
+      "recorded": 1,
+      "raw_phases": [
+        {
+          "phase": 352558144,
+          "e": 2,
+          "gate": true,
+          "j": 131913012823626596118869,
+          "modulus": 383349005938714625051191
+        }
+      ],
+      "recorded_phases": [
+        {
+          "phase": 352558144,
+          "carry": 1
+        }
+      ]
+    },
+    {
+      "p": 101363,
+      "raw": 1,
+      "gate": 1,
+      "live": 1,
+      "recorded": 1,
+      "raw_phases": [
+        {
+          "phase": 136182363,
+          "e": 2,
+          "gate": true,
+          "j": 388012451436194677128509,
+          "modulus": 445847193051258684526829
+        }
+      ],
+      "recorded_phases": [
+        {
+          "phase": 136182363,
+          "carry": 2
+        }
+      ]
+    },
+    {
+      "p": 101603,
+      "raw": 3,
+      "gate": 3,
+      "live": 3,
+      "recorded": 3,
+      "raw_phases": [
+        {
+          "phase": 426833605,
+          "e": 2,
+          "gate": true,
+          "j": 251686540260682558856288,
+          "modulus": 451150471220978115440209
+        },
+        {
+          "phase": 283743085,
+          "e": 2,
+          "gate": true,
+          "j": 435607818036000409281671,
+          "modulus": 451150471220978115440209
+        },
+        {
+          "phase": 342335363,
+          "e": 2,
+          "gate": true,
+          "j": 316070399058704631672410,
+          "modulus": 451150471220978115440209
+        }
+      ],
+      "recorded_phases": [
+        {
+          "phase": 426833605,
+          "carry": 2
+        },
+        {
+          "phase": 283743085,
+          "carry": 1
+        },
+        {
+          "phase": 342335363,
+          "carry": 2
+        }
+      ]
+    }
+  ],
+  "scope": "Selected prime audit, raw and gate stages, not exhaustive raw audit of all primes; p263 predates live ledger."
+}
