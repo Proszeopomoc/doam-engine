@@ -101,3 +101,5 @@ OCO_RESEARCH_SYNTHESIS.md records scope, matched benchmarks, formal status and c
 2026-12-16: OCO_QUARTIC_REGULAR.md: 44/44 regular, all relaxed quartic lifts exist; Lean 3/3 PASS. No singularity explanation or global exclusion. Next independent cyclic constraint, not more fixed archive transformations.
 
 2026-12-16: OCO_COMMON_PHASE.md, exact cyclic reconstruction and uniqueness Lean 2/2 PASS. Equivalent to existing OCO parametrization, no new exclusion. Need independent cross-prime or index constraint.
+
+2026-12-16: JOINT65_INDEX_SPACING.md: two hypothetical zeros m>n imply m-n>=1540*65^n; Lean integer core PASS. Conditional ABC upper + archive lower imply at most one zero; not nonexistence. No scan.
