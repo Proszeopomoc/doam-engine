@@ -15,3 +15,7 @@ No new upper bound, no zero exclusion beyond the existing certificates, no new p
 ## Exact 13-adic zero depth
 
 OCOExactZeroDepth.lean: strict PASS Lean 4.34.1, exit 0, standard axioms only. At a hypothetical zero on n=4+48*j, hard_zero_parameter_mod25 implies 5|j. The archived match_cross_cofactors then gives q13=133 mod325, hence 13 does not divide q13. The existing norm identity gives N=13^n*q13, so v13(N)=n exactly. Audit count 99. This does not exclude that equality and does not prove a global separator. The stronger 40*v<=39*n target and apply? search did not close; apply? emitted sorryAx, not a certificate. No new upper bound.
+
+## Exact contact dichotomy
+
+OCOContactDichotomy.lean: strict PASS exit 0. Two additional declarations (the earlier exact-depth theorem is repeated in this standalone file, not counted again). For every j>=1 and n=4+48*j, v13(N)<=n and v13(N)=n iff hard(n)=0. For every even n=2*k>=52 with hard(n)!=0, v13(N)=v13(n*hard(n)). These establish a sharp ceiling and the nonzero branch, not strict separation. Excluding equality is logically equivalent to the original zero problem on the gate, so no independent separator has been obtained. Audit count 101. No new upper bound or scan.
