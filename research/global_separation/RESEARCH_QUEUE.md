@@ -21,3 +21,6 @@ See exceptional_primes/SPLIT_INERT_EXPOSURE.md. The 7 and 13 December general Sk
 
 ## Lean audit 2026-12-16
 See exceptional_primes/lean_audit_20261216/README.md. 52 checked declarations across three standalone modules, including p^24, CRT conflict and coprimality; generic bridge and all other listed formalizations remain pending. Mathlib import blockage; preserve drafts separately. No global proof.
+
+## Final DATA + FORMAL continuation
+Final p140123:42 primes/44 phases, see exceptional_primes/final_population_140123.json. Scan ended. Lean audit now63 checked declarations including CarryLiftComplete.lift_all, which rules out obligatory local termination under its stated premises. Continue finite-fuel bridge and polynomial GCD formalization; no global zero claim. No new scan.

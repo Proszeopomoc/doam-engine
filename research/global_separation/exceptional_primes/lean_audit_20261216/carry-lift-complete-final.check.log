@@ -1,0 +1,17 @@
+CarryLiftComplete.lean:70:20: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+CarryLiftComplete.lean:70:34: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+'DOAMCarryLift.gp_bridge' depends on axioms: [propext]
+'DOAMCarryLift.F_bridge' depends on axioms: [propext]
+'DOAMCarryLift.component_dvd' depends on axioms: [propext]
+'DOAMCarryLift.pow_shift' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DOAMCarryLift.shift' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DOAMLiftDigit.digit_exists' depends on axioms: [propext, Classical.choice, Quot.sound]
+CarryLiftComplete.lean:124:20: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+'DOAMCarryLift.lift_exists' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DOAMCarryLift.lift_all' depends on axioms: [propext, Classical.choice, Quot.sound]
