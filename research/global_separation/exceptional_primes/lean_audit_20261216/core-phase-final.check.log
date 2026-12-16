@@ -1,0 +1,45 @@
+'DOAMCorePhase.complement' depends on axioms: [propext, Quot.sound]
+'DOAMCorePhase.reverse' depends on axioms: [propext, Quot.sound]
+'DOAMCorePhase.no_center' depends on axioms: [propext, Quot.sound]
+'DOAMCorePhase.conflict37' depends on axioms: [propext, Quot.sound]
+'DOAMCorePhase.phase_1_263' does not depend on any axioms
+'DOAMCorePhase.phase_2_3659' does not depend on any axioms
+'DOAMCorePhase.phase_3_5387' does not depend on any axioms
+'DOAMCorePhase.phase_4_15467' does not depend on any axioms
+'DOAMCorePhase.phase_5_19463' does not depend on any axioms
+'DOAMCorePhase.phase_6_33547' does not depend on any axioms
+'DOAMCorePhase.phase_7_34843' does not depend on any axioms
+'DOAMCorePhase.phase_8_37507' does not depend on any axioms
+'DOAMCorePhase.phase_9_38707' does not depend on any axioms
+'DOAMCorePhase.phase_10_40127' does not depend on any axioms
+'DOAMCorePhase.phase_11_41047' does not depend on any axioms
+'DOAMCorePhase.phase_12_43543' does not depend on any axioms
+'DOAMCorePhase.phase_13_47779' does not depend on any axioms
+'DOAMCorePhase.phase_14_56087' does not depend on any axioms
+'DOAMCorePhase.phase_15_57587' does not depend on any axioms
+'DOAMCorePhase.phase_16_58067' does not depend on any axioms
+'DOAMCorePhase.phase_17_58963' does not depend on any axioms
+'DOAMCorePhase.phase_18_59083' does not depend on any axioms
+'DOAMCorePhase.phase_19_61843' does not depend on any axioms
+'DOAMCorePhase.phase_20_63703' does not depend on any axioms
+'DOAMCorePhase.phase_21_64591' does not depend on any axioms
+'DOAMCorePhase.phase_22_67307' does not depend on any axioms
+'DOAMCorePhase.phase_23_70627' does not depend on any axioms
+'DOAMCorePhase.phase_24_71563' does not depend on any axioms
+'DOAMCorePhase.phase_25_73091' does not depend on any axioms
+'DOAMCorePhase.phase_26_75527' does not depend on any axioms
+'DOAMCorePhase.phase_27_76403' does not depend on any axioms
+'DOAMCorePhase.phase_28_84247' does not depend on any axioms
+'DOAMCorePhase.phase_29_85027' does not depend on any axioms
+'DOAMCorePhase.phase_30_87523' does not depend on any axioms
+'DOAMCorePhase.phase_31_90803' does not depend on any axioms
+'DOAMCorePhase.phase_32_91283' does not depend on any axioms
+'DOAMCorePhase.phase_33_91331' does not depend on any axioms
+'DOAMCorePhase.phase_34_91691' does not depend on any axioms
+'DOAMCorePhase.phase_35_98347' does not depend on any axioms
+'DOAMCorePhase.phase_36_101363' does not depend on any axioms
+'DOAMCorePhase.phase_37_101603' does not depend on any axioms
+'DOAMCorePhase.phase_38_101603' does not depend on any axioms
+'DOAMCorePhase.phase_39_101603' does not depend on any axioms
+'DOAMCorePhase.phase_40_111667' does not depend on any axioms
+'DOAMCorePhase.phase_41_134039' does not depend on any axioms

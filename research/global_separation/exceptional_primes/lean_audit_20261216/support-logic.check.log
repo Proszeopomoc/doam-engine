@@ -1,0 +1,3 @@
+'DOAMSupportLogic.index_coprime' depends on axioms: [propext, Quot.sound]
+'DOAMSupportLogic.phase37_full' depends on axioms: [propext, Quot.sound]
+'DOAMSupportLogic.distinct_factors' depends on axioms: [propext, Quot.sound]

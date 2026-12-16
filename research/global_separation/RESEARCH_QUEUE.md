@@ -18,3 +18,6 @@ See GEOORBITAL_NOVELTY_HYPOTHESIS.md for attribution, novelty hypothesis, falsif
 
 ## Exceptional-prime priority (2026-12-16)
 See exceptional_primes/SPLIT_INERT_EXPOSURE.md. The 7 and 13 December general Skolem drafts are last-resort routes only. Continue exact exceptional-phase structure, exposure-matched controls and deterministic valuation bound; do not assume periodicity or universal inert-only classification. Original scan unchanged.
+
+## Lean audit 2026-12-16
+See exceptional_primes/lean_audit_20261216/README.md. 52 checked declarations across three standalone modules, including p^24, CRT conflict and coprimality; generic bridge and all other listed formalizations remain pending. Mathlib import blockage; preserve drafts separately. No global proof.
