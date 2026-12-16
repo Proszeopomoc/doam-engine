@@ -1,0 +1,310 @@
+[
+  {
+    "p": 263,
+    "r": 8,
+    "derivative": 250,
+    "jacobian": 70,
+    "shift": 16
+  },
+  {
+    "p": 3659,
+    "r": 230,
+    "derivative": 1096,
+    "jacobian": 627,
+    "shift": 241
+  },
+  {
+    "p": 5387,
+    "r": 132,
+    "derivative": 2665,
+    "jacobian": 5139,
+    "shift": 3634
+  },
+  {
+    "p": 15467,
+    "r": 896,
+    "derivative": 3802,
+    "jacobian": 2287,
+    "shift": 1052
+  },
+  {
+    "p": 19463,
+    "r": 805,
+    "derivative": 15452,
+    "jacobian": 6121,
+    "shift": 2194
+  },
+  {
+    "p": 33547,
+    "r": 1037,
+    "derivative": 14132,
+    "jacobian": 9083,
+    "shift": 31981
+  },
+  {
+    "p": 34843,
+    "r": 3060,
+    "derivative": 9075,
+    "jacobian": 2152,
+    "shift": 17262
+  },
+  {
+    "p": 37507,
+    "r": 4864,
+    "derivative": 31790,
+    "jacobian": 34638,
+    "shift": 8863
+  },
+  {
+    "p": 38707,
+    "r": 4274,
+    "derivative": 3113,
+    "jacobian": 31278,
+    "shift": 29145
+  },
+  {
+    "p": 40127,
+    "r": 959,
+    "derivative": 32716,
+    "jacobian": 23772,
+    "shift": 16260
+  },
+  {
+    "p": 41047,
+    "r": 2634,
+    "derivative": 1405,
+    "jacobian": 36388,
+    "shift": 24830
+  },
+  {
+    "p": 43543,
+    "r": 1632,
+    "derivative": 11690,
+    "jacobian": 39275,
+    "shift": 7615
+  },
+  {
+    "p": 47779,
+    "r": 2490,
+    "derivative": 46288,
+    "jacobian": 29918,
+    "shift": 3746
+  },
+  {
+    "p": 56087,
+    "r": 1888,
+    "derivative": 6130,
+    "jacobian": 7240,
+    "shift": 21917
+  },
+  {
+    "p": 57587,
+    "r": 2006,
+    "derivative": 51696,
+    "jacobian": 51245,
+    "shift": 15583
+  },
+  {
+    "p": 58067,
+    "r": 2465,
+    "derivative": 49711,
+    "jacobian": 40107,
+    "shift": 34807
+  },
+  {
+    "p": 58963,
+    "r": 14260,
+    "derivative": 31113,
+    "jacobian": 7977,
+    "shift": 26354
+  },
+  {
+    "p": 59083,
+    "r": 4422,
+    "derivative": 3995,
+    "jacobian": 47820,
+    "shift": 26228
+  },
+  {
+    "p": 61843,
+    "r": 12642,
+    "derivative": 23692,
+    "jacobian": 57230,
+    "shift": 15541
+  },
+  {
+    "p": 63703,
+    "r": 6451,
+    "derivative": 18493,
+    "jacobian": 62753,
+    "shift": 43611
+  },
+  {
+    "p": 64591,
+    "r": 213,
+    "derivative": 7050,
+    "jacobian": 44680,
+    "shift": 46077
+  },
+  {
+    "p": 67307,
+    "r": 4017,
+    "derivative": 45297,
+    "jacobian": 14021,
+    "shift": 14685
+  },
+  {
+    "p": 70627,
+    "r": 3009,
+    "derivative": 68964,
+    "jacobian": 9188,
+    "shift": 22089
+  },
+  {
+    "p": 71563,
+    "r": 15192,
+    "derivative": 3784,
+    "jacobian": 27265,
+    "shift": 68062
+  },
+  {
+    "p": 73091,
+    "r": 6068,
+    "derivative": 568,
+    "jacobian": 36142,
+    "shift": 16852
+  },
+  {
+    "p": 75527,
+    "r": 457,
+    "derivative": 50527,
+    "jacobian": 68323,
+    "shift": 63992
+  },
+  {
+    "p": 76403,
+    "r": 1729,
+    "derivative": 10961,
+    "jacobian": 11919,
+    "shift": 61647
+  },
+  {
+    "p": 84247,
+    "r": 8167,
+    "derivative": 57956,
+    "jacobian": 72558,
+    "shift": 29069
+  },
+  {
+    "p": 85027,
+    "r": 12003,
+    "derivative": 58665,
+    "jacobian": 35181,
+    "shift": 32545
+  },
+  {
+    "p": 87523,
+    "r": 18951,
+    "derivative": 1763,
+    "jacobian": 51354,
+    "shift": 27001
+  },
+  {
+    "p": 90803,
+    "r": 7471,
+    "derivative": 23094,
+    "jacobian": 81890,
+    "shift": 23070
+  },
+  {
+    "p": 91283,
+    "r": 6142,
+    "derivative": 35395,
+    "jacobian": 27962,
+    "shift": 27488
+  },
+  {
+    "p": 91331,
+    "r": 316,
+    "derivative": 22149,
+    "jacobian": 90350,
+    "shift": 3708
+  },
+  {
+    "p": 91691,
+    "r": 5300,
+    "derivative": 60395,
+    "jacobian": 41239,
+    "shift": 63767
+  },
+  {
+    "p": 98347,
+    "r": 5151,
+    "derivative": 5601,
+    "jacobian": 38416,
+    "shift": 88387
+  },
+  {
+    "p": 101363,
+    "r": 8276,
+    "derivative": 45111,
+    "jacobian": 91326,
+    "shift": 79854
+  },
+  {
+    "p": 101603,
+    "r": 3668,
+    "derivative": 42547,
+    "jacobian": 81496,
+    "shift": 25368
+  },
+  {
+    "p": 101603,
+    "r": 5448,
+    "derivative": 63214,
+    "jacobian": 33038,
+    "shift": 72575
+  },
+  {
+    "p": 101603,
+    "r": 6086,
+    "derivative": 74707,
+    "jacobian": 56642,
+    "shift": 64826
+  },
+  {
+    "p": 111667,
+    "r": 4045,
+    "derivative": 110121,
+    "jacobian": 47230,
+    "shift": 53378
+  },
+  {
+    "p": 134039,
+    "r": 2285,
+    "derivative": 34544,
+    "jacobian": 116221,
+    "shift": 109133
+  },
+  {
+    "p": 137363,
+    "r": 10620,
+    "derivative": 125801,
+    "jacobian": 132422,
+    "shift": 115556
+  },
+  {
+    "p": 137587,
+    "r": 34047,
+    "derivative": 33833,
+    "jacobian": 23482,
+    "shift": 103613
+  },
+  {
+    "p": 139747,
+    "r": 20988,
+    "derivative": 98899,
+    "jacobian": 84985,
+    "shift": 53756
+  }
+]

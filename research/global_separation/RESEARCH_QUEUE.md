@@ -97,3 +97,5 @@ OCO_RESEARCH_SYNTHESIS.md records scope, matched benchmarks, formal status and c
 2026-12-16: OCO_INVERSE_LIFT.md, same-residue uniqueness Lean 3/3 PASS; all 44 inverse readouts have distinct residues; generic counterexample rules out Frobenius-only argument. No scan or global exclusion.
 
 2026-12-16: OCO_REFLECTION_NORM.md, two-circle elimination quartic Lean 2/2 PASS; fixed-x canonical reflected lift fails 44/44, not independent or universal. No scan.
+
+2026-12-16: OCO_QUARTIC_REGULAR.md: 44/44 regular, all relaxed quartic lifts exist; Lean 3/3 PASS. No singularity explanation or global exclusion. Next independent cyclic constraint, not more fixed archive transformations.
