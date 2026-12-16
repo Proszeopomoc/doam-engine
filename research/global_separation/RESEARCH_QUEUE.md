@@ -30,3 +30,6 @@ All44 recorded phases on42 primes replayed plus12 controls (22694da). Polynomial
 
 ## Polynomial proof and fixed holdout
 See exceptional_primes/POLYNOMIAL_PROOF_HOLDOUT.md. Total84 checked declarations. New inert holdout128 (140143..143287) gives raw degree2 counterexample141539 (both gate-rejected), new green140443 survives archived joint filter. Old checkpoint unchanged; augmented known43 primes45 phases. Next formalize concrete quotient/field/lift/code bridge, seek degree bound stronger than S and eventual constancy. Finiteness open.
+
+## Coefficient signature and single-contact operator
+See exceptional_primes/COEFFICIENT_SCALE_SINGLE_CONTACT.md. All182 selected/replay cases agree with D^G=-1 mod p^2; G=ord(R), gcd(S,G)=1, w=0. Matched coefficient controls show dependence on readout, not characteristic polynomial. Total88 Lean declarations. Need stronger degree bound and eventual constancy, still open. No new scan.

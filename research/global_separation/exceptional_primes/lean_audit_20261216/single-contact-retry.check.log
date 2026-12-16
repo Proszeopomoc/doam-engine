@@ -1,0 +1,13 @@
+SingleContact.lean:32:55: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+SingleContact.lean:45:21: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+SingleContact.lean:78:25: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+'DOAMSingleContact.coprime_orders' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DOAMSingleContact.first_order' depends on axioms: [propext, Quot.sound]
+'DOAMSingleContact.unit_lift' depends on axioms: [propext, Quot.sound]
+'DOAMSingleContact.combined_contact' depends on axioms: [propext, Quot.sound]

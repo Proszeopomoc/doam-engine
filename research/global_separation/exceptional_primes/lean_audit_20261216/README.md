@@ -9,3 +9,6 @@ PolynomialContactLogic.lean compiled locally (Lean4.34.1 exit0), six declaration
 
 ## Polynomial proof bridge and holdout
 15 new declarations (12 PolynomialContactBridge,3 CyclicReduction), clean exit0, standard axioms only, total84. See ../POLYNOMIAL_PROOF_HOLDOUT.md for mathematical scope, remaining concrete code bridge, degree bound and fixed 128-prime test. No global proof.
+
+## Single contact simplification
+SingleContact.lean:4 checked declarations, exit0, standard axioms, total88. Combined congruence mathematically replaces W and K on inert torsion angles; concrete full code bridge pending. See ../COEFFICIENT_SCALE_SINGLE_CONTACT.md. No global proof.

@@ -1,0 +1,8199 @@
+{
+  "rows": [
+    {
+      "p": 263,
+      "S": 11,
+      "G": 131,
+      "scale_index": 2,
+      "angular_orders": [
+        11,
+        11
+      ],
+      "counts": {
+        "new": {
+          "W": 1,
+          "K": 4,
+          "H": 1,
+          "legendre": 4,
+          "W_nonresidue": 1,
+          "phases": [
+            8
+          ]
+        },
+        "former_same_phase": {
+          "W": 0,
+          "K": 8,
+          "H": 0,
+          "legendre": 8,
+          "W_nonresidue": 0,
+          "phases": []
+        },
+        "new_real_only": {
+          "W": 0,
+          "K": 4,
+          "H": 0,
+          "legendre": 4,
+          "W_nonresidue": 0,
+          "phases": []
+        },
+        "new_imaginary_sign": {
+          "W": 0,
+          "K": 4,
+          "H": 0,
+          "legendre": 4,
+          "W_nonresidue": 0,
+          "phases": []
+        }
+      }
+    },
+    {
+      "p": 3659,
+      "S": 305,
+      "G": 1829,
+      "scale_index": 2,
+      "angular_orders": [
+        305,
+        61
+      ],
+      "counts": {
+        "new": {
+          "W": 1,
+          "K": 156,
+          "H": 1,
+          "legendre": 156,
+          "W_nonresidue": 1,
+          "phases": [
+            230
+          ]
+        },
+        "former_same_phase": {
+          "W": 1,
+          "K": 161,
+          "H": 1,
+          "legendre": 161,
+          "W_nonresidue": 1,
+          "phases": [
+            275
+          ]
+        },
+        "new_real_only": {
+          "W": 0,
+          "K": 159,
+          "H": 0,
+          "legendre": 159,
+          "W_nonresidue": 0,
+          "phases": []
+        },
+        "new_imaginary_sign": {
+          "W": 0,
+          "K": 127,
+          "H": 0,
+          "legendre": 127,
+          "W_nonresidue": 0,
+          "phases": []
+        }
+      }
+    },
+    {
+      "p": 5387,
+      "S": 449,
+      "G": 2693,
+      "scale_index": 2,
+      "angular_orders": [
+        449,
+        449
+      ],
+      "counts": {
+        "new": {
+          "W": 1,
+          "K": 234,
+          "H": 1,
+          "legendre": 234,
+          "W_nonresidue": 1,
+          "phases": [
+            132
+          ]
+        },
+        "former_same_phase": {
+          "W": 0,
+          "K": 229,
+          "H": 0,
+          "legendre": 229,
+          "W_nonresidue": 0,
+          "phases": []
+        },
+        "new_real_only": {
+          "W": 0,
+          "K": 221,
+          "H": 0,
+          "legendre": 221,
+          "W_nonresidue": 0,
+          "phases": []
+        },
+        "new_imaginary_sign": {
+          "W": 0,
+          "K": 202,
+          "H": 0,
+          "legendre": 202,
+          "W_nonresidue": 0,
+          "phases": []
+        }
+      }
+    },
+    {
+      "p": 15467,
+      "S": 1289,
+      "G": 7733,
+      "scale_index": 2,
+      "angular_orders": [
+        1289,
+        1289
+      ],
+      "counts": {
+        "new": {
+          "W": 1,
+          "K": 602,
+          "H": 1,
+          "legendre": 602,
+          "W_nonresidue": 1,
+          "phases": [
+            896
+          ]
+        },
+        "former_same_phase": {
+          "W": 0,
+          "K": 623,
+          "H": 0,
+          "legendre": 623,
+          "W_nonresidue": 0,
+          "phases": []
+        },
+        "new_real_only": {
+          "W": 0,
+          "K": 654,
+          "H": 0,
+          "legendre": 654,
+          "W_nonresidue": 0,
+          "phases": []
+        },
+        "new_imaginary_sign": {
+          "W": 0,
+          "K": 602,
+          "H": 0,
+          "legendre": 602,
+          "W_nonresidue": 0,
+          "phases": []
+        }
+      }
+    },
+    {
+      "p": 19463,
+      "S": 811,
+      "G": 9731,
+      "scale_index": 2,
+      "angular_orders": [
+        811,
+        811
+      ],
+      "counts": {
+        "new": {
+          "W": 1,
+          "K": 391,
+          "H": 1,
+          "legendre": 391,
+          "W_nonresidue": 1,
+          "phases": [
+            805
+          ]
+        },
+        "former_same_phase": {
+          "W": 0,
+          "K": 424,
+          "H": 0,
+          "legendre": 424,
+          "W_nonresidue": 0,
+          "phases": []
+        },
+        "new_real_only": {
+          "W": 0,
+          "K": 387,
+          "H": 0,
+          "legendre": 387,
+          "W_nonresidue": 0,
+          "phases": []
+        },
+        "new_imaginary_sign": {
+          "W": 0,
+          "K": 399,
+          "H": 0,
+          "legendre": 399,
+          "W_nonresidue": 0,
+          "phases": []
+        }
+      }
+    },
+    {
+      "p": 33547,
+      "S": 8387,
+      "G": 5591,
+      "scale_index": 6,
+      "angular_orders": [
+        8387,
+        8387
+      ],
+      "counts": {
+        "new": {
+          "W": 1,
+          "K": 1401,
+          "H": 1,
+          "legendre": 4177,
+          "W_nonresidue": 1,
+          "phases": [
+            1037
+          ]
+        },
+        "former_same_phase": {
+          "W": 0,
+          "K": 1407,
+          "H": 0,
+          "legendre": 4171,
+          "W_nonresidue": 0,
+          "phases": []
+        },
+        "new_real_only": {
+          "W": 1,
+          "K": 1410,
+          "H": 1,
+          "legendre": 4172,
+          "W_nonresidue": 1,
+          "phases": [
+            4837
+          ]
+        },
+        "new_imaginary_sign": {
+          "W": 1,
+          "K": 1401,
+          "H": 0,
+          "legendre": 4177,
+          "W_nonresidue": 0,
+          "phases": []
+        }
+      }
+    },
+    {
+      "p": 34843,
+      "S": 8711,
+      "G": 5807,
+      "scale_index": 6,
+      "angular_orders": [
+        8711,
+        8711
+      ],
+      "counts": {
+        "new": {
+          "W": 1,
+          "K": 1446,
+          "H": 1,
+          "legendre": 4399,
+          "W_nonresidue": 1,
+          "phases": [
+            3060
+          ]
+        },
+        "former_same_phase": {
+          "W": 0,
+          "K": 1416,
+          "H": 0,
+          "legendre": 4332,
+          "W_nonresidue": 0,
+          "phases": []
+        },
+        "new_real_only": {
+          "W": 0,
+          "K": 1508,
+          "H": 0,
+          "legendre": 4358,
+          "W_nonresidue": 0,
+          "phases": []
+        },
+        "new_imaginary_sign": {
+          "W": 0,
+          "K": 1446,
+          "H": 0,
+          "legendre": 4399,
+          "W_nonresidue": 0,
+          "phases": []
+        }
+      }
+    },
+    {
+      "p": 37507,
+      "S": 9377,
+      "G": 6251,
+      "scale_index": 6,
+      "angular_orders": [
+        9377,
+        9377
+      ],
+      "counts": {
+        "new": {
+          "W": 1,
+          "K": 1492,
+          "H": 1,
+          "legendre": 4630,
+          "W_nonresidue": 1,
+          "phases": [
+            4864
+          ]
+        },
+        "former_same_phase": {
+          "W": 0,
+          "K": 1528,
+          "H": 0,
+          "legendre": 4591,
+          "W_nonresidue": 0,
+          "phases": []
+        },
+        "new_real_only": {
+          "W": 0,
+          "K": 1646,
+          "H": 0,
+          "legendre": 4683,
+          "W_nonresidue": 0,
+          "phases": []
+        },
+        "new_imaginary_sign": {
+          "W": 0,
+          "K": 1492,
+          "H": 0,
+          "legendre": 4630,
+          "W_nonresidue": 0,
+          "phases": []
+        }
+      }
+    },
+    {
+      "p": 38707,
+      "S": 9677,
+      "G": 6451,
+      "scale_index": 6,
+      "angular_orders": [
+        9677,
+        9677
+      ],
+      "counts": {
+        "new": {
+          "W": 1,
+          "K": 1617,
+          "H": 1,
+          "legendre": 4786,
+          "W_nonresidue": 1,
+          "phases": [
+            4274
+          ]
+        },
+        "former_same_phase": {
+          "W": 0,
+          "K": 1624,
+          "H": 0,
+          "legendre": 4833,
+          "W_nonresidue": 0,
+          "phases": []
+        },
+        "new_real_only": {
+          "W": 0,
+          "K": 1704,
+          "H": 0,
+          "legendre": 4853,
+          "W_nonresidue": 0,
+          "phases": []
+        },
+        "new_imaginary_sign": {
+          "W": 0,
+          "K": 1617,
+          "H": 0,
+          "legendre": 4786,
+          "W_nonresidue": 0,
+          "phases": []
+        }
+      }
+    },
+    {
+      "p": 40127,
+      "S": 1672,
+      "G": 20063,
+      "scale_index": 2,
+      "angular_orders": [
+        1672,
+        1672
+      ],
+      "counts": {
+        "new": {
+          "W": 2,
+          "K": 836,
+          "H": 1,
+          "legendre": 836,
+          "W_nonresidue": 1,
+          "phases": [
+            959
+          ]
+        },
+        "former_same_phase": {
+          "W": 0,
+          "K": 836,
+          "H": 0,
+          "legendre": 836,
+          "W_nonresidue": 0,
+          "phases": []
+        },
+        "new_real_only": {
+          "W": 0,
+          "K": 836,
+          "H": 0,
+          "legendre": 836,
+          "W_nonresidue": 0,
+          "phases": []
+        },
+        "new_imaginary_sign": {
+          "W": 0,
+          "K": 836,
+          "H": 0,
+          "legendre": 836,
+          "W_nonresidue": 0,
+          "phases": []
+        }
+      }
+    },
+    {
+      "p": 41047,
+      "S": 5131,
+      "G": 6841,
+      "scale_index": 6,
+      "angular_orders": [
+        5131,
+        5131
+      ],
+      "counts": {
+        "new": {
+          "W": 1,
+          "K": 887,
+          "H": 1,
+          "legendre": 2563,
+          "W_nonresidue": 1,
+          "phases": [
+            2634
+          ]
+        },
+        "former_same_phase": {
+          "W": 0,
+          "K": 856,
+          "H": 0,
+          "legendre": 2562,
+          "W_nonresidue": 0,
+          "phases": []
+        },
+        "new_real_only": {
+          "W": 0,
+          "K": 900,
+          "H": 0,
+          "legendre": 2570,
+          "W_nonresidue": 0,
+          "phases": []
+        },
+        "new_imaginary_sign": {
+          "W": 0,
+          "K": 887,
+          "H": 0,
+          "legendre": 2563,
+          "W_nonresidue": 0,
+          "phases": []
+        }
+      }
+    },
+    {
+      "p": 43543,
+      "S": 5443,
+      "G": 2419,
+      "scale_index": 18,
+      "angular_orders": [
+        5443,
+        5443
+      ],
+      "counts": {
+        "new": {
+          "W": 1,
+          "K": 306,
+          "H": 1,
+          "legendre": 2748,
+          "W_nonresidue": 1,
+          "phases": [
+            1632
+          ]
+        },
+        "former_same_phase": {
+          "W": 0,
+          "K": 300,
+          "H": 0,
+          "legendre": 2759,
+          "W_nonresidue": 0,
+          "phases": []
+        },
+        "new_real_only": {
+          "W": 0,
+          "K": 298,
+          "H": 0,
+          "legendre": 2711,
+          "W_nonresidue": 0,
+          "phases": []
+        },
+        "new_imaginary_sign": {
+          "W": 0,
+          "K": 306,
+          "H": 0,
+          "legendre": 2748,
+          "W_nonresidue": 0,
+          "phases": []
+        }
+      }
+    },
+    {
+      "p": 47779,
+      "S": 11945,
+      "G": 7963,
+      "scale_index": 6,
+      "angular_orders": [
+        11945,
+        11945
+      ],
+      "counts": {
+        "new": {
+          "W": 1,
+          "K": 2041,
+          "H": 1,
+          "legendre": 6015,
+          "W_nonresidue": 1,
+          "phases": [
+            2490
+          ]
+        },
+        "former_same_phase": {
+          "W": 0,
+          "K": 1938,
+          "H": 0,
+          "legendre": 5931,
+          "W_nonresidue": 0,
+          "phases": []
+        },
+        "new_real_only": {
+          "W": 2,
+          "K": 2046,
+          "H": 0,
+          "legendre": 6050,
+          "W_nonresidue": 0,
+          "phases": []
+        },
+        "new_imaginary_sign": {
+          "W": 0,
+          "K": 2041,
+          "H": 0,
+          "legendre": 6015,
+          "W_nonresidue": 0,
+          "phases": []
+        }
+      }
+    },
+    {
+      "p": 56087,
+      "S": 2337,
+      "G": 28043,
+      "scale_index": 2,
+      "angular_orders": [
+        779,
+        2337
+      ],
+      "counts": {
+        "new": {
+          "W": 1,
+          "K": 1164,
+          "H": 1,
+          "legendre": 1164,
+          "W_nonresidue": 1,
+          "phases": [
+            1888
+          ]
+        },
+        "former_same_phase": {
+          "W": 0,
+          "K": 1174,
+          "H": 0,
+          "legendre": 1174,
+          "W_nonresidue": 0,
+          "phases": []
+        },
+        "new_real_only": {
+          "W": 0,
+          "K": 1153,
+          "H": 0,
+          "legendre": 1153,
+          "W_nonresidue": 0,
+          "phases": []
+        },
+        "new_imaginary_sign": {
+          "W": 0,
+          "K": 1133,
+          "H": 0,
+          "legendre": 1133,
+          "W_nonresidue": 0,
+          "phases": []
+        }
+      }
+    },
+    {
+      "p": 57587,
+      "S": 4799,
+      "G": 28793,
+      "scale_index": 2,
+      "angular_orders": [
+        4799,
+        4799
+      ],
+      "counts": {
+        "new": {
+          "W": 1,
+          "K": 2447,
+          "H": 1,
+          "legendre": 2447,
+          "W_nonresidue": 1,
+          "phases": [
+            2006
+          ]
+        },
+        "former_same_phase": {
+          "W": 0,
+          "K": 2420,
+          "H": 0,
+          "legendre": 2420,
+          "W_nonresidue": 0,
+          "phases": []
+        },
+        "new_real_only": {
+          "W": 0,
+          "K": 2450,
+          "H": 0,
+          "legendre": 2450,
+          "W_nonresidue": 0,
+          "phases": []
+        },
+        "new_imaginary_sign": {
+          "W": 0,
+          "K": 2403,
+          "H": 0,
+          "legendre": 2403,
+          "W_nonresidue": 0,
+          "phases": []
+        }
+      }
+    },
+    {
+      "p": 58067,
+      "S": 4839,
+      "G": 29033,
+      "scale_index": 2,
+      "angular_orders": [
+        4839,
+        1613
+      ],
+      "counts": {
+        "new": {
+          "W": 1,
+          "K": 2378,
+          "H": 1,
+          "legendre": 2378,
+          "W_nonresidue": 1,
+          "phases": [
+            2465
+          ]
+        },
+        "former_same_phase": {
+          "W": 0,
+          "K": 2408,
+          "H": 0,
+          "legendre": 2408,
+          "W_nonresidue": 0,
+          "phases": []
+        },
+        "new_real_only": {
+          "W": 0,
+          "K": 2382,
+          "H": 0,
+          "legendre": 2382,
+          "W_nonresidue": 0,
+          "phases": []
+        },
+        "new_imaginary_sign": {
+          "W": 0,
+          "K": 2406,
+          "H": 0,
+          "legendre": 2406,
+          "W_nonresidue": 0,
+          "phases": []
+        }
+      }
+    },
+    {
+      "p": 58963,
+      "S": 14741,
+      "G": 9827,
+      "scale_index": 6,
+      "angular_orders": [
+        14741,
+        14741
+      ],
+      "counts": {
+        "new": {
+          "W": 1,
+          "K": 2403,
+          "H": 1,
+          "legendre": 7384,
+          "W_nonresidue": 1,
+          "phases": [
+            14260
+          ]
+        },
+        "former_same_phase": {
+          "W": 0,
+          "K": 2466,
+          "H": 0,
+          "legendre": 7371,
+          "W_nonresidue": 0,
+          "phases": []
+        },
+        "new_real_only": {
+          "W": 0,
+          "K": 2428,
+          "H": 0,
+          "legendre": 7269,
+          "W_nonresidue": 0,
+          "phases": []
+        },
+        "new_imaginary_sign": {
+          "W": 0,
+          "K": 2403,
+          "H": 0,
+          "legendre": 7384,
+          "W_nonresidue": 0,
+          "phases": []
+        }
+      }
+    },
+    {
+      "p": 59083,
+      "S": 14771,
+      "G": 9847,
+      "scale_index": 6,
+      "angular_orders": [
+        14771,
+        14771
+      ],
+      "counts": {
+        "new": {
+          "W": 2,
+          "K": 2405,
+          "H": 1,
+          "legendre": 7324,
+          "W_nonresidue": 1,
+          "phases": [
+            4422
+          ]
+        },
+        "former_same_phase": {
+          "W": 2,
+          "K": 2406,
+          "H": 0,
+          "legendre": 7353,
+          "W_nonresidue": 1,
+          "phases": []
+        },
+        "new_real_only": {
+          "W": 0,
+          "K": 2482,
+          "H": 0,
+          "legendre": 7286,
+          "W_nonresidue": 0,
+          "phases": []
+        },
+        "new_imaginary_sign": {
+          "W": 0,
+          "K": 2405,
+          "H": 0,
+          "legendre": 7324,
+          "W_nonresidue": 0,
+          "phases": []
+        }
+      }
+    },
+    {
+      "p": 61843,
+      "S": 15461,
+      "G": 10307,
+      "scale_index": 6,
+      "angular_orders": [
+        15461,
+        15461
+      ],
+      "counts": {
+        "new": {
+          "W": 1,
+          "K": 2646,
+          "H": 1,
+          "legendre": 7788,
+          "W_nonresidue": 1,
+          "phases": [
+            12642
+          ]
+        },
+        "former_same_phase": {
+          "W": 0,
+          "K": 2428,
+          "H": 0,
+          "legendre": 7643,
+          "W_nonresidue": 0,
+          "phases": []
+        },
+        "new_real_only": {
+          "W": 0,
+          "K": 2564,
+          "H": 0,
+          "legendre": 7759,
+          "W_nonresidue": 0,
+          "phases": []
+        },
+        "new_imaginary_sign": {
+          "W": 0,
+          "K": 2646,
+          "H": 0,
+          "legendre": 7788,
+          "W_nonresidue": 0,
+          "phases": []
+        }
+      }
+    },
+    {
+      "p": 63703,
+      "S": 7963,
+      "G": 10617,
+      "scale_index": 6,
+      "angular_orders": [
+        7963,
+        7963
+      ],
+      "counts": {
+        "new": {
+          "W": 1,
+          "K": 1266,
+          "H": 1,
+          "legendre": 3926,
+          "W_nonresidue": 1,
+          "phases": [
+            6451
+          ]
+        },
+        "former_same_phase": {
+          "W": 0,
+          "K": 1377,
+          "H": 0,
+          "legendre": 3981,
+          "W_nonresidue": 0,
+          "phases": []
+        },
+        "new_real_only": {
+          "W": 0,
+          "K": 1296,
+          "H": 0,
+          "legendre": 3981,
+          "W_nonresidue": 0,
+          "phases": []
+        },
+        "new_imaginary_sign": {
+          "W": 1,
+          "K": 1334,
+          "H": 0,
+          "legendre": 4037,
+          "W_nonresidue": 1,
+          "phases": []
+        }
+      }
+    },
+    {
+      "p": 64591,
+      "S": 8074,
+      "G": 2153,
+      "scale_index": 30,
+      "angular_orders": [
+        8074,
+        8074
+      ],
+      "counts": {
+        "new": {
+          "W": 2,
+          "K": 271,
+          "H": 1,
+          "legendre": 4037,
+          "W_nonresidue": 1,
+          "phases": [
+            213
+          ]
+        },
+        "former_same_phase": {
+          "W": 0,
+          "K": 280,
+          "H": 0,
+          "legendre": 4037,
+          "W_nonresidue": 0,
+          "phases": []
+        },
+        "new_real_only": {
+          "W": 0,
+          "K": 254,
+          "H": 0,
+          "legendre": 4037,
+          "W_nonresidue": 0,
+          "phases": []
+        },
+        "new_imaginary_sign": {
+          "W": 0,
+          "K": 249,
+          "H": 0,
+          "legendre": 4037,
+          "W_nonresidue": 0,
+          "phases": []
+        }
+      }
+    },
+    {
+      "p": 67307,
+      "S": 5609,
+      "G": 33653,
+      "scale_index": 2,
+      "angular_orders": [
+        5609,
+        5609
+      ],
+      "counts": {
+        "new": {
+          "W": 3,
+          "K": 2809,
+          "H": 1,
+          "legendre": 2809,
+          "W_nonresidue": 1,
+          "phases": [
+            4017
+          ]
+        },
+        "former_same_phase": {
+          "W": 0,
+          "K": 2817,
+          "H": 0,
+          "legendre": 2817,
+          "W_nonresidue": 0,
+          "phases": []
+        },
+        "new_real_only": {
+          "W": 0,
+          "K": 2832,
+          "H": 0,
+          "legendre": 2832,
+          "W_nonresidue": 0,
+          "phases": []
+        },
+        "new_imaginary_sign": {
+          "W": 0,
+          "K": 2818,
+          "H": 0,
+          "legendre": 2818,
+          "W_nonresidue": 0,
+          "phases": []
+        }
+      }
+    },
+    {
+      "p": 70627,
+      "S": 17657,
+      "G": 11771,
+      "scale_index": 6,
+      "angular_orders": [
+        17657,
+        17657
+      ],
+      "counts": {
+        "new": {
+          "W": 1,
+          "K": 3006,
+          "H": 1,
+          "legendre": 8925,
+          "W_nonresidue": 1,
+          "phases": [
+            3009
+          ]
+        },
+        "former_same_phase": {
+          "W": 0,
+          "K": 3018,
+          "H": 0,
+          "legendre": 8891,
+          "W_nonresidue": 0,
+          "phases": []
+        },
+        "new_real_only": {
+          "W": 0,
+          "K": 2918,
+          "H": 0,
+          "legendre": 8817,
+          "W_nonresidue": 0,
+          "phases": []
+        },
+        "new_imaginary_sign": {
+          "W": 0,
+          "K": 3006,
+          "H": 0,
+          "legendre": 8925,
+          "W_nonresidue": 0,
+          "phases": []
+        }
+      }
+    },
+    {
+      "p": 71563,
+      "S": 17891,
+      "G": 11927,
+      "scale_index": 6,
+      "angular_orders": [
+        17891,
+        17891
+      ],
+      "counts": {
+        "new": {
+          "W": 1,
+          "K": 2947,
+          "H": 1,
+          "legendre": 8871,
+          "W_nonresidue": 1,
+          "phases": [
+            15192
+          ]
+        },
+        "former_same_phase": {
+          "W": 0,
+          "K": 3065,
+          "H": 0,
+          "legendre": 9063,
+          "W_nonresidue": 0,
+          "phases": []
+        },
+        "new_real_only": {
+          "W": 0,
+          "K": 2966,
+          "H": 0,
+          "legendre": 8983,
+          "W_nonresidue": 0,
+          "phases": []
+        },
+        "new_imaginary_sign": {
+          "W": 0,
+          "K": 2947,
+          "H": 0,
+          "legendre": 8871,
+          "W_nonresidue": 0,
+          "phases": []
+        }
+      }
+    },
+    {
+      "p": 73091,
+      "S": 6091,
+      "G": 7309,
+      "scale_index": 10,
+      "angular_orders": [
+        6091,
+        6091
+      ],
+      "counts": {
+        "new": {
+          "W": 1,
+          "K": 650,
+          "H": 1,
+          "legendre": 3059,
+          "W_nonresidue": 1,
+          "phases": [
+            6068
+          ]
+        },
+        "former_same_phase": {
+          "W": 0,
+          "K": 584,
+          "H": 0,
+          "legendre": 2978,
+          "W_nonresidue": 0,
+          "phases": []
+        },
+        "new_real_only": {
+          "W": 0,
+          "K": 607,
+          "H": 0,
+          "legendre": 3032,
+          "W_nonresidue": 0,
+          "phases": []
+        },
+        "new_imaginary_sign": {
+          "W": 1,
+          "K": 567,
+          "H": 0,
+          "legendre": 2991,
+          "W_nonresidue": 0,
+          "phases": []
+        }
+      }
+    },
+    {
+      "p": 75527,
+      "S": 3147,
+      "G": 37763,
+      "scale_index": 2,
+      "angular_orders": [
+        3147,
+        1049
+      ],
+      "counts": {
+        "new": {
+          "W": 1,
+          "K": 1526,
+          "H": 1,
+          "legendre": 1526,
+          "W_nonresidue": 1,
+          "phases": [
+            457
+          ]
+        },
+        "former_same_phase": {
+          "W": 0,
+          "K": 1517,
+          "H": 0,
+          "legendre": 1517,
+          "W_nonresidue": 0,
+          "phases": []
+        },
+        "new_real_only": {
+          "W": 0,
+          "K": 1548,
+          "H": 0,
+          "legendre": 1548,
+          "W_nonresidue": 0,
+          "phases": []
+        },
+        "new_imaginary_sign": {
+          "W": 0,
+          "K": 1618,
+          "H": 0,
+          "legendre": 1618,
+          "W_nonresidue": 0,
+          "phases": []
+        }
+      }
+    },
+    {
+      "p": 76403,
+      "S": 6367,
+      "G": 38201,
+      "scale_index": 2,
+      "angular_orders": [
+        6367,
+        6367
+      ],
+      "counts": {
+        "new": {
+          "W": 1,
+          "K": 3217,
+          "H": 1,
+          "legendre": 3217,
+          "W_nonresidue": 1,
+          "phases": [
+            1729
+          ]
+        },
+        "former_same_phase": {
+          "W": 0,
+          "K": 3183,
+          "H": 0,
+          "legendre": 3183,
+          "W_nonresidue": 0,
+          "phases": []
+        },
+        "new_real_only": {
+          "W": 0,
+          "K": 3204,
+          "H": 0,
+          "legendre": 3204,
+          "W_nonresidue": 0,
+          "phases": []
+        },
+        "new_imaginary_sign": {
+          "W": 0,
+          "K": 3207,
+          "H": 0,
+          "legendre": 3207,
+          "W_nonresidue": 0,
+          "phases": []
+        }
+      }
+    },
+    {
+      "p": 84247,
+      "S": 10531,
+      "G": 14041,
+      "scale_index": 6,
+      "angular_orders": [
+        10531,
+        10531
+      ],
+      "counts": {
+        "new": {
+          "W": 1,
+          "K": 1811,
+          "H": 1,
+          "legendre": 5367,
+          "W_nonresidue": 1,
+          "phases": [
+            8167
+          ]
+        },
+        "former_same_phase": {
+          "W": 0,
+          "K": 1725,
+          "H": 0,
+          "legendre": 5245,
+          "W_nonresidue": 0,
+          "phases": []
+        },
+        "new_real_only": {
+          "W": 0,
+          "K": 1700,
+          "H": 0,
+          "legendre": 5205,
+          "W_nonresidue": 0,
+          "phases": []
+        },
+        "new_imaginary_sign": {
+          "W": 0,
+          "K": 1811,
+          "H": 0,
+          "legendre": 5367,
+          "W_nonresidue": 0,
+          "phases": []
+        }
+      }
+    },
+    {
+      "p": 85027,
+      "S": 21257,
+      "G": 14171,
+      "scale_index": 6,
+      "angular_orders": [
+        21257,
+        21257
+      ],
+      "counts": {
+        "new": {
+          "W": 1,
+          "K": 3520,
+          "H": 1,
+          "legendre": 10539,
+          "W_nonresidue": 1,
+          "phases": [
+            12003
+          ]
+        },
+        "former_same_phase": {
+          "W": 1,
+          "K": 3519,
+          "H": 1,
+          "legendre": 10571,
+          "W_nonresidue": 1,
+          "phases": [
+            20437
+          ]
+        },
+        "new_real_only": {
+          "W": 0,
+          "K": 3584,
+          "H": 0,
+          "legendre": 10590,
+          "W_nonresidue": 0,
+          "phases": []
+        },
+        "new_imaginary_sign": {
+          "W": 0,
+          "K": 3520,
+          "H": 0,
+          "legendre": 10539,
+          "W_nonresidue": 0,
+          "phases": []
+        }
+      }
+    },
+    {
+      "p": 87523,
+      "S": 21881,
+      "G": 14587,
+      "scale_index": 6,
+      "angular_orders": [
+        21881,
+        21881
+      ],
+      "counts": {
+        "new": {
+          "W": 1,
+          "K": 3695,
+          "H": 1,
+          "legendre": 10930,
+          "W_nonresidue": 1,
+          "phases": [
+            18951
+          ]
+        },
+        "former_same_phase": {
+          "W": 1,
+          "K": 3554,
+          "H": 1,
+          "legendre": 10913,
+          "W_nonresidue": 1,
+          "phases": [
+            631
+          ]
+        },
+        "new_real_only": {
+          "W": 0,
+          "K": 3614,
+          "H": 0,
+          "legendre": 11003,
+          "W_nonresidue": 0,
+          "phases": []
+        },
+        "new_imaginary_sign": {
+          "W": 0,
+          "K": 3695,
+          "H": 0,
+          "legendre": 10930,
+          "W_nonresidue": 0,
+          "phases": []
+        }
+      }
+    },
+    {
+      "p": 90803,
+      "S": 7567,
+      "G": 45401,
+      "scale_index": 2,
+      "angular_orders": [
+        7567,
+        7567
+      ],
+      "counts": {
+        "new": {
+          "W": 1,
+          "K": 3861,
+          "H": 1,
+          "legendre": 3861,
+          "W_nonresidue": 1,
+          "phases": [
+            7471
+          ]
+        },
+        "former_same_phase": {
+          "W": 0,
+          "K": 3747,
+          "H": 0,
+          "legendre": 3747,
+          "W_nonresidue": 0,
+          "phases": []
+        },
+        "new_real_only": {
+          "W": 0,
+          "K": 3808,
+          "H": 0,
+          "legendre": 3808,
+          "W_nonresidue": 0,
+          "phases": []
+        },
+        "new_imaginary_sign": {
+          "W": 0,
+          "K": 3683,
+          "H": 0,
+          "legendre": 3683,
+          "W_nonresidue": 0,
+          "phases": []
+        }
+      }
+    },
+    {
+      "p": 91283,
+      "S": 7607,
+      "G": 45641,
+      "scale_index": 2,
+      "angular_orders": [
+        7607,
+        7607
+      ],
+      "counts": {
+        "new": {
+          "W": 1,
+          "K": 3793,
+          "H": 1,
+          "legendre": 3793,
+          "W_nonresidue": 1,
+          "phases": [
+            6142
+          ]
+        },
+        "former_same_phase": {
+          "W": 0,
+          "K": 3807,
+          "H": 0,
+          "legendre": 3807,
+          "W_nonresidue": 0,
+          "phases": []
+        },
+        "new_real_only": {
+          "W": 0,
+          "K": 3787,
+          "H": 0,
+          "legendre": 3787,
+          "W_nonresidue": 0,
+          "phases": []
+        },
+        "new_imaginary_sign": {
+          "W": 0,
+          "K": 3790,
+          "H": 0,
+          "legendre": 3790,
+          "W_nonresidue": 0,
+          "phases": []
+        }
+      }
+    },
+    {
+      "p": 91331,
+      "S": 7611,
+      "G": 45665,
+      "scale_index": 2,
+      "angular_orders": [
+        7611,
+        7611
+      ],
+      "counts": {
+        "new": {
+          "W": 1,
+          "K": 3864,
+          "H": 1,
+          "legendre": 3864,
+          "W_nonresidue": 1,
+          "phases": [
+            316
+          ]
+        },
+        "former_same_phase": {
+          "W": 0,
+          "K": 3779,
+          "H": 0,
+          "legendre": 3779,
+          "W_nonresidue": 0,
+          "phases": []
+        },
+        "new_real_only": {
+          "W": 0,
+          "K": 3800,
+          "H": 0,
+          "legendre": 3800,
+          "W_nonresidue": 0,
+          "phases": []
+        },
+        "new_imaginary_sign": {
+          "W": 0,
+          "K": 3736,
+          "H": 0,
+          "legendre": 3736,
+          "W_nonresidue": 0,
+          "phases": []
+        }
+      }
+    },
+    {
+      "p": 91691,
+      "S": 7641,
+      "G": 45845,
+      "scale_index": 2,
+      "angular_orders": [
+        7641,
+        7641
+      ],
+      "counts": {
+        "new": {
+          "W": 1,
+          "K": 3838,
+          "H": 1,
+          "legendre": 3838,
+          "W_nonresidue": 1,
+          "phases": [
+            5300
+          ]
+        },
+        "former_same_phase": {
+          "W": 0,
+          "K": 3776,
+          "H": 0,
+          "legendre": 3776,
+          "W_nonresidue": 0,
+          "phases": []
+        },
+        "new_real_only": {
+          "W": 0,
+          "K": 3808,
+          "H": 0,
+          "legendre": 3808,
+          "W_nonresidue": 0,
+          "phases": []
+        },
+        "new_imaginary_sign": {
+          "W": 0,
+          "K": 3725,
+          "H": 0,
+          "legendre": 3725,
+          "W_nonresidue": 0,
+          "phases": []
+        }
+      }
+    },
+    {
+      "p": 98347,
+      "S": 24587,
+      "G": 16391,
+      "scale_index": 6,
+      "angular_orders": [
+        24587,
+        24587
+      ],
+      "counts": {
+        "new": {
+          "W": 1,
+          "K": 4061,
+          "H": 1,
+          "legendre": 12305,
+          "W_nonresidue": 1,
+          "phases": [
+            5151
+          ]
+        },
+        "former_same_phase": {
+          "W": 0,
+          "K": 4025,
+          "H": 0,
+          "legendre": 12269,
+          "W_nonresidue": 0,
+          "phases": []
+        },
+        "new_real_only": {
+          "W": 0,
+          "K": 4012,
+          "H": 0,
+          "legendre": 12268,
+          "W_nonresidue": 0,
+          "phases": []
+        },
+        "new_imaginary_sign": {
+          "W": 0,
+          "K": 4061,
+          "H": 0,
+          "legendre": 12305,
+          "W_nonresidue": 0,
+          "phases": []
+        }
+      }
+    },
+    {
+      "p": 101363,
+      "S": 8447,
+      "G": 50681,
+      "scale_index": 2,
+      "angular_orders": [
+        8447,
+        8447
+      ],
+      "counts": {
+        "new": {
+          "W": 1,
+          "K": 4183,
+          "H": 1,
+          "legendre": 4183,
+          "W_nonresidue": 1,
+          "phases": [
+            8276
+          ]
+        },
+        "former_same_phase": {
+          "W": 0,
+          "K": 4224,
+          "H": 0,
+          "legendre": 4224,
+          "W_nonresidue": 0,
+          "phases": []
+        },
+        "new_real_only": {
+          "W": 0,
+          "K": 4251,
+          "H": 0,
+          "legendre": 4251,
+          "W_nonresidue": 0,
+          "phases": []
+        },
+        "new_imaginary_sign": {
+          "W": 0,
+          "K": 4157,
+          "H": 0,
+          "legendre": 4157,
+          "W_nonresidue": 0,
+          "phases": []
+        }
+      }
+    },
+    {
+      "p": 101603,
+      "S": 8467,
+      "G": 50801,
+      "scale_index": 2,
+      "angular_orders": [
+        8467,
+        8467
+      ],
+      "counts": {
+        "new": {
+          "W": 3,
+          "K": 4298,
+          "H": 3,
+          "legendre": 4298,
+          "W_nonresidue": 3,
+          "phases": [
+            3668,
+            5448,
+            6086
+          ]
+        },
+        "former_same_phase": {
+          "W": 0,
+          "K": 4268,
+          "H": 0,
+          "legendre": 4268,
+          "W_nonresidue": 0,
+          "phases": []
+        },
+        "new_real_only": {
+          "W": 0,
+          "K": 4194,
+          "H": 0,
+          "legendre": 4194,
+          "W_nonresidue": 0,
+          "phases": []
+        },
+        "new_imaginary_sign": {
+          "W": 0,
+          "K": 4298,
+          "H": 0,
+          "legendre": 4298,
+          "W_nonresidue": 0,
+          "phases": []
+        }
+      }
+    },
+    {
+      "p": 111667,
+      "S": 27917,
+      "G": 18611,
+      "scale_index": 6,
+      "angular_orders": [
+        27917,
+        27917
+      ],
+      "counts": {
+        "new": {
+          "W": 1,
+          "K": 4539,
+          "H": 1,
+          "legendre": 13923,
+          "W_nonresidue": 1,
+          "phases": [
+            4045
+          ]
+        },
+        "former_same_phase": {
+          "W": 0,
+          "K": 4574,
+          "H": 0,
+          "legendre": 13898,
+          "W_nonresidue": 0,
+          "phases": []
+        },
+        "new_real_only": {
+          "W": 0,
+          "K": 4688,
+          "H": 0,
+          "legendre": 13786,
+          "W_nonresidue": 0,
+          "phases": []
+        },
+        "new_imaginary_sign": {
+          "W": 0,
+          "K": 4539,
+          "H": 0,
+          "legendre": 13923,
+          "W_nonresidue": 0,
+          "phases": []
+        }
+      }
+    },
+    {
+      "p": 134039,
+      "S": 5585,
+      "G": 67019,
+      "scale_index": 2,
+      "angular_orders": [
+        1117,
+        5585
+      ],
+      "counts": {
+        "new": {
+          "W": 1,
+          "K": 2782,
+          "H": 1,
+          "legendre": 2782,
+          "W_nonresidue": 1,
+          "phases": [
+            2285
+          ]
+        },
+        "former_same_phase": {
+          "W": 0,
+          "K": 2745,
+          "H": 0,
+          "legendre": 2745,
+          "W_nonresidue": 0,
+          "phases": []
+        },
+        "new_real_only": {
+          "W": 0,
+          "K": 2827,
+          "H": 0,
+          "legendre": 2827,
+          "W_nonresidue": 0,
+          "phases": []
+        },
+        "new_imaginary_sign": {
+          "W": 0,
+          "K": 2794,
+          "H": 0,
+          "legendre": 2794,
+          "W_nonresidue": 0,
+          "phases": []
+        }
+      }
+    },
+    {
+      "p": 137363,
+      "S": 11447,
+      "G": 68681,
+      "scale_index": 2,
+      "angular_orders": [
+        11447,
+        11447
+      ],
+      "counts": {
+        "new": {
+          "W": 1,
+          "K": 5757,
+          "H": 1,
+          "legendre": 5757,
+          "W_nonresidue": 1,
+          "phases": [
+            10620
+          ]
+        },
+        "former_same_phase": {
+          "W": 0,
+          "K": 5641,
+          "H": 0,
+          "legendre": 5641,
+          "W_nonresidue": 0,
+          "phases": []
+        },
+        "new_real_only": {
+          "W": 0,
+          "K": 5705,
+          "H": 0,
+          "legendre": 5705,
+          "W_nonresidue": 0,
+          "phases": []
+        },
+        "new_imaginary_sign": {
+          "W": 0,
+          "K": 5719,
+          "H": 0,
+          "legendre": 5719,
+          "W_nonresidue": 0,
+          "phases": []
+        }
+      }
+    },
+    {
+      "p": 137587,
+      "S": 34397,
+      "G": 22931,
+      "scale_index": 6,
+      "angular_orders": [
+        34397,
+        583
+      ],
+      "counts": {
+        "new": {
+          "W": 1,
+          "K": 5627,
+          "H": 1,
+          "legendre": 17096,
+          "W_nonresidue": 1,
+          "phases": [
+            34047
+          ]
+        },
+        "former_same_phase": {
+          "W": 0,
+          "K": 5838,
+          "H": 0,
+          "legendre": 17037,
+          "W_nonresidue": 0,
+          "phases": []
+        },
+        "new_real_only": {
+          "W": 0,
+          "K": 5700,
+          "H": 0,
+          "legendre": 16932,
+          "W_nonresidue": 0,
+          "phases": []
+        },
+        "new_imaginary_sign": {
+          "W": 0,
+          "K": 5627,
+          "H": 0,
+          "legendre": 17096,
+          "W_nonresidue": 0,
+          "phases": []
+        }
+      }
+    },
+    {
+      "p": 139747,
+      "S": 34937,
+      "G": 23291,
+      "scale_index": 6,
+      "angular_orders": [
+        1127,
+        34937
+      ],
+      "counts": {
+        "new": {
+          "W": 2,
+          "K": 5898,
+          "H": 1,
+          "legendre": 17550,
+          "W_nonresidue": 2,
+          "phases": [
+            20988
+          ]
+        },
+        "former_same_phase": {
+          "W": 0,
+          "K": 5830,
+          "H": 0,
+          "legendre": 17518,
+          "W_nonresidue": 0,
+          "phases": []
+        },
+        "new_real_only": {
+          "W": 0,
+          "K": 5847,
+          "H": 0,
+          "legendre": 17457,
+          "W_nonresidue": 0,
+          "phases": []
+        },
+        "new_imaginary_sign": {
+          "W": 1,
+          "K": 5898,
+          "H": 0,
+          "legendre": 17550,
+          "W_nonresidue": 1,
+          "phases": []
+        }
+      }
+    },
+    {
+      "p": 1031,
+      "S": 43,
+      "G": 515,
+      "scale_index": 2,
+      "angular_orders": [
+        43,
+        43
+      ],
+      "counts": {
+        "new": {
+          "W": 0,
+          "K": 28,
+          "H": 0,
+          "legendre": 28,
+          "W_nonresidue": 0,
+          "phases": []
+        },
+        "former_same_phase": {
+          "W": 0,
+          "K": 27,
+          "H": 0,
+          "legendre": 27,
+          "W_nonresidue": 0,
+          "phases": []
+        },
+        "new_real_only": {
+          "W": 0,
+          "K": 15,
+          "H": 0,
+          "legendre": 15,
+          "W_nonresidue": 0,
+          "phases": []
+        },
+        "new_imaginary_sign": {
+          "W": 0,
+          "K": 20,
+          "H": 0,
+          "legendre": 20,
+          "W_nonresidue": 0,
+          "phases": []
+        }
+      }
+    },
+    {
+      "p": 2411,
+      "S": 201,
+      "G": 1205,
+      "scale_index": 2,
+      "angular_orders": [
+        201,
+        201
+      ],
+      "counts": {
+        "new": {
+          "W": 1,
+          "K": 97,
+          "H": 1,
+          "legendre": 97,
+          "W_nonresidue": 1,
+          "phases": [
+            2
+          ]
+        },
+        "former_same_phase": {
+          "W": 0,
+          "K": 99,
+          "H": 0,
+          "legendre": 99,
+          "W_nonresidue": 0,
+          "phases": []
+        },
+        "new_real_only": {
+          "W": 0,
+          "K": 98,
+          "H": 0,
+          "legendre": 98,
+          "W_nonresidue": 0,
+          "phases": []
+        },
+        "new_imaginary_sign": {
+          "W": 0,
+          "K": 90,
+          "H": 0,
+          "legendre": 90,
+          "W_nonresidue": 0,
+          "phases": []
+        }
+      }
+    },
+    {
+      "p": 2731,
+      "S": 683,
+      "G": 455,
+      "scale_index": 6,
+      "angular_orders": [
+        683,
+        683
+      ],
+      "counts": {
+        "new": {
+          "W": 3,
+          "K": 115,
+          "H": 1,
+          "legendre": 340,
+          "W_nonresidue": 2,
+          "phases": [
+            183
+          ]
+        },
+        "former_same_phase": {
+          "W": 0,
+          "K": 101,
+          "H": 0,
+          "legendre": 355,
+          "W_nonresidue": 0,
+          "phases": []
+        },
+        "new_real_only": {
+          "W": 1,
+          "K": 112,
+          "H": 0,
+          "legendre": 334,
+          "W_nonresidue": 1,
+          "phases": []
+        },
+        "new_imaginary_sign": {
+          "W": 0,
+          "K": 115,
+          "H": 0,
+          "legendre": 340,
+          "W_nonresidue": 0,
+          "phases": []
+        }
+      }
+    },
+    {
+      "p": 3019,
+      "S": 755,
+      "G": 503,
+      "scale_index": 6,
+      "angular_orders": [
+        755,
+        755
+      ],
+      "counts": {
+        "new": {
+          "W": 1,
+          "K": 119,
+          "H": 1,
+          "legendre": 373,
+          "W_nonresidue": 1,
+          "phases": [
+            336
+          ]
+        },
+        "former_same_phase": {
+          "W": 1,
+          "K": 122,
+          "H": 0,
+          "legendre": 377,
+          "W_nonresidue": 1,
+          "phases": []
+        },
+        "new_real_only": {
+          "W": 1,
+          "K": 108,
+          "H": 0,
+          "legendre": 367,
+          "W_nonresidue": 0,
+          "phases": []
+        },
+        "new_imaginary_sign": {
+          "W": 0,
+          "K": 119,
+          "H": 0,
+          "legendre": 373,
+          "W_nonresidue": 0,
+          "phases": []
+        }
+      }
+    },
+    {
+      "p": 3347,
+      "S": 279,
+      "G": 1673,
+      "scale_index": 2,
+      "angular_orders": [
+        279,
+        279
+      ],
+      "counts": {
+        "new": {
+          "W": 1,
+          "K": 140,
+          "H": 1,
+          "legendre": 140,
+          "W_nonresidue": 1,
+          "phases": [
+            220
+          ]
+        },
+        "former_same_phase": {
+          "W": 0,
+          "K": 158,
+          "H": 0,
+          "legendre": 158,
+          "W_nonresidue": 0,
+          "phases": []
+        },
+        "new_real_only": {
+          "W": 1,
+          "K": 140,
+          "H": 1,
+          "legendre": 140,
+          "W_nonresidue": 1,
+          "phases": [
+            7
+          ]
+        },
+        "new_imaginary_sign": {
+          "W": 0,
+          "K": 147,
+          "H": 0,
+          "legendre": 147,
+          "W_nonresidue": 0,
+          "phases": []
+        }
+      }
+    },
+    {
+      "p": 4259,
+      "S": 355,
+      "G": 2129,
+      "scale_index": 2,
+      "angular_orders": [
+        355,
+        355
+      ],
+      "counts": {
+        "new": {
+          "W": 1,
+          "K": 176,
+          "H": 1,
+          "legendre": 176,
+          "W_nonresidue": 1,
+          "phases": [
+            212
+          ]
+        },
+        "former_same_phase": {
+          "W": 0,
+          "K": 179,
+          "H": 0,
+          "legendre": 179,
+          "W_nonresidue": 0,
+          "phases": []
+        },
+        "new_real_only": {
+          "W": 0,
+          "K": 189,
+          "H": 0,
+          "legendre": 189,
+          "W_nonresidue": 0,
+          "phases": []
+        },
+        "new_imaginary_sign": {
+          "W": 0,
+          "K": 176,
+          "H": 0,
+          "legendre": 176,
+          "W_nonresidue": 0,
+          "phases": []
+        }
+      }
+    },
+    {
+      "p": 6007,
+      "S": 751,
+      "G": 1001,
+      "scale_index": 6,
+      "angular_orders": [
+        751,
+        751
+      ],
+      "counts": {
+        "new": {
+          "W": 1,
+          "K": 107,
+          "H": 1,
+          "legendre": 375,
+          "W_nonresidue": 1,
+          "phases": [
+            313
+          ]
+        },
+        "former_same_phase": {
+          "W": 0,
+          "K": 119,
+          "H": 0,
+          "legendre": 375,
+          "W_nonresidue": 0,
+          "phases": []
+        },
+        "new_real_only": {
+          "W": 0,
+          "K": 131,
+          "H": 0,
+          "legendre": 375,
+          "W_nonresidue": 0,
+          "phases": []
+        },
+        "new_imaginary_sign": {
+          "W": 0,
+          "K": 137,
+          "H": 0,
+          "legendre": 376,
+          "W_nonresidue": 0,
+          "phases": []
+        }
+      }
+    },
+    {
+      "p": 6563,
+      "S": 547,
+      "G": 3281,
+      "scale_index": 2,
+      "angular_orders": [
+        547,
+        547
+      ],
+      "counts": {
+        "new": {
+          "W": 1,
+          "K": 267,
+          "H": 1,
+          "legendre": 267,
+          "W_nonresidue": 1,
+          "phases": [
+            260
+          ]
+        },
+        "former_same_phase": {
+          "W": 0,
+          "K": 275,
+          "H": 0,
+          "legendre": 275,
+          "W_nonresidue": 0,
+          "phases": []
+        },
+        "new_real_only": {
+          "W": 0,
+          "K": 255,
+          "H": 0,
+          "legendre": 255,
+          "W_nonresidue": 0,
+          "phases": []
+        },
+        "new_imaginary_sign": {
+          "W": 0,
+          "K": 256,
+          "H": 0,
+          "legendre": 256,
+          "W_nonresidue": 0,
+          "phases": []
+        }
+      }
+    },
+    {
+      "p": 6691,
+      "S": 1673,
+      "G": 1115,
+      "scale_index": 6,
+      "angular_orders": [
+        1673,
+        1673
+      ],
+      "counts": {
+        "new": {
+          "W": 1,
+          "K": 284,
+          "H": 1,
+          "legendre": 850,
+          "W_nonresidue": 1,
+          "phases": [
+            585
+          ]
+        },
+        "former_same_phase": {
+          "W": 1,
+          "K": 295,
+          "H": 1,
+          "legendre": 817,
+          "W_nonresidue": 1,
+          "phases": [
+            1321
+          ]
+        },
+        "new_real_only": {
+          "W": 0,
+          "K": 284,
+          "H": 0,
+          "legendre": 814,
+          "W_nonresidue": 0,
+          "phases": []
+        },
+        "new_imaginary_sign": {
+          "W": 0,
+          "K": 284,
+          "H": 0,
+          "legendre": 850,
+          "W_nonresidue": 0,
+          "phases": []
+        }
+      }
+    },
+    {
+      "p": 6791,
+      "S": 283,
+      "G": 3395,
+      "scale_index": 2,
+      "angular_orders": [
+        283,
+        283
+      ],
+      "counts": {
+        "new": {
+          "W": 1,
+          "K": 135,
+          "H": 1,
+          "legendre": 135,
+          "W_nonresidue": 1,
+          "phases": [
+            44
+          ]
+        },
+        "former_same_phase": {
+          "W": 0,
+          "K": 143,
+          "H": 0,
+          "legendre": 143,
+          "W_nonresidue": 0,
+          "phases": []
+        },
+        "new_real_only": {
+          "W": 0,
+          "K": 137,
+          "H": 0,
+          "legendre": 137,
+          "W_nonresidue": 0,
+          "phases": []
+        },
+        "new_imaginary_sign": {
+          "W": 0,
+          "K": 147,
+          "H": 0,
+          "legendre": 147,
+          "W_nonresidue": 0,
+          "phases": []
+        }
+      }
+    },
+    {
+      "p": 7027,
+      "S": 1757,
+      "G": 1171,
+      "scale_index": 6,
+      "angular_orders": [
+        1757,
+        1757
+      ],
+      "counts": {
+        "new": {
+          "W": 2,
+          "K": 302,
+          "H": 1,
+          "legendre": 881,
+          "W_nonresidue": 1,
+          "phases": [
+            1198
+          ]
+        },
+        "former_same_phase": {
+          "W": 0,
+          "K": 284,
+          "H": 0,
+          "legendre": 885,
+          "W_nonresidue": 0,
+          "phases": []
+        },
+        "new_real_only": {
+          "W": 0,
+          "K": 307,
+          "H": 0,
+          "legendre": 857,
+          "W_nonresidue": 0,
+          "phases": []
+        },
+        "new_imaginary_sign": {
+          "W": 0,
+          "K": 302,
+          "H": 0,
+          "legendre": 881,
+          "W_nonresidue": 0,
+          "phases": []
+        }
+      }
+    },
+    {
+      "p": 7451,
+      "S": 621,
+      "G": 3725,
+      "scale_index": 2,
+      "angular_orders": [
+        621,
+        69
+      ],
+      "counts": {
+        "new": {
+          "W": 2,
+          "K": 325,
+          "H": 1,
+          "legendre": 325,
+          "W_nonresidue": 1,
+          "phases": [
+            48
+          ]
+        },
+        "former_same_phase": {
+          "W": 0,
+          "K": 299,
+          "H": 0,
+          "legendre": 299,
+          "W_nonresidue": 0,
+          "phases": []
+        },
+        "new_real_only": {
+          "W": 0,
+          "K": 314,
+          "H": 0,
+          "legendre": 314,
+          "W_nonresidue": 0,
+          "phases": []
+        },
+        "new_imaginary_sign": {
+          "W": 0,
+          "K": 327,
+          "H": 0,
+          "legendre": 327,
+          "W_nonresidue": 0,
+          "phases": []
+        }
+      }
+    },
+    {
+      "p": 140143,
+      "S": 17518,
+      "G": 23357,
+      "scale_index": 6,
+      "angular_orders": [
+        17518,
+        17518
+      ],
+      "counts": {
+        "new": {
+          "W": 2,
+          "K": 2857,
+          "H": 1,
+          "legendre": 8759,
+          "W_nonresidue": 1,
+          "phases": [
+            2276
+          ]
+        },
+        "former_same_phase": {
+          "W": 0,
+          "K": 2967,
+          "H": 0,
+          "legendre": 8759,
+          "W_nonresidue": 0,
+          "phases": []
+        },
+        "new_real_only": {
+          "W": 0,
+          "K": 2891,
+          "H": 0,
+          "legendre": 8759,
+          "W_nonresidue": 0,
+          "phases": []
+        },
+        "new_imaginary_sign": {
+          "W": 0,
+          "K": 2947,
+          "H": 0,
+          "legendre": 8759,
+          "W_nonresidue": 0,
+          "phases": []
+        }
+      }
+    },
+    {
+      "p": 140159,
+      "S": 5840,
+      "G": 70079,
+      "scale_index": 2,
+      "angular_orders": [
+        5840,
+        5840
+      ],
+      "counts": {
+        "new": {
+          "W": 0,
+          "K": 2920,
+          "H": 0,
+          "legendre": 2920,
+          "W_nonresidue": 0,
+          "phases": []
+        },
+        "former_same_phase": {
+          "W": 0,
+          "K": 2920,
+          "H": 0,
+          "legendre": 2920,
+          "W_nonresidue": 0,
+          "phases": []
+        },
+        "new_real_only": {
+          "W": 0,
+          "K": 2920,
+          "H": 0,
+          "legendre": 2920,
+          "W_nonresidue": 0,
+          "phases": []
+        },
+        "new_imaginary_sign": {
+          "W": 0,
+          "K": 2920,
+          "H": 0,
+          "legendre": 2920,
+          "W_nonresidue": 0,
+          "phases": []
+        }
+      }
+    },
+    {
+      "p": 140167,
+      "S": 17521,
+      "G": 23361,
+      "scale_index": 6,
+      "angular_orders": [
+        2503,
+        17521
+      ],
+      "counts": {
+        "new": {
+          "W": 0,
+          "K": 3031,
+          "H": 0,
+          "legendre": 8741,
+          "W_nonresidue": 0,
+          "phases": []
+        },
+        "former_same_phase": {
+          "W": 0,
+          "K": 2878,
+          "H": 0,
+          "legendre": 8760,
+          "W_nonresidue": 0,
+          "phases": []
+        },
+        "new_real_only": {
+          "W": 0,
+          "K": 2885,
+          "H": 0,
+          "legendre": 8760,
+          "W_nonresidue": 0,
+          "phases": []
+        },
+        "new_imaginary_sign": {
+          "W": 0,
+          "K": 2977,
+          "H": 0,
+          "legendre": 8780,
+          "W_nonresidue": 0,
+          "phases": []
+        }
+      }
+    },
+    {
+      "p": 140171,
+      "S": 11681,
+      "G": 70085,
+      "scale_index": 2,
+      "angular_orders": [
+        11681,
+        11681
+      ],
+      "counts": {
+        "new": {
+          "W": 0,
+          "K": 5785,
+          "H": 0,
+          "legendre": 5785,
+          "W_nonresidue": 0,
+          "phases": []
+        },
+        "former_same_phase": {
+          "W": 0,
+          "K": 5838,
+          "H": 0,
+          "legendre": 5838,
+          "W_nonresidue": 0,
+          "phases": []
+        },
+        "new_real_only": {
+          "W": 0,
+          "K": 5870,
+          "H": 0,
+          "legendre": 5870,
+          "W_nonresidue": 0,
+          "phases": []
+        },
+        "new_imaginary_sign": {
+          "W": 0,
+          "K": 5806,
+          "H": 0,
+          "legendre": 5806,
+          "W_nonresidue": 0,
+          "phases": []
+        }
+      }
+    },
+    {
+      "p": 140191,
+      "S": 8762,
+      "G": 23365,
+      "scale_index": 6,
+      "angular_orders": [
+        8762,
+        8762
+      ],
+      "counts": {
+        "new": {
+          "W": 0,
+          "K": 1454,
+          "H": 0,
+          "legendre": 4381,
+          "W_nonresidue": 0,
+          "phases": []
+        },
+        "former_same_phase": {
+          "W": 0,
+          "K": 1442,
+          "H": 0,
+          "legendre": 4381,
+          "W_nonresidue": 0,
+          "phases": []
+        },
+        "new_real_only": {
+          "W": 0,
+          "K": 1467,
+          "H": 0,
+          "legendre": 4381,
+          "W_nonresidue": 0,
+          "phases": []
+        },
+        "new_imaginary_sign": {
+          "W": 0,
+          "K": 1499,
+          "H": 0,
+          "legendre": 4381,
+          "W_nonresidue": 0,
+          "phases": []
+        }
+      }
+    },
+    {
+      "p": 140207,
+      "S": 2921,
+      "G": 70103,
+      "scale_index": 2,
+      "angular_orders": [
+        2921,
+        2921
+      ],
+      "counts": {
+        "new": {
+          "W": 0,
+          "K": 1460,
+          "H": 0,
+          "legendre": 1460,
+          "W_nonresidue": 0,
+          "phases": []
+        },
+        "former_same_phase": {
+          "W": 0,
+          "K": 1440,
+          "H": 0,
+          "legendre": 1440,
+          "W_nonresidue": 0,
+          "phases": []
+        },
+        "new_real_only": {
+          "W": 0,
+          "K": 1494,
+          "H": 0,
+          "legendre": 1494,
+          "W_nonresidue": 0,
+          "phases": []
+        },
+        "new_imaginary_sign": {
+          "W": 0,
+          "K": 1487,
+          "H": 0,
+          "legendre": 1487,
+          "W_nonresidue": 0,
+          "phases": []
+        }
+      }
+    },
+    {
+      "p": 140227,
+      "S": 35057,
+      "G": 23371,
+      "scale_index": 6,
+      "angular_orders": [
+        35057,
+        35057
+      ],
+      "counts": {
+        "new": {
+          "W": 1,
+          "K": 5799,
+          "H": 0,
+          "legendre": 17408,
+          "W_nonresidue": 1,
+          "phases": []
+        },
+        "former_same_phase": {
+          "W": 0,
+          "K": 5740,
+          "H": 0,
+          "legendre": 17602,
+          "W_nonresidue": 0,
+          "phases": []
+        },
+        "new_real_only": {
+          "W": 0,
+          "K": 5814,
+          "H": 0,
+          "legendre": 17524,
+          "W_nonresidue": 0,
+          "phases": []
+        },
+        "new_imaginary_sign": {
+          "W": 0,
+          "K": 5799,
+          "H": 0,
+          "legendre": 17408,
+          "W_nonresidue": 0,
+          "phases": []
+        }
+      }
+    },
+    {
+      "p": 140263,
+      "S": 17533,
+      "G": 23377,
+      "scale_index": 6,
+      "angular_orders": [
+        17533,
+        17533
+      ],
+      "counts": {
+        "new": {
+          "W": 0,
+          "K": 2822,
+          "H": 0,
+          "legendre": 8657,
+          "W_nonresidue": 0,
+          "phases": []
+        },
+        "former_same_phase": {
+          "W": 0,
+          "K": 3059,
+          "H": 0,
+          "legendre": 8883,
+          "W_nonresidue": 0,
+          "phases": []
+        },
+        "new_real_only": {
+          "W": 1,
+          "K": 2996,
+          "H": 0,
+          "legendre": 8913,
+          "W_nonresidue": 0,
+          "phases": []
+        },
+        "new_imaginary_sign": {
+          "W": 0,
+          "K": 2822,
+          "H": 0,
+          "legendre": 8657,
+          "W_nonresidue": 0,
+          "phases": []
+        }
+      }
+    },
+    {
+      "p": 140339,
+      "S": 11695,
+      "G": 70169,
+      "scale_index": 2,
+      "angular_orders": [
+        11695,
+        2339
+      ],
+      "counts": {
+        "new": {
+          "W": 0,
+          "K": 5810,
+          "H": 0,
+          "legendre": 5810,
+          "W_nonresidue": 0,
+          "phases": []
+        },
+        "former_same_phase": {
+          "W": 0,
+          "K": 5863,
+          "H": 0,
+          "legendre": 5863,
+          "W_nonresidue": 0,
+          "phases": []
+        },
+        "new_real_only": {
+          "W": 0,
+          "K": 5796,
+          "H": 0,
+          "legendre": 5796,
+          "W_nonresidue": 0,
+          "phases": []
+        },
+        "new_imaginary_sign": {
+          "W": 0,
+          "K": 5805,
+          "H": 0,
+          "legendre": 5805,
+          "W_nonresidue": 0,
+          "phases": []
+        }
+      }
+    },
+    {
+      "p": 140351,
+      "S": 1462,
+      "G": 14035,
+      "scale_index": 10,
+      "angular_orders": [
+        731,
+        1462
+      ],
+      "counts": {
+        "new": {
+          "W": 0,
+          "K": 140,
+          "H": 0,
+          "legendre": 725,
+          "W_nonresidue": 0,
+          "phases": []
+        },
+        "former_same_phase": {
+          "W": 0,
+          "K": 156,
+          "H": 0,
+          "legendre": 735,
+          "W_nonresidue": 0,
+          "phases": []
+        },
+        "new_real_only": {
+          "W": 0,
+          "K": 139,
+          "H": 0,
+          "legendre": 733,
+          "W_nonresidue": 0,
+          "phases": []
+        },
+        "new_imaginary_sign": {
+          "W": 0,
+          "K": 137,
+          "H": 0,
+          "legendre": 737,
+          "W_nonresidue": 0,
+          "phases": []
+        }
+      }
+    },
+    {
+      "p": 140363,
+      "S": 11697,
+      "G": 70181,
+      "scale_index": 2,
+      "angular_orders": [
+        11697,
+        3899
+      ],
+      "counts": {
+        "new": {
+          "W": 0,
+          "K": 5902,
+          "H": 0,
+          "legendre": 5902,
+          "W_nonresidue": 0,
+          "phases": []
+        },
+        "former_same_phase": {
+          "W": 0,
+          "K": 5834,
+          "H": 0,
+          "legendre": 5834,
+          "W_nonresidue": 0,
+          "phases": []
+        },
+        "new_real_only": {
+          "W": 0,
+          "K": 5903,
+          "H": 0,
+          "legendre": 5903,
+          "W_nonresidue": 0,
+          "phases": []
+        },
+        "new_imaginary_sign": {
+          "W": 0,
+          "K": 5886,
+          "H": 0,
+          "legendre": 5886,
+          "W_nonresidue": 0,
+          "phases": []
+        }
+      }
+    },
+    {
+      "p": 140407,
+      "S": 17551,
+      "G": 23401,
+      "scale_index": 6,
+      "angular_orders": [
+        17551,
+        17551
+      ],
+      "counts": {
+        "new": {
+          "W": 0,
+          "K": 2940,
+          "H": 0,
+          "legendre": 8822,
+          "W_nonresidue": 0,
+          "phases": []
+        },
+        "former_same_phase": {
+          "W": 0,
+          "K": 2878,
+          "H": 0,
+          "legendre": 8695,
+          "W_nonresidue": 0,
+          "phases": []
+        },
+        "new_real_only": {
+          "W": 0,
+          "K": 2941,
+          "H": 0,
+          "legendre": 8903,
+          "W_nonresidue": 0,
+          "phases": []
+        },
+        "new_imaginary_sign": {
+          "W": 0,
+          "K": 2940,
+          "H": 0,
+          "legendre": 8822,
+          "W_nonresidue": 0,
+          "phases": []
+        }
+      }
+    },
+    {
+      "p": 140411,
+      "S": 11701,
+      "G": 70205,
+      "scale_index": 2,
+      "angular_orders": [
+        11701,
+        11701
+      ],
+      "counts": {
+        "new": {
+          "W": 0,
+          "K": 5893,
+          "H": 0,
+          "legendre": 5893,
+          "W_nonresidue": 0,
+          "phases": []
+        },
+        "former_same_phase": {
+          "W": 0,
+          "K": 5895,
+          "H": 0,
+          "legendre": 5895,
+          "W_nonresidue": 0,
+          "phases": []
+        },
+        "new_real_only": {
+          "W": 0,
+          "K": 5779,
+          "H": 0,
+          "legendre": 5779,
+          "W_nonresidue": 0,
+          "phases": []
+        },
+        "new_imaginary_sign": {
+          "W": 0,
+          "K": 5884,
+          "H": 0,
+          "legendre": 5884,
+          "W_nonresidue": 0,
+          "phases": []
+        }
+      }
+    },
+    {
+      "p": 140419,
+      "S": 35105,
+      "G": 7801,
+      "scale_index": 18,
+      "angular_orders": [
+        7021,
+        35105
+      ],
+      "counts": {
+        "new": {
+          "W": 0,
+          "K": 1940,
+          "H": 0,
+          "legendre": 17563,
+          "W_nonresidue": 0,
+          "phases": []
+        },
+        "former_same_phase": {
+          "W": 0,
+          "K": 1890,
+          "H": 0,
+          "legendre": 17338,
+          "W_nonresidue": 0,
+          "phases": []
+        },
+        "new_real_only": {
+          "W": 0,
+          "K": 1960,
+          "H": 0,
+          "legendre": 17476,
+          "W_nonresidue": 0,
+          "phases": []
+        },
+        "new_imaginary_sign": {
+          "W": 2,
+          "K": 1940,
+          "H": 0,
+          "legendre": 17563,
+          "W_nonresidue": 1,
+          "phases": []
+        }
+      }
+    },
+    {
+      "p": 140423,
+      "S": 5851,
+      "G": 70211,
+      "scale_index": 2,
+      "angular_orders": [
+        5851,
+        5851
+      ],
+      "counts": {
+        "new": {
+          "W": 0,
+          "K": 2940,
+          "H": 0,
+          "legendre": 2940,
+          "W_nonresidue": 0,
+          "phases": []
+        },
+        "former_same_phase": {
+          "W": 0,
+          "K": 2966,
+          "H": 0,
+          "legendre": 2966,
+          "W_nonresidue": 0,
+          "phases": []
+        },
+        "new_real_only": {
+          "W": 0,
+          "K": 2943,
+          "H": 0,
+          "legendre": 2943,
+          "W_nonresidue": 0,
+          "phases": []
+        },
+        "new_imaginary_sign": {
+          "W": 0,
+          "K": 2905,
+          "H": 0,
+          "legendre": 2905,
+          "W_nonresidue": 0,
+          "phases": []
+        }
+      }
+    },
+    {
+      "p": 140443,
+      "S": 35111,
+      "G": 23407,
+      "scale_index": 6,
+      "angular_orders": [
+        35111,
+        35111
+      ],
+      "counts": {
+        "new": {
+          "W": 1,
+          "K": 6010,
+          "H": 1,
+          "legendre": 17679,
+          "W_nonresidue": 1,
+          "phases": [
+            14216
+          ]
+        },
+        "former_same_phase": {
+          "W": 0,
+          "K": 5782,
+          "H": 0,
+          "legendre": 17730,
+          "W_nonresidue": 0,
+          "phases": []
+        },
+        "new_real_only": {
+          "W": 1,
+          "K": 5755,
+          "H": 1,
+          "legendre": 17517,
+          "W_nonresidue": 1,
+          "phases": [
+            18693
+          ]
+        },
+        "new_imaginary_sign": {
+          "W": 1,
+          "K": 6010,
+          "H": 0,
+          "legendre": 17679,
+          "W_nonresidue": 1,
+          "phases": []
+        }
+      }
+    },
+    {
+      "p": 140527,
+      "S": 17566,
+      "G": 23421,
+      "scale_index": 6,
+      "angular_orders": [
+        17566,
+        17566
+      ],
+      "counts": {
+        "new": {
+          "W": 0,
+          "K": 2935,
+          "H": 0,
+          "legendre": 8783,
+          "W_nonresidue": 0,
+          "phases": []
+        },
+        "former_same_phase": {
+          "W": 0,
+          "K": 2910,
+          "H": 0,
+          "legendre": 8783,
+          "W_nonresidue": 0,
+          "phases": []
+        },
+        "new_real_only": {
+          "W": 0,
+          "K": 2968,
+          "H": 0,
+          "legendre": 8783,
+          "W_nonresidue": 0,
+          "phases": []
+        },
+        "new_imaginary_sign": {
+          "W": 0,
+          "K": 2912,
+          "H": 0,
+          "legendre": 8783,
+          "W_nonresidue": 0,
+          "phases": []
+        }
+      }
+    },
+    {
+      "p": 140551,
+      "S": 17569,
+      "G": 23425,
+      "scale_index": 6,
+      "angular_orders": [
+        17569,
+        17569
+      ],
+      "counts": {
+        "new": {
+          "W": 0,
+          "K": 2911,
+          "H": 0,
+          "legendre": 8830,
+          "W_nonresidue": 0,
+          "phases": []
+        },
+        "former_same_phase": {
+          "W": 0,
+          "K": 2962,
+          "H": 0,
+          "legendre": 8784,
+          "W_nonresidue": 0,
+          "phases": []
+        },
+        "new_real_only": {
+          "W": 0,
+          "K": 2819,
+          "H": 0,
+          "legendre": 8784,
+          "W_nonresidue": 0,
+          "phases": []
+        },
+        "new_imaginary_sign": {
+          "W": 0,
+          "K": 2902,
+          "H": 0,
+          "legendre": 8739,
+          "W_nonresidue": 0,
+          "phases": []
+        }
+      }
+    },
+    {
+      "p": 140587,
+      "S": 35147,
+      "G": 23431,
+      "scale_index": 6,
+      "angular_orders": [
+        35147,
+        35147
+      ],
+      "counts": {
+        "new": {
+          "W": 0,
+          "K": 5901,
+          "H": 0,
+          "legendre": 17603,
+          "W_nonresidue": 0,
+          "phases": []
+        },
+        "former_same_phase": {
+          "W": 0,
+          "K": 5858,
+          "H": 0,
+          "legendre": 17755,
+          "W_nonresidue": 0,
+          "phases": []
+        },
+        "new_real_only": {
+          "W": 0,
+          "K": 5872,
+          "H": 0,
+          "legendre": 17563,
+          "W_nonresidue": 0,
+          "phases": []
+        },
+        "new_imaginary_sign": {
+          "W": 0,
+          "K": 5901,
+          "H": 0,
+          "legendre": 17603,
+          "W_nonresidue": 0,
+          "phases": []
+        }
+      }
+    },
+    {
+      "p": 140603,
+      "S": 11717,
+      "G": 70301,
+      "scale_index": 2,
+      "angular_orders": [
+        11717,
+        11717
+      ],
+      "counts": {
+        "new": {
+          "W": 0,
+          "K": 5841,
+          "H": 0,
+          "legendre": 5841,
+          "W_nonresidue": 0,
+          "phases": []
+        },
+        "former_same_phase": {
+          "W": 0,
+          "K": 5917,
+          "H": 0,
+          "legendre": 5917,
+          "W_nonresidue": 0,
+          "phases": []
+        },
+        "new_real_only": {
+          "W": 0,
+          "K": 5790,
+          "H": 0,
+          "legendre": 5790,
+          "W_nonresidue": 0,
+          "phases": []
+        },
+        "new_imaginary_sign": {
+          "W": 0,
+          "K": 5877,
+          "H": 0,
+          "legendre": 5877,
+          "W_nonresidue": 0,
+          "phases": []
+        }
+      }
+    },
+    {
+      "p": 140611,
+      "S": 35153,
+      "G": 23435,
+      "scale_index": 6,
+      "angular_orders": [
+        35153,
+        35153
+      ],
+      "counts": {
+        "new": {
+          "W": 1,
+          "K": 5959,
+          "H": 0,
+          "legendre": 17693,
+          "W_nonresidue": 0,
+          "phases": []
+        },
+        "former_same_phase": {
+          "W": 1,
+          "K": 5850,
+          "H": 0,
+          "legendre": 17769,
+          "W_nonresidue": 0,
+          "phases": []
+        },
+        "new_real_only": {
+          "W": 0,
+          "K": 5834,
+          "H": 0,
+          "legendre": 17633,
+          "W_nonresidue": 0,
+          "phases": []
+        },
+        "new_imaginary_sign": {
+          "W": 1,
+          "K": 5959,
+          "H": 0,
+          "legendre": 17693,
+          "W_nonresidue": 1,
+          "phases": []
+        }
+      }
+    },
+    {
+      "p": 140627,
+      "S": 11719,
+      "G": 70313,
+      "scale_index": 2,
+      "angular_orders": [
+        11719,
+        11719
+      ],
+      "counts": {
+        "new": {
+          "W": 0,
+          "K": 5942,
+          "H": 0,
+          "legendre": 5942,
+          "W_nonresidue": 0,
+          "phases": []
+        },
+        "former_same_phase": {
+          "W": 0,
+          "K": 5766,
+          "H": 0,
+          "legendre": 5766,
+          "W_nonresidue": 0,
+          "phases": []
+        },
+        "new_real_only": {
+          "W": 0,
+          "K": 5872,
+          "H": 0,
+          "legendre": 5872,
+          "W_nonresidue": 0,
+          "phases": []
+        },
+        "new_imaginary_sign": {
+          "W": 0,
+          "K": 5942,
+          "H": 0,
+          "legendre": 5942,
+          "W_nonresidue": 0,
+          "phases": []
+        }
+      }
+    },
+    {
+      "p": 140639,
+      "S": 5860,
+      "G": 70319,
+      "scale_index": 2,
+      "angular_orders": [
+        5860,
+        5860
+      ],
+      "counts": {
+        "new": {
+          "W": 0,
+          "K": 2930,
+          "H": 0,
+          "legendre": 2930,
+          "W_nonresidue": 0,
+          "phases": []
+        },
+        "former_same_phase": {
+          "W": 0,
+          "K": 2930,
+          "H": 0,
+          "legendre": 2930,
+          "W_nonresidue": 0,
+          "phases": []
+        },
+        "new_real_only": {
+          "W": 0,
+          "K": 2930,
+          "H": 0,
+          "legendre": 2930,
+          "W_nonresidue": 0,
+          "phases": []
+        },
+        "new_imaginary_sign": {
+          "W": 0,
+          "K": 2930,
+          "H": 0,
+          "legendre": 2930,
+          "W_nonresidue": 0,
+          "phases": []
+        }
+      }
+    },
+    {
+      "p": 140659,
+      "S": 35165,
+      "G": 1379,
+      "scale_index": 102,
+      "angular_orders": [
+        35165,
+        35165
+      ],
+      "counts": {
+        "new": {
+          "W": 0,
+          "K": 345,
+          "H": 0,
+          "legendre": 17521,
+          "W_nonresidue": 0,
+          "phases": []
+        },
+        "former_same_phase": {
+          "W": 0,
+          "K": 292,
+          "H": 0,
+          "legendre": 17505,
+          "W_nonresidue": 0,
+          "phases": []
+        },
+        "new_real_only": {
+          "W": 0,
+          "K": 282,
+          "H": 0,
+          "legendre": 17506,
+          "W_nonresidue": 0,
+          "phases": []
+        },
+        "new_imaginary_sign": {
+          "W": 0,
+          "K": 345,
+          "H": 0,
+          "legendre": 17521,
+          "W_nonresidue": 0,
+          "phases": []
+        }
+      }
+    },
+    {
+      "p": 140663,
+      "S": 5861,
+      "G": 70331,
+      "scale_index": 2,
+      "angular_orders": [
+        5861,
+        5861
+      ],
+      "counts": {
+        "new": {
+          "W": 0,
+          "K": 2867,
+          "H": 0,
+          "legendre": 2867,
+          "W_nonresidue": 0,
+          "phases": []
+        },
+        "former_same_phase": {
+          "W": 0,
+          "K": 2938,
+          "H": 0,
+          "legendre": 2938,
+          "W_nonresidue": 0,
+          "phases": []
+        },
+        "new_real_only": {
+          "W": 0,
+          "K": 2996,
+          "H": 0,
+          "legendre": 2996,
+          "W_nonresidue": 0,
+          "phases": []
+        },
+        "new_imaginary_sign": {
+          "W": 0,
+          "K": 2950,
+          "H": 0,
+          "legendre": 2950,
+          "W_nonresidue": 0,
+          "phases": []
+        }
+      }
+    },
+    {
+      "p": 140683,
+      "S": 35171,
+      "G": 23447,
+      "scale_index": 6,
+      "angular_orders": [
+        35171,
+        35171
+      ],
+      "counts": {
+        "new": {
+          "W": 0,
+          "K": 5852,
+          "H": 0,
+          "legendre": 17516,
+          "W_nonresidue": 0,
+          "phases": []
+        },
+        "former_same_phase": {
+          "W": 0,
+          "K": 5890,
+          "H": 0,
+          "legendre": 17602,
+          "W_nonresidue": 0,
+          "phases": []
+        },
+        "new_real_only": {
+          "W": 0,
+          "K": 5888,
+          "H": 0,
+          "legendre": 17760,
+          "W_nonresidue": 0,
+          "phases": []
+        },
+        "new_imaginary_sign": {
+          "W": 0,
+          "K": 5852,
+          "H": 0,
+          "legendre": 17516,
+          "W_nonresidue": 0,
+          "phases": []
+        }
+      }
+    },
+    {
+      "p": 140731,
+      "S": 35183,
+      "G": 23455,
+      "scale_index": 6,
+      "angular_orders": [
+        35183,
+        35183
+      ],
+      "counts": {
+        "new": {
+          "W": 0,
+          "K": 5842,
+          "H": 0,
+          "legendre": 17696,
+          "W_nonresidue": 0,
+          "phases": []
+        },
+        "former_same_phase": {
+          "W": 1,
+          "K": 5748,
+          "H": 1,
+          "legendre": 17500,
+          "W_nonresidue": 1,
+          "phases": [
+            21854
+          ]
+        },
+        "new_real_only": {
+          "W": 0,
+          "K": 6014,
+          "H": 0,
+          "legendre": 17722,
+          "W_nonresidue": 0,
+          "phases": []
+        },
+        "new_imaginary_sign": {
+          "W": 0,
+          "K": 5842,
+          "H": 0,
+          "legendre": 17696,
+          "W_nonresidue": 0,
+          "phases": []
+        }
+      }
+    },
+    {
+      "p": 140759,
+      "S": 1955,
+      "G": 70379,
+      "scale_index": 2,
+      "angular_orders": [
+        1955,
+        391
+      ],
+      "counts": {
+        "new": {
+          "W": 0,
+          "K": 996,
+          "H": 0,
+          "legendre": 996,
+          "W_nonresidue": 0,
+          "phases": []
+        },
+        "former_same_phase": {
+          "W": 0,
+          "K": 972,
+          "H": 0,
+          "legendre": 972,
+          "W_nonresidue": 0,
+          "phases": []
+        },
+        "new_real_only": {
+          "W": 0,
+          "K": 955,
+          "H": 0,
+          "legendre": 955,
+          "W_nonresidue": 0,
+          "phases": []
+        },
+        "new_imaginary_sign": {
+          "W": 0,
+          "K": 997,
+          "H": 0,
+          "legendre": 997,
+          "W_nonresidue": 0,
+          "phases": []
+        }
+      }
+    },
+    {
+      "p": 140779,
+      "S": 35195,
+      "G": 7821,
+      "scale_index": 18,
+      "angular_orders": [
+        35195,
+        35195
+      ],
+      "counts": {
+        "new": {
+          "W": 0,
+          "K": 1938,
+          "H": 0,
+          "legendre": 17557,
+          "W_nonresidue": 0,
+          "phases": []
+        },
+        "former_same_phase": {
+          "W": 1,
+          "K": 1956,
+          "H": 1,
+          "legendre": 17512,
+          "W_nonresidue": 1,
+          "phases": [
+            6454
+          ]
+        },
+        "new_real_only": {
+          "W": 1,
+          "K": 1952,
+          "H": 0,
+          "legendre": 17715,
+          "W_nonresidue": 0,
+          "phases": []
+        },
+        "new_imaginary_sign": {
+          "W": 1,
+          "K": 1938,
+          "H": 1,
+          "legendre": 17557,
+          "W_nonresidue": 1,
+          "phases": [
+            18150
+          ]
+        }
+      }
+    },
+    {
+      "p": 140827,
+      "S": 35207,
+      "G": 23471,
+      "scale_index": 6,
+      "angular_orders": [
+        35207,
+        35207
+      ],
+      "counts": {
+        "new": {
+          "W": 2,
+          "K": 5951,
+          "H": 0,
+          "legendre": 17709,
+          "W_nonresidue": 0,
+          "phases": []
+        },
+        "former_same_phase": {
+          "W": 1,
+          "K": 5735,
+          "H": 0,
+          "legendre": 17315,
+          "W_nonresidue": 1,
+          "phases": []
+        },
+        "new_real_only": {
+          "W": 0,
+          "K": 5858,
+          "H": 0,
+          "legendre": 17562,
+          "W_nonresidue": 0,
+          "phases": []
+        },
+        "new_imaginary_sign": {
+          "W": 0,
+          "K": 5951,
+          "H": 0,
+          "legendre": 17709,
+          "W_nonresidue": 0,
+          "phases": []
+        }
+      }
+    },
+    {
+      "p": 140831,
+      "S": 1956,
+      "G": 70415,
+      "scale_index": 2,
+      "angular_orders": [
+        652,
+        1956
+      ],
+      "counts": {
+        "new": {
+          "W": 0,
+          "K": 978,
+          "H": 0,
+          "legendre": 978,
+          "W_nonresidue": 0,
+          "phases": []
+        },
+        "former_same_phase": {
+          "W": 0,
+          "K": 978,
+          "H": 0,
+          "legendre": 978,
+          "W_nonresidue": 0,
+          "phases": []
+        },
+        "new_real_only": {
+          "W": 0,
+          "K": 978,
+          "H": 0,
+          "legendre": 978,
+          "W_nonresidue": 0,
+          "phases": []
+        },
+        "new_imaginary_sign": {
+          "W": 0,
+          "K": 978,
+          "H": 0,
+          "legendre": 978,
+          "W_nonresidue": 0,
+          "phases": []
+        }
+      }
+    },
+    {
+      "p": 140839,
+      "S": 17605,
+      "G": 23473,
+      "scale_index": 6,
+      "angular_orders": [
+        17605,
+        17605
+      ],
+      "counts": {
+        "new": {
+          "W": 0,
+          "K": 2950,
+          "H": 0,
+          "legendre": 8796,
+          "W_nonresidue": 0,
+          "phases": []
+        },
+        "former_same_phase": {
+          "W": 0,
+          "K": 2842,
+          "H": 0,
+          "legendre": 8667,
+          "W_nonresidue": 0,
+          "phases": []
+        },
+        "new_real_only": {
+          "W": 0,
+          "K": 3049,
+          "H": 0,
+          "legendre": 9043,
+          "W_nonresidue": 0,
+          "phases": []
+        },
+        "new_imaginary_sign": {
+          "W": 0,
+          "K": 2950,
+          "H": 0,
+          "legendre": 8796,
+          "W_nonresidue": 0,
+          "phases": []
+        }
+      }
+    },
+    {
+      "p": 140863,
+      "S": 8804,
+      "G": 23477,
+      "scale_index": 6,
+      "angular_orders": [
+        2201,
+        8804
+      ],
+      "counts": {
+        "new": {
+          "W": 0,
+          "K": 1445,
+          "H": 0,
+          "legendre": 4470,
+          "W_nonresidue": 0,
+          "phases": []
+        },
+        "former_same_phase": {
+          "W": 0,
+          "K": 1540,
+          "H": 0,
+          "legendre": 4463,
+          "W_nonresidue": 0,
+          "phases": []
+        },
+        "new_real_only": {
+          "W": 0,
+          "K": 1546,
+          "H": 0,
+          "legendre": 4437,
+          "W_nonresidue": 0,
+          "phases": []
+        },
+        "new_imaginary_sign": {
+          "W": 0,
+          "K": 1447,
+          "H": 0,
+          "legendre": 4418,
+          "W_nonresidue": 0,
+          "phases": []
+        }
+      }
+    },
+    {
+      "p": 140867,
+      "S": 11739,
+      "G": 70433,
+      "scale_index": 2,
+      "angular_orders": [
+        11739,
+        11739
+      ],
+      "counts": {
+        "new": {
+          "W": 0,
+          "K": 5833,
+          "H": 0,
+          "legendre": 5833,
+          "W_nonresidue": 0,
+          "phases": []
+        },
+        "former_same_phase": {
+          "W": 0,
+          "K": 5864,
+          "H": 0,
+          "legendre": 5864,
+          "W_nonresidue": 0,
+          "phases": []
+        },
+        "new_real_only": {
+          "W": 0,
+          "K": 5903,
+          "H": 0,
+          "legendre": 5903,
+          "W_nonresidue": 0,
+          "phases": []
+        },
+        "new_imaginary_sign": {
+          "W": 0,
+          "K": 5941,
+          "H": 0,
+          "legendre": 5941,
+          "W_nonresidue": 0,
+          "phases": []
+        }
+      }
+    },
+    {
+      "p": 140891,
+      "S": 11741,
+      "G": 70445,
+      "scale_index": 2,
+      "angular_orders": [
+        11741,
+        11741
+      ],
+      "counts": {
+        "new": {
+          "W": 0,
+          "K": 5888,
+          "H": 0,
+          "legendre": 5888,
+          "W_nonresidue": 0,
+          "phases": []
+        },
+        "former_same_phase": {
+          "W": 0,
+          "K": 5890,
+          "H": 0,
+          "legendre": 5890,
+          "W_nonresidue": 0,
+          "phases": []
+        },
+        "new_real_only": {
+          "W": 0,
+          "K": 5891,
+          "H": 0,
+          "legendre": 5891,
+          "W_nonresidue": 0,
+          "phases": []
+        },
+        "new_imaginary_sign": {
+          "W": 0,
+          "K": 5913,
+          "H": 0,
+          "legendre": 5913,
+          "W_nonresidue": 0,
+          "phases": []
+        }
+      }
+    },
+    {
+      "p": 140939,
+      "S": 11745,
+      "G": 70469,
+      "scale_index": 2,
+      "angular_orders": [
+        11745,
+        11745
+      ],
+      "counts": {
+        "new": {
+          "W": 0,
+          "K": 5933,
+          "H": 0,
+          "legendre": 5933,
+          "W_nonresidue": 0,
+          "phases": []
+        },
+        "former_same_phase": {
+          "W": 0,
+          "K": 5768,
+          "H": 0,
+          "legendre": 5768,
+          "W_nonresidue": 0,
+          "phases": []
+        },
+        "new_real_only": {
+          "W": 0,
+          "K": 5857,
+          "H": 0,
+          "legendre": 5857,
+          "W_nonresidue": 0,
+          "phases": []
+        },
+        "new_imaginary_sign": {
+          "W": 0,
+          "K": 5883,
+          "H": 0,
+          "legendre": 5883,
+          "W_nonresidue": 0,
+          "phases": []
+        }
+      }
+    },
+    {
+      "p": 140983,
+      "S": 17623,
+      "G": 23497,
+      "scale_index": 6,
+      "angular_orders": [
+        17623,
+        17623
+      ],
+      "counts": {
+        "new": {
+          "W": 0,
+          "K": 2960,
+          "H": 0,
+          "legendre": 8729,
+          "W_nonresidue": 0,
+          "phases": []
+        },
+        "former_same_phase": {
+          "W": 0,
+          "K": 3044,
+          "H": 0,
+          "legendre": 8866,
+          "W_nonresidue": 0,
+          "phases": []
+        },
+        "new_real_only": {
+          "W": 0,
+          "K": 2872,
+          "H": 0,
+          "legendre": 8960,
+          "W_nonresidue": 0,
+          "phases": []
+        },
+        "new_imaginary_sign": {
+          "W": 0,
+          "K": 2960,
+          "H": 0,
+          "legendre": 8729,
+          "W_nonresidue": 0,
+          "phases": []
+        }
+      }
+    },
+    {
+      "p": 141023,
+      "S": 5876,
+      "G": 70511,
+      "scale_index": 2,
+      "angular_orders": [
+        5876,
+        5876
+      ],
+      "counts": {
+        "new": {
+          "W": 0,
+          "K": 2938,
+          "H": 0,
+          "legendre": 2938,
+          "W_nonresidue": 0,
+          "phases": []
+        },
+        "former_same_phase": {
+          "W": 0,
+          "K": 2938,
+          "H": 0,
+          "legendre": 2938,
+          "W_nonresidue": 0,
+          "phases": []
+        },
+        "new_real_only": {
+          "W": 0,
+          "K": 2938,
+          "H": 0,
+          "legendre": 2938,
+          "W_nonresidue": 0,
+          "phases": []
+        },
+        "new_imaginary_sign": {
+          "W": 0,
+          "K": 2938,
+          "H": 0,
+          "legendre": 2938,
+          "W_nonresidue": 0,
+          "phases": []
+        }
+      }
+    },
+    {
+      "p": 141067,
+      "S": 35267,
+      "G": 23511,
+      "scale_index": 6,
+      "angular_orders": [
+        35267,
+        35267
+      ],
+      "counts": {
+        "new": {
+          "W": 1,
+          "K": 5796,
+          "H": 0,
+          "legendre": 17497,
+          "W_nonresidue": 0,
+          "phases": []
+        },
+        "former_same_phase": {
+          "W": 0,
+          "K": 5650,
+          "H": 0,
+          "legendre": 17518,
+          "W_nonresidue": 0,
+          "phases": []
+        },
+        "new_real_only": {
+          "W": 0,
+          "K": 5780,
+          "H": 0,
+          "legendre": 17752,
+          "W_nonresidue": 0,
+          "phases": []
+        },
+        "new_imaginary_sign": {
+          "W": 0,
+          "K": 5796,
+          "H": 0,
+          "legendre": 17497,
+          "W_nonresidue": 0,
+          "phases": []
+        }
+      }
+    },
+    {
+      "p": 141079,
+      "S": 17635,
+      "G": 23513,
+      "scale_index": 6,
+      "angular_orders": [
+        17635,
+        3527
+      ],
+      "counts": {
+        "new": {
+          "W": 0,
+          "K": 2923,
+          "H": 0,
+          "legendre": 8783,
+          "W_nonresidue": 0,
+          "phases": []
+        },
+        "former_same_phase": {
+          "W": 0,
+          "K": 2904,
+          "H": 0,
+          "legendre": 8674,
+          "W_nonresidue": 0,
+          "phases": []
+        },
+        "new_real_only": {
+          "W": 0,
+          "K": 2966,
+          "H": 0,
+          "legendre": 8722,
+          "W_nonresidue": 0,
+          "phases": []
+        },
+        "new_imaginary_sign": {
+          "W": 0,
+          "K": 2923,
+          "H": 0,
+          "legendre": 8783,
+          "W_nonresidue": 0,
+          "phases": []
+        }
+      }
+    },
+    {
+      "p": 141107,
+      "S": 11759,
+      "G": 70553,
+      "scale_index": 2,
+      "angular_orders": [
+        11759,
+        11759
+      ],
+      "counts": {
+        "new": {
+          "W": 0,
+          "K": 5775,
+          "H": 0,
+          "legendre": 5775,
+          "W_nonresidue": 0,
+          "phases": []
+        },
+        "former_same_phase": {
+          "W": 0,
+          "K": 5844,
+          "H": 0,
+          "legendre": 5844,
+          "W_nonresidue": 0,
+          "phases": []
+        },
+        "new_real_only": {
+          "W": 0,
+          "K": 5888,
+          "H": 0,
+          "legendre": 5888,
+          "W_nonresidue": 0,
+          "phases": []
+        },
+        "new_imaginary_sign": {
+          "W": 0,
+          "K": 5898,
+          "H": 0,
+          "legendre": 5898,
+          "W_nonresidue": 0,
+          "phases": []
+        }
+      }
+    },
+    {
+      "p": 141131,
+      "S": 11761,
+      "G": 70565,
+      "scale_index": 2,
+      "angular_orders": [
+        11761,
+        11761
+      ],
+      "counts": {
+        "new": {
+          "W": 0,
+          "K": 5913,
+          "H": 0,
+          "legendre": 5913,
+          "W_nonresidue": 0,
+          "phases": []
+        },
+        "former_same_phase": {
+          "W": 1,
+          "K": 5866,
+          "H": 1,
+          "legendre": 5866,
+          "W_nonresidue": 1,
+          "phases": [
+            8851
+          ]
+        },
+        "new_real_only": {
+          "W": 1,
+          "K": 5799,
+          "H": 0,
+          "legendre": 5799,
+          "W_nonresidue": 0,
+          "phases": []
+        },
+        "new_imaginary_sign": {
+          "W": 0,
+          "K": 5839,
+          "H": 0,
+          "legendre": 5839,
+          "W_nonresidue": 0,
+          "phases": []
+        }
+      }
+    },
+    {
+      "p": 141179,
+      "S": 11765,
+      "G": 70589,
+      "scale_index": 2,
+      "angular_orders": [
+        11765,
+        11765
+      ],
+      "counts": {
+        "new": {
+          "W": 0,
+          "K": 5923,
+          "H": 0,
+          "legendre": 5923,
+          "W_nonresidue": 0,
+          "phases": []
+        },
+        "former_same_phase": {
+          "W": 0,
+          "K": 5928,
+          "H": 0,
+          "legendre": 5928,
+          "W_nonresidue": 0,
+          "phases": []
+        },
+        "new_real_only": {
+          "W": 0,
+          "K": 5880,
+          "H": 0,
+          "legendre": 5880,
+          "W_nonresidue": 0,
+          "phases": []
+        },
+        "new_imaginary_sign": {
+          "W": 1,
+          "K": 5852,
+          "H": 1,
+          "legendre": 5852,
+          "W_nonresidue": 1,
+          "phases": [
+            1496
+          ]
+        }
+      }
+    },
+    {
+      "p": 141199,
+      "S": 17650,
+      "G": 23533,
+      "scale_index": 6,
+      "angular_orders": [
+        3530,
+        17650
+      ],
+      "counts": {
+        "new": {
+          "W": 0,
+          "K": 2972,
+          "H": 0,
+          "legendre": 8825,
+          "W_nonresidue": 0,
+          "phases": []
+        },
+        "former_same_phase": {
+          "W": 0,
+          "K": 2913,
+          "H": 0,
+          "legendre": 8825,
+          "W_nonresidue": 0,
+          "phases": []
+        },
+        "new_real_only": {
+          "W": 0,
+          "K": 2958,
+          "H": 0,
+          "legendre": 8825,
+          "W_nonresidue": 0,
+          "phases": []
+        },
+        "new_imaginary_sign": {
+          "W": 0,
+          "K": 2974,
+          "H": 0,
+          "legendre": 8825,
+          "W_nonresidue": 0,
+          "phases": []
+        }
+      }
+    },
+    {
+      "p": 141223,
+      "S": 17653,
+      "G": 23537,
+      "scale_index": 6,
+      "angular_orders": [
+        17653,
+        17653
+      ],
+      "counts": {
+        "new": {
+          "W": 0,
+          "K": 3043,
+          "H": 0,
+          "legendre": 8918,
+          "W_nonresidue": 0,
+          "phases": []
+        },
+        "former_same_phase": {
+          "W": 0,
+          "K": 3001,
+          "H": 0,
+          "legendre": 8826,
+          "W_nonresidue": 0,
+          "phases": []
+        },
+        "new_real_only": {
+          "W": 0,
+          "K": 2918,
+          "H": 0,
+          "legendre": 8826,
+          "W_nonresidue": 0,
+          "phases": []
+        },
+        "new_imaginary_sign": {
+          "W": 0,
+          "K": 2916,
+          "H": 0,
+          "legendre": 8734,
+          "W_nonresidue": 0,
+          "phases": []
+        }
+      }
+    },
+    {
+      "p": 141263,
+      "S": 2943,
+      "G": 70631,
+      "scale_index": 2,
+      "angular_orders": [
+        2943,
+        981
+      ],
+      "counts": {
+        "new": {
+          "W": 0,
+          "K": 1510,
+          "H": 0,
+          "legendre": 1510,
+          "W_nonresidue": 0,
+          "phases": []
+        },
+        "former_same_phase": {
+          "W": 0,
+          "K": 1408,
+          "H": 0,
+          "legendre": 1408,
+          "W_nonresidue": 0,
+          "phases": []
+        },
+        "new_real_only": {
+          "W": 1,
+          "K": 1443,
+          "H": 0,
+          "legendre": 1443,
+          "W_nonresidue": 0,
+          "phases": []
+        },
+        "new_imaginary_sign": {
+          "W": 0,
+          "K": 1525,
+          "H": 0,
+          "legendre": 1525,
+          "W_nonresidue": 0,
+          "phases": []
+        }
+      }
+    },
+    {
+      "p": 141283,
+      "S": 35321,
+      "G": 23547,
+      "scale_index": 6,
+      "angular_orders": [
+        35321,
+        1859
+      ],
+      "counts": {
+        "new": {
+          "W": 1,
+          "K": 5848,
+          "H": 1,
+          "legendre": 17645,
+          "W_nonresidue": 1,
+          "phases": [
+            34497
+          ]
+        },
+        "former_same_phase": {
+          "W": 0,
+          "K": 5914,
+          "H": 0,
+          "legendre": 17710,
+          "W_nonresidue": 0,
+          "phases": []
+        },
+        "new_real_only": {
+          "W": 1,
+          "K": 5773,
+          "H": 0,
+          "legendre": 17389,
+          "W_nonresidue": 1,
+          "phases": []
+        },
+        "new_imaginary_sign": {
+          "W": 0,
+          "K": 5848,
+          "H": 0,
+          "legendre": 17645,
+          "W_nonresidue": 0,
+          "phases": []
+        }
+      }
+    },
+    {
+      "p": 141307,
+      "S": 35327,
+      "G": 23551,
+      "scale_index": 6,
+      "angular_orders": [
+        35327,
+        35327
+      ],
+      "counts": {
+        "new": {
+          "W": 1,
+          "K": 5931,
+          "H": 0,
+          "legendre": 17873,
+          "W_nonresidue": 1,
+          "phases": []
+        },
+        "former_same_phase": {
+          "W": 0,
+          "K": 5872,
+          "H": 0,
+          "legendre": 17484,
+          "W_nonresidue": 0,
+          "phases": []
+        },
+        "new_real_only": {
+          "W": 0,
+          "K": 5800,
+          "H": 0,
+          "legendre": 17516,
+          "W_nonresidue": 0,
+          "phases": []
+        },
+        "new_imaginary_sign": {
+          "W": 1,
+          "K": 5931,
+          "H": 0,
+          "legendre": 17873,
+          "W_nonresidue": 0,
+          "phases": []
+        }
+      }
+    },
+    {
+      "p": 141311,
+      "S": 1472,
+      "G": 70655,
+      "scale_index": 2,
+      "angular_orders": [
+        1472,
+        184
+      ],
+      "counts": {
+        "new": {
+          "W": 0,
+          "K": 728,
+          "H": 0,
+          "legendre": 728,
+          "W_nonresidue": 0,
+          "phases": []
+        },
+        "former_same_phase": {
+          "W": 0,
+          "K": 749,
+          "H": 0,
+          "legendre": 749,
+          "W_nonresidue": 0,
+          "phases": []
+        },
+        "new_real_only": {
+          "W": 0,
+          "K": 730,
+          "H": 0,
+          "legendre": 730,
+          "W_nonresidue": 0,
+          "phases": []
+        },
+        "new_imaginary_sign": {
+          "W": 0,
+          "K": 740,
+          "H": 0,
+          "legendre": 740,
+          "W_nonresidue": 0,
+          "phases": []
+        }
+      }
+    },
+    {
+      "p": 141319,
+      "S": 17665,
+      "G": 23553,
+      "scale_index": 6,
+      "angular_orders": [
+        17665,
+        17665
+      ],
+      "counts": {
+        "new": {
+          "W": 0,
+          "K": 2884,
+          "H": 0,
+          "legendre": 8815,
+          "W_nonresidue": 0,
+          "phases": []
+        },
+        "former_same_phase": {
+          "W": 0,
+          "K": 2824,
+          "H": 0,
+          "legendre": 8594,
+          "W_nonresidue": 0,
+          "phases": []
+        },
+        "new_real_only": {
+          "W": 0,
+          "K": 2924,
+          "H": 0,
+          "legendre": 8836,
+          "W_nonresidue": 0,
+          "phases": []
+        },
+        "new_imaginary_sign": {
+          "W": 1,
+          "K": 2884,
+          "H": 0,
+          "legendre": 8815,
+          "W_nonresidue": 0,
+          "phases": []
+        }
+      }
+    },
+    {
+      "p": 141359,
+      "S": 2945,
+      "G": 10097,
+      "scale_index": 14,
+      "angular_orders": [
+        2945,
+        2945
+      ],
+      "counts": {
+        "new": {
+          "W": 0,
+          "K": 199,
+          "H": 0,
+          "legendre": 1471,
+          "W_nonresidue": 0,
+          "phases": []
+        },
+        "former_same_phase": {
+          "W": 0,
+          "K": 218,
+          "H": 0,
+          "legendre": 1494,
+          "W_nonresidue": 0,
+          "phases": []
+        },
+        "new_real_only": {
+          "W": 0,
+          "K": 206,
+          "H": 0,
+          "legendre": 1440,
+          "W_nonresidue": 0,
+          "phases": []
+        },
+        "new_imaginary_sign": {
+          "W": 0,
+          "K": 189,
+          "H": 0,
+          "legendre": 1474,
+          "W_nonresidue": 0,
+          "phases": []
+        }
+      }
+    },
+    {
+      "p": 141371,
+      "S": 11781,
+      "G": 70685,
+      "scale_index": 2,
+      "angular_orders": [
+        1071,
+        11781
+      ],
+      "counts": {
+        "new": {
+          "W": 0,
+          "K": 5963,
+          "H": 0,
+          "legendre": 5963,
+          "W_nonresidue": 0,
+          "phases": []
+        },
+        "former_same_phase": {
+          "W": 0,
+          "K": 5937,
+          "H": 0,
+          "legendre": 5937,
+          "W_nonresidue": 0,
+          "phases": []
+        },
+        "new_real_only": {
+          "W": 0,
+          "K": 5848,
+          "H": 0,
+          "legendre": 5848,
+          "W_nonresidue": 0,
+          "phases": []
+        },
+        "new_imaginary_sign": {
+          "W": 0,
+          "K": 5876,
+          "H": 0,
+          "legendre": 5876,
+          "W_nonresidue": 0,
+          "phases": []
+        }
+      }
+    },
+    {
+      "p": 141403,
+      "S": 35351,
+      "G": 23567,
+      "scale_index": 6,
+      "angular_orders": [
+        35351,
+        35351
+      ],
+      "counts": {
+        "new": {
+          "W": 0,
+          "K": 5973,
+          "H": 0,
+          "legendre": 17709,
+          "W_nonresidue": 0,
+          "phases": []
+        },
+        "former_same_phase": {
+          "W": 0,
+          "K": 5866,
+          "H": 0,
+          "legendre": 17495,
+          "W_nonresidue": 0,
+          "phases": []
+        },
+        "new_real_only": {
+          "W": 0,
+          "K": 5821,
+          "H": 0,
+          "legendre": 17747,
+          "W_nonresidue": 0,
+          "phases": []
+        },
+        "new_imaginary_sign": {
+          "W": 0,
+          "K": 5973,
+          "H": 0,
+          "legendre": 17709,
+          "W_nonresidue": 0,
+          "phases": []
+        }
+      }
+    },
+    {
+      "p": 141439,
+      "S": 4420,
+      "G": 23573,
+      "scale_index": 6,
+      "angular_orders": [
+        4420,
+        4420
+      ],
+      "counts": {
+        "new": {
+          "W": 0,
+          "K": 765,
+          "H": 0,
+          "legendre": 2210,
+          "W_nonresidue": 0,
+          "phases": []
+        },
+        "former_same_phase": {
+          "W": 0,
+          "K": 752,
+          "H": 0,
+          "legendre": 2210,
+          "W_nonresidue": 0,
+          "phases": []
+        },
+        "new_real_only": {
+          "W": 0,
+          "K": 748,
+          "H": 0,
+          "legendre": 2210,
+          "W_nonresidue": 0,
+          "phases": []
+        },
+        "new_imaginary_sign": {
+          "W": 0,
+          "K": 685,
+          "H": 0,
+          "legendre": 2210,
+          "W_nonresidue": 0,
+          "phases": []
+        }
+      }
+    },
+    {
+      "p": 141443,
+      "S": 3929,
+      "G": 70721,
+      "scale_index": 2,
+      "angular_orders": [
+        3929,
+        3929
+      ],
+      "counts": {
+        "new": {
+          "W": 0,
+          "K": 1981,
+          "H": 0,
+          "legendre": 1981,
+          "W_nonresidue": 0,
+          "phases": []
+        },
+        "former_same_phase": {
+          "W": 0,
+          "K": 1975,
+          "H": 0,
+          "legendre": 1975,
+          "W_nonresidue": 0,
+          "phases": []
+        },
+        "new_real_only": {
+          "W": 0,
+          "K": 1959,
+          "H": 0,
+          "legendre": 1959,
+          "W_nonresidue": 0,
+          "phases": []
+        },
+        "new_imaginary_sign": {
+          "W": 0,
+          "K": 1958,
+          "H": 0,
+          "legendre": 1958,
+          "W_nonresidue": 0,
+          "phases": []
+        }
+      }
+    },
+    {
+      "p": 141499,
+      "S": 35375,
+      "G": 23583,
+      "scale_index": 6,
+      "angular_orders": [
+        35375,
+        35375
+      ],
+      "counts": {
+        "new": {
+          "W": 1,
+          "K": 5962,
+          "H": 0,
+          "legendre": 17642,
+          "W_nonresidue": 0,
+          "phases": []
+        },
+        "former_same_phase": {
+          "W": 1,
+          "K": 5842,
+          "H": 0,
+          "legendre": 17556,
+          "W_nonresidue": 1,
+          "phases": []
+        },
+        "new_real_only": {
+          "W": 0,
+          "K": 5682,
+          "H": 0,
+          "legendre": 17636,
+          "W_nonresidue": 0,
+          "phases": []
+        },
+        "new_imaginary_sign": {
+          "W": 0,
+          "K": 5962,
+          "H": 0,
+          "legendre": 17642,
+          "W_nonresidue": 0,
+          "phases": []
+        }
+      }
+    },
+    {
+      "p": 141511,
+      "S": 17689,
+      "G": 89,
+      "scale_index": 1590,
+      "angular_orders": [
+        17689,
+        17689
+      ],
+      "counts": {
+        "new": {
+          "W": 0,
+          "K": 7,
+          "H": 0,
+          "legendre": 8822,
+          "W_nonresidue": 0,
+          "phases": []
+        },
+        "former_same_phase": {
+          "W": 0,
+          "K": 9,
+          "H": 0,
+          "legendre": 8844,
+          "W_nonresidue": 0,
+          "phases": []
+        },
+        "new_real_only": {
+          "W": 0,
+          "K": 11,
+          "H": 0,
+          "legendre": 8844,
+          "W_nonresidue": 0,
+          "phases": []
+        },
+        "new_imaginary_sign": {
+          "W": 0,
+          "K": 13,
+          "H": 0,
+          "legendre": 8867,
+          "W_nonresidue": 0,
+          "phases": []
+        }
+      }
+    },
+    {
+      "p": 141539,
+      "S": 11795,
+      "G": 70769,
+      "scale_index": 2,
+      "angular_orders": [
+        11795,
+        11795
+      ],
+      "counts": {
+        "new": {
+          "W": 2,
+          "K": 5981,
+          "H": 2,
+          "legendre": 5981,
+          "W_nonresidue": 2,
+          "phases": [
+            1583,
+            8816
+          ]
+        },
+        "former_same_phase": {
+          "W": 0,
+          "K": 5879,
+          "H": 0,
+          "legendre": 5879,
+          "W_nonresidue": 0,
+          "phases": []
+        },
+        "new_real_only": {
+          "W": 0,
+          "K": 5848,
+          "H": 0,
+          "legendre": 5848,
+          "W_nonresidue": 0,
+          "phases": []
+        },
+        "new_imaginary_sign": {
+          "W": 0,
+          "K": 5886,
+          "H": 0,
+          "legendre": 5886,
+          "W_nonresidue": 0,
+          "phases": []
+        }
+      }
+    },
+    {
+      "p": 141551,
+      "S": 5898,
+      "G": 70775,
+      "scale_index": 2,
+      "angular_orders": [
+        1966,
+        5898
+      ],
+      "counts": {
+        "new": {
+          "W": 0,
+          "K": 2949,
+          "H": 0,
+          "legendre": 2949,
+          "W_nonresidue": 0,
+          "phases": []
+        },
+        "former_same_phase": {
+          "W": 0,
+          "K": 2949,
+          "H": 0,
+          "legendre": 2949,
+          "W_nonresidue": 0,
+          "phases": []
+        },
+        "new_real_only": {
+          "W": 0,
+          "K": 2949,
+          "H": 0,
+          "legendre": 2949,
+          "W_nonresidue": 0,
+          "phases": []
+        },
+        "new_imaginary_sign": {
+          "W": 0,
+          "K": 2949,
+          "H": 0,
+          "legendre": 2949,
+          "W_nonresidue": 0,
+          "phases": []
+        }
+      }
+    },
+    {
+      "p": 141587,
+      "S": 11799,
+      "G": 70793,
+      "scale_index": 2,
+      "angular_orders": [
+        171,
+        11799
+      ],
+      "counts": {
+        "new": {
+          "W": 1,
+          "K": 5929,
+          "H": 0,
+          "legendre": 5929,
+          "W_nonresidue": 0,
+          "phases": []
+        },
+        "former_same_phase": {
+          "W": 0,
+          "K": 5936,
+          "H": 0,
+          "legendre": 5936,
+          "W_nonresidue": 0,
+          "phases": []
+        },
+        "new_real_only": {
+          "W": 0,
+          "K": 5872,
+          "H": 0,
+          "legendre": 5872,
+          "W_nonresidue": 0,
+          "phases": []
+        },
+        "new_imaginary_sign": {
+          "W": 0,
+          "K": 5934,
+          "H": 0,
+          "legendre": 5934,
+          "W_nonresidue": 0,
+          "phases": []
+        }
+      }
+    },
+    {
+      "p": 141619,
+      "S": 35405,
+      "G": 23603,
+      "scale_index": 6,
+      "angular_orders": [
+        35405,
+        35405
+      ],
+      "counts": {
+        "new": {
+          "W": 0,
+          "K": 5985,
+          "H": 0,
+          "legendre": 17587,
+          "W_nonresidue": 0,
+          "phases": []
+        },
+        "former_same_phase": {
+          "W": 1,
+          "K": 5899,
+          "H": 0,
+          "legendre": 17847,
+          "W_nonresidue": 0,
+          "phases": []
+        },
+        "new_real_only": {
+          "W": 0,
+          "K": 5866,
+          "H": 0,
+          "legendre": 17866,
+          "W_nonresidue": 0,
+          "phases": []
+        },
+        "new_imaginary_sign": {
+          "W": 0,
+          "K": 5985,
+          "H": 0,
+          "legendre": 17587,
+          "W_nonresidue": 0,
+          "phases": []
+        }
+      }
+    },
+    {
+      "p": 141623,
+      "S": 5901,
+      "G": 70811,
+      "scale_index": 2,
+      "angular_orders": [
+        1967,
+        5901
+      ],
+      "counts": {
+        "new": {
+          "W": 0,
+          "K": 2981,
+          "H": 0,
+          "legendre": 2981,
+          "W_nonresidue": 0,
+          "phases": []
+        },
+        "former_same_phase": {
+          "W": 0,
+          "K": 2938,
+          "H": 0,
+          "legendre": 2938,
+          "W_nonresidue": 0,
+          "phases": []
+        },
+        "new_real_only": {
+          "W": 1,
+          "K": 2953,
+          "H": 0,
+          "legendre": 2953,
+          "W_nonresidue": 0,
+          "phases": []
+        },
+        "new_imaginary_sign": {
+          "W": 0,
+          "K": 2882,
+          "H": 0,
+          "legendre": 2882,
+          "W_nonresidue": 0,
+          "phases": []
+        }
+      }
+    },
+    {
+      "p": 141667,
+      "S": 35417,
+      "G": 23611,
+      "scale_index": 6,
+      "angular_orders": [
+        331,
+        35417
+      ],
+      "counts": {
+        "new": {
+          "W": 1,
+          "K": 5878,
+          "H": 0,
+          "legendre": 17690,
+          "W_nonresidue": 0,
+          "phases": []
+        },
+        "former_same_phase": {
+          "W": 0,
+          "K": 6080,
+          "H": 0,
+          "legendre": 17775,
+          "W_nonresidue": 0,
+          "phases": []
+        },
+        "new_real_only": {
+          "W": 0,
+          "K": 5916,
+          "H": 0,
+          "legendre": 17762,
+          "W_nonresidue": 0,
+          "phases": []
+        },
+        "new_imaginary_sign": {
+          "W": 0,
+          "K": 5878,
+          "H": 0,
+          "legendre": 17690,
+          "W_nonresidue": 0,
+          "phases": []
+        }
+      }
+    },
+    {
+      "p": 141671,
+      "S": 5903,
+      "G": 70835,
+      "scale_index": 2,
+      "angular_orders": [
+        5903,
+        5903
+      ],
+      "counts": {
+        "new": {
+          "W": 0,
+          "K": 2997,
+          "H": 0,
+          "legendre": 2997,
+          "W_nonresidue": 0,
+          "phases": []
+        },
+        "former_same_phase": {
+          "W": 0,
+          "K": 2946,
+          "H": 0,
+          "legendre": 2946,
+          "W_nonresidue": 0,
+          "phases": []
+        },
+        "new_real_only": {
+          "W": 0,
+          "K": 2944,
+          "H": 0,
+          "legendre": 2944,
+          "W_nonresidue": 0,
+          "phases": []
+        },
+        "new_imaginary_sign": {
+          "W": 0,
+          "K": 2985,
+          "H": 0,
+          "legendre": 2985,
+          "W_nonresidue": 0,
+          "phases": []
+        }
+      }
+    },
+    {
+      "p": 141679,
+      "S": 17710,
+      "G": 23613,
+      "scale_index": 6,
+      "angular_orders": [
+        17710,
+        17710
+      ],
+      "counts": {
+        "new": {
+          "W": 0,
+          "K": 2901,
+          "H": 0,
+          "legendre": 8855,
+          "W_nonresidue": 0,
+          "phases": []
+        },
+        "former_same_phase": {
+          "W": 0,
+          "K": 2926,
+          "H": 0,
+          "legendre": 8855,
+          "W_nonresidue": 0,
+          "phases": []
+        },
+        "new_real_only": {
+          "W": 0,
+          "K": 3004,
+          "H": 0,
+          "legendre": 8855,
+          "W_nonresidue": 0,
+          "phases": []
+        },
+        "new_imaginary_sign": {
+          "W": 0,
+          "K": 2875,
+          "H": 0,
+          "legendre": 8855,
+          "W_nonresidue": 0,
+          "phases": []
+        }
+      }
+    },
+    {
+      "p": 141707,
+      "S": 11809,
+      "G": 70853,
+      "scale_index": 2,
+      "angular_orders": [
+        11809,
+        11809
+      ],
+      "counts": {
+        "new": {
+          "W": 0,
+          "K": 5811,
+          "H": 0,
+          "legendre": 5811,
+          "W_nonresidue": 0,
+          "phases": []
+        },
+        "former_same_phase": {
+          "W": 0,
+          "K": 5978,
+          "H": 0,
+          "legendre": 5978,
+          "W_nonresidue": 0,
+          "phases": []
+        },
+        "new_real_only": {
+          "W": 0,
+          "K": 5959,
+          "H": 0,
+          "legendre": 5959,
+          "W_nonresidue": 0,
+          "phases": []
+        },
+        "new_imaginary_sign": {
+          "W": 0,
+          "K": 5811,
+          "H": 0,
+          "legendre": 5811,
+          "W_nonresidue": 0,
+          "phases": []
+        }
+      }
+    },
+    {
+      "p": 141719,
+      "S": 5905,
+      "G": 70859,
+      "scale_index": 2,
+      "angular_orders": [
+        5905,
+        1181
+      ],
+      "counts": {
+        "new": {
+          "W": 0,
+          "K": 2942,
+          "H": 0,
+          "legendre": 2942,
+          "W_nonresidue": 0,
+          "phases": []
+        },
+        "former_same_phase": {
+          "W": 0,
+          "K": 2934,
+          "H": 0,
+          "legendre": 2934,
+          "W_nonresidue": 0,
+          "phases": []
+        },
+        "new_real_only": {
+          "W": 0,
+          "K": 2901,
+          "H": 0,
+          "legendre": 2901,
+          "W_nonresidue": 0,
+          "phases": []
+        },
+        "new_imaginary_sign": {
+          "W": 0,
+          "K": 2984,
+          "H": 0,
+          "legendre": 2984,
+          "W_nonresidue": 0,
+          "phases": []
+        }
+      }
+    },
+    {
+      "p": 141731,
+      "S": 11811,
+      "G": 14173,
+      "scale_index": 10,
+      "angular_orders": [
+        11811,
+        11811
+      ],
+      "counts": {
+        "new": {
+          "W": 0,
+          "K": 1151,
+          "H": 0,
+          "legendre": 5895,
+          "W_nonresidue": 0,
+          "phases": []
+        },
+        "former_same_phase": {
+          "W": 0,
+          "K": 1221,
+          "H": 0,
+          "legendre": 5969,
+          "W_nonresidue": 0,
+          "phases": []
+        },
+        "new_real_only": {
+          "W": 0,
+          "K": 1181,
+          "H": 0,
+          "legendre": 5960,
+          "W_nonresidue": 0,
+          "phases": []
+        },
+        "new_imaginary_sign": {
+          "W": 0,
+          "K": 1165,
+          "H": 0,
+          "legendre": 5871,
+          "W_nonresidue": 0,
+          "phases": []
+        }
+      }
+    },
+    {
+      "p": 141767,
+      "S": 5907,
+      "G": 70883,
+      "scale_index": 2,
+      "angular_orders": [
+        5907,
+        1969
+      ],
+      "counts": {
+        "new": {
+          "W": 0,
+          "K": 2879,
+          "H": 0,
+          "legendre": 2879,
+          "W_nonresidue": 0,
+          "phases": []
+        },
+        "former_same_phase": {
+          "W": 0,
+          "K": 2929,
+          "H": 0,
+          "legendre": 2929,
+          "W_nonresidue": 0,
+          "phases": []
+        },
+        "new_real_only": {
+          "W": 0,
+          "K": 2907,
+          "H": 0,
+          "legendre": 2907,
+          "W_nonresidue": 0,
+          "phases": []
+        },
+        "new_imaginary_sign": {
+          "W": 0,
+          "K": 2951,
+          "H": 0,
+          "legendre": 2951,
+          "W_nonresidue": 0,
+          "phases": []
+        }
+      }
+    },
+    {
+      "p": 141803,
+      "S": 11817,
+      "G": 70901,
+      "scale_index": 2,
+      "angular_orders": [
+        1313,
+        11817
+      ],
+      "counts": {
+        "new": {
+          "W": 0,
+          "K": 5920,
+          "H": 0,
+          "legendre": 5920,
+          "W_nonresidue": 0,
+          "phases": []
+        },
+        "former_same_phase": {
+          "W": 0,
+          "K": 5909,
+          "H": 0,
+          "legendre": 5909,
+          "W_nonresidue": 0,
+          "phases": []
+        },
+        "new_real_only": {
+          "W": 0,
+          "K": 5928,
+          "H": 0,
+          "legendre": 5928,
+          "W_nonresidue": 0,
+          "phases": []
+        },
+        "new_imaginary_sign": {
+          "W": 0,
+          "K": 5842,
+          "H": 0,
+          "legendre": 5842,
+          "W_nonresidue": 0,
+          "phases": []
+        }
+      }
+    },
+    {
+      "p": 141811,
+      "S": 35453,
+      "G": 23635,
+      "scale_index": 6,
+      "angular_orders": [
+        35453,
+        35453
+      ],
+      "counts": {
+        "new": {
+          "W": 0,
+          "K": 5947,
+          "H": 0,
+          "legendre": 17849,
+          "W_nonresidue": 0,
+          "phases": []
+        },
+        "former_same_phase": {
+          "W": 0,
+          "K": 5872,
+          "H": 0,
+          "legendre": 17542,
+          "W_nonresidue": 0,
+          "phases": []
+        },
+        "new_real_only": {
+          "W": 0,
+          "K": 5870,
+          "H": 0,
+          "legendre": 17691,
+          "W_nonresidue": 0,
+          "phases": []
+        },
+        "new_imaginary_sign": {
+          "W": 0,
+          "K": 5947,
+          "H": 0,
+          "legendre": 17849,
+          "W_nonresidue": 0,
+          "phases": []
+        }
+      }
+    },
+    {
+      "p": 141851,
+      "S": 11821,
+      "G": 14185,
+      "scale_index": 10,
+      "angular_orders": [
+        11821,
+        11821
+      ],
+      "counts": {
+        "new": {
+          "W": 0,
+          "K": 1144,
+          "H": 0,
+          "legendre": 5868,
+          "W_nonresidue": 0,
+          "phases": []
+        },
+        "former_same_phase": {
+          "W": 0,
+          "K": 1226,
+          "H": 0,
+          "legendre": 5914,
+          "W_nonresidue": 0,
+          "phases": []
+        },
+        "new_real_only": {
+          "W": 0,
+          "K": 1192,
+          "H": 0,
+          "legendre": 5816,
+          "W_nonresidue": 0,
+          "phases": []
+        },
+        "new_imaginary_sign": {
+          "W": 0,
+          "K": 1175,
+          "H": 0,
+          "legendre": 5886,
+          "W_nonresidue": 0,
+          "phases": []
+        }
+      }
+    },
+    {
+      "p": 141863,
+      "S": 5911,
+      "G": 70931,
+      "scale_index": 2,
+      "angular_orders": [
+        5911,
+        5911
+      ],
+      "counts": {
+        "new": {
+          "W": 0,
+          "K": 2958,
+          "H": 0,
+          "legendre": 2958,
+          "W_nonresidue": 0,
+          "phases": []
+        },
+        "former_same_phase": {
+          "W": 0,
+          "K": 2940,
+          "H": 0,
+          "legendre": 2940,
+          "W_nonresidue": 0,
+          "phases": []
+        },
+        "new_real_only": {
+          "W": 0,
+          "K": 2890,
+          "H": 0,
+          "legendre": 2890,
+          "W_nonresidue": 0,
+          "phases": []
+        },
+        "new_imaginary_sign": {
+          "W": 0,
+          "K": 2981,
+          "H": 0,
+          "legendre": 2981,
+          "W_nonresidue": 0,
+          "phases": []
+        }
+      }
+    },
+    {
+      "p": 141871,
+      "S": 17734,
+      "G": 23645,
+      "scale_index": 6,
+      "angular_orders": [
+        17734,
+        17734
+      ],
+      "counts": {
+        "new": {
+          "W": 0,
+          "K": 3063,
+          "H": 0,
+          "legendre": 8867,
+          "W_nonresidue": 0,
+          "phases": []
+        },
+        "former_same_phase": {
+          "W": 0,
+          "K": 2987,
+          "H": 0,
+          "legendre": 8867,
+          "W_nonresidue": 0,
+          "phases": []
+        },
+        "new_real_only": {
+          "W": 0,
+          "K": 2952,
+          "H": 0,
+          "legendre": 8867,
+          "W_nonresidue": 0,
+          "phases": []
+        },
+        "new_imaginary_sign": {
+          "W": 0,
+          "K": 2916,
+          "H": 0,
+          "legendre": 8867,
+          "W_nonresidue": 0,
+          "phases": []
+        }
+      }
+    },
+    {
+      "p": 141907,
+      "S": 35477,
+      "G": 23651,
+      "scale_index": 6,
+      "angular_orders": [
+        35477,
+        35477
+      ],
+      "counts": {
+        "new": {
+          "W": 1,
+          "K": 5923,
+          "H": 0,
+          "legendre": 17744,
+          "W_nonresidue": 0,
+          "phases": []
+        },
+        "former_same_phase": {
+          "W": 0,
+          "K": 5952,
+          "H": 0,
+          "legendre": 17702,
+          "W_nonresidue": 0,
+          "phases": []
+        },
+        "new_real_only": {
+          "W": 0,
+          "K": 5849,
+          "H": 0,
+          "legendre": 17935,
+          "W_nonresidue": 0,
+          "phases": []
+        },
+        "new_imaginary_sign": {
+          "W": 0,
+          "K": 5923,
+          "H": 0,
+          "legendre": 17744,
+          "W_nonresidue": 0,
+          "phases": []
+        }
+      }
+    },
+    {
+      "p": 141931,
+      "S": 35483,
+      "G": 23655,
+      "scale_index": 6,
+      "angular_orders": [
+        35483,
+        35483
+      ],
+      "counts": {
+        "new": {
+          "W": 2,
+          "K": 5988,
+          "H": 0,
+          "legendre": 17704,
+          "W_nonresidue": 1,
+          "phases": []
+        },
+        "former_same_phase": {
+          "W": 0,
+          "K": 5983,
+          "H": 0,
+          "legendre": 17809,
+          "W_nonresidue": 0,
+          "phases": []
+        },
+        "new_real_only": {
+          "W": 0,
+          "K": 5847,
+          "H": 0,
+          "legendre": 17619,
+          "W_nonresidue": 0,
+          "phases": []
+        },
+        "new_imaginary_sign": {
+          "W": 1,
+          "K": 5988,
+          "H": 0,
+          "legendre": 17704,
+          "W_nonresidue": 0,
+          "phases": []
+        }
+      }
+    },
+    {
+      "p": 141959,
+      "S": 5915,
+      "G": 70979,
+      "scale_index": 2,
+      "angular_orders": [
+        1183,
+        5915
+      ],
+      "counts": {
+        "new": {
+          "W": 0,
+          "K": 2936,
+          "H": 0,
+          "legendre": 2936,
+          "W_nonresidue": 0,
+          "phases": []
+        },
+        "former_same_phase": {
+          "W": 0,
+          "K": 2967,
+          "H": 0,
+          "legendre": 2967,
+          "W_nonresidue": 0,
+          "phases": []
+        },
+        "new_real_only": {
+          "W": 0,
+          "K": 2974,
+          "H": 0,
+          "legendre": 2974,
+          "W_nonresidue": 0,
+          "phases": []
+        },
+        "new_imaginary_sign": {
+          "W": 0,
+          "K": 2932,
+          "H": 0,
+          "legendre": 2932,
+          "W_nonresidue": 0,
+          "phases": []
+        }
+      }
+    },
+    {
+      "p": 141971,
+      "S": 11831,
+      "G": 70985,
+      "scale_index": 2,
+      "angular_orders": [
+        11831,
+        11831
+      ],
+      "counts": {
+        "new": {
+          "W": 1,
+          "K": 5907,
+          "H": 1,
+          "legendre": 5907,
+          "W_nonresidue": 1,
+          "phases": [
+            1400
+          ]
+        },
+        "former_same_phase": {
+          "W": 0,
+          "K": 5883,
+          "H": 0,
+          "legendre": 5883,
+          "W_nonresidue": 0,
+          "phases": []
+        },
+        "new_real_only": {
+          "W": 0,
+          "K": 5831,
+          "H": 0,
+          "legendre": 5831,
+          "W_nonresidue": 0,
+          "phases": []
+        },
+        "new_imaginary_sign": {
+          "W": 0,
+          "K": 5959,
+          "H": 0,
+          "legendre": 5959,
+          "W_nonresidue": 0,
+          "phases": []
+        }
+      }
+    },
+    {
+      "p": 141991,
+      "S": 17749,
+      "G": 23665,
+      "scale_index": 6,
+      "angular_orders": [
+        17749,
+        17749
+      ],
+      "counts": {
+        "new": {
+          "W": 0,
+          "K": 3000,
+          "H": 0,
+          "legendre": 8882,
+          "W_nonresidue": 0,
+          "phases": []
+        },
+        "former_same_phase": {
+          "W": 0,
+          "K": 2931,
+          "H": 0,
+          "legendre": 8874,
+          "W_nonresidue": 0,
+          "phases": []
+        },
+        "new_real_only": {
+          "W": 0,
+          "K": 2899,
+          "H": 0,
+          "legendre": 8874,
+          "W_nonresidue": 0,
+          "phases": []
+        },
+        "new_imaginary_sign": {
+          "W": 1,
+          "K": 3050,
+          "H": 0,
+          "legendre": 8867,
+          "W_nonresidue": 1,
+          "phases": []
+        }
+      }
+    },
+    {
+      "p": 142007,
+      "S": 5917,
+      "G": 71003,
+      "scale_index": 2,
+      "angular_orders": [
+        5917,
+        5917
+      ],
+      "counts": {
+        "new": {
+          "W": 0,
+          "K": 2971,
+          "H": 0,
+          "legendre": 2971,
+          "W_nonresidue": 0,
+          "phases": []
+        },
+        "former_same_phase": {
+          "W": 0,
+          "K": 2991,
+          "H": 0,
+          "legendre": 2991,
+          "W_nonresidue": 0,
+          "phases": []
+        },
+        "new_real_only": {
+          "W": 0,
+          "K": 2969,
+          "H": 0,
+          "legendre": 2969,
+          "W_nonresidue": 0,
+          "phases": []
+        },
+        "new_imaginary_sign": {
+          "W": 0,
+          "K": 2950,
+          "H": 0,
+          "legendre": 2950,
+          "W_nonresidue": 0,
+          "phases": []
+        }
+      }
+    },
+    {
+      "p": 142019,
+      "S": 11835,
+      "G": 71009,
+      "scale_index": 2,
+      "angular_orders": [
+        11835,
+        11835
+      ],
+      "counts": {
+        "new": {
+          "W": 0,
+          "K": 5867,
+          "H": 0,
+          "legendre": 5867,
+          "W_nonresidue": 0,
+          "phases": []
+        },
+        "former_same_phase": {
+          "W": 0,
+          "K": 5939,
+          "H": 0,
+          "legendre": 5939,
+          "W_nonresidue": 0,
+          "phases": []
+        },
+        "new_real_only": {
+          "W": 0,
+          "K": 5965,
+          "H": 0,
+          "legendre": 5965,
+          "W_nonresidue": 0,
+          "phases": []
+        },
+        "new_imaginary_sign": {
+          "W": 0,
+          "K": 5863,
+          "H": 0,
+          "legendre": 5863,
+          "W_nonresidue": 0,
+          "phases": []
+        }
+      }
+    },
+    {
+      "p": 142031,
+      "S": 5918,
+      "G": 71015,
+      "scale_index": 2,
+      "angular_orders": [
+        538,
+        5918
+      ],
+      "counts": {
+        "new": {
+          "W": 0,
+          "K": 2959,
+          "H": 0,
+          "legendre": 2959,
+          "W_nonresidue": 0,
+          "phases": []
+        },
+        "former_same_phase": {
+          "W": 0,
+          "K": 2959,
+          "H": 0,
+          "legendre": 2959,
+          "W_nonresidue": 0,
+          "phases": []
+        },
+        "new_real_only": {
+          "W": 0,
+          "K": 2959,
+          "H": 0,
+          "legendre": 2959,
+          "W_nonresidue": 0,
+          "phases": []
+        },
+        "new_imaginary_sign": {
+          "W": 0,
+          "K": 2959,
+          "H": 0,
+          "legendre": 2959,
+          "W_nonresidue": 0,
+          "phases": []
+        }
+      }
+    },
+    {
+      "p": 142039,
+      "S": 17755,
+      "G": 23673,
+      "scale_index": 6,
+      "angular_orders": [
+        17755,
+        3551
+      ],
+      "counts": {
+        "new": {
+          "W": 0,
+          "K": 3077,
+          "H": 0,
+          "legendre": 9018,
+          "W_nonresidue": 0,
+          "phases": []
+        },
+        "former_same_phase": {
+          "W": 0,
+          "K": 2924,
+          "H": 0,
+          "legendre": 8734,
+          "W_nonresidue": 0,
+          "phases": []
+        },
+        "new_real_only": {
+          "W": 0,
+          "K": 2884,
+          "H": 0,
+          "legendre": 9011,
+          "W_nonresidue": 0,
+          "phases": []
+        },
+        "new_imaginary_sign": {
+          "W": 0,
+          "K": 3077,
+          "H": 0,
+          "legendre": 9018,
+          "W_nonresidue": 0,
+          "phases": []
+        }
+      }
+    },
+    {
+      "p": 142067,
+      "S": 11839,
+      "G": 71033,
+      "scale_index": 2,
+      "angular_orders": [
+        11839,
+        11839
+      ],
+      "counts": {
+        "new": {
+          "W": 0,
+          "K": 5847,
+          "H": 0,
+          "legendre": 5847,
+          "W_nonresidue": 0,
+          "phases": []
+        },
+        "former_same_phase": {
+          "W": 0,
+          "K": 5954,
+          "H": 0,
+          "legendre": 5954,
+          "W_nonresidue": 0,
+          "phases": []
+        },
+        "new_real_only": {
+          "W": 0,
+          "K": 5946,
+          "H": 0,
+          "legendre": 5946,
+          "W_nonresidue": 0,
+          "phases": []
+        },
+        "new_imaginary_sign": {
+          "W": 0,
+          "K": 5915,
+          "H": 0,
+          "legendre": 5915,
+          "W_nonresidue": 0,
+          "phases": []
+        }
+      }
+    },
+    {
+      "p": 142099,
+      "S": 35525,
+      "G": 23683,
+      "scale_index": 6,
+      "angular_orders": [
+        35525,
+        1421
+      ],
+      "counts": {
+        "new": {
+          "W": 0,
+          "K": 5981,
+          "H": 0,
+          "legendre": 17754,
+          "W_nonresidue": 0,
+          "phases": []
+        },
+        "former_same_phase": {
+          "W": 1,
+          "K": 5808,
+          "H": 1,
+          "legendre": 17721,
+          "W_nonresidue": 1,
+          "phases": [
+            24554
+          ]
+        },
+        "new_real_only": {
+          "W": 0,
+          "K": 5788,
+          "H": 0,
+          "legendre": 17703,
+          "W_nonresidue": 0,
+          "phases": []
+        },
+        "new_imaginary_sign": {
+          "W": 0,
+          "K": 5981,
+          "H": 0,
+          "legendre": 17754,
+          "W_nonresidue": 0,
+          "phases": []
+        }
+      }
+    },
+    {
+      "p": 142111,
+      "S": 17764,
+      "G": 7895,
+      "scale_index": 18,
+      "angular_orders": [
+        17764,
+        17764
+      ],
+      "counts": {
+        "new": {
+          "W": 0,
+          "K": 1036,
+          "H": 0,
+          "legendre": 8882,
+          "W_nonresidue": 0,
+          "phases": []
+        },
+        "former_same_phase": {
+          "W": 0,
+          "K": 1000,
+          "H": 0,
+          "legendre": 8882,
+          "W_nonresidue": 0,
+          "phases": []
+        },
+        "new_real_only": {
+          "W": 0,
+          "K": 935,
+          "H": 0,
+          "legendre": 8882,
+          "W_nonresidue": 0,
+          "phases": []
+        },
+        "new_imaginary_sign": {
+          "W": 0,
+          "K": 1004,
+          "H": 0,
+          "legendre": 8882,
+          "W_nonresidue": 0,
+          "phases": []
+        }
+      }
+    },
+    {
+      "p": 142123,
+      "S": 35531,
+      "G": 23687,
+      "scale_index": 6,
+      "angular_orders": [
+        35531,
+        35531
+      ],
+      "counts": {
+        "new": {
+          "W": 0,
+          "K": 6041,
+          "H": 0,
+          "legendre": 17985,
+          "W_nonresidue": 0,
+          "phases": []
+        },
+        "former_same_phase": {
+          "W": 0,
+          "K": 5964,
+          "H": 0,
+          "legendre": 17815,
+          "W_nonresidue": 0,
+          "phases": []
+        },
+        "new_real_only": {
+          "W": 0,
+          "K": 6012,
+          "H": 0,
+          "legendre": 17964,
+          "W_nonresidue": 0,
+          "phases": []
+        },
+        "new_imaginary_sign": {
+          "W": 0,
+          "K": 6041,
+          "H": 0,
+          "legendre": 17985,
+          "W_nonresidue": 0,
+          "phases": []
+        }
+      }
+    },
+    {
+      "p": 142151,
+      "S": 5923,
+      "G": 71075,
+      "scale_index": 2,
+      "angular_orders": [
+        5923,
+        5923
+      ],
+      "counts": {
+        "new": {
+          "W": 0,
+          "K": 3039,
+          "H": 0,
+          "legendre": 3039,
+          "W_nonresidue": 0,
+          "phases": []
+        },
+        "former_same_phase": {
+          "W": 0,
+          "K": 2974,
+          "H": 0,
+          "legendre": 2974,
+          "W_nonresidue": 0,
+          "phases": []
+        },
+        "new_real_only": {
+          "W": 0,
+          "K": 2964,
+          "H": 0,
+          "legendre": 2964,
+          "W_nonresidue": 0,
+          "phases": []
+        },
+        "new_imaginary_sign": {
+          "W": 0,
+          "K": 2935,
+          "H": 0,
+          "legendre": 2935,
+          "W_nonresidue": 0,
+          "phases": []
+        }
+      }
+    },
+    {
+      "p": 142159,
+      "S": 8885,
+      "G": 23693,
+      "scale_index": 6,
+      "angular_orders": [
+        8885,
+        8885
+      ],
+      "counts": {
+        "new": {
+          "W": 0,
+          "K": 1441,
+          "H": 0,
+          "legendre": 4466,
+          "W_nonresidue": 0,
+          "phases": []
+        },
+        "former_same_phase": {
+          "W": 0,
+          "K": 1373,
+          "H": 0,
+          "legendre": 4365,
+          "W_nonresidue": 0,
+          "phases": []
+        },
+        "new_real_only": {
+          "W": 0,
+          "K": 1480,
+          "H": 0,
+          "legendre": 4515,
+          "W_nonresidue": 0,
+          "phases": []
+        },
+        "new_imaginary_sign": {
+          "W": 0,
+          "K": 1441,
+          "H": 0,
+          "legendre": 4466,
+          "W_nonresidue": 0,
+          "phases": []
+        }
+      }
+    },
+    {
+      "p": 142183,
+      "S": 17773,
+      "G": 7899,
+      "scale_index": 18,
+      "angular_orders": [
+        17773,
+        17773
+      ],
+      "counts": {
+        "new": {
+          "W": 1,
+          "K": 943,
+          "H": 0,
+          "legendre": 8898,
+          "W_nonresidue": 0,
+          "phases": []
+        },
+        "former_same_phase": {
+          "W": 0,
+          "K": 968,
+          "H": 0,
+          "legendre": 8877,
+          "W_nonresidue": 0,
+          "phases": []
+        },
+        "new_real_only": {
+          "W": 1,
+          "K": 1017,
+          "H": 0,
+          "legendre": 8915,
+          "W_nonresidue": 0,
+          "phases": []
+        },
+        "new_imaginary_sign": {
+          "W": 0,
+          "K": 943,
+          "H": 0,
+          "legendre": 8898,
+          "W_nonresidue": 0,
+          "phases": []
+        }
+      }
+    },
+    {
+      "p": 142211,
+      "S": 11851,
+      "G": 71105,
+      "scale_index": 2,
+      "angular_orders": [
+        1693,
+        11851
+      ],
+      "counts": {
+        "new": {
+          "W": 0,
+          "K": 5916,
+          "H": 0,
+          "legendre": 5916,
+          "W_nonresidue": 0,
+          "phases": []
+        },
+        "former_same_phase": {
+          "W": 0,
+          "K": 5905,
+          "H": 0,
+          "legendre": 5905,
+          "W_nonresidue": 0,
+          "phases": []
+        },
+        "new_real_only": {
+          "W": 1,
+          "K": 5913,
+          "H": 0,
+          "legendre": 5913,
+          "W_nonresidue": 0,
+          "phases": []
+        },
+        "new_imaginary_sign": {
+          "W": 0,
+          "K": 5955,
+          "H": 0,
+          "legendre": 5955,
+          "W_nonresidue": 0,
+          "phases": []
+        }
+      }
+    },
+    {
+      "p": 142223,
+      "S": 5926,
+      "G": 71111,
+      "scale_index": 2,
+      "angular_orders": [
+        5926,
+        5926
+      ],
+      "counts": {
+        "new": {
+          "W": 0,
+          "K": 2963,
+          "H": 0,
+          "legendre": 2963,
+          "W_nonresidue": 0,
+          "phases": []
+        },
+        "former_same_phase": {
+          "W": 0,
+          "K": 2963,
+          "H": 0,
+          "legendre": 2963,
+          "W_nonresidue": 0,
+          "phases": []
+        },
+        "new_real_only": {
+          "W": 0,
+          "K": 2963,
+          "H": 0,
+          "legendre": 2963,
+          "W_nonresidue": 0,
+          "phases": []
+        },
+        "new_imaginary_sign": {
+          "W": 0,
+          "K": 2963,
+          "H": 0,
+          "legendre": 2963,
+          "W_nonresidue": 0,
+          "phases": []
+        }
+      }
+    },
+    {
+      "p": 142231,
+      "S": 17779,
+      "G": 23705,
+      "scale_index": 6,
+      "angular_orders": [
+        17779,
+        17779
+      ],
+      "counts": {
+        "new": {
+          "W": 0,
+          "K": 2916,
+          "H": 0,
+          "legendre": 8892,
+          "W_nonresidue": 0,
+          "phases": []
+        },
+        "former_same_phase": {
+          "W": 0,
+          "K": 2930,
+          "H": 0,
+          "legendre": 8889,
+          "W_nonresidue": 0,
+          "phases": []
+        },
+        "new_real_only": {
+          "W": 1,
+          "K": 2982,
+          "H": 0,
+          "legendre": 8889,
+          "W_nonresidue": 1,
+          "phases": []
+        },
+        "new_imaginary_sign": {
+          "W": 0,
+          "K": 2989,
+          "H": 0,
+          "legendre": 8887,
+          "W_nonresidue": 0,
+          "phases": []
+        }
+      }
+    },
+    {
+      "p": 142271,
+      "S": 2964,
+      "G": 71135,
+      "scale_index": 2,
+      "angular_orders": [
+        2964,
+        2964
+      ],
+      "counts": {
+        "new": {
+          "W": 0,
+          "K": 1482,
+          "H": 0,
+          "legendre": 1482,
+          "W_nonresidue": 0,
+          "phases": []
+        },
+        "former_same_phase": {
+          "W": 0,
+          "K": 1482,
+          "H": 0,
+          "legendre": 1482,
+          "W_nonresidue": 0,
+          "phases": []
+        },
+        "new_real_only": {
+          "W": 0,
+          "K": 1482,
+          "H": 0,
+          "legendre": 1482,
+          "W_nonresidue": 0,
+          "phases": []
+        },
+        "new_imaginary_sign": {
+          "W": 0,
+          "K": 1482,
+          "H": 0,
+          "legendre": 1482,
+          "W_nonresidue": 0,
+          "phases": []
+        }
+      }
+    },
+    {
+      "p": 142319,
+      "S": 5930,
+      "G": 71159,
+      "scale_index": 2,
+      "angular_orders": [
+        5930,
+        5930
+      ],
+      "counts": {
+        "new": {
+          "W": 0,
+          "K": 2965,
+          "H": 0,
+          "legendre": 2965,
+          "W_nonresidue": 0,
+          "phases": []
+        },
+        "former_same_phase": {
+          "W": 0,
+          "K": 2965,
+          "H": 0,
+          "legendre": 2965,
+          "W_nonresidue": 0,
+          "phases": []
+        },
+        "new_real_only": {
+          "W": 0,
+          "K": 2965,
+          "H": 0,
+          "legendre": 2965,
+          "W_nonresidue": 0,
+          "phases": []
+        },
+        "new_imaginary_sign": {
+          "W": 0,
+          "K": 2965,
+          "H": 0,
+          "legendre": 2965,
+          "W_nonresidue": 0,
+          "phases": []
+        }
+      }
+    },
+    {
+      "p": 142327,
+      "S": 17791,
+      "G": 23721,
+      "scale_index": 6,
+      "angular_orders": [
+        17791,
+        17791
+      ],
+      "counts": {
+        "new": {
+          "W": 0,
+          "K": 2938,
+          "H": 0,
+          "legendre": 8836,
+          "W_nonresidue": 0,
+          "phases": []
+        },
+        "former_same_phase": {
+          "W": 0,
+          "K": 2939,
+          "H": 0,
+          "legendre": 8895,
+          "W_nonresidue": 0,
+          "phases": []
+        },
+        "new_real_only": {
+          "W": 0,
+          "K": 2978,
+          "H": 0,
+          "legendre": 8894,
+          "W_nonresidue": 0,
+          "phases": []
+        },
+        "new_imaginary_sign": {
+          "W": 0,
+          "K": 3014,
+          "H": 0,
+          "legendre": 8955,
+          "W_nonresidue": 0,
+          "phases": []
+        }
+      }
+    },
+    {
+      "p": 142391,
+      "S": 5933,
+      "G": 71195,
+      "scale_index": 2,
+      "angular_orders": [
+        5933,
+        5933
+      ],
+      "counts": {
+        "new": {
+          "W": 0,
+          "K": 2916,
+          "H": 0,
+          "legendre": 2916,
+          "W_nonresidue": 0,
+          "phases": []
+        },
+        "former_same_phase": {
+          "W": 1,
+          "K": 2937,
+          "H": 1,
+          "legendre": 2937,
+          "W_nonresidue": 1,
+          "phases": [
+            4953
+          ]
+        },
+        "new_real_only": {
+          "W": 0,
+          "K": 3002,
+          "H": 0,
+          "legendre": 3002,
+          "W_nonresidue": 0,
+          "phases": []
+        },
+        "new_imaginary_sign": {
+          "W": 0,
+          "K": 2947,
+          "H": 0,
+          "legendre": 2947,
+          "W_nonresidue": 0,
+          "phases": []
+        }
+      }
+    },
+    {
+      "p": 142403,
+      "S": 11867,
+      "G": 71201,
+      "scale_index": 2,
+      "angular_orders": [
+        11867,
+        11867
+      ],
+      "counts": {
+        "new": {
+          "W": 0,
+          "K": 5848,
+          "H": 0,
+          "legendre": 5848,
+          "W_nonresidue": 0,
+          "phases": []
+        },
+        "former_same_phase": {
+          "W": 0,
+          "K": 5936,
+          "H": 0,
+          "legendre": 5936,
+          "W_nonresidue": 0,
+          "phases": []
+        },
+        "new_real_only": {
+          "W": 1,
+          "K": 5963,
+          "H": 1,
+          "legendre": 5963,
+          "W_nonresidue": 1,
+          "phases": [
+            9372
+          ]
+        },
+        "new_imaginary_sign": {
+          "W": 0,
+          "K": 5941,
+          "H": 0,
+          "legendre": 5941,
+          "W_nonresidue": 0,
+          "phases": []
+        }
+      }
+    },
+    {
+      "p": 142427,
+      "S": 11869,
+      "G": 71213,
+      "scale_index": 2,
+      "angular_orders": [
+        11869,
+        11869
+      ],
+      "counts": {
+        "new": {
+          "W": 0,
+          "K": 5830,
+          "H": 0,
+          "legendre": 5830,
+          "W_nonresidue": 0,
+          "phases": []
+        },
+        "former_same_phase": {
+          "W": 0,
+          "K": 5893,
+          "H": 0,
+          "legendre": 5893,
+          "W_nonresidue": 0,
+          "phases": []
+        },
+        "new_real_only": {
+          "W": 0,
+          "K": 5992,
+          "H": 0,
+          "legendre": 5992,
+          "W_nonresidue": 0,
+          "phases": []
+        },
+        "new_imaginary_sign": {
+          "W": 0,
+          "K": 5875,
+          "H": 0,
+          "legendre": 5875,
+          "W_nonresidue": 0,
+          "phases": []
+        }
+      }
+    },
+    {
+      "p": 142543,
+      "S": 8909,
+      "G": 23757,
+      "scale_index": 6,
+      "angular_orders": [
+        8909,
+        8909
+      ],
+      "counts": {
+        "new": {
+          "W": 1,
+          "K": 1450,
+          "H": 0,
+          "legendre": 4397,
+          "W_nonresidue": 1,
+          "phases": []
+        },
+        "former_same_phase": {
+          "W": 1,
+          "K": 1461,
+          "H": 0,
+          "legendre": 4457,
+          "W_nonresidue": 1,
+          "phases": []
+        },
+        "new_real_only": {
+          "W": 0,
+          "K": 1465,
+          "H": 0,
+          "legendre": 4508,
+          "W_nonresidue": 0,
+          "phases": []
+        },
+        "new_imaginary_sign": {
+          "W": 0,
+          "K": 1427,
+          "H": 0,
+          "legendre": 4483,
+          "W_nonresidue": 0,
+          "phases": []
+        }
+      }
+    },
+    {
+      "p": 142547,
+      "S": 11879,
+      "G": 71273,
+      "scale_index": 2,
+      "angular_orders": [
+        1697,
+        11879
+      ],
+      "counts": {
+        "new": {
+          "W": 0,
+          "K": 5924,
+          "H": 0,
+          "legendre": 5924,
+          "W_nonresidue": 0,
+          "phases": []
+        },
+        "former_same_phase": {
+          "W": 0,
+          "K": 5972,
+          "H": 0,
+          "legendre": 5972,
+          "W_nonresidue": 0,
+          "phases": []
+        },
+        "new_real_only": {
+          "W": 0,
+          "K": 6033,
+          "H": 0,
+          "legendre": 6033,
+          "W_nonresidue": 0,
+          "phases": []
+        },
+        "new_imaginary_sign": {
+          "W": 0,
+          "K": 5930,
+          "H": 0,
+          "legendre": 5930,
+          "W_nonresidue": 0,
+          "phases": []
+        }
+      }
+    },
+    {
+      "p": 142559,
+      "S": 990,
+      "G": 71279,
+      "scale_index": 2,
+      "angular_orders": [
+        330,
+        198
+      ],
+      "counts": {
+        "new": {
+          "W": 0,
+          "K": 495,
+          "H": 0,
+          "legendre": 495,
+          "W_nonresidue": 0,
+          "phases": []
+        },
+        "former_same_phase": {
+          "W": 0,
+          "K": 495,
+          "H": 0,
+          "legendre": 495,
+          "W_nonresidue": 0,
+          "phases": []
+        },
+        "new_real_only": {
+          "W": 0,
+          "K": 495,
+          "H": 0,
+          "legendre": 495,
+          "W_nonresidue": 0,
+          "phases": []
+        },
+        "new_imaginary_sign": {
+          "W": 0,
+          "K": 495,
+          "H": 0,
+          "legendre": 495,
+          "W_nonresidue": 0,
+          "phases": []
+        }
+      }
+    },
+    {
+      "p": 142567,
+      "S": 17821,
+      "G": 23761,
+      "scale_index": 6,
+      "angular_orders": [
+        17821,
+        17821
+      ],
+      "counts": {
+        "new": {
+          "W": 0,
+          "K": 3055,
+          "H": 0,
+          "legendre": 8996,
+          "W_nonresidue": 0,
+          "phases": []
+        },
+        "former_same_phase": {
+          "W": 0,
+          "K": 2931,
+          "H": 0,
+          "legendre": 8910,
+          "W_nonresidue": 0,
+          "phases": []
+        },
+        "new_real_only": {
+          "W": 0,
+          "K": 3016,
+          "H": 0,
+          "legendre": 8910,
+          "W_nonresidue": 0,
+          "phases": []
+        },
+        "new_imaginary_sign": {
+          "W": 0,
+          "K": 2908,
+          "H": 0,
+          "legendre": 8825,
+          "W_nonresidue": 0,
+          "phases": []
+        }
+      }
+    },
+    {
+      "p": 142591,
+      "S": 17824,
+      "G": 23765,
+      "scale_index": 6,
+      "angular_orders": [
+        17824,
+        17824
+      ],
+      "counts": {
+        "new": {
+          "W": 0,
+          "K": 2964,
+          "H": 0,
+          "legendre": 8912,
+          "W_nonresidue": 0,
+          "phases": []
+        },
+        "former_same_phase": {
+          "W": 0,
+          "K": 2924,
+          "H": 0,
+          "legendre": 8912,
+          "W_nonresidue": 0,
+          "phases": []
+        },
+        "new_real_only": {
+          "W": 0,
+          "K": 3003,
+          "H": 0,
+          "legendre": 8912,
+          "W_nonresidue": 0,
+          "phases": []
+        },
+        "new_imaginary_sign": {
+          "W": 0,
+          "K": 3002,
+          "H": 0,
+          "legendre": 8911,
+          "W_nonresidue": 0,
+          "phases": []
+        }
+      }
+    },
+    {
+      "p": 142607,
+      "S": 5942,
+      "G": 71303,
+      "scale_index": 2,
+      "angular_orders": [
+        5942,
+        5942
+      ],
+      "counts": {
+        "new": {
+          "W": 0,
+          "K": 2971,
+          "H": 0,
+          "legendre": 2971,
+          "W_nonresidue": 0,
+          "phases": []
+        },
+        "former_same_phase": {
+          "W": 0,
+          "K": 2971,
+          "H": 0,
+          "legendre": 2971,
+          "W_nonresidue": 0,
+          "phases": []
+        },
+        "new_real_only": {
+          "W": 0,
+          "K": 2970,
+          "H": 0,
+          "legendre": 2970,
+          "W_nonresidue": 0,
+          "phases": []
+        },
+        "new_imaginary_sign": {
+          "W": 0,
+          "K": 2971,
+          "H": 0,
+          "legendre": 2971,
+          "W_nonresidue": 0,
+          "phases": []
+        }
+      }
+    },
+    {
+      "p": 142619,
+      "S": 11885,
+      "G": 10187,
+      "scale_index": 14,
+      "angular_orders": [
+        11885,
+        2377
+      ],
+      "counts": {
+        "new": {
+          "W": 0,
+          "K": 814,
+          "H": 0,
+          "legendre": 5841,
+          "W_nonresidue": 0,
+          "phases": []
+        },
+        "former_same_phase": {
+          "W": 0,
+          "K": 754,
+          "H": 0,
+          "legendre": 5928,
+          "W_nonresidue": 0,
+          "phases": []
+        },
+        "new_real_only": {
+          "W": 0,
+          "K": 838,
+          "H": 0,
+          "legendre": 6105,
+          "W_nonresidue": 0,
+          "phases": []
+        },
+        "new_imaginary_sign": {
+          "W": 0,
+          "K": 814,
+          "H": 0,
+          "legendre": 5841,
+          "W_nonresidue": 0,
+          "phases": []
+        }
+      }
+    },
+    {
+      "p": 142699,
+      "S": 35675,
+      "G": 23783,
+      "scale_index": 6,
+      "angular_orders": [
+        35675,
+        35675
+      ],
+      "counts": {
+        "new": {
+          "W": 0,
+          "K": 6015,
+          "H": 0,
+          "legendre": 17843,
+          "W_nonresidue": 0,
+          "phases": []
+        },
+        "former_same_phase": {
+          "W": 0,
+          "K": 5832,
+          "H": 0,
+          "legendre": 17796,
+          "W_nonresidue": 0,
+          "phases": []
+        },
+        "new_real_only": {
+          "W": 1,
+          "K": 5996,
+          "H": 0,
+          "legendre": 17938,
+          "W_nonresidue": 0,
+          "phases": []
+        },
+        "new_imaginary_sign": {
+          "W": 0,
+          "K": 6015,
+          "H": 0,
+          "legendre": 17843,
+          "W_nonresidue": 0,
+          "phases": []
+        }
+      }
+    },
+    {
+      "p": 142711,
+      "S": 17839,
+      "G": 23785,
+      "scale_index": 6,
+      "angular_orders": [
+        17839,
+        17839
+      ],
+      "counts": {
+        "new": {
+          "W": 0,
+          "K": 2963,
+          "H": 0,
+          "legendre": 8906,
+          "W_nonresidue": 0,
+          "phases": []
+        },
+        "former_same_phase": {
+          "W": 0,
+          "K": 2962,
+          "H": 0,
+          "legendre": 9052,
+          "W_nonresidue": 0,
+          "phases": []
+        },
+        "new_real_only": {
+          "W": 0,
+          "K": 3036,
+          "H": 0,
+          "legendre": 8931,
+          "W_nonresidue": 0,
+          "phases": []
+        },
+        "new_imaginary_sign": {
+          "W": 0,
+          "K": 2963,
+          "H": 0,
+          "legendre": 8906,
+          "W_nonresidue": 0,
+          "phases": []
+        }
+      }
+    },
+    {
+      "p": 142759,
+      "S": 17845,
+      "G": 7931,
+      "scale_index": 18,
+      "angular_orders": [
+        17845,
+        17845
+      ],
+      "counts": {
+        "new": {
+          "W": 0,
+          "K": 1024,
+          "H": 0,
+          "legendre": 8975,
+          "W_nonresidue": 0,
+          "phases": []
+        },
+        "former_same_phase": {
+          "W": 0,
+          "K": 1016,
+          "H": 0,
+          "legendre": 8922,
+          "W_nonresidue": 0,
+          "phases": []
+        },
+        "new_real_only": {
+          "W": 1,
+          "K": 964,
+          "H": 0,
+          "legendre": 8922,
+          "W_nonresidue": 0,
+          "phases": []
+        },
+        "new_imaginary_sign": {
+          "W": 0,
+          "K": 982,
+          "H": 0,
+          "legendre": 8870,
+          "W_nonresidue": 0,
+          "phases": []
+        }
+      }
+    },
+    {
+      "p": 142771,
+      "S": 35693,
+      "G": 23795,
+      "scale_index": 6,
+      "angular_orders": [
+        35693,
+        35693
+      ],
+      "counts": {
+        "new": {
+          "W": 1,
+          "K": 5974,
+          "H": 0,
+          "legendre": 17809,
+          "W_nonresidue": 0,
+          "phases": []
+        },
+        "former_same_phase": {
+          "W": 0,
+          "K": 5958,
+          "H": 0,
+          "legendre": 17594,
+          "W_nonresidue": 0,
+          "phases": []
+        },
+        "new_real_only": {
+          "W": 1,
+          "K": 5814,
+          "H": 0,
+          "legendre": 17746,
+          "W_nonresidue": 0,
+          "phases": []
+        },
+        "new_imaginary_sign": {
+          "W": 0,
+          "K": 5974,
+          "H": 0,
+          "legendre": 17809,
+          "W_nonresidue": 0,
+          "phases": []
+        }
+      }
+    },
+    {
+      "p": 142787,
+      "S": 11899,
+      "G": 71393,
+      "scale_index": 2,
+      "angular_orders": [
+        11899,
+        11899
+      ],
+      "counts": {
+        "new": {
+          "W": 0,
+          "K": 5961,
+          "H": 0,
+          "legendre": 5961,
+          "W_nonresidue": 0,
+          "phases": []
+        },
+        "former_same_phase": {
+          "W": 0,
+          "K": 5804,
+          "H": 0,
+          "legendre": 5804,
+          "W_nonresidue": 0,
+          "phases": []
+        },
+        "new_real_only": {
+          "W": 0,
+          "K": 5949,
+          "H": 0,
+          "legendre": 5949,
+          "W_nonresidue": 0,
+          "phases": []
+        },
+        "new_imaginary_sign": {
+          "W": 0,
+          "K": 5965,
+          "H": 0,
+          "legendre": 5965,
+          "W_nonresidue": 0,
+          "phases": []
+        }
+      }
+    },
+    {
+      "p": 142799,
+      "S": 5950,
+      "G": 71399,
+      "scale_index": 2,
+      "angular_orders": [
+        5950,
+        350
+      ],
+      "counts": {
+        "new": {
+          "W": 0,
+          "K": 2975,
+          "H": 0,
+          "legendre": 2975,
+          "W_nonresidue": 0,
+          "phases": []
+        },
+        "former_same_phase": {
+          "W": 0,
+          "K": 2974,
+          "H": 0,
+          "legendre": 2974,
+          "W_nonresidue": 0,
+          "phases": []
+        },
+        "new_real_only": {
+          "W": 0,
+          "K": 2975,
+          "H": 0,
+          "legendre": 2975,
+          "W_nonresidue": 0,
+          "phases": []
+        },
+        "new_imaginary_sign": {
+          "W": 0,
+          "K": 2975,
+          "H": 0,
+          "legendre": 2975,
+          "W_nonresidue": 0,
+          "phases": []
+        }
+      }
+    },
+    {
+      "p": 142811,
+      "S": 11901,
+      "G": 71405,
+      "scale_index": 2,
+      "angular_orders": [
+        11901,
+        11901
+      ],
+      "counts": {
+        "new": {
+          "W": 0,
+          "K": 5859,
+          "H": 0,
+          "legendre": 5859,
+          "W_nonresidue": 0,
+          "phases": []
+        },
+        "former_same_phase": {
+          "W": 1,
+          "K": 5868,
+          "H": 0,
+          "legendre": 5868,
+          "W_nonresidue": 0,
+          "phases": []
+        },
+        "new_real_only": {
+          "W": 0,
+          "K": 5915,
+          "H": 0,
+          "legendre": 5915,
+          "W_nonresidue": 0,
+          "phases": []
+        },
+        "new_imaginary_sign": {
+          "W": 0,
+          "K": 5945,
+          "H": 0,
+          "legendre": 5945,
+          "W_nonresidue": 0,
+          "phases": []
+        }
+      }
+    },
+    {
+      "p": 142867,
+      "S": 35717,
+      "G": 7937,
+      "scale_index": 18,
+      "angular_orders": [
+        35717,
+        3247
+      ],
+      "counts": {
+        "new": {
+          "W": 0,
+          "K": 1928,
+          "H": 0,
+          "legendre": 17886,
+          "W_nonresidue": 0,
+          "phases": []
+        },
+        "former_same_phase": {
+          "W": 0,
+          "K": 2074,
+          "H": 0,
+          "legendre": 17822,
+          "W_nonresidue": 0,
+          "phases": []
+        },
+        "new_real_only": {
+          "W": 0,
+          "K": 2054,
+          "H": 0,
+          "legendre": 17748,
+          "W_nonresidue": 0,
+          "phases": []
+        },
+        "new_imaginary_sign": {
+          "W": 0,
+          "K": 1928,
+          "H": 0,
+          "legendre": 17886,
+          "W_nonresidue": 0,
+          "phases": []
+        }
+      }
+    },
+    {
+      "p": 142871,
+      "S": 5953,
+      "G": 71435,
+      "scale_index": 2,
+      "angular_orders": [
+        5953,
+        5953
+      ],
+      "counts": {
+        "new": {
+          "W": 0,
+          "K": 2989,
+          "H": 0,
+          "legendre": 2989,
+          "W_nonresidue": 0,
+          "phases": []
+        },
+        "former_same_phase": {
+          "W": 0,
+          "K": 3008,
+          "H": 0,
+          "legendre": 3008,
+          "W_nonresidue": 0,
+          "phases": []
+        },
+        "new_real_only": {
+          "W": 0,
+          "K": 2949,
+          "H": 0,
+          "legendre": 2949,
+          "W_nonresidue": 0,
+          "phases": []
+        },
+        "new_imaginary_sign": {
+          "W": 0,
+          "K": 3005,
+          "H": 0,
+          "legendre": 3005,
+          "W_nonresidue": 0,
+          "phases": []
+        }
+      }
+    },
+    {
+      "p": 142903,
+      "S": 17863,
+      "G": 23817,
+      "scale_index": 6,
+      "angular_orders": [
+        17863,
+        17863
+      ],
+      "counts": {
+        "new": {
+          "W": 0,
+          "K": 2983,
+          "H": 0,
+          "legendre": 9030,
+          "W_nonresidue": 0,
+          "phases": []
+        },
+        "former_same_phase": {
+          "W": 1,
+          "K": 3072,
+          "H": 0,
+          "legendre": 8872,
+          "W_nonresidue": 1,
+          "phases": []
+        },
+        "new_real_only": {
+          "W": 0,
+          "K": 3012,
+          "H": 0,
+          "legendre": 8960,
+          "W_nonresidue": 0,
+          "phases": []
+        },
+        "new_imaginary_sign": {
+          "W": 0,
+          "K": 2983,
+          "H": 0,
+          "legendre": 9030,
+          "W_nonresidue": 0,
+          "phases": []
+        }
+      }
+    },
+    {
+      "p": 142907,
+      "S": 11909,
+      "G": 71453,
+      "scale_index": 2,
+      "angular_orders": [
+        11909,
+        11909
+      ],
+      "counts": {
+        "new": {
+          "W": 0,
+          "K": 5952,
+          "H": 0,
+          "legendre": 5952,
+          "W_nonresidue": 0,
+          "phases": []
+        },
+        "former_same_phase": {
+          "W": 0,
+          "K": 5970,
+          "H": 0,
+          "legendre": 5970,
+          "W_nonresidue": 0,
+          "phases": []
+        },
+        "new_real_only": {
+          "W": 0,
+          "K": 5858,
+          "H": 0,
+          "legendre": 5858,
+          "W_nonresidue": 0,
+          "phases": []
+        },
+        "new_imaginary_sign": {
+          "W": 0,
+          "K": 6011,
+          "H": 0,
+          "legendre": 6011,
+          "W_nonresidue": 0,
+          "phases": []
+        }
+      }
+    },
+    {
+      "p": 142939,
+      "S": 35735,
+      "G": 2647,
+      "scale_index": 54,
+      "angular_orders": [
+        5105,
+        35735
+      ],
+      "counts": {
+        "new": {
+          "W": 1,
+          "K": 686,
+          "H": 0,
+          "legendre": 17846,
+          "W_nonresidue": 0,
+          "phases": []
+        },
+        "former_same_phase": {
+          "W": 0,
+          "K": 660,
+          "H": 0,
+          "legendre": 17887,
+          "W_nonresidue": 0,
+          "phases": []
+        },
+        "new_real_only": {
+          "W": 0,
+          "K": 680,
+          "H": 0,
+          "legendre": 18090,
+          "W_nonresidue": 0,
+          "phases": []
+        },
+        "new_imaginary_sign": {
+          "W": 0,
+          "K": 686,
+          "H": 0,
+          "legendre": 17846,
+          "W_nonresidue": 0,
+          "phases": []
+        }
+      }
+    },
+    {
+      "p": 142963,
+      "S": 35741,
+      "G": 23827,
+      "scale_index": 6,
+      "angular_orders": [
+        35741,
+        35741
+      ],
+      "counts": {
+        "new": {
+          "W": 0,
+          "K": 5981,
+          "H": 0,
+          "legendre": 18013,
+          "W_nonresidue": 0,
+          "phases": []
+        },
+        "former_same_phase": {
+          "W": 0,
+          "K": 6172,
+          "H": 0,
+          "legendre": 17725,
+          "W_nonresidue": 0,
+          "phases": []
+        },
+        "new_real_only": {
+          "W": 1,
+          "K": 5975,
+          "H": 0,
+          "legendre": 17919,
+          "W_nonresidue": 1,
+          "phases": []
+        },
+        "new_imaginary_sign": {
+          "W": 1,
+          "K": 5981,
+          "H": 0,
+          "legendre": 18013,
+          "W_nonresidue": 0,
+          "phases": []
+        }
+      }
+    },
+    {
+      "p": 142979,
+      "S": 11915,
+      "G": 71489,
+      "scale_index": 2,
+      "angular_orders": [
+        11915,
+        2383
+      ],
+      "counts": {
+        "new": {
+          "W": 0,
+          "K": 6047,
+          "H": 0,
+          "legendre": 6047,
+          "W_nonresidue": 0,
+          "phases": []
+        },
+        "former_same_phase": {
+          "W": 1,
+          "K": 5876,
+          "H": 0,
+          "legendre": 5876,
+          "W_nonresidue": 0,
+          "phases": []
+        },
+        "new_real_only": {
+          "W": 0,
+          "K": 5996,
+          "H": 0,
+          "legendre": 5996,
+          "W_nonresidue": 0,
+          "phases": []
+        },
+        "new_imaginary_sign": {
+          "W": 0,
+          "K": 5919,
+          "H": 0,
+          "legendre": 5919,
+          "W_nonresidue": 0,
+          "phases": []
+        }
+      }
+    },
+    {
+      "p": 143063,
+      "S": 5961,
+      "G": 71531,
+      "scale_index": 2,
+      "angular_orders": [
+        1987,
+        5961
+      ],
+      "counts": {
+        "new": {
+          "W": 0,
+          "K": 3016,
+          "H": 0,
+          "legendre": 3016,
+          "W_nonresidue": 0,
+          "phases": []
+        },
+        "former_same_phase": {
+          "W": 0,
+          "K": 2990,
+          "H": 0,
+          "legendre": 2990,
+          "W_nonresidue": 0,
+          "phases": []
+        },
+        "new_real_only": {
+          "W": 0,
+          "K": 2989,
+          "H": 0,
+          "legendre": 2989,
+          "W_nonresidue": 0,
+          "phases": []
+        },
+        "new_imaginary_sign": {
+          "W": 0,
+          "K": 3048,
+          "H": 0,
+          "legendre": 3048,
+          "W_nonresidue": 0,
+          "phases": []
+        }
+      }
+    },
+    {
+      "p": 143107,
+      "S": 35777,
+      "G": 23851,
+      "scale_index": 6,
+      "angular_orders": [
+        35777,
+        35777
+      ],
+      "counts": {
+        "new": {
+          "W": 1,
+          "K": 6086,
+          "H": 0,
+          "legendre": 17941,
+          "W_nonresidue": 0,
+          "phases": []
+        },
+        "former_same_phase": {
+          "W": 1,
+          "K": 5884,
+          "H": 1,
+          "legendre": 17920,
+          "W_nonresidue": 1,
+          "phases": [
+            11508
+          ]
+        },
+        "new_real_only": {
+          "W": 0,
+          "K": 5939,
+          "H": 0,
+          "legendre": 17919,
+          "W_nonresidue": 0,
+          "phases": []
+        },
+        "new_imaginary_sign": {
+          "W": 0,
+          "K": 6086,
+          "H": 0,
+          "legendre": 17941,
+          "W_nonresidue": 0,
+          "phases": []
+        }
+      }
+    },
+    {
+      "p": 143111,
+      "S": 5963,
+      "G": 71555,
+      "scale_index": 2,
+      "angular_orders": [
+        5963,
+        5963
+      ],
+      "counts": {
+        "new": {
+          "W": 0,
+          "K": 2951,
+          "H": 0,
+          "legendre": 2951,
+          "W_nonresidue": 0,
+          "phases": []
+        },
+        "former_same_phase": {
+          "W": 0,
+          "K": 2989,
+          "H": 0,
+          "legendre": 2989,
+          "W_nonresidue": 0,
+          "phases": []
+        },
+        "new_real_only": {
+          "W": 0,
+          "K": 2956,
+          "H": 0,
+          "legendre": 2956,
+          "W_nonresidue": 0,
+          "phases": []
+        },
+        "new_imaginary_sign": {
+          "W": 0,
+          "K": 3030,
+          "H": 0,
+          "legendre": 3030,
+          "W_nonresidue": 0,
+          "phases": []
+        }
+      }
+    },
+    {
+      "p": 143159,
+      "S": 5965,
+      "G": 71579,
+      "scale_index": 2,
+      "angular_orders": [
+        5965,
+        1193
+      ],
+      "counts": {
+        "new": {
+          "W": 0,
+          "K": 2962,
+          "H": 0,
+          "legendre": 2962,
+          "W_nonresidue": 0,
+          "phases": []
+        },
+        "former_same_phase": {
+          "W": 0,
+          "K": 2934,
+          "H": 0,
+          "legendre": 2934,
+          "W_nonresidue": 0,
+          "phases": []
+        },
+        "new_real_only": {
+          "W": 0,
+          "K": 3011,
+          "H": 0,
+          "legendre": 3011,
+          "W_nonresidue": 0,
+          "phases": []
+        },
+        "new_imaginary_sign": {
+          "W": 0,
+          "K": 2952,
+          "H": 0,
+          "legendre": 2952,
+          "W_nonresidue": 0,
+          "phases": []
+        }
+      }
+    },
+    {
+      "p": 143239,
+      "S": 17905,
+      "G": 23873,
+      "scale_index": 6,
+      "angular_orders": [
+        17905,
+        17905
+      ],
+      "counts": {
+        "new": {
+          "W": 0,
+          "K": 2949,
+          "H": 0,
+          "legendre": 8818,
+          "W_nonresidue": 0,
+          "phases": []
+        },
+        "former_same_phase": {
+          "W": 0,
+          "K": 3036,
+          "H": 0,
+          "legendre": 8952,
+          "W_nonresidue": 0,
+          "phases": []
+        },
+        "new_real_only": {
+          "W": 0,
+          "K": 3006,
+          "H": 0,
+          "legendre": 8952,
+          "W_nonresidue": 0,
+          "phases": []
+        },
+        "new_imaginary_sign": {
+          "W": 0,
+          "K": 2951,
+          "H": 0,
+          "legendre": 9087,
+          "W_nonresidue": 0,
+          "phases": []
+        }
+      }
+    },
+    {
+      "p": 143243,
+      "S": 3979,
+      "G": 71621,
+      "scale_index": 2,
+      "angular_orders": [
+        3979,
+        3979
+      ],
+      "counts": {
+        "new": {
+          "W": 0,
+          "K": 1984,
+          "H": 0,
+          "legendre": 1984,
+          "W_nonresidue": 0,
+          "phases": []
+        },
+        "former_same_phase": {
+          "W": 0,
+          "K": 2007,
+          "H": 0,
+          "legendre": 2007,
+          "W_nonresidue": 0,
+          "phases": []
+        },
+        "new_real_only": {
+          "W": 0,
+          "K": 2015,
+          "H": 0,
+          "legendre": 2015,
+          "W_nonresidue": 0,
+          "phases": []
+        },
+        "new_imaginary_sign": {
+          "W": 0,
+          "K": 2034,
+          "H": 0,
+          "legendre": 2034,
+          "W_nonresidue": 0,
+          "phases": []
+        }
+      }
+    },
+    {
+      "p": 143263,
+      "S": 17908,
+      "G": 3411,
+      "scale_index": 42,
+      "angular_orders": [
+        17908,
+        17908
+      ],
+      "counts": {
+        "new": {
+          "W": 0,
+          "K": 443,
+          "H": 0,
+          "legendre": 8954,
+          "W_nonresidue": 0,
+          "phases": []
+        },
+        "former_same_phase": {
+          "W": 0,
+          "K": 447,
+          "H": 0,
+          "legendre": 8954,
+          "W_nonresidue": 0,
+          "phases": []
+        },
+        "new_real_only": {
+          "W": 0,
+          "K": 450,
+          "H": 0,
+          "legendre": 8954,
+          "W_nonresidue": 0,
+          "phases": []
+        },
+        "new_imaginary_sign": {
+          "W": 0,
+          "K": 444,
+          "H": 0,
+          "legendre": 8954,
+          "W_nonresidue": 0,
+          "phases": []
+        }
+      }
+    },
+    {
+      "p": 143287,
+      "S": 17911,
+      "G": 1837,
+      "scale_index": 78,
+      "angular_orders": [
+        17911,
+        17911
+      ],
+      "counts": {
+        "new": {
+          "W": 0,
+          "K": 251,
+          "H": 0,
+          "legendre": 8878,
+          "W_nonresidue": 0,
+          "phases": []
+        },
+        "former_same_phase": {
+          "W": 1,
+          "K": 231,
+          "H": 0,
+          "legendre": 8955,
+          "W_nonresidue": 0,
+          "phases": []
+        },
+        "new_real_only": {
+          "W": 0,
+          "K": 225,
+          "H": 0,
+          "legendre": 8955,
+          "W_nonresidue": 0,
+          "phases": []
+        },
+        "new_imaginary_sign": {
+          "W": 0,
+          "K": 228,
+          "H": 0,
+          "legendre": 9033,
+          "W_nonresidue": 0,
+          "phases": []
+        }
+      }
+    }
+  ],
+  "control_coefficients": [
+    [
+      "new",
+      [
+        68,
+        8,
+        -2
+      ]
+    ],
+    [
+      "former_same_phase",
+      [
+        8,
+        4,
+        0
+      ]
+    ],
+    [
+      "new_real_only",
+      [
+        68,
+        8,
+        0
+      ]
+    ],
+    [
+      "new_imaginary_sign",
+      [
+        68,
+        8,
+        2
+      ]
+    ]
+  ],
+  "finite_alias_modulus_bits": 5982,
+  "scope": "182 previously tested inert primes, selected sample not representative. All controls use n=4+48j, not Former Hard natural zero gate. Raw e>=2 only. No new interval scan."
+}
