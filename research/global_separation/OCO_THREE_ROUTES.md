@@ -19,3 +19,7 @@ OCOExactZeroDepth.lean: strict PASS Lean 4.34.1, exit 0, standard axioms only. A
 ## Exact contact dichotomy
 
 OCOContactDichotomy.lean: strict PASS exit 0. Two additional declarations (the earlier exact-depth theorem is repeated in this standalone file, not counted again). For every j>=1 and n=4+48*j, v13(N)<=n and v13(N)=n iff hard(n)=0. For every even n=2*k>=52 with hard(n)!=0, v13(N)=v13(n*hard(n)). These establish a sharp ceiling and the nonzero branch, not strict separation. Excluding equality is logically equivalent to the original zero problem on the gate, so no independent separator has been obtained. Audit count 101. No new upper bound or scan.
+
+## Contact valuation gap
+
+OCOContactGap.lean: four declarations strict PASS, Lean 4.34.1 exit 0, standard axioms only. For even n=2*k>=256 on the nonzero branch, 8*v13(N)<7*n follows from the integer scalar bound and exact exponential margin. For n=4+48*j, j>=6, the dichotomy 8*v13(N)<7*n or v13(N)=n uses the explicit exact-depth premise already proved in OCOExactZeroDepth.lean. Thus the interval [7*n/8,n) is excluded, but equality n is not. This does not exclude any new zero indices or improve the existing index bounds. Audit count 105 unique declarations. No new scan.
