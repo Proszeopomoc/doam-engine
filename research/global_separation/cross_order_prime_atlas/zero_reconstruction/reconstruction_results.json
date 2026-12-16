@@ -1,0 +1,184 @@
+{
+  "bound": 10000,
+  "known_j": 5929,
+  "known_n": 284596,
+  "moduli": [
+    343,
+    1331,
+    6859
+  ],
+  "M": 3131359847,
+  "trace": [
+    {
+      "p": 7,
+      "modulus": 343,
+      "original_count": 29,
+      "control_count": 29,
+      "control_indices": null,
+      "original_indices": null
+    },
+    {
+      "p": 11,
+      "modulus": 1331,
+      "original_count": 0,
+      "control_count": 1,
+      "control_indices": [
+        5929
+      ],
+      "original_indices": []
+    },
+    {
+      "p": 19,
+      "modulus": 6859,
+      "original_count": 0,
+      "control_count": 1,
+      "control_indices": [
+        5929
+      ],
+      "original_indices": []
+    }
+  ],
+  "known_square_contacts": [
+    {
+      "p": 7,
+      "j0": 10633,
+      "residue": 98,
+      "valuation": 2
+    },
+    {
+      "p": 11,
+      "j0": 78529,
+      "residue": 242,
+      "valuation": 2
+    }
+  ],
+  "controls": [
+    {
+      "order": 2,
+      "roots": [
+        1,
+        1
+      ],
+      "known_zero": 5929,
+      "other_zero_free": true,
+      "same_all_modular_outputs": true
+    },
+    {
+      "order": 3,
+      "roots": [
+        1,
+        1,
+        2
+      ],
+      "known_zero": 5929,
+      "other_zero_free": true,
+      "same_all_modular_outputs": true
+    },
+    {
+      "order": 4,
+      "roots": [
+        1,
+        1,
+        2,
+        3
+      ],
+      "known_zero": 5929,
+      "other_zero_free": true,
+      "same_all_modular_outputs": true
+    },
+    {
+      "order": 5,
+      "roots": [
+        1,
+        1,
+        2,
+        3,
+        4
+      ],
+      "known_zero": 5929,
+      "other_zero_free": true,
+      "same_all_modular_outputs": true
+    },
+    {
+      "order": 6,
+      "roots": [
+        1,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "known_zero": 5929,
+      "other_zero_free": true,
+      "same_all_modular_outputs": true
+    },
+    {
+      "order": 7,
+      "roots": [
+        1,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "known_zero": 5929,
+      "other_zero_free": true,
+      "same_all_modular_outputs": true
+    },
+    {
+      "order": 8,
+      "roots": [
+        1,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "known_zero": 5929,
+      "other_zero_free": true,
+      "same_all_modular_outputs": true
+    },
+    {
+      "order": 9,
+      "roots": [
+        1,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+      ],
+      "known_zero": 5929,
+      "other_zero_free": true,
+      "same_all_modular_outputs": true
+    },
+    {
+      "order": 10,
+      "roots": [
+        1,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "known_zero": 5929,
+      "other_zero_free": true,
+      "same_all_modular_outputs": true
+    }
+  ],
+  "limitations": "Known-zero control constructed by shifting constant, not blind discovery; finite interval only; same-modulus theorem symbolic, samples are checks; original interval already excluded by archive."
+}
