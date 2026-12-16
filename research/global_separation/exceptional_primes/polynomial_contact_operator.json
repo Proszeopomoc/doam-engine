@@ -1,0 +1,168 @@
+[
+  {
+    "p": 263,
+    "S": 11,
+    "G": 131,
+    "g": [
+      175,
+      161
+    ],
+    "exponents": [
+      1,
+      3,
+      0
+    ],
+    "gcd_degree": 1,
+    "gcd": [
+      [
+        155,
+        232
+      ],
+      [
+        1,
+        0
+      ]
+    ],
+    "raw_exceptional_phases": [
+      {
+        "angular_r": 8,
+        "phase": 1031,
+        "e": 2,
+        "digit": 7677759,
+        "class": 23893047670,
+        "modulus": 26213875127,
+        "gates_compatible": true
+      }
+    ]
+  },
+  {
+    "p": 1031,
+    "S": 43,
+    "G": 515,
+    "g": [
+      252,
+      866
+    ],
+    "exponents": [
+      1,
+      4,
+      0
+    ],
+    "gcd_degree": 0,
+    "gcd": [
+      [
+        1,
+        0
+      ]
+    ],
+    "raw_exceptional_phases": []
+  },
+  {
+    "p": 2411,
+    "S": 201,
+    "G": 1205,
+    "g": [
+      2010,
+      1661
+    ],
+    "exponents": [
+      112,
+      71,
+      0
+    ],
+    "gcd_degree": 1,
+    "gcd": [
+      [
+        1473,
+        1250
+      ],
+      [
+        1,
+        0
+      ]
+    ],
+    "raw_exceptional_phases": [
+      {
+        "angular_r": 2,
+        "phase": 194369,
+        "e": 2,
+        "digit": 4487575012,
+        "class": 467150885338304,
+        "modulus": 3394491577770855,
+        "gates_compatible": false
+      }
+    ]
+  },
+  {
+    "p": 3659,
+    "S": 305,
+    "G": 1829,
+    "g": [
+      2860,
+      1427
+    ],
+    "exponents": [
+      171,
+      125,
+      0
+    ],
+    "gcd_degree": 1,
+    "gcd": [
+      [
+        593,
+        1102
+      ],
+      [
+        1,
+        0
+      ]
+    ],
+    "raw_exceptional_phases": [
+      {
+        "angular_r": 230,
+        "phase": 271985,
+        "e": 2,
+        "digit": 46845595219,
+        "class": 1235958037991210,
+        "modulus": 27327554763254255,
+        "gates_compatible": true
+      }
+    ]
+  },
+  {
+    "p": 5387,
+    "S": 449,
+    "G": 2693,
+    "g": [
+      426,
+      3645
+    ],
+    "exponents": [
+      1,
+      433,
+      0
+    ],
+    "gcd_degree": 1,
+    "gcd": [
+      [
+        586,
+        1418
+      ],
+      [
+        1,
+        0
+      ]
+    ],
+    "raw_exceptional_phases": [
+      {
+        "angular_r": 132,
+        "phase": 692490,
+        "e": 2,
+        "digit": 37232363627,
+        "class": 84059344995070345,
+        "modulus": 189026903914836671,
+        "gates_compatible": true
+      }
+    ]
+  }
+]
