@@ -1,0 +1,53 @@
+{
+  "scope": "Minimal individual torsion periods 3 and 4, fixed constant, no new digits, finite diagnostic only",
+  "source_commit": "c44b47a6a1fb5006d8665de113d9e90fe2faa459",
+  "orders": [
+    1,
+    2
+  ],
+  "pade": [
+    {
+      "order": 1,
+      "formal_contact_order": 3,
+      "numerator": [
+        "6566941231244067",
+        "11549196322938492"
+      ],
+      "denominator": [
+        "-102416423374",
+        "-38084022015"
+      ],
+      "numerator_norm_bits": 108,
+      "denominator_norm_bits": 74,
+      "residual_valuation": 3,
+      "denominator_valuation": 0,
+      "ratio_contact_lower_or_exact": 3,
+      "useful_norm_bound": false,
+      "three_quarters_norm_budget": false
+    },
+    {
+      "order": 2,
+      "formal_contact_order": 5,
+      "numerator": [
+        "-522065489013935264237914331198914193958760",
+        "-296134639646641465716097910073391456732857"
+      ],
+      "denominator": [
+        "9198268147986808289260942297826938742",
+        "910560530283243100952724319056568037"
+      ],
+      "numerator_norm_bits": 278,
+      "denominator_norm_bits": 246,
+      "residual_valuation": 5,
+      "denominator_valuation": 0,
+      "ratio_contact_lower_or_exact": 5,
+      "useful_norm_bound": false,
+      "three_quarters_norm_budget": false
+    }
+  ],
+  "adjacent_determinants_nonzero": [
+    true
+  ],
+  "archive_precision": 64,
+  "global_bound": false
+}
