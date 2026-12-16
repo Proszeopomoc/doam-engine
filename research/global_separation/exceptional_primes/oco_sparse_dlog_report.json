@@ -1,0 +1,42 @@
+{
+  "baseline": "e24f29a",
+  "scope": "Sparse branch only; inherited Frobenius, CRT and norm premises; no global claim",
+  "algorithm": "direct bit-lift exponent recovery; full CRT replay; finite bounded FLINT factor_smooth",
+  "factor_smooth_bits": 24,
+  "factor_seconds": 0.008,
+  "controls": [
+    {
+      "base_bits": 6,
+      "precision_bits": 32,
+      "pass_": true
+    },
+    {
+      "base_bits": 7,
+      "precision_bits": 128,
+      "pass_": true
+    },
+    {
+      "base_bits": 664,
+      "precision_bits": 1334,
+      "pass_": true
+    },
+    {
+      "base_bits": 664,
+      "precision_bits": 1334,
+      "pass_": true
+    }
+  ],
+  "checked_prime_factors": [],
+  "unresolved_composite_parts": [
+    {
+      "value": "45137522513793428403025707376289009997011318974147718212200686889813305742597910353817823010520951037194351737234013944736303939855618517871438391508330688435479855557416669771707316823651561687452529",
+      "multiplicity": 1,
+      "bits": 664
+    }
+  ],
+  "sparse_branch_closed": false,
+  "sources": {
+    "ConcreteArchiveNative.lean": "53868a483dfb0319f41e67853e6c0263801429c1d17182a8f737025b3e48a084",
+    "cofactor_sparse_results.json": "7781e3937488c0b33dbf4bc361ca15b829bdb78d5db8734c647667ba5570ae65"
+  }
+}

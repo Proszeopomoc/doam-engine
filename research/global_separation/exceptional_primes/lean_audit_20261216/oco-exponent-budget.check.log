@@ -1,0 +1,5 @@
+OCOExponentBudget.lean:23:46: warning: exponent 2726 exceeds the threshold 256, exponentiation operation was not evaluated, use `set_option exponentiation.threshold <num>` to set a new threshold
+'OCOCheckpoint.odd_flip' depends on axioms: [propext, Quot.sound]
+'OCOCheckpoint.exponent_budget' depends on axioms: [propext, Quot.sound]
+'OCOCheckpoint.exponent_budget_unique' depends on axioms: [propext, Quot.sound]
+exit_code=0

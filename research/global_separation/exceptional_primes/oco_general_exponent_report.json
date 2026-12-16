@@ -1,0 +1,47 @@
+{
+  "baseline": "e24f29a",
+  "scope": "All p<2^1363, fixed cofactor h; conditional on archived CRT and prior torsion norm e<4p^2; no new zero exclusion",
+  "controls": [
+    {
+      "base_bits": 10,
+      "exponent_bits": 1,
+      "precision_bits": 26,
+      "status": "PASS"
+    },
+    {
+      "base_bits": 11,
+      "exponent_bits": 5,
+      "precision_bits": 26,
+      "status": "PASS"
+    },
+    {
+      "base_bits": 664,
+      "exponent_bits": 1201,
+      "precision_bits": 1333,
+      "status": "PASS"
+    },
+    {
+      "base_bits": 1361,
+      "exponent_bits": 2722,
+      "precision_bits": 4083,
+      "status": "PASS"
+    },
+    {
+      "base_bits": 1363,
+      "exponent_bits": 2727,
+      "precision_bits": 4091,
+      "status": "PASS"
+    }
+  ],
+  "negative_control": {
+    "exponent": "17",
+    "v": 4,
+    "k": 26,
+    "upper_exclusive": "4072324",
+    "status": "incompatible_full_crt"
+  },
+  "prime_upper_exclusive_power": 1363,
+  "full_crt_modulus_bits": 37752,
+  "available_2adic_precision": 4092,
+  "source_sha256": "53868a483dfb0319f41e67853e6c0263801429c1d17182a8f737025b3e48a084"
+}
