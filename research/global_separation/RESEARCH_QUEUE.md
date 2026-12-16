@@ -63,3 +63,5 @@ OCO_RESEARCH_SYNTHESIS.md records scope, matched benchmarks, formal status and c
 2026-12-16: Mahler exact valuation and constant-shift obstruction PASS 7/7; 137 declarations. Fixed-coefficient inverse and independent separation open.
 
 2026-12-16: recovered existing inverse Mahler data (65 rows at 13^80), 63 leading residues matched without rerun; new all-order analytic derivation in OCO_INVERSE_REUSE_AUDIT.md (not Lean-certified). Reuse archive, require fixed-constant height/precision bound; no new excluded index or audit count. No Actions.
+
+2026-12-16: fixed-phase height diagnostics: fd627c5 (periods 3,4), 1c6858f (Gaussian rotation and cyclotomic norm). Gaussian coefficient norm bits 108/278 -> 107/275; cyclotomic norm 182/464, at contact 3/5. No useful height budget, new root digits, index exclusions or Lean declarations. PC archive torsion_norm_20261216; see AUDIT.md. Do not extend these Pade orders without a new uniform height/contact argument; independent orbital inequality remains priority. No Actions.
