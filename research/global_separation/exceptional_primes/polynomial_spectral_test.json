@@ -1,0 +1,209 @@
+{
+  "rows": [
+    {
+      "p": 101603,
+      "S": 8467,
+      "G": 50801,
+      "T": 430132067,
+      "g": [
+        76985,
+        14051
+      ],
+      "orders": [
+        8467,
+        8467
+      ],
+      "gcd_degree": 3,
+      "gcd": [
+        [
+          83720,
+          65294
+        ],
+        [
+          55983,
+          74906
+        ],
+        [
+          100726,
+          94520
+        ],
+        [
+          1,
+          0
+        ]
+      ],
+      "W_roots": 3,
+      "K_roots": 4298,
+      "raw_phases": [
+        {
+          "angular_r": 3668,
+          "phase": 426833605,
+          "e": 2,
+          "j": 251686540260682558856288,
+          "modulus": 451150471220978115440209,
+          "root": [
+            22555,
+            24676
+          ],
+          "gates_compatible": true
+        },
+        {
+          "angular_r": 5448,
+          "phase": 283743085,
+          "e": 2,
+          "j": 435607818036000409281671,
+          "modulus": 451150471220978115440209,
+          "root": [
+            82668,
+            34251
+          ],
+          "gates_compatible": true
+        },
+        {
+          "angular_r": 6086,
+          "phase": 342335363,
+          "e": 2,
+          "j": 316070399058704631672410,
+          "modulus": 451150471220978115440209,
+          "root": [
+            98860,
+            49759
+          ],
+          "gates_compatible": true
+        }
+      ],
+      "spectral_seconds": 0.07322179999755463,
+      "reference_seconds": 3.4811923999950523
+    },
+    {
+      "p": 137363,
+      "S": 11447,
+      "G": 68681,
+      "T": 786191407,
+      "g": [
+        4773,
+        19461
+      ],
+      "orders": [
+        11447,
+        11447
+      ],
+      "gcd_degree": 1,
+      "gcd": [
+        [
+          134226,
+          127904
+        ],
+        [
+          1,
+          0
+        ]
+      ],
+      "W_roots": 1,
+      "K_roots": 5757,
+      "raw_phases": [
+        {
+          "angular_r": 10620,
+          "phase": 554823816,
+          "e": 2,
+          "j": 630899531250280531926511,
+          "modulus": 2037687561261391628773829,
+          "root": [
+            3137,
+            9459
+          ],
+          "gates_compatible": true
+        }
+      ],
+      "spectral_seconds": 0.09087409999483498,
+      "reference_seconds": 4.782925300001807
+    },
+    {
+      "p": 137587,
+      "S": 34397,
+      "G": 22931,
+      "T": 788757607,
+      "g": [
+        40101,
+        67459
+      ],
+      "orders": [
+        34397,
+        583
+      ],
+      "gcd_degree": 1,
+      "gcd": [
+        [
+          17166,
+          68867
+        ],
+        [
+          1,
+          0
+        ]
+      ],
+      "W_roots": 1,
+      "K_roots": 5627,
+      "raw_phases": [
+        {
+          "angular_r": 34047,
+          "phase": 325739240,
+          "e": 2,
+          "j": 587255198344042822530950,
+          "modulus": 2054356282008441639719821,
+          "root": [
+            120421,
+            68720
+          ],
+          "gates_compatible": true
+        }
+      ],
+      "spectral_seconds": 0.2871662999968976,
+      "reference_seconds": 4.675599399997736
+    },
+    {
+      "p": 139747,
+      "S": 34937,
+      "G": 23291,
+      "T": 813717667,
+      "g": [
+        134894,
+        135610
+      ],
+      "orders": [
+        1127,
+        34937
+      ],
+      "gcd_degree": 1,
+      "gcd": [
+        [
+          117925,
+          94095
+        ],
+        [
+          1,
+          0
+        ]
+      ],
+      "W_roots": 2,
+      "K_roots": 5898,
+      "raw_phases": [
+        {
+          "angular_r": 20988,
+          "phase": 20039889,
+          "e": 2,
+          "j": 1078620654765438869323626,
+          "modulus": 2220757951375813642068241,
+          "root": [
+            21822,
+            45652
+          ],
+          "gates_compatible": true
+        }
+      ],
+      "spectral_seconds": 0.2963661999965552,
+      "reference_seconds": 4.987413599999854
+    }
+  ],
+  "scope": "exact spectral computation of monic gcd over split angular subgroup; enumerates S angular roots, not T full phase positions; raw contacts checked against scalar reference and final ledger; not uniform theorem or Lean proof"
+}

@@ -1,0 +1,2444 @@
+{
+  "rows": [
+    {
+      "p": 263,
+      "S": 11,
+      "G": 131,
+      "T": 1441,
+      "g": [
+        175,
+        161
+      ],
+      "orders": [
+        11,
+        11
+      ],
+      "gcd_degree": 1,
+      "gcd": [
+        [
+          155,
+          232
+        ],
+        [
+          1,
+          0
+        ]
+      ],
+      "W_roots": 1,
+      "K_roots": 4,
+      "raw_phases": [
+        {
+          "angular_r": 8,
+          "phase": 1031,
+          "e": 2,
+          "j": 23893047670,
+          "modulus": 26213875127,
+          "root": [
+            108,
+            31
+          ],
+          "recorded": true
+        }
+      ],
+      "spectral_seconds": 0.0003415000028326176,
+      "reference_seconds": null,
+      "recorded_count": 1,
+      "extra_raw_count": 0
+    },
+    {
+      "p": 3659,
+      "S": 305,
+      "G": 1829,
+      "T": 557845,
+      "g": [
+        2860,
+        1427
+      ],
+      "orders": [
+        305,
+        61
+      ],
+      "gcd_degree": 1,
+      "gcd": [
+        [
+          593,
+          1102
+        ],
+        [
+          1,
+          0
+        ]
+      ],
+      "W_roots": 1,
+      "K_roots": 156,
+      "raw_phases": [
+        {
+          "angular_r": 230,
+          "phase": 271985,
+          "e": 2,
+          "j": 1235958037991210,
+          "modulus": 27327554763254255,
+          "root": [
+            3066,
+            2557
+          ],
+          "recorded": true
+        }
+      ],
+      "spectral_seconds": 0.001703400004771538,
+      "reference_seconds": null,
+      "recorded_count": 1,
+      "extra_raw_count": 0
+    },
+    {
+      "p": 5387,
+      "S": 449,
+      "G": 2693,
+      "T": 1209157,
+      "g": [
+        426,
+        3645
+      ],
+      "orders": [
+        449,
+        449
+      ],
+      "gcd_degree": 1,
+      "gcd": [
+        [
+          586,
+          1418
+        ],
+        [
+          1,
+          0
+        ]
+      ],
+      "W_roots": 1,
+      "K_roots": 234,
+      "raw_phases": [
+        {
+          "angular_r": 132,
+          "phase": 692490,
+          "e": 2,
+          "j": 84059344995070345,
+          "modulus": 189026903914836671,
+          "root": [
+            4801,
+            3969
+          ],
+          "recorded": true
+        }
+      ],
+      "spectral_seconds": 0.0023480999952880666,
+      "reference_seconds": null,
+      "recorded_count": 1,
+      "extra_raw_count": 0
+    },
+    {
+      "p": 15467,
+      "S": 1289,
+      "G": 7733,
+      "T": 9967837,
+      "g": [
+        5491,
+        7879
+      ],
+      "orders": [
+        1289,
+        1289
+      ],
+      "gcd_degree": 1,
+      "gcd": [
+        [
+          10501,
+          11708
+        ],
+        [
+          1,
+          0
+        ]
+      ],
+      "W_roots": 1,
+      "K_roots": 602,
+      "raw_phases": [
+        {
+          "angular_r": 896,
+          "phase": 6034705,
+          "e": 2,
+          "j": 8905490024043851607,
+          "modulus": 36882400895389016231,
+          "root": [
+            4966,
+            3759
+          ],
+          "recorded": true
+        }
+      ],
+      "spectral_seconds": 0.006447400002798531,
+      "reference_seconds": null,
+      "recorded_count": 1,
+      "extra_raw_count": 0
+    },
+    {
+      "p": 19463,
+      "S": 811,
+      "G": 9731,
+      "T": 7891841,
+      "g": [
+        8240,
+        2645
+      ],
+      "orders": [
+        811,
+        811
+      ],
+      "gcd_degree": 1,
+      "gcd": [
+        [
+          2000,
+          16016
+        ],
+        [
+          1,
+          0
+        ]
+      ],
+      "W_roots": 1,
+      "K_roots": 391,
+      "raw_phases": [
+        {
+          "angular_r": 805,
+          "phase": 4800303,
+          "e": 2,
+          "j": 46554241038087182995,
+          "modulus": 58184549313086074327,
+          "root": [
+            17463,
+            3447
+          ],
+          "recorded": true
+        }
+      ],
+      "spectral_seconds": 0.0040022000030148774,
+      "reference_seconds": null,
+      "recorded_count": 1,
+      "extra_raw_count": 0
+    },
+    {
+      "p": 33547,
+      "S": 8387,
+      "G": 5591,
+      "T": 46891717,
+      "g": [
+        18603,
+        30812
+      ],
+      "orders": [
+        8387,
+        8387
+      ],
+      "gcd_degree": 1,
+      "gcd": [
+        [
+          19372,
+          23722
+        ],
+        [
+          1,
+          0
+        ]
+      ],
+      "W_roots": 1,
+      "K_roots": 1401,
+      "raw_phases": [
+        {
+          "angular_r": 1037,
+          "phase": 12036382,
+          "e": 2,
+          "j": 290523378255246406603,
+          "modulus": 1770342116395358710591,
+          "root": [
+            14175,
+            9825
+          ],
+          "recorded": true
+        }
+      ],
+      "spectral_seconds": 0.05448630000319099,
+      "reference_seconds": null,
+      "recorded_count": 1,
+      "extra_raw_count": 0
+    },
+    {
+      "p": 34843,
+      "S": 8711,
+      "G": 5807,
+      "T": 50584777,
+      "g": [
+        15625,
+        31049
+      ],
+      "orders": [
+        8711,
+        8711
+      ],
+      "gcd_degree": 1,
+      "gcd": [
+        [
+          20922,
+          9118
+        ],
+        [
+          1,
+          0
+        ]
+      ],
+      "W_roots": 1,
+      "K_roots": 1446,
+      "raw_phases": [
+        {
+          "angular_r": 3060,
+          "phase": 7860382,
+          "e": 2,
+          "j": 298163210287252691333,
+          "modulus": 2139766887145419246139,
+          "root": [
+            13921,
+            25725
+          ],
+          "recorded": true
+        }
+      ],
+      "spectral_seconds": 0.057933399999456014,
+      "reference_seconds": null,
+      "recorded_count": 1,
+      "extra_raw_count": 0
+    },
+    {
+      "p": 37507,
+      "S": 9377,
+      "G": 6251,
+      "T": 58615627,
+      "g": [
+        6621,
+        17229
+      ],
+      "orders": [
+        9377,
+        9377
+      ],
+      "gcd_degree": 1,
+      "gcd": [
+        [
+          32851,
+          8528
+        ],
+        [
+          1,
+          0
+        ]
+      ],
+      "W_roots": 1,
+      "K_roots": 1492,
+      "raw_phases": [
+        {
+          "angular_r": 4864,
+          "phase": 27957701,
+          "e": 2,
+          "j": 2994043217296893263756,
+          "modulus": 3092789770951717747561,
+          "root": [
+            4656,
+            28979
+          ],
+          "recorded": true
+        }
+      ],
+      "spectral_seconds": 0.06260370000381954,
+      "reference_seconds": null,
+      "recorded_count": 1,
+      "extra_raw_count": 0
+    },
+    {
+      "p": 38707,
+      "S": 9677,
+      "G": 6451,
+      "T": 62426327,
+      "g": [
+        8502,
+        34116
+      ],
+      "orders": [
+        9677,
+        9677
+      ],
+      "gcd_degree": 1,
+      "gcd": [
+        [
+          21968,
+          28235
+        ],
+        [
+          1,
+          0
+        ]
+      ],
+      "W_roots": 1,
+      "K_roots": 1617,
+      "raw_phases": [
+        {
+          "angular_r": 4274,
+          "phase": 24109681,
+          "e": 2,
+          "j": 781378317921783386711,
+          "modulus": 3620231312153102130461,
+          "root": [
+            16739,
+            10472
+          ],
+          "recorded": true
+        }
+      ],
+      "spectral_seconds": 0.06815929999720538,
+      "reference_seconds": null,
+      "recorded_count": 1,
+      "extra_raw_count": 0
+    },
+    {
+      "p": 40127,
+      "S": 1672,
+      "G": 20063,
+      "T": 33545336,
+      "g": [
+        36357,
+        27215
+      ],
+      "orders": [
+        1672,
+        1672
+      ],
+      "gcd_degree": 1,
+      "gcd": [
+        [
+          22045,
+          15423
+        ],
+        [
+          1,
+          0
+        ]
+      ],
+      "W_roots": 2,
+      "K_roots": 836,
+      "raw_phases": [
+        {
+          "angular_r": 959,
+          "phase": 12564367,
+          "e": 2,
+          "j": 1962237163396662644175,
+          "modulus": 2167415735866217271688,
+          "root": [
+            18082,
+            24704
+          ],
+          "recorded": true
+        }
+      ],
+      "spectral_seconds": 0.013463299997965805,
+      "reference_seconds": null,
+      "recorded_count": 1,
+      "extra_raw_count": 0
+    },
+    {
+      "p": 41047,
+      "S": 5131,
+      "G": 6841,
+      "T": 35101171,
+      "g": [
+        36823,
+        38442
+      ],
+      "orders": [
+        5131,
+        5131
+      ],
+      "gcd_degree": 1,
+      "gcd": [
+        [
+          16950,
+          1026
+        ],
+        [
+          1,
+          0
+        ]
+      ],
+      "W_roots": 1,
+      "K_roots": 887,
+      "raw_phases": [
+        {
+          "angular_r": 2634,
+          "phase": 15313538,
+          "e": 2,
+          "j": 162011427656585361563,
+          "modulus": 2427537062020768773733,
+          "root": [
+            24097,
+            40021
+          ],
+          "recorded": true
+        }
+      ],
+      "spectral_seconds": 0.036264299997128546,
+      "reference_seconds": null,
+      "recorded_count": 1,
+      "extra_raw_count": 0
+    },
+    {
+      "p": 43543,
+      "S": 5443,
+      "G": 2419,
+      "T": 13166617,
+      "g": [
+        34973,
+        30087
+      ],
+      "orders": [
+        5443,
+        5443
+      ],
+      "gcd_degree": 1,
+      "gcd": [
+        [
+          30079,
+          10982
+        ],
+        [
+          1,
+          0
+        ]
+      ],
+      "W_roots": 1,
+      "K_roots": 306,
+      "raw_phases": [
+        {
+          "angular_r": 1632,
+          "phase": 12683822,
+          "e": 2,
+          "j": 833141335549746121587,
+          "modulus": 1086999251874333174319,
+          "root": [
+            13464,
+            32561
+          ],
+          "recorded": true
+        }
+      ],
+      "spectral_seconds": 0.03929430000425782,
+      "reference_seconds": null,
+      "recorded_count": 1,
+      "extra_raw_count": 0
+    },
+    {
+      "p": 47779,
+      "S": 11945,
+      "G": 7963,
+      "T": 95118035,
+      "g": [
+        28486,
+        20473
+      ],
+      "orders": [
+        11945,
+        11945
+      ],
+      "gcd_degree": 1,
+      "gcd": [
+        [
+          34537,
+          36627
+        ],
+        [
+          1,
+          0
+        ]
+      ],
+      "W_roots": 1,
+      "K_roots": 2041,
+      "raw_phases": [
+        {
+          "angular_r": 2490,
+          "phase": 6679745,
+          "e": 2,
+          "j": 419309835269242642530,
+          "modulus": 10374663930461262256865,
+          "root": [
+            13242,
+            11152
+          ],
+          "recorded": true
+        }
+      ],
+      "spectral_seconds": 0.09166669999831356,
+      "reference_seconds": null,
+      "recorded_count": 1,
+      "extra_raw_count": 0
+    },
+    {
+      "p": 56087,
+      "S": 2337,
+      "G": 28043,
+      "T": 65536491,
+      "g": [
+        10074,
+        42851
+      ],
+      "orders": [
+        779,
+        2337
+      ],
+      "gcd_degree": 1,
+      "gcd": [
+        [
+          30384,
+          37970
+        ],
+        [
+          1,
+          0
+        ]
+      ],
+      "W_roots": 1,
+      "K_roots": 1164,
+      "raw_phases": [
+        {
+          "angular_r": 1888,
+          "phase": 59013475,
+          "e": 2,
+          "j": 1373633683907782565173,
+          "modulus": 11562981138027175604973,
+          "root": [
+            25703,
+            18117
+          ],
+          "recorded": true
+        }
+      ],
+      "spectral_seconds": 0.019297099999675993,
+      "reference_seconds": null,
+      "recorded_count": 1,
+      "extra_raw_count": 0
+    },
+    {
+      "p": 57587,
+      "S": 4799,
+      "G": 28793,
+      "T": 138177607,
+      "g": [
+        24899,
+        50544
+      ],
+      "orders": [
+        4799,
+        4799
+      ],
+      "gcd_degree": 1,
+      "gcd": [
+        [
+          1268,
+          29465
+        ],
+        [
+          1,
+          0
+        ]
+      ],
+      "W_roots": 1,
+      "K_roots": 2447,
+      "raw_phases": [
+        {
+          "angular_r": 2006,
+          "phase": 40582350,
+          "e": 2,
+          "j": 7807512285772625078704,
+          "modulus": 26388276783824536059821,
+          "root": [
+            56319,
+            28122
+          ],
+          "recorded": true
+        }
+      ],
+      "spectral_seconds": 0.037837299998500384,
+      "reference_seconds": null,
+      "recorded_count": 1,
+      "extra_raw_count": 0
+    },
+    {
+      "p": 58067,
+      "S": 4839,
+      "G": 29033,
+      "T": 140490687,
+      "g": [
+        48641,
+        33301
+      ],
+      "orders": [
+        4839,
+        1613
+      ],
+      "gcd_degree": 1,
+      "gcd": [
+        [
+          1944,
+          20649
+        ],
+        [
+          1,
+          0
+        ]
+      ],
+      "W_roots": 1,
+      "K_roots": 2378,
+      "raw_phases": [
+        {
+          "angular_r": 2465,
+          "phase": 103107038,
+          "e": 2,
+          "j": 3363640340871990224882,
+          "modulus": 27506523444391814576181,
+          "root": [
+            56123,
+            37418
+          ],
+          "recorded": true
+        }
+      ],
+      "spectral_seconds": 0.0386101999974926,
+      "reference_seconds": null,
+      "recorded_count": 1,
+      "extra_raw_count": 0
+    },
+    {
+      "p": 58963,
+      "S": 14741,
+      "G": 9827,
+      "T": 144859807,
+      "g": [
+        32197,
+        40952
+      ],
+      "orders": [
+        14741,
+        14741
+      ],
+      "gcd_degree": 1,
+      "gcd": [
+        [
+          16731,
+          54327
+        ],
+        [
+          1,
+          0
+        ]
+      ],
+      "W_roots": 1,
+      "K_roots": 2403,
+      "raw_phases": [
+        {
+          "angular_r": 14260,
+          "phase": 21418192,
+          "e": 2,
+          "j": 732848443302595787113,
+          "modulus": 29695224870243292787029,
+          "root": [
+            42232,
+            4636
+          ],
+          "recorded": true
+        }
+      ],
+      "spectral_seconds": 0.11246150000079069,
+      "reference_seconds": null,
+      "recorded_count": 1,
+      "extra_raw_count": 0
+    },
+    {
+      "p": 59083,
+      "S": 14771,
+      "G": 9847,
+      "T": 145450037,
+      "g": [
+        28226,
+        3706
+      ],
+      "orders": [
+        14771,
+        14771
+      ],
+      "gcd_degree": 1,
+      "gcd": [
+        [
+          19758,
+          7052
+        ],
+        [
+          1,
+          0
+        ]
+      ],
+      "W_roots": 2,
+      "K_roots": 2405,
+      "raw_phases": [
+        {
+          "angular_r": 4422,
+          "phase": 133105903,
+          "e": 2,
+          "j": 14574043157496316625546,
+          "modulus": 29998632170248859367119,
+          "root": [
+            39325,
+            52031
+          ],
+          "recorded": true
+        }
+      ],
+      "spectral_seconds": 0.11885199999960605,
+      "reference_seconds": null,
+      "recorded_count": 1,
+      "extra_raw_count": 0
+    },
+    {
+      "p": 61843,
+      "S": 15461,
+      "G": 10307,
+      "T": 159356527,
+      "g": [
+        35902,
+        56034
+      ],
+      "orders": [
+        15461,
+        15461
+      ],
+      "gcd_degree": 1,
+      "gcd": [
+        [
+          11739,
+          32294
+        ],
+        [
+          1,
+          0
+        ]
+      ],
+      "W_roots": 1,
+      "K_roots": 2646,
+      "raw_phases": [
+        {
+          "angular_r": 12642,
+          "phase": 22075489,
+          "e": 2,
+          "j": 31219476585364999206513,
+          "modulus": 37691333537573471936389,
+          "root": [
+            50104,
+            29549
+          ],
+          "recorded": true
+        }
+      ],
+      "spectral_seconds": 0.1174886000007973,
+      "reference_seconds": null,
+      "recorded_count": 1,
+      "extra_raw_count": 0
+    },
+    {
+      "p": 63703,
+      "S": 7963,
+      "G": 10617,
+      "T": 84543171,
+      "g": [
+        43068,
+        53082
+      ],
+      "orders": [
+        7963,
+        7963
+      ],
+      "gcd_degree": 1,
+      "gcd": [
+        [
+          26900,
+          1284
+        ],
+        [
+          1,
+          0
+        ]
+      ],
+      "W_roots": 1,
+      "K_roots": 1266,
+      "raw_phases": [
+        {
+          "angular_r": 6451,
+          "phase": 71060300,
+          "e": 2,
+          "j": 13736274120491728648043,
+          "modulus": 21855371291602760378517,
+          "root": [
+            36803,
+            62419
+          ],
+          "recorded": true
+        }
+      ],
+      "spectral_seconds": 0.06586610000522342,
+      "reference_seconds": null,
+      "recorded_count": 1,
+      "extra_raw_count": 0
+    },
+    {
+      "p": 64591,
+      "S": 8074,
+      "G": 2153,
+      "T": 17383322,
+      "g": [
+        20306,
+        56798
+      ],
+      "orders": [
+        8074,
+        8074
+      ],
+      "gcd_degree": 1,
+      "gcd": [
+        [
+          4722,
+          18270
+        ],
+        [
+          1,
+          0
+        ]
+      ],
+      "W_roots": 2,
+      "K_roots": 271,
+      "raw_phases": [
+        {
+          "angular_r": 213,
+          "phase": 12159657,
+          "e": 2,
+          "j": 4565819553963808369409,
+          "modulus": 4684344210322018609862,
+          "root": [
+            59869,
+            46321
+          ],
+          "recorded": true
+        }
+      ],
+      "spectral_seconds": 0.0640138000017032,
+      "reference_seconds": null,
+      "recorded_count": 1,
+      "extra_raw_count": 0
+    },
+    {
+      "p": 67307,
+      "S": 5609,
+      "G": 33653,
+      "T": 188759677,
+      "g": [
+        42211,
+        25964
+      ],
+      "orders": [
+        5609,
+        5609
+      ],
+      "gcd_degree": 1,
+      "gcd": [
+        [
+          11783,
+          18687
+        ],
+        [
+          1,
+          0
+        ]
+      ],
+      "W_roots": 3,
+      "K_roots": 2809,
+      "raw_phases": [
+        {
+          "angular_r": 4017,
+          "phase": 107859478,
+          "e": 2,
+          "j": 32598715464924894732355,
+          "modulus": 57555910224816240027911,
+          "root": [
+            55524,
+            48620
+          ],
+          "recorded": true
+        }
+      ],
+      "spectral_seconds": 0.04645940000045812,
+      "reference_seconds": null,
+      "recorded_count": 1,
+      "extra_raw_count": 0
+    },
+    {
+      "p": 70627,
+      "S": 17657,
+      "G": 11771,
+      "T": 207840547,
+      "g": [
+        29813,
+        18738
+      ],
+      "orders": [
+        17657,
+        17657
+      ],
+      "gcd_degree": 1,
+      "gcd": [
+        [
+          8491,
+          38412
+        ],
+        [
+          1,
+          0
+        ]
+      ],
+      "W_roots": 1,
+      "K_roots": 3006,
+      "raw_phases": [
+        {
+          "angular_r": 3009,
+          "phase": 130082128,
+          "e": 2,
+          "j": 56081276232671348865871,
+          "modulus": 73222163100396422010001,
+          "root": [
+            62136,
+            32215
+          ],
+          "recorded": true
+        }
+      ],
+      "spectral_seconds": 0.147934599997825,
+      "reference_seconds": null,
+      "recorded_count": 1,
+      "extra_raw_count": 0
+    },
+    {
+      "p": 71563,
+      "S": 17891,
+      "G": 11927,
+      "T": 213385957,
+      "g": [
+        17717,
+        37606
+      ],
+      "orders": [
+        17891,
+        17891
+      ],
+      "gcd_degree": 1,
+      "gcd": [
+        [
+          5880,
+          42605
+        ],
+        [
+          1,
+          0
+        ]
+      ],
+      "W_roots": 1,
+      "K_roots": 2947,
+      "raw_phases": [
+        {
+          "angular_r": 15192,
+          "phase": 74549098,
+          "e": 2,
+          "j": 26127178062893028921326,
+          "modulus": 78204447130524322568479,
+          "root": [
+            65683,
+            28958
+          ],
+          "recorded": true
+        }
+      ],
+      "spectral_seconds": 0.14589300000079675,
+      "reference_seconds": null,
+      "recorded_count": 1,
+      "extra_raw_count": 0
+    },
+    {
+      "p": 73091,
+      "S": 6091,
+      "G": 7309,
+      "T": 44519119,
+      "g": [
+        31771,
+        53735
+      ],
+      "orders": [
+        6091,
+        6091
+      ],
+      "gcd_degree": 1,
+      "gcd": [
+        [
+          30942,
+          38585
+        ],
+        [
+          1,
+          0
+        ]
+      ],
+      "W_roots": 1,
+      "K_roots": 650,
+      "raw_phases": [
+        {
+          "angular_r": 6068,
+          "phase": 13686454,
+          "e": 2,
+          "j": 6444429543987679632718,
+          "modulus": 17383542057876092164949,
+          "root": [
+            42149,
+            34506
+          ],
+          "recorded": true
+        }
+      ],
+      "spectral_seconds": 0.0508890999990399,
+      "reference_seconds": null,
+      "recorded_count": 1,
+      "extra_raw_count": 0
+    },
+    {
+      "p": 75527,
+      "S": 3147,
+      "G": 37763,
+      "T": 118840161,
+      "g": [
+        51869,
+        34986
+      ],
+      "orders": [
+        3147,
+        1049
+      ],
+      "gcd_degree": 1,
+      "gcd": [
+        [
+          65611,
+          39836
+        ],
+        [
+          1,
+          0
+        ]
+      ],
+      "W_roots": 1,
+      "K_roots": 1526,
+      "raw_phases": [
+        {
+          "angular_r": 457,
+          "phase": 64186669,
+          "e": 2,
+          "j": 6731945173107273828871,
+          "modulus": 51199996928284090217463,
+          "root": [
+            9916,
+            35691
+          ],
+          "recorded": true
+        }
+      ],
+      "spectral_seconds": 0.02552770000329474,
+      "reference_seconds": null,
+      "recorded_count": 1,
+      "extra_raw_count": 0
+    },
+    {
+      "p": 76403,
+      "S": 6367,
+      "G": 38201,
+      "T": 243225767,
+      "g": [
+        1136,
+        28964
+      ],
+      "orders": [
+        6367,
+        6367
+      ],
+      "gcd_degree": 1,
+      "gcd": [
+        [
+          54610,
+          48980
+        ],
+        [
+          1,
+          0
+        ]
+      ],
+      "W_roots": 1,
+      "K_roots": 3217,
+      "raw_phases": [
+        {
+          "angular_r": 1729,
+          "phase": 178315931,
+          "e": 2,
+          "j": 59026825724196955511598,
+          "modulus": 108477786966640862143309,
+          "root": [
+            21793,
+            27423
+          ],
+          "recorded": true
+        }
+      ],
+      "spectral_seconds": 0.05174299999634968,
+      "reference_seconds": null,
+      "recorded_count": 1,
+      "extra_raw_count": 0
+    },
+    {
+      "p": 84247,
+      "S": 10531,
+      "G": 14041,
+      "T": 147865771,
+      "g": [
+        4885,
+        68574
+      ],
+      "orders": [
+        10531,
+        10531
+      ],
+      "gcd_degree": 1,
+      "gcd": [
+        [
+          12588,
+          62565
+        ],
+        [
+          1,
+          0
+        ]
+      ],
+      "W_roots": 1,
+      "K_roots": 1811,
+      "raw_phases": [
+        {
+          "angular_r": 8167,
+          "phase": 91743708,
+          "e": 2,
+          "j": 41500465747403331414249,
+          "modulus": 88416025083208073893933,
+          "root": [
+            71659,
+            21682
+          ],
+          "recorded": true
+        }
+      ],
+      "spectral_seconds": 0.08280329999979585,
+      "reference_seconds": null,
+      "recorded_count": 1,
+      "extra_raw_count": 0
+    },
+    {
+      "p": 85027,
+      "S": 21257,
+      "G": 14171,
+      "T": 301232947,
+      "g": [
+        10220,
+        76593
+      ],
+      "orders": [
+        21257,
+        21257
+      ],
+      "gcd_degree": 1,
+      "gcd": [
+        [
+          83645,
+          67467
+        ],
+        [
+          1,
+          0
+        ]
+      ],
+      "W_roots": 1,
+      "K_roots": 3520,
+      "raw_phases": [
+        {
+          "angular_r": 12003,
+          "phase": 288086867,
+          "e": 2,
+          "j": 44056615289040002691170,
+          "modulus": 185171028631410925660801,
+          "root": [
+            1382,
+            17560
+          ],
+          "recorded": true
+        }
+      ],
+      "spectral_seconds": 0.16669970000657486,
+      "reference_seconds": null,
+      "recorded_count": 1,
+      "extra_raw_count": 0
+    },
+    {
+      "p": 87523,
+      "S": 21881,
+      "G": 14587,
+      "T": 319178147,
+      "g": [
+        10404,
+        71748
+      ],
+      "orders": [
+        21881,
+        21881
+      ],
+      "gcd_degree": 1,
+      "gcd": [
+        [
+          67521,
+          77374
+        ],
+        [
+          1,
+          0
+        ]
+      ],
+      "W_roots": 1,
+      "K_roots": 3695,
+      "raw_phases": [
+        {
+          "angular_r": 18951,
+          "phase": 310575984,
+          "e": 2,
+          "j": 62777562789479323085561,
+          "modulus": 213993082853494347052049,
+          "root": [
+            20002,
+            10149
+          ],
+          "recorded": true
+        }
+      ],
+      "spectral_seconds": 0.1810505999965244,
+      "reference_seconds": null,
+      "recorded_count": 1,
+      "extra_raw_count": 0
+    },
+    {
+      "p": 90803,
+      "S": 7567,
+      "G": 45401,
+      "T": 343549367,
+      "g": [
+        52441,
+        17563
+      ],
+      "orders": [
+        7567,
+        7567
+      ],
+      "gcd_degree": 1,
+      "gcd": [
+        [
+          58684,
+          65357
+        ],
+        [
+          1,
+          0
+        ]
+      ],
+      "W_roots": 1,
+      "K_roots": 3861,
+      "raw_phases": [
+        {
+          "angular_r": 7471,
+          "phase": 135638379,
+          "e": 2,
+          "j": 113564008390696311201784,
+          "modulus": 257211122275306693890109,
+          "root": [
+            32119,
+            25446
+          ],
+          "recorded": true
+        }
+      ],
+      "spectral_seconds": 0.06119720000424422,
+      "reference_seconds": null,
+      "recorded_count": 1,
+      "extra_raw_count": 0
+    },
+    {
+      "p": 91283,
+      "S": 7607,
+      "G": 45641,
+      "T": 347191087,
+      "g": [
+        62203,
+        16922
+      ],
+      "orders": [
+        7607,
+        7607
+      ],
+      "gcd_degree": 1,
+      "gcd": [
+        [
+          76302,
+          26997
+        ],
+        [
+          1,
+          0
+        ]
+      ],
+      "W_roots": 1,
+      "K_roots": 3793,
+      "raw_phases": [
+        {
+          "angular_r": 6142,
+          "phase": 121672500,
+          "e": 2,
+          "j": 55916910535977304277204,
+          "modulus": 264081684473208335427269,
+          "root": [
+            14981,
+            64286
+          ],
+          "recorded": true
+        }
+      ],
+      "spectral_seconds": 0.061226699996041134,
+      "reference_seconds": null,
+      "recorded_count": 1,
+      "extra_raw_count": 0
+    },
+    {
+      "p": 91331,
+      "S": 7611,
+      "G": 45665,
+      "T": 347556315,
+      "g": [
+        64772,
+        58669
+      ],
+      "orders": [
+        7611,
+        7611
+      ],
+      "gcd_degree": 1,
+      "gcd": [
+        [
+          72837,
+          37885
+        ],
+        [
+          1,
+          0
+        ]
+      ],
+      "W_roots": 1,
+      "K_roots": 3864,
+      "raw_phases": [
+        {
+          "angular_r": 316,
+          "phase": 220940035,
+          "e": 2,
+          "j": 72119591118100355962975,
+          "modulus": 264776734965048529768665,
+          "root": [
+            18494,
+            53446
+          ],
+          "recorded": true
+        }
+      ],
+      "spectral_seconds": 0.06040159999975003,
+      "reference_seconds": null,
+      "recorded_count": 1,
+      "extra_raw_count": 0
+    },
+    {
+      "p": 91691,
+      "S": 7641,
+      "G": 45845,
+      "T": 350301645,
+      "g": [
+        2003,
+        75105
+      ],
+      "orders": [
+        7641,
+        7641
+      ],
+      "gcd_degree": 1,
+      "gcd": [
+        [
+          62793,
+          91526
+        ],
+        [
+          1,
+          0
+        ]
+      ],
+      "W_roots": 1,
+      "K_roots": 3838,
+      "raw_phases": [
+        {
+          "angular_r": 5300,
+          "phase": 217850210,
+          "e": 2,
+          "j": 8212686177334306672070,
+          "modulus": 270036396875086751450295,
+          "root": [
+            28898,
+            165
+          ],
+          "recorded": true
+        }
+      ],
+      "spectral_seconds": 0.06263319999561645,
+      "reference_seconds": null,
+      "recorded_count": 1,
+      "extra_raw_count": 0
+    },
+    {
+      "p": 98347,
+      "S": 24587,
+      "G": 16391,
+      "T": 403005517,
+      "g": [
+        19222,
+        23043
+      ],
+      "orders": [
+        24587,
+        24587
+      ],
+      "gcd_degree": 1,
+      "gcd": [
+        [
+          85264,
+          19103
+        ],
+        [
+          1,
+          0
+        ]
+      ],
+      "W_roots": 1,
+      "K_roots": 4061,
+      "raw_phases": [
+        {
+          "angular_r": 5151,
+          "phase": 352558144,
+          "e": 2,
+          "j": 131913012823626596118869,
+          "modulus": 383349005938714625051191,
+          "root": [
+            13083,
+            79244
+          ],
+          "recorded": true
+        }
+      ],
+      "spectral_seconds": 0.18209059999935562,
+      "reference_seconds": null,
+      "recorded_count": 1,
+      "extra_raw_count": 0
+    },
+    {
+      "p": 101363,
+      "S": 8447,
+      "G": 50681,
+      "T": 428102407,
+      "g": [
+        92963,
+        24556
+      ],
+      "orders": [
+        8447,
+        8447
+      ],
+      "gcd_degree": 1,
+      "gcd": [
+        [
+          43007,
+          81377
+        ],
+        [
+          1,
+          0
+        ]
+      ],
+      "W_roots": 1,
+      "K_roots": 4183,
+      "raw_phases": [
+        {
+          "angular_r": 8276,
+          "phase": 136182363,
+          "e": 2,
+          "j": 388012451436194677128509,
+          "modulus": 445847193051258684526829,
+          "root": [
+            58356,
+            19986
+          ],
+          "recorded": true
+        }
+      ],
+      "spectral_seconds": 0.07386709999991581,
+      "reference_seconds": null,
+      "recorded_count": 1,
+      "extra_raw_count": 0
+    },
+    {
+      "p": 101603,
+      "S": 8467,
+      "G": 50801,
+      "T": 430132067,
+      "g": [
+        76985,
+        14051
+      ],
+      "orders": [
+        8467,
+        8467
+      ],
+      "gcd_degree": 3,
+      "gcd": [
+        [
+          83720,
+          65294
+        ],
+        [
+          55983,
+          74906
+        ],
+        [
+          100726,
+          94520
+        ],
+        [
+          1,
+          0
+        ]
+      ],
+      "W_roots": 3,
+      "K_roots": 4298,
+      "raw_phases": [
+        {
+          "angular_r": 3668,
+          "phase": 426833605,
+          "e": 2,
+          "j": 251686540260682558856288,
+          "modulus": 451150471220978115440209,
+          "root": [
+            22555,
+            24676
+          ],
+          "recorded": true
+        },
+        {
+          "angular_r": 5448,
+          "phase": 283743085,
+          "e": 2,
+          "j": 435607818036000409281671,
+          "modulus": 451150471220978115440209,
+          "root": [
+            82668,
+            34251
+          ],
+          "recorded": true
+        },
+        {
+          "angular_r": 6086,
+          "phase": 342335363,
+          "e": 2,
+          "j": 316070399058704631672410,
+          "modulus": 451150471220978115440209,
+          "root": [
+            98860,
+            49759
+          ],
+          "recorded": true
+        }
+      ],
+      "spectral_seconds": 0.07155690000217874,
+      "reference_seconds": null,
+      "recorded_count": 3,
+      "extra_raw_count": 0
+    },
+    {
+      "p": 111667,
+      "S": 27917,
+      "G": 18611,
+      "T": 519563287,
+      "g": [
+        104729,
+        81994
+      ],
+      "orders": [
+        27917,
+        27917
+      ],
+      "gcd_degree": 1,
+      "gcd": [
+        [
+          62287,
+          8590
+        ],
+        [
+          1,
+          0
+        ]
+      ],
+      "W_roots": 1,
+      "K_roots": 4539,
+      "raw_phases": [
+        {
+          "angular_r": 4045,
+          "phase": 389027440,
+          "e": 2,
+          "j": 331973655283266837361480,
+          "modulus": 723457464277386568444381,
+          "root": [
+            49380,
+            103077
+          ],
+          "recorded": true
+        }
+      ],
+      "spectral_seconds": 0.23131500000454253,
+      "reference_seconds": null,
+      "recorded_count": 1,
+      "extra_raw_count": 0
+    },
+    {
+      "p": 134039,
+      "S": 5585,
+      "G": 67019,
+      "T": 374301115,
+      "g": [
+        100017,
+        111573
+      ],
+      "orders": [
+        1117,
+        5585
+      ],
+      "gcd_degree": 1,
+      "gcd": [
+        [
+          133231,
+          46794
+        ],
+        [
+          1,
+          0
+        ]
+      ],
+      "W_roots": 1,
+      "K_roots": 2782,
+      "raw_phases": [
+        {
+          "angular_r": 2285,
+          "phase": 160956400,
+          "e": 2,
+          "j": 665643339236232015502930,
+          "modulus": 901393990137635505670685,
+          "root": [
+            808,
+            87245
+          ],
+          "recorded": true
+        }
+      ],
+      "spectral_seconds": 0.0508583999981056,
+      "reference_seconds": null,
+      "recorded_count": 1,
+      "extra_raw_count": 0
+    },
+    {
+      "p": 137363,
+      "S": 11447,
+      "G": 68681,
+      "T": 786191407,
+      "g": [
+        4773,
+        19461
+      ],
+      "orders": [
+        11447,
+        11447
+      ],
+      "gcd_degree": 1,
+      "gcd": [
+        [
+          134226,
+          127904
+        ],
+        [
+          1,
+          0
+        ]
+      ],
+      "W_roots": 1,
+      "K_roots": 5757,
+      "raw_phases": [
+        {
+          "angular_r": 10620,
+          "phase": 554823816,
+          "e": 2,
+          "j": 630899531250280531926511,
+          "modulus": 2037687561261391628773829,
+          "root": [
+            3137,
+            9459
+          ],
+          "recorded": true
+        }
+      ],
+      "spectral_seconds": 0.10185469999851193,
+      "reference_seconds": null,
+      "recorded_count": 1,
+      "extra_raw_count": 0
+    },
+    {
+      "p": 137587,
+      "S": 34397,
+      "G": 22931,
+      "T": 788757607,
+      "g": [
+        40101,
+        67459
+      ],
+      "orders": [
+        34397,
+        583
+      ],
+      "gcd_degree": 1,
+      "gcd": [
+        [
+          17166,
+          68867
+        ],
+        [
+          1,
+          0
+        ]
+      ],
+      "W_roots": 1,
+      "K_roots": 5627,
+      "raw_phases": [
+        {
+          "angular_r": 34047,
+          "phase": 325739240,
+          "e": 2,
+          "j": 587255198344042822530950,
+          "modulus": 2054356282008441639719821,
+          "root": [
+            120421,
+            68720
+          ],
+          "recorded": true
+        }
+      ],
+      "spectral_seconds": 0.29773520000162534,
+      "reference_seconds": null,
+      "recorded_count": 1,
+      "extra_raw_count": 0
+    },
+    {
+      "p": 139747,
+      "S": 34937,
+      "G": 23291,
+      "T": 813717667,
+      "g": [
+        134894,
+        135610
+      ],
+      "orders": [
+        1127,
+        34937
+      ],
+      "gcd_degree": 1,
+      "gcd": [
+        [
+          117925,
+          94095
+        ],
+        [
+          1,
+          0
+        ]
+      ],
+      "W_roots": 2,
+      "K_roots": 5898,
+      "raw_phases": [
+        {
+          "angular_r": 20988,
+          "phase": 20039889,
+          "e": 2,
+          "j": 1078620654765438869323626,
+          "modulus": 2220757951375813642068241,
+          "root": [
+            21822,
+            45652
+          ],
+          "recorded": true
+        }
+      ],
+      "spectral_seconds": 0.29567189999943366,
+      "reference_seconds": null,
+      "recorded_count": 1,
+      "extra_raw_count": 0
+    }
+  ],
+  "controls": [
+    {
+      "p": 1031,
+      "S": 43,
+      "G": 515,
+      "T": 22145,
+      "g": [
+        252,
+        866
+      ],
+      "orders": [
+        43,
+        43
+      ],
+      "gcd_degree": 0,
+      "gcd": [
+        [
+          1,
+          0
+        ]
+      ],
+      "W_roots": 0,
+      "K_roots": 28,
+      "raw_phases": [],
+      "spectral_seconds": 0.00034469999809516594,
+      "reference_seconds": 0.009076399997866247
+    },
+    {
+      "p": 2411,
+      "S": 201,
+      "G": 1205,
+      "T": 242205,
+      "g": [
+        2010,
+        1661
+      ],
+      "orders": [
+        201,
+        201
+      ],
+      "gcd_degree": 1,
+      "gcd": [
+        [
+          1473,
+          1250
+        ],
+        [
+          1,
+          0
+        ]
+      ],
+      "W_roots": 1,
+      "K_roots": 97,
+      "raw_phases": [
+        {
+          "angular_r": 2,
+          "phase": 194369,
+          "e": 2,
+          "j": 467150885338304,
+          "modulus": 3394491577770855,
+          "root": [
+            938,
+            1161
+          ],
+          "gates_compatible": false
+        }
+      ],
+      "spectral_seconds": 0.0012615000014193356,
+      "reference_seconds": 0.03496869999798946
+    },
+    {
+      "p": 2731,
+      "S": 683,
+      "G": 455,
+      "T": 310765,
+      "g": [
+        1824,
+        540
+      ],
+      "orders": [
+        683,
+        683
+      ],
+      "gcd_degree": 1,
+      "gcd": [
+        [
+          640,
+          1435
+        ],
+        [
+          1,
+          0
+        ]
+      ],
+      "W_roots": 3,
+      "K_roots": 115,
+      "raw_phases": [
+        {
+          "angular_r": 183,
+          "phase": 236501,
+          "e": 2,
+          "j": 3745006963041336,
+          "modulus": 6329905125886615,
+          "root": [
+            2091,
+            1296
+          ],
+          "gates_compatible": false
+        }
+      ],
+      "spectral_seconds": 0.003172400000039488,
+      "reference_seconds": 0.04300849999708589
+    },
+    {
+      "p": 3019,
+      "S": 755,
+      "G": 503,
+      "T": 379765,
+      "g": [
+        1363,
+        2975
+      ],
+      "orders": [
+        755,
+        755
+      ],
+      "gcd_degree": 1,
+      "gcd": [
+        [
+          1948,
+          1630
+        ],
+        [
+          1,
+          0
+        ]
+      ],
+      "W_roots": 1,
+      "K_roots": 119,
+      "raw_phases": [
+        {
+          "angular_r": 336,
+          "phase": 127176,
+          "e": 2,
+          "j": 2510612724219161,
+          "modulus": 10449710906293135,
+          "root": [
+            1071,
+            1389
+          ],
+          "gates_compatible": false
+        }
+      ],
+      "spectral_seconds": 0.003599499999836553,
+      "reference_seconds": 0.04498220000095898
+    },
+    {
+      "p": 3347,
+      "S": 279,
+      "G": 1673,
+      "T": 466767,
+      "g": [
+        857,
+        399
+      ],
+      "orders": [
+        279,
+        279
+      ],
+      "gcd_degree": 1,
+      "gcd": [
+        [
+          1099,
+          1511
+        ],
+        [
+          1,
+          0
+        ]
+      ],
+      "W_roots": 1,
+      "K_roots": 140,
+      "raw_phases": [
+        {
+          "angular_r": 220,
+          "phase": 396400,
+          "e": 2,
+          "j": 6734054036199361,
+          "modulus": 17501177975179941,
+          "root": [
+            2248,
+            1836
+          ],
+          "gates_compatible": false
+        }
+      ],
+      "spectral_seconds": 0.0015816000013728626,
+      "reference_seconds": 0.05140920000121696
+    },
+    {
+      "p": 4259,
+      "S": 355,
+      "G": 2129,
+      "T": 755795,
+      "g": [
+        3065,
+        935
+      ],
+      "orders": [
+        355,
+        355
+      ],
+      "gcd_degree": 1,
+      "gcd": [
+        [
+          2806,
+          294
+        ],
+        [
+          1,
+          0
+        ]
+      ],
+      "W_roots": 1,
+      "K_roots": 176,
+      "raw_phases": [
+        {
+          "angular_r": 212,
+          "phase": 62692,
+          "e": 2,
+          "j": 23540222861052267,
+          "modulus": 58388448419198305,
+          "root": [
+            1453,
+            3965
+          ],
+          "gates_compatible": false
+        }
+      ],
+      "spectral_seconds": 0.0018486999979359098,
+      "reference_seconds": 0.06648860000132117
+    },
+    {
+      "p": 6007,
+      "S": 751,
+      "G": 1001,
+      "T": 751751,
+      "g": [
+        5039,
+        1950
+      ],
+      "orders": [
+        751,
+        751
+      ],
+      "gcd_degree": 1,
+      "gcd": [
+        [
+          3217,
+          2725
+        ],
+        [
+          1,
+          0
+        ]
+      ],
+      "W_roots": 1,
+      "K_roots": 107,
+      "raw_phases": [
+        {
+          "angular_r": 313,
+          "phase": 155019,
+          "e": 2,
+          "j": 55668596988619479,
+          "modulus": 162947203058232593,
+          "root": [
+            2790,
+            3282
+          ],
+          "gates_compatible": false
+        }
+      ],
+      "spectral_seconds": 0.0036129000000073574,
+      "reference_seconds": 0.04350400000112131
+    },
+    {
+      "p": 6563,
+      "S": 547,
+      "G": 3281,
+      "T": 1794707,
+      "g": [
+        3448,
+        1330
+      ],
+      "orders": [
+        547,
+        547
+      ],
+      "gcd_degree": 1,
+      "gcd": [
+        [
+          539,
+          1964
+        ],
+        [
+          1,
+          0
+        ]
+      ],
+      "W_roots": 1,
+      "K_roots": 267,
+      "raw_phases": [
+        {
+          "angular_r": 260,
+          "phase": 151232,
+          "e": 2,
+          "j": 52031674601478667,
+          "modulus": 507341944953469729,
+          "root": [
+            6024,
+            4599
+          ],
+          "gates_compatible": false
+        }
+      ],
+      "spectral_seconds": 0.002788899997540284,
+      "reference_seconds": 0.10956440000154544
+    },
+    {
+      "p": 6691,
+      "S": 1673,
+      "G": 1115,
+      "T": 1865395,
+      "g": [
+        953,
+        882
+      ],
+      "orders": [
+        1673,
+        1673
+      ],
+      "gcd_degree": 1,
+      "gcd": [
+        [
+          4641,
+          1267
+        ],
+        [
+          1,
+          0
+        ]
+      ],
+      "W_roots": 1,
+      "K_roots": 284,
+      "raw_phases": [
+        {
+          "angular_r": 585,
+          "phase": 654728,
+          "e": 2,
+          "j": 91559303379710688,
+          "modulus": 558783917372876545,
+          "root": [
+            2050,
+            5424
+          ],
+          "gates_compatible": false
+        }
+      ],
+      "spectral_seconds": 0.007435699997586198,
+      "reference_seconds": 0.11847599999600789
+    },
+    {
+      "p": 6791,
+      "S": 283,
+      "G": 3395,
+      "T": 960785,
+      "g": [
+        6416,
+        881
+      ],
+      "orders": [
+        283,
+        283
+      ],
+      "gcd_degree": 1,
+      "gcd": [
+        [
+          2211,
+          4543
+        ],
+        [
+          1,
+          0
+        ]
+      ],
+      "W_roots": 1,
+      "K_roots": 135,
+      "raw_phases": [
+        {
+          "angular_r": 44,
+          "phase": 358322,
+          "e": 2,
+          "j": 93198722401238537,
+          "modulus": 300903615163921735,
+          "root": [
+            4580,
+            2248
+          ],
+          "gates_compatible": false
+        }
+      ],
+      "spectral_seconds": 0.001644500000111293,
+      "reference_seconds": 0.05452340000192635
+    },
+    {
+      "p": 7027,
+      "S": 1757,
+      "G": 1171,
+      "T": 2057447,
+      "g": [
+        4412,
+        6824
+      ],
+      "orders": [
+        1757,
+        1757
+      ],
+      "gcd_degree": 1,
+      "gcd": [
+        [
+          3378,
+          190
+        ],
+        [
+          1,
+          0
+        ]
+      ],
+      "W_roots": 2,
+      "K_roots": 302,
+      "raw_phases": [
+        {
+          "angular_r": 1198,
+          "phase": 266505,
+          "e": 2,
+          "j": 536633290134738511,
+          "modulus": 713901866095852301,
+          "root": [
+            3649,
+            6837
+          ],
+          "gates_compatible": false
+        }
+      ],
+      "spectral_seconds": 0.007927599996037316,
+      "reference_seconds": 0.12764830000378424
+    },
+    {
+      "p": 7451,
+      "S": 621,
+      "G": 3725,
+      "T": 2313225,
+      "g": [
+        7120,
+        3707
+      ],
+      "orders": [
+        621,
+        69
+      ],
+      "gcd_degree": 1,
+      "gcd": [
+        [
+          3970,
+          255
+        ],
+        [
+          1,
+          0
+        ]
+      ],
+      "W_roots": 2,
+      "K_roots": 325,
+      "raw_phases": [
+        {
+          "angular_r": 48,
+          "phase": 1764930,
+          "e": 2,
+          "j": 878648209675534155,
+          "modulus": 956889011705204475,
+          "root": [
+            3481,
+            7196
+          ],
+          "gates_compatible": false
+        }
+      ],
+      "spectral_seconds": 0.0032205000024987385,
+      "reference_seconds": 0.13307029999850783
+    }
+  ],
+  "raw_phase_count": 44,
+  "recorded_phase_count": 44,
+  "prime_count": 42,
+  "degree_hist": {
+    "1": 41,
+    "3": 1
+  },
+  "W_root_hist": {
+    "1": 36,
+    "2": 4,
+    "3": 2
+  },
+  "reciprocal_roots": [],
+  "angular_positions": 432834,
+  "full_positions": 9028092958,
+  "spectral_seconds": 3.4625494000138133,
+  "scope": "targeted replay of final selected primes plus 12 prespecified controls, not exhaustive coverage of rejected primes. Complete root scan within each tested angular subgroup; no full phase enumeration. GCD reconstructed from common roots, raw phase multiplicity checked against recorded subset."
+}
