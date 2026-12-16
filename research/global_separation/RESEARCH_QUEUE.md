@@ -24,3 +24,6 @@ See exceptional_primes/lean_audit_20261216/README.md. 52 checked declarations ac
 
 ## Final DATA + FORMAL continuation
 Final p140123:42 primes/44 phases, see exceptional_primes/final_population_140123.json. Scan ended. Lean audit now63 checked declarations including CarryLiftComplete.lift_all, which rules out obligatory local termination under its stated premises. Continue finite-fuel bridge and polynomial GCD formalization; no global zero claim. No new scan.
+
+## Polynomial spectral operator
+All44 recorded phases on42 primes replayed plus12 controls (22694da). PolynomialContactLogic.lean adds6 checked lemmas (total69); remaining ring Frobenius and degree/phase bijection formalization pending. Next use frozen out-of-sample primes and equal-task benchmark, not another uncontrolled scan. Finiteness remains open.

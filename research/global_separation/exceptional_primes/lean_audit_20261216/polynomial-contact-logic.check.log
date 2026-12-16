@@ -1,0 +1,9 @@
+PolynomialContactLogic.lean:51:22: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+'DOAMPolynomialContact.root_criterion' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DOAMPolynomialContact.common_root' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DOAMPolynomialContact.no_root_of_unit_gcd' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DOAMPolynomialContact.divided_defect' depends on axioms: [propext]
+'DOAMPolynomialContact.frobenius_digit' depends on axioms: [propext]
+'DOAMPolynomialContact.unit_cancel_square' depends on axioms: [propext, Quot.sound]
