@@ -1,0 +1,10 @@
+ConcreteAlpogeUpper.lean:12:6: warning: exponent 699 exceeds the threshold 256, exponentiation operation was not evaluated, use `set_option exponentiation.threshold <num>` to set a new threshold
+ConcreteAlpogeUpper.lean:41:6: warning: exponent 5592 exceeds the threshold 256, exponentiation operation was not evaluated, use `set_option exponentiation.threshold <num>` to set a new threshold
+'DOAMConcreteAlpoge.cancel_abc' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DOAMConcreteAlpoge.concrete_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DOAMConcreteAlpoge.bound_134' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DOAMConcreteAlpoge.tower_input' does not depend on any axioms
+'DOAMConcreteAlpoge.gap_input' does not depend on any axioms
+'DOAMConcreteAlpoge.lower_gap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DOAMConcreteAlpoge.concrete_log_gap' does not depend on any axioms
+exit_code=0
