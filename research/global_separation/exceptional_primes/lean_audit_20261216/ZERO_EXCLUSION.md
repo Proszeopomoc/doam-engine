@@ -23,3 +23,14 @@ For 1002857, width 125357 is coprime to 749. Index 117237 gives n mod 67 = 33.
 Orbit67.old_fails checks failure of the previous audit. Orbit67.forced derives
 n mod 67 = 19 via 11 and 17. Orbit67.excluded checks every phase and proves
 that 1002857 cannot divide w at a zero, even without minimality. No global claim.
+## Direct phase formula
+Build ZeroPhase.olean as above, then lean OrbitFormula.lean. No other project imports.
+The fastG routine is adapted from FastModCore.lean. merge proves compatibility via lcm.
+predict derives n mod p from n mod L when both bases return to 1 after L steps
+modulo p. It does not require L to be the minimal period.
+For a zero, n mod 3500640 = 3271924 gives n mod 1871 = 1758 and n mod 67 = 19
+(using period 4488 for 67). Together with n mod 8 = 4 this gives n mod 1002856
+= 978420. Evaluating the two powers at this single index gives n mod 1002857
+= 80108. Thus 1002857 cannot divide w. No enumeration of the 125357 phases,
+no archive input and no minimality hypothesis. Native computations trust Lean's compiler.
+The formula does not imply a nonhit for every prime.
