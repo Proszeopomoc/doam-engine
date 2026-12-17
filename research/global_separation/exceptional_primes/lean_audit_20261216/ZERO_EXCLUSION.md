@@ -65,3 +65,11 @@ when both return identities are certified. The schedule alone does not
 supply residues or prove those returns. update reduces gcd propagation
 to a single new factor. least identifies the first failing factor under
 the zero assumption. No universal exclusion follows.
+
+## Local test limitation
+Build Growth.olean then run lean Reach.lean. reach.py is discovery only.
+For the explicit w, P is its least divisor >1. The seed residue, mod 749
+and both previous gcd exclusions hold. hard n is divisible by P but nonzero.
+The forced smaller residue modulo 250837 fails. A separate derivation via
+31,373,1493,20903,250837 proves P cannot divide w at any actual zero.
+This refutes sufficiency of the listed local checks, not the full recursive test.
