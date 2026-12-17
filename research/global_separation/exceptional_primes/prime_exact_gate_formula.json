@@ -1,0 +1,3964 @@
+{
+  "scope": "Exact formula for local depth>=2 plus original index gates and zero-cap exclusions for frozen checkpoint. Not full joint compatibility or prime generator. Archive-root replay plus independent angular evaluation on 12 already known cases, no new prime scan or ML.",
+  "N": 154700,
+  "J": 149935,
+  "checkpoint": 140123,
+  "rows": [
+    {
+      "p": 263,
+      "S": 11,
+      "G": 131,
+      "hs": 1,
+      "hg": 1,
+      "capzero_s": [
+        11
+      ],
+      "capzero_g": [
+        131
+      ],
+      "phases": [
+        {
+          "r": 8,
+          "phase": 1031,
+          "gates": true,
+          "capzero": true,
+          "recorded": true
+        }
+      ]
+    },
+    {
+      "p": 3659,
+      "S": 305,
+      "G": 1829,
+      "hs": 5,
+      "hg": 1,
+      "capzero_s": [
+        61
+      ],
+      "capzero_g": [
+        31
+      ],
+      "phases": [
+        {
+          "r": 230,
+          "phase": 271985,
+          "gates": true,
+          "capzero": true,
+          "recorded": true
+        }
+      ]
+    },
+    {
+      "p": 5387,
+      "S": 449,
+      "G": 2693,
+      "hs": 1,
+      "hg": 1,
+      "capzero_s": [
+        449
+      ],
+      "capzero_g": [
+        2693
+      ],
+      "phases": [
+        {
+          "r": 132,
+          "phase": 692490,
+          "gates": true,
+          "capzero": true,
+          "recorded": true
+        }
+      ]
+    },
+    {
+      "p": 15467,
+      "S": 1289,
+      "G": 7733,
+      "hs": 1,
+      "hg": 1,
+      "capzero_s": [
+        1289
+      ],
+      "capzero_g": [
+        11,
+        19,
+        37
+      ],
+      "phases": [
+        {
+          "r": 896,
+          "phase": 6034705,
+          "gates": true,
+          "capzero": true,
+          "recorded": true
+        }
+      ]
+    },
+    {
+      "p": 19463,
+      "S": 811,
+      "G": 9731,
+      "hs": 1,
+      "hg": 1,
+      "capzero_s": [
+        811
+      ],
+      "capzero_g": [
+        37
+      ],
+      "phases": [
+        {
+          "r": 805,
+          "phase": 4800303,
+          "gates": true,
+          "capzero": true,
+          "recorded": true
+        }
+      ]
+    },
+    {
+      "p": 33547,
+      "S": 8387,
+      "G": 5591,
+      "hs": 1,
+      "hg": 1,
+      "capzero_s": [],
+      "capzero_g": [],
+      "phases": [
+        {
+          "r": 1037,
+          "phase": 12036382,
+          "gates": true,
+          "capzero": true,
+          "recorded": true
+        }
+      ]
+    },
+    {
+      "p": 34843,
+      "S": 8711,
+      "G": 5807,
+      "hs": 1,
+      "hg": 1,
+      "capzero_s": [
+        31,
+        281
+      ],
+      "capzero_g": [],
+      "phases": [
+        {
+          "r": 3060,
+          "phase": 7860382,
+          "gates": true,
+          "capzero": true,
+          "recorded": true
+        }
+      ]
+    },
+    {
+      "p": 37507,
+      "S": 9377,
+      "G": 6251,
+      "hs": 1,
+      "hg": 7,
+      "capzero_s": [
+        9377
+      ],
+      "capzero_g": [
+        7,
+        19,
+        47
+      ],
+      "phases": [
+        {
+          "r": 4864,
+          "phase": 27957701,
+          "gates": true,
+          "capzero": true,
+          "recorded": true
+        }
+      ]
+    },
+    {
+      "p": 38707,
+      "S": 9677,
+      "G": 6451,
+      "hs": 1,
+      "hg": 1,
+      "capzero_s": [
+        9677
+      ],
+      "capzero_g": [],
+      "phases": [
+        {
+          "r": 4274,
+          "phase": 24109681,
+          "gates": true,
+          "capzero": true,
+          "recorded": true
+        }
+      ]
+    },
+    {
+      "p": 40127,
+      "S": 1672,
+      "G": 20063,
+      "hs": 4,
+      "hg": 1,
+      "capzero_s": [
+        2,
+        11,
+        19
+      ],
+      "capzero_g": [],
+      "phases": [
+        {
+          "r": 959,
+          "phase": 12564367,
+          "gates": true,
+          "capzero": true,
+          "recorded": true
+        }
+      ]
+    },
+    {
+      "p": 41047,
+      "S": 5131,
+      "G": 6841,
+      "hs": 7,
+      "hg": 1,
+      "capzero_s": [
+        7,
+        733
+      ],
+      "capzero_g": [
+        6841
+      ],
+      "phases": [
+        {
+          "r": 2634,
+          "phase": 15313538,
+          "gates": true,
+          "capzero": true,
+          "recorded": true
+        }
+      ]
+    },
+    {
+      "p": 43543,
+      "S": 5443,
+      "G": 2419,
+      "hs": 1,
+      "hg": 1,
+      "capzero_s": [],
+      "capzero_g": [
+        41
+      ],
+      "phases": [
+        {
+          "r": 1632,
+          "phase": 12683822,
+          "gates": true,
+          "capzero": true,
+          "recorded": true
+        }
+      ]
+    },
+    {
+      "p": 47779,
+      "S": 11945,
+      "G": 7963,
+      "hs": 5,
+      "hg": 1,
+      "capzero_s": [
+        2389
+      ],
+      "capzero_g": [],
+      "phases": [
+        {
+          "r": 2490,
+          "phase": 6679745,
+          "gates": true,
+          "capzero": true,
+          "recorded": true
+        }
+      ]
+    },
+    {
+      "p": 56087,
+      "S": 2337,
+      "G": 28043,
+      "hs": 1,
+      "hg": 1,
+      "capzero_s": [
+        3,
+        19,
+        41
+      ],
+      "capzero_g": [
+        29
+      ],
+      "phases": [
+        {
+          "r": 1888,
+          "phase": 59013475,
+          "gates": true,
+          "capzero": true,
+          "recorded": true
+        }
+      ]
+    },
+    {
+      "p": 57587,
+      "S": 4799,
+      "G": 28793,
+      "hs": 1,
+      "hg": 1,
+      "capzero_s": [],
+      "capzero_g": [
+        28793
+      ],
+      "phases": [
+        {
+          "r": 2006,
+          "phase": 40582350,
+          "gates": true,
+          "capzero": true,
+          "recorded": true
+        }
+      ]
+    },
+    {
+      "p": 58067,
+      "S": 4839,
+      "G": 29033,
+      "hs": 1,
+      "hg": 1,
+      "capzero_s": [
+        3,
+        1613
+      ],
+      "capzero_g": [
+        29033
+      ],
+      "phases": [
+        {
+          "r": 2465,
+          "phase": 103107038,
+          "gates": true,
+          "capzero": true,
+          "recorded": true
+        }
+      ]
+    },
+    {
+      "p": 58963,
+      "S": 14741,
+      "G": 9827,
+      "hs": 1,
+      "hg": 1,
+      "capzero_s": [
+        14741
+      ],
+      "capzero_g": [
+        31,
+        317
+      ],
+      "phases": [
+        {
+          "r": 14260,
+          "phase": 21418192,
+          "gates": true,
+          "capzero": true,
+          "recorded": true
+        }
+      ]
+    },
+    {
+      "p": 59083,
+      "S": 14771,
+      "G": 9847,
+      "hs": 1,
+      "hg": 1,
+      "capzero_s": [],
+      "capzero_g": [
+        43,
+        229
+      ],
+      "phases": [
+        {
+          "r": 4422,
+          "phase": 133105903,
+          "gates": true,
+          "capzero": true,
+          "recorded": true
+        }
+      ]
+    },
+    {
+      "p": 61843,
+      "S": 15461,
+      "G": 10307,
+      "hs": 1,
+      "hg": 1,
+      "capzero_s": [
+        15461
+      ],
+      "capzero_g": [
+        11,
+        937
+      ],
+      "phases": [
+        {
+          "r": 12642,
+          "phase": 22075489,
+          "gates": true,
+          "capzero": true,
+          "recorded": true
+        }
+      ]
+    },
+    {
+      "p": 63703,
+      "S": 7963,
+      "G": 10617,
+      "hs": 1,
+      "hg": 1,
+      "capzero_s": [],
+      "capzero_g": [
+        3
+      ],
+      "phases": [
+        {
+          "r": 6451,
+          "phase": 71060300,
+          "gates": true,
+          "capzero": true,
+          "recorded": true
+        }
+      ]
+    },
+    {
+      "p": 64591,
+      "S": 8074,
+      "G": 2153,
+      "hs": 2,
+      "hg": 1,
+      "capzero_s": [
+        2,
+        11
+      ],
+      "capzero_g": [
+        2153
+      ],
+      "phases": [
+        {
+          "r": 213,
+          "phase": 12159657,
+          "gates": true,
+          "capzero": true,
+          "recorded": true
+        }
+      ]
+    },
+    {
+      "p": 67307,
+      "S": 5609,
+      "G": 33653,
+      "hs": 1,
+      "hg": 1,
+      "capzero_s": [
+        71,
+        79
+      ],
+      "capzero_g": [
+        73,
+        461
+      ],
+      "phases": [
+        {
+          "r": 4017,
+          "phase": 107859478,
+          "gates": true,
+          "capzero": true,
+          "recorded": true
+        }
+      ]
+    },
+    {
+      "p": 70627,
+      "S": 17657,
+      "G": 11771,
+      "hs": 1,
+      "hg": 1,
+      "capzero_s": [
+        17657
+      ],
+      "capzero_g": [
+        79
+      ],
+      "phases": [
+        {
+          "r": 3009,
+          "phase": 130082128,
+          "gates": true,
+          "capzero": true,
+          "recorded": true
+        }
+      ]
+    },
+    {
+      "p": 71563,
+      "S": 17891,
+      "G": 11927,
+      "hs": 1,
+      "hg": 1,
+      "capzero_s": [],
+      "capzero_g": [],
+      "phases": [
+        {
+          "r": 15192,
+          "phase": 74549098,
+          "gates": true,
+          "capzero": true,
+          "recorded": true
+        }
+      ]
+    },
+    {
+      "p": 73091,
+      "S": 6091,
+      "G": 7309,
+      "hs": 1,
+      "hg": 1,
+      "capzero_s": [],
+      "capzero_g": [
+        7309
+      ],
+      "phases": [
+        {
+          "r": 6068,
+          "phase": 13686454,
+          "gates": true,
+          "capzero": true,
+          "recorded": true
+        }
+      ]
+    },
+    {
+      "p": 75527,
+      "S": 3147,
+      "G": 37763,
+      "hs": 1,
+      "hg": 1,
+      "capzero_s": [
+        3
+      ],
+      "capzero_g": [
+        11,
+        3433
+      ],
+      "phases": [
+        {
+          "r": 457,
+          "phase": 64186669,
+          "gates": true,
+          "capzero": true,
+          "recorded": true
+        }
+      ]
+    },
+    {
+      "p": 76403,
+      "S": 6367,
+      "G": 38201,
+      "hs": 1,
+      "hg": 1,
+      "capzero_s": [],
+      "capzero_g": [
+        38201
+      ],
+      "phases": [
+        {
+          "r": 1729,
+          "phase": 178315931,
+          "gates": true,
+          "capzero": true,
+          "recorded": true
+        }
+      ]
+    },
+    {
+      "p": 84247,
+      "S": 10531,
+      "G": 14041,
+      "hs": 1,
+      "hg": 1,
+      "capzero_s": [],
+      "capzero_g": [
+        19
+      ],
+      "phases": [
+        {
+          "r": 8167,
+          "phase": 91743708,
+          "gates": true,
+          "capzero": true,
+          "recorded": true
+        }
+      ]
+    },
+    {
+      "p": 85027,
+      "S": 21257,
+      "G": 14171,
+      "hs": 1,
+      "hg": 1,
+      "capzero_s": [
+        29,
+        733
+      ],
+      "capzero_g": [
+        37
+      ],
+      "phases": [
+        {
+          "r": 12003,
+          "phase": 288086867,
+          "gates": true,
+          "capzero": true,
+          "recorded": true
+        }
+      ]
+    },
+    {
+      "p": 87523,
+      "S": 21881,
+      "G": 14587,
+      "hs": 1,
+      "hg": 1,
+      "capzero_s": [
+        21881
+      ],
+      "capzero_g": [
+        29,
+        503
+      ],
+      "phases": [
+        {
+          "r": 18951,
+          "phase": 310575984,
+          "gates": true,
+          "capzero": true,
+          "recorded": true
+        }
+      ]
+    },
+    {
+      "p": 90803,
+      "S": 7567,
+      "G": 45401,
+      "hs": 7,
+      "hg": 1,
+      "capzero_s": [
+        7,
+        23,
+        47
+      ],
+      "capzero_g": [
+        83,
+        547
+      ],
+      "phases": [
+        {
+          "r": 7471,
+          "phase": 135638379,
+          "gates": true,
+          "capzero": true,
+          "recorded": true
+        }
+      ]
+    },
+    {
+      "p": 91283,
+      "S": 7607,
+      "G": 45641,
+      "hs": 1,
+      "hg": 1,
+      "capzero_s": [],
+      "capzero_g": [
+        45641
+      ],
+      "phases": [
+        {
+          "r": 6142,
+          "phase": 121672500,
+          "gates": true,
+          "capzero": true,
+          "recorded": true
+        }
+      ]
+    },
+    {
+      "p": 91331,
+      "S": 7611,
+      "G": 45665,
+      "hs": 1,
+      "hg": 5,
+      "capzero_s": [
+        3,
+        43
+      ],
+      "capzero_g": [],
+      "phases": [
+        {
+          "r": 316,
+          "phase": 220940035,
+          "gates": true,
+          "capzero": true,
+          "recorded": true
+        }
+      ]
+    },
+    {
+      "p": 91691,
+      "S": 7641,
+      "G": 45845,
+      "hs": 1,
+      "hg": 5,
+      "capzero_s": [
+        3
+      ],
+      "capzero_g": [
+        53,
+        173
+      ],
+      "phases": [
+        {
+          "r": 5300,
+          "phase": 217850210,
+          "gates": true,
+          "capzero": true,
+          "recorded": true
+        }
+      ]
+    },
+    {
+      "p": 98347,
+      "S": 24587,
+      "G": 16391,
+      "hs": 1,
+      "hg": 1,
+      "capzero_s": [
+        23,
+        1069
+      ],
+      "capzero_g": [
+        37
+      ],
+      "phases": [
+        {
+          "r": 5151,
+          "phase": 352558144,
+          "gates": true,
+          "capzero": true,
+          "recorded": true
+        }
+      ]
+    },
+    {
+      "p": 101363,
+      "S": 8447,
+      "G": 50681,
+      "hs": 1,
+      "hg": 1,
+      "capzero_s": [],
+      "capzero_g": [],
+      "phases": [
+        {
+          "r": 8276,
+          "phase": 136182363,
+          "gates": true,
+          "capzero": true,
+          "recorded": true
+        }
+      ]
+    },
+    {
+      "p": 101603,
+      "S": 8467,
+      "G": 50801,
+      "hs": 1,
+      "hg": 1,
+      "capzero_s": [],
+      "capzero_g": [
+        37,
+        1373
+      ],
+      "phases": [
+        {
+          "r": 3668,
+          "phase": 426833605,
+          "gates": true,
+          "capzero": true,
+          "recorded": true
+        },
+        {
+          "r": 5448,
+          "phase": 283743085,
+          "gates": true,
+          "capzero": true,
+          "recorded": true
+        },
+        {
+          "r": 6086,
+          "phase": 342335363,
+          "gates": true,
+          "capzero": true,
+          "recorded": true
+        }
+      ]
+    },
+    {
+      "p": 111667,
+      "S": 27917,
+      "G": 18611,
+      "hs": 1,
+      "hg": 1,
+      "capzero_s": [
+        27917
+      ],
+      "capzero_g": [
+        37,
+        503
+      ],
+      "phases": [
+        {
+          "r": 4045,
+          "phase": 389027440,
+          "gates": true,
+          "capzero": true,
+          "recorded": true
+        }
+      ]
+    },
+    {
+      "p": 134039,
+      "S": 5585,
+      "G": 67019,
+      "hs": 5,
+      "hg": 1,
+      "capzero_s": [
+        1117
+      ],
+      "capzero_g": [
+        29,
+        2311
+      ],
+      "phases": [
+        {
+          "r": 2285,
+          "phase": 160956400,
+          "gates": true,
+          "capzero": true,
+          "recorded": true
+        }
+      ]
+    },
+    {
+      "p": 137363,
+      "S": 11447,
+      "G": 68681,
+      "hs": 1,
+      "hg": 1,
+      "capzero_s": [],
+      "capzero_g": [
+        173,
+        397
+      ],
+      "phases": [
+        {
+          "r": 10620,
+          "phase": 554823816,
+          "gates": true,
+          "capzero": true,
+          "recorded": true
+        }
+      ]
+    },
+    {
+      "p": 137587,
+      "S": 34397,
+      "G": 22931,
+      "hs": 1,
+      "hg": 1,
+      "capzero_s": [
+        11,
+        53
+      ],
+      "capzero_g": [
+        23
+      ],
+      "phases": [
+        {
+          "r": 34047,
+          "phase": 325739240,
+          "gates": true,
+          "capzero": true,
+          "recorded": true
+        }
+      ]
+    },
+    {
+      "p": 139747,
+      "S": 34937,
+      "G": 23291,
+      "hs": 7,
+      "hg": 1,
+      "capzero_s": [
+        7,
+        23,
+        31
+      ],
+      "capzero_g": [],
+      "phases": [
+        {
+          "r": 20988,
+          "phase": 20039889,
+          "gates": true,
+          "capzero": true,
+          "recorded": true
+        }
+      ]
+    },
+    {
+      "p": 1031,
+      "S": 43,
+      "G": 515,
+      "hs": 1,
+      "hg": 5,
+      "capzero_s": [
+        43
+      ],
+      "capzero_g": [
+        103
+      ],
+      "phases": []
+    },
+    {
+      "p": 2411,
+      "S": 201,
+      "G": 1205,
+      "hs": 1,
+      "hg": 5,
+      "capzero_s": [
+        3,
+        67
+      ],
+      "capzero_g": [
+        241
+      ],
+      "phases": [
+        {
+          "r": 2,
+          "phase": 194369,
+          "gates": false,
+          "capzero": false,
+          "recorded": null
+        }
+      ]
+    },
+    {
+      "p": 2731,
+      "S": 683,
+      "G": 455,
+      "hs": 1,
+      "hg": 455,
+      "capzero_s": [],
+      "capzero_g": [
+        7,
+        13
+      ],
+      "phases": [
+        {
+          "r": 183,
+          "phase": 236501,
+          "gates": false,
+          "capzero": false,
+          "recorded": null
+        }
+      ]
+    },
+    {
+      "p": 3019,
+      "S": 755,
+      "G": 503,
+      "hs": 5,
+      "hg": 1,
+      "capzero_s": [
+        151
+      ],
+      "capzero_g": [
+        503
+      ],
+      "phases": [
+        {
+          "r": 336,
+          "phase": 127176,
+          "gates": false,
+          "capzero": false,
+          "recorded": null
+        }
+      ]
+    },
+    {
+      "p": 3347,
+      "S": 279,
+      "G": 1673,
+      "hs": 1,
+      "hg": 7,
+      "capzero_s": [
+        3,
+        31
+      ],
+      "capzero_g": [
+        7,
+        239
+      ],
+      "phases": [
+        {
+          "r": 220,
+          "phase": 396400,
+          "gates": false,
+          "capzero": false,
+          "recorded": null
+        }
+      ]
+    },
+    {
+      "p": 4259,
+      "S": 355,
+      "G": 2129,
+      "hs": 5,
+      "hg": 1,
+      "capzero_s": [
+        71
+      ],
+      "capzero_g": [
+        2129
+      ],
+      "phases": [
+        {
+          "r": 212,
+          "phase": 62692,
+          "gates": false,
+          "capzero": false,
+          "recorded": null
+        }
+      ]
+    },
+    {
+      "p": 6007,
+      "S": 751,
+      "G": 1001,
+      "hs": 1,
+      "hg": 91,
+      "capzero_s": [
+        751
+      ],
+      "capzero_g": [
+        7,
+        11,
+        13
+      ],
+      "phases": [
+        {
+          "r": 313,
+          "phase": 155019,
+          "gates": false,
+          "capzero": false,
+          "recorded": null
+        }
+      ]
+    },
+    {
+      "p": 6563,
+      "S": 547,
+      "G": 3281,
+      "hs": 1,
+      "hg": 17,
+      "capzero_s": [
+        547
+      ],
+      "capzero_g": [
+        17,
+        193
+      ],
+      "phases": [
+        {
+          "r": 260,
+          "phase": 151232,
+          "gates": false,
+          "capzero": false,
+          "recorded": null
+        }
+      ]
+    },
+    {
+      "p": 6691,
+      "S": 1673,
+      "G": 1115,
+      "hs": 7,
+      "hg": 5,
+      "capzero_s": [
+        7,
+        239
+      ],
+      "capzero_g": [
+        223
+      ],
+      "phases": [
+        {
+          "r": 585,
+          "phase": 654728,
+          "gates": false,
+          "capzero": false,
+          "recorded": null
+        }
+      ]
+    },
+    {
+      "p": 6791,
+      "S": 283,
+      "G": 3395,
+      "hs": 1,
+      "hg": 35,
+      "capzero_s": [],
+      "capzero_g": [
+        7,
+        97
+      ],
+      "phases": [
+        {
+          "r": 44,
+          "phase": 358322,
+          "gates": false,
+          "capzero": false,
+          "recorded": null
+        }
+      ]
+    },
+    {
+      "p": 7027,
+      "S": 1757,
+      "G": 1171,
+      "hs": 7,
+      "hg": 1,
+      "capzero_s": [
+        7,
+        251
+      ],
+      "capzero_g": [
+        1171
+      ],
+      "phases": [
+        {
+          "r": 1198,
+          "phase": 266505,
+          "gates": false,
+          "capzero": false,
+          "recorded": null
+        }
+      ]
+    },
+    {
+      "p": 7451,
+      "S": 621,
+      "G": 3725,
+      "hs": 1,
+      "hg": 25,
+      "capzero_s": [
+        3,
+        23
+      ],
+      "capzero_g": [],
+      "phases": [
+        {
+          "r": 48,
+          "phase": 1764930,
+          "gates": false,
+          "capzero": false,
+          "recorded": null
+        }
+      ]
+    },
+    {
+      "p": 140143,
+      "S": 17518,
+      "G": 23357,
+      "hs": 2,
+      "hg": 1,
+      "capzero_s": [
+        2,
+        19,
+        461
+      ],
+      "capzero_g": [
+        23357
+      ],
+      "phases": [
+        {
+          "r": 2276,
+          "phase": 262842348,
+          "gates": false,
+          "capzero": false,
+          "recorded": null
+        }
+      ]
+    },
+    {
+      "p": 140159,
+      "S": 5840,
+      "G": 70079,
+      "hs": 20,
+      "hg": 1,
+      "capzero_s": [
+        2,
+        73
+      ],
+      "capzero_g": [],
+      "phases": []
+    },
+    {
+      "p": 140167,
+      "S": 17521,
+      "G": 23361,
+      "hs": 7,
+      "hg": 13,
+      "capzero_s": [
+        7
+      ],
+      "capzero_g": [
+        3,
+        13,
+        599
+      ],
+      "phases": []
+    },
+    {
+      "p": 140171,
+      "S": 11681,
+      "G": 70085,
+      "hs": 1,
+      "hg": 5,
+      "capzero_s": [
+        11681
+      ],
+      "capzero_g": [
+        131
+      ],
+      "phases": []
+    },
+    {
+      "p": 140191,
+      "S": 8762,
+      "G": 23365,
+      "hs": 26,
+      "hg": 5,
+      "capzero_s": [
+        2,
+        13,
+        337
+      ],
+      "capzero_g": [
+        4673
+      ],
+      "phases": []
+    },
+    {
+      "p": 140207,
+      "S": 2921,
+      "G": 70103,
+      "hs": 1,
+      "hg": 1,
+      "capzero_s": [
+        23
+      ],
+      "capzero_g": [
+        11,
+        6373
+      ],
+      "phases": []
+    },
+    {
+      "p": 140227,
+      "S": 35057,
+      "G": 23371,
+      "hs": 1,
+      "hg": 1,
+      "capzero_s": [
+        11
+      ],
+      "capzero_g": [],
+      "phases": []
+    },
+    {
+      "p": 140263,
+      "S": 17533,
+      "G": 23377,
+      "hs": 1,
+      "hg": 1,
+      "capzero_s": [
+        89,
+        197
+      ],
+      "capzero_g": [
+        97,
+        241
+      ],
+      "phases": []
+    },
+    {
+      "p": 140339,
+      "S": 11695,
+      "G": 70169,
+      "hs": 5,
+      "hg": 1,
+      "capzero_s": [],
+      "capzero_g": [
+        11
+      ],
+      "phases": []
+    },
+    {
+      "p": 140351,
+      "S": 1462,
+      "G": 14035,
+      "hs": 34,
+      "hg": 35,
+      "capzero_s": [
+        2,
+        17,
+        43
+      ],
+      "capzero_g": [
+        7,
+        401
+      ],
+      "phases": []
+    },
+    {
+      "p": 140363,
+      "S": 11697,
+      "G": 70181,
+      "hs": 7,
+      "hg": 1,
+      "capzero_s": [
+        3,
+        7,
+        557
+      ],
+      "capzero_g": [
+        70181
+      ],
+      "phases": []
+    },
+    {
+      "p": 140407,
+      "S": 17551,
+      "G": 23401,
+      "hs": 1,
+      "hg": 7,
+      "capzero_s": [
+        17551
+      ],
+      "capzero_g": [
+        7
+      ],
+      "phases": []
+    },
+    {
+      "p": 140411,
+      "S": 11701,
+      "G": 70205,
+      "hs": 1,
+      "hg": 5,
+      "capzero_s": [
+        11701
+      ],
+      "capzero_g": [
+        19
+      ],
+      "phases": []
+    },
+    {
+      "p": 140419,
+      "S": 35105,
+      "G": 7801,
+      "hs": 595,
+      "hg": 1,
+      "capzero_s": [
+        7,
+        17
+      ],
+      "capzero_g": [
+        29,
+        269
+      ],
+      "phases": []
+    },
+    {
+      "p": 140423,
+      "S": 5851,
+      "G": 70211,
+      "hs": 1,
+      "hg": 1,
+      "capzero_s": [],
+      "capzero_g": [
+        61,
+        1151
+      ],
+      "phases": []
+    },
+    {
+      "p": 140443,
+      "S": 35111,
+      "G": 23407,
+      "hs": 1,
+      "hg": 1,
+      "capzero_s": [],
+      "capzero_g": [
+        89
+      ],
+      "phases": [
+        {
+          "r": 14216,
+          "phase": 238488128,
+          "gates": true,
+          "capzero": true,
+          "recorded": null
+        }
+      ]
+    },
+    {
+      "p": 140527,
+      "S": 17566,
+      "G": 23421,
+      "hs": 2,
+      "hg": 1,
+      "capzero_s": [
+        2
+      ],
+      "capzero_g": [
+        3,
+        37,
+        211
+      ],
+      "phases": []
+    },
+    {
+      "p": 140551,
+      "S": 17569,
+      "G": 23425,
+      "hs": 1,
+      "hg": 25,
+      "capzero_s": [
+        17569
+      ],
+      "capzero_g": [
+        937
+      ],
+      "phases": []
+    },
+    {
+      "p": 140587,
+      "S": 35147,
+      "G": 23431,
+      "hs": 7,
+      "hg": 1,
+      "capzero_s": [
+        7,
+        5021
+      ],
+      "capzero_g": [],
+      "phases": []
+    },
+    {
+      "p": 140603,
+      "S": 11717,
+      "G": 70301,
+      "hs": 1,
+      "hg": 7,
+      "capzero_s": [
+        11717
+      ],
+      "capzero_g": [
+        7,
+        11,
+        83
+      ],
+      "phases": []
+    },
+    {
+      "p": 140611,
+      "S": 35153,
+      "G": 23435,
+      "hs": 1,
+      "hg": 5,
+      "capzero_s": [
+        35153
+      ],
+      "capzero_g": [
+        43,
+        109
+      ],
+      "phases": []
+    },
+    {
+      "p": 140627,
+      "S": 11719,
+      "G": 70313,
+      "hs": 1,
+      "hg": 1,
+      "capzero_s": [],
+      "capzero_g": [
+        70313
+      ],
+      "phases": []
+    },
+    {
+      "p": 140639,
+      "S": 5860,
+      "G": 70319,
+      "hs": 20,
+      "hg": 1,
+      "capzero_s": [
+        2,
+        293
+      ],
+      "capzero_g": [
+        19,
+        3701
+      ],
+      "phases": []
+    },
+    {
+      "p": 140659,
+      "S": 35165,
+      "G": 1379,
+      "hs": 65,
+      "hg": 7,
+      "capzero_s": [
+        13,
+        541
+      ],
+      "capzero_g": [
+        7,
+        197
+      ],
+      "phases": []
+    },
+    {
+      "p": 140663,
+      "S": 5861,
+      "G": 70331,
+      "hs": 1,
+      "hg": 1,
+      "capzero_s": [
+        5861
+      ],
+      "capzero_g": [
+        53,
+        1327
+      ],
+      "phases": []
+    },
+    {
+      "p": 140683,
+      "S": 35171,
+      "G": 23447,
+      "hs": 1,
+      "hg": 1,
+      "capzero_s": [],
+      "capzero_g": [],
+      "phases": []
+    },
+    {
+      "p": 140731,
+      "S": 35183,
+      "G": 23455,
+      "hs": 1,
+      "hg": 5,
+      "capzero_s": [
+        151,
+        233
+      ],
+      "capzero_g": [
+        4691
+      ],
+      "phases": []
+    },
+    {
+      "p": 140759,
+      "S": 1955,
+      "G": 70379,
+      "hs": 85,
+      "hg": 1,
+      "capzero_s": [
+        17,
+        23
+      ],
+      "capzero_g": [],
+      "phases": []
+    },
+    {
+      "p": 140779,
+      "S": 35195,
+      "G": 7821,
+      "hs": 5,
+      "hg": 1,
+      "capzero_s": [],
+      "capzero_g": [
+        3,
+        11,
+        79
+      ],
+      "phases": []
+    },
+    {
+      "p": 140827,
+      "S": 35207,
+      "G": 23471,
+      "hs": 17,
+      "hg": 7,
+      "capzero_s": [
+        17,
+        19,
+        109
+      ],
+      "capzero_g": [
+        7,
+        479
+      ],
+      "phases": []
+    },
+    {
+      "p": 140831,
+      "S": 1956,
+      "G": 70415,
+      "hs": 4,
+      "hg": 5,
+      "capzero_s": [
+        2,
+        3
+      ],
+      "capzero_g": [],
+      "phases": []
+    },
+    {
+      "p": 140839,
+      "S": 17605,
+      "G": 23473,
+      "hs": 35,
+      "hg": 1,
+      "capzero_s": [
+        7,
+        503
+      ],
+      "capzero_g": [
+        23473
+      ],
+      "phases": []
+    },
+    {
+      "p": 140863,
+      "S": 8804,
+      "G": 23477,
+      "hs": 4,
+      "hg": 17,
+      "capzero_s": [
+        2,
+        31,
+        71
+      ],
+      "capzero_g": [
+        17,
+        1381
+      ],
+      "phases": []
+    },
+    {
+      "p": 140867,
+      "S": 11739,
+      "G": 70433,
+      "hs": 91,
+      "hg": 1,
+      "capzero_s": [
+        3,
+        7,
+        13,
+        43
+      ],
+      "capzero_g": [
+        11,
+        19,
+        337
+      ],
+      "phases": []
+    },
+    {
+      "p": 140891,
+      "S": 11741,
+      "G": 70445,
+      "hs": 1,
+      "hg": 5,
+      "capzero_s": [
+        199
+      ],
+      "capzero_g": [
+        73,
+        193
+      ],
+      "phases": []
+    },
+    {
+      "p": 140939,
+      "S": 11745,
+      "G": 70469,
+      "hs": 5,
+      "hg": 7,
+      "capzero_s": [
+        3,
+        29
+      ],
+      "capzero_g": [
+        7
+      ],
+      "phases": []
+    },
+    {
+      "p": 140983,
+      "S": 17623,
+      "G": 23497,
+      "hs": 1,
+      "hg": 1,
+      "capzero_s": [],
+      "capzero_g": [
+        23497
+      ],
+      "phases": []
+    },
+    {
+      "p": 141023,
+      "S": 5876,
+      "G": 70511,
+      "hs": 52,
+      "hg": 7,
+      "capzero_s": [
+        2,
+        13,
+        113
+      ],
+      "capzero_g": [
+        7
+      ],
+      "phases": []
+    },
+    {
+      "p": 141067,
+      "S": 35267,
+      "G": 23511,
+      "hs": 1,
+      "hg": 17,
+      "capzero_s": [],
+      "capzero_g": [
+        3,
+        17,
+        461
+      ],
+      "phases": []
+    },
+    {
+      "p": 141079,
+      "S": 17635,
+      "G": 23513,
+      "hs": 5,
+      "hg": 7,
+      "capzero_s": [],
+      "capzero_g": [
+        7,
+        3359
+      ],
+      "phases": []
+    },
+    {
+      "p": 141107,
+      "S": 11759,
+      "G": 70553,
+      "hs": 1,
+      "hg": 7,
+      "capzero_s": [
+        11,
+        1069
+      ],
+      "capzero_g": [
+        7
+      ],
+      "phases": []
+    },
+    {
+      "p": 141131,
+      "S": 11761,
+      "G": 70565,
+      "hs": 1,
+      "hg": 5,
+      "capzero_s": [
+        19
+      ],
+      "capzero_g": [
+        11
+      ],
+      "phases": []
+    },
+    {
+      "p": 141179,
+      "S": 11765,
+      "G": 70589,
+      "hs": 65,
+      "hg": 1,
+      "capzero_s": [
+        13,
+        181
+      ],
+      "capzero_g": [
+        70589
+      ],
+      "phases": []
+    },
+    {
+      "p": 141199,
+      "S": 17650,
+      "G": 23533,
+      "hs": 50,
+      "hg": 1,
+      "capzero_s": [
+        2,
+        353
+      ],
+      "capzero_g": [
+        101,
+        233
+      ],
+      "phases": []
+    },
+    {
+      "p": 141223,
+      "S": 17653,
+      "G": 23537,
+      "hs": 1,
+      "hg": 1,
+      "capzero_s": [
+        139
+      ],
+      "capzero_g": [
+        23537
+      ],
+      "phases": []
+    },
+    {
+      "p": 141263,
+      "S": 2943,
+      "G": 70631,
+      "hs": 1,
+      "hg": 1,
+      "capzero_s": [
+        3,
+        109
+      ],
+      "capzero_g": [
+        11,
+        6421
+      ],
+      "phases": []
+    },
+    {
+      "p": 141283,
+      "S": 35321,
+      "G": 23547,
+      "hs": 13,
+      "hg": 1,
+      "capzero_s": [
+        11,
+        13,
+        19
+      ],
+      "capzero_g": [
+        3,
+        47
+      ],
+      "phases": [
+        {
+          "r": 34497,
+          "phase": 364759143,
+          "gates": false,
+          "capzero": false,
+          "recorded": null
+        }
+      ]
+    },
+    {
+      "p": 141307,
+      "S": 35327,
+      "G": 23551,
+      "hs": 1,
+      "hg": 1,
+      "capzero_s": [],
+      "capzero_g": [
+        11,
+        2141
+      ],
+      "phases": []
+    },
+    {
+      "p": 141311,
+      "S": 1472,
+      "G": 70655,
+      "hs": 4,
+      "hg": 65,
+      "capzero_s": [
+        2,
+        23
+      ],
+      "capzero_g": [
+        13,
+        1087
+      ],
+      "phases": []
+    },
+    {
+      "p": 141319,
+      "S": 17665,
+      "G": 23553,
+      "hs": 5,
+      "hg": 1,
+      "capzero_s": [
+        3533
+      ],
+      "capzero_g": [
+        3,
+        2617
+      ],
+      "phases": []
+    },
+    {
+      "p": 141359,
+      "S": 2945,
+      "G": 10097,
+      "hs": 5,
+      "hg": 1,
+      "capzero_s": [
+        19,
+        31
+      ],
+      "capzero_g": [
+        23
+      ],
+      "phases": []
+    },
+    {
+      "p": 141371,
+      "S": 11781,
+      "G": 70685,
+      "hs": 119,
+      "hg": 5,
+      "capzero_s": [
+        3,
+        7,
+        11,
+        17
+      ],
+      "capzero_g": [
+        67,
+        211
+      ],
+      "phases": []
+    },
+    {
+      "p": 141403,
+      "S": 35351,
+      "G": 23567,
+      "hs": 1,
+      "hg": 1,
+      "capzero_s": [
+        23,
+        29,
+        53
+      ],
+      "capzero_g": [],
+      "phases": []
+    },
+    {
+      "p": 141439,
+      "S": 4420,
+      "G": 23573,
+      "hs": 4420,
+      "hg": 1,
+      "capzero_s": [
+        2,
+        13,
+        17
+      ],
+      "capzero_g": [
+        11,
+        2143
+      ],
+      "phases": []
+    },
+    {
+      "p": 141443,
+      "S": 3929,
+      "G": 70721,
+      "hs": 1,
+      "hg": 7,
+      "capzero_s": [
+        3929
+      ],
+      "capzero_g": [
+        7
+      ],
+      "phases": []
+    },
+    {
+      "p": 141499,
+      "S": 35375,
+      "G": 23583,
+      "hs": 25,
+      "hg": 7,
+      "capzero_s": [],
+      "capzero_g": [
+        3,
+        7
+      ],
+      "phases": []
+    },
+    {
+      "p": 141511,
+      "S": 17689,
+      "G": 89,
+      "hs": 7,
+      "hg": 1,
+      "capzero_s": [
+        7,
+        19
+      ],
+      "capzero_g": [
+        89
+      ],
+      "phases": []
+    },
+    {
+      "p": 141539,
+      "S": 11795,
+      "G": 70769,
+      "hs": 35,
+      "hg": 1,
+      "capzero_s": [
+        7,
+        337
+      ],
+      "capzero_g": [
+        70769
+      ],
+      "phases": [
+        {
+          "r": 1583,
+          "phase": 68943358,
+          "gates": false,
+          "capzero": false,
+          "recorded": null
+        },
+        {
+          "r": 8816,
+          "phase": 406452721,
+          "gates": false,
+          "capzero": false,
+          "recorded": null
+        }
+      ]
+    },
+    {
+      "p": 141551,
+      "S": 5898,
+      "G": 70775,
+      "hs": 2,
+      "hg": 25,
+      "capzero_s": [
+        2,
+        3
+      ],
+      "capzero_g": [
+        19
+      ],
+      "phases": []
+    },
+    {
+      "p": 141587,
+      "S": 11799,
+      "G": 70793,
+      "hs": 1,
+      "hg": 1,
+      "capzero_s": [
+        3,
+        19,
+        23
+      ],
+      "capzero_g": [],
+      "phases": []
+    },
+    {
+      "p": 141619,
+      "S": 35405,
+      "G": 23603,
+      "hs": 5,
+      "hg": 1,
+      "capzero_s": [
+        73,
+        97
+      ],
+      "capzero_g": [],
+      "phases": []
+    },
+    {
+      "p": 141623,
+      "S": 5901,
+      "G": 70811,
+      "hs": 7,
+      "hg": 13,
+      "capzero_s": [
+        3,
+        7,
+        281
+      ],
+      "capzero_g": [
+        13
+      ],
+      "phases": []
+    },
+    {
+      "p": 141667,
+      "S": 35417,
+      "G": 23611,
+      "hs": 1,
+      "hg": 7,
+      "capzero_s": [],
+      "capzero_g": [
+        7,
+        3373
+      ],
+      "phases": []
+    },
+    {
+      "p": 141671,
+      "S": 5903,
+      "G": 70835,
+      "hs": 1,
+      "hg": 5,
+      "capzero_s": [],
+      "capzero_g": [
+        31,
+        457
+      ],
+      "phases": []
+    },
+    {
+      "p": 141679,
+      "S": 17710,
+      "G": 23613,
+      "hs": 70,
+      "hg": 17,
+      "capzero_s": [
+        2,
+        7,
+        11,
+        23
+      ],
+      "capzero_g": [
+        3,
+        17
+      ],
+      "phases": []
+    },
+    {
+      "p": 141707,
+      "S": 11809,
+      "G": 70853,
+      "hs": 7,
+      "hg": 1,
+      "capzero_s": [
+        7,
+        241
+      ],
+      "capzero_g": [
+        70853
+      ],
+      "phases": []
+    },
+    {
+      "p": 141719,
+      "S": 5905,
+      "G": 70859,
+      "hs": 5,
+      "hg": 1,
+      "capzero_s": [
+        1181
+      ],
+      "capzero_g": [
+        1201
+      ],
+      "phases": []
+    },
+    {
+      "p": 141731,
+      "S": 11811,
+      "G": 14173,
+      "hs": 1,
+      "hg": 1,
+      "capzero_s": [
+        3,
+        31
+      ],
+      "capzero_g": [
+        14173
+      ],
+      "phases": []
+    },
+    {
+      "p": 141767,
+      "S": 5907,
+      "G": 70883,
+      "hs": 1,
+      "hg": 1,
+      "capzero_s": [
+        3,
+        11
+      ],
+      "capzero_g": [
+        73,
+        971
+      ],
+      "phases": []
+    },
+    {
+      "p": 141803,
+      "S": 11817,
+      "G": 70901,
+      "hs": 13,
+      "hg": 1,
+      "capzero_s": [
+        3,
+        13,
+        101
+      ],
+      "capzero_g": [
+        70901
+      ],
+      "phases": []
+    },
+    {
+      "p": 141811,
+      "S": 35453,
+      "G": 23635,
+      "hs": 1,
+      "hg": 5,
+      "capzero_s": [
+        11,
+        293
+      ],
+      "capzero_g": [
+        29
+      ],
+      "phases": []
+    },
+    {
+      "p": 141851,
+      "S": 11821,
+      "G": 14185,
+      "hs": 1,
+      "hg": 5,
+      "capzero_s": [
+        11821
+      ],
+      "capzero_g": [
+        2837
+      ],
+      "phases": []
+    },
+    {
+      "p": 141863,
+      "S": 5911,
+      "G": 70931,
+      "hs": 1,
+      "hg": 7,
+      "capzero_s": [
+        23,
+        257
+      ],
+      "capzero_g": [
+        7,
+        10133
+      ],
+      "phases": []
+    },
+    {
+      "p": 141871,
+      "S": 17734,
+      "G": 23645,
+      "hs": 2,
+      "hg": 5,
+      "capzero_s": [
+        2
+      ],
+      "capzero_g": [
+        4729
+      ],
+      "phases": []
+    },
+    {
+      "p": 141907,
+      "S": 35477,
+      "G": 23651,
+      "hs": 13,
+      "hg": 1,
+      "capzero_s": [
+        13,
+        2729
+      ],
+      "capzero_g": [
+        67,
+        353
+      ],
+      "phases": []
+    },
+    {
+      "p": 141931,
+      "S": 35483,
+      "G": 23655,
+      "hs": 7,
+      "hg": 5,
+      "capzero_s": [
+        7,
+        37,
+        137
+      ],
+      "capzero_g": [
+        3,
+        19,
+        83
+      ],
+      "phases": []
+    },
+    {
+      "p": 141959,
+      "S": 5915,
+      "G": 70979,
+      "hs": 455,
+      "hg": 1,
+      "capzero_s": [
+        7,
+        13
+      ],
+      "capzero_g": [],
+      "phases": []
+    },
+    {
+      "p": 141971,
+      "S": 11831,
+      "G": 70985,
+      "hs": 1,
+      "hg": 5,
+      "capzero_s": [
+        11831
+      ],
+      "capzero_g": [
+        14197
+      ],
+      "phases": [
+        {
+          "r": 1400,
+          "phase": 174437664,
+          "gates": false,
+          "capzero": false,
+          "recorded": null
+        }
+      ]
+    },
+    {
+      "p": 141991,
+      "S": 17749,
+      "G": 23665,
+      "hs": 1,
+      "hg": 5,
+      "capzero_s": [
+        17749
+      ],
+      "capzero_g": [
+        4733
+      ],
+      "phases": []
+    },
+    {
+      "p": 142007,
+      "S": 5917,
+      "G": 71003,
+      "hs": 1,
+      "hg": 1,
+      "capzero_s": [
+        61,
+        97
+      ],
+      "capzero_g": [
+        19,
+        37,
+        101
+      ],
+      "phases": []
+    },
+    {
+      "p": 142019,
+      "S": 11835,
+      "G": 71009,
+      "hs": 5,
+      "hg": 17,
+      "capzero_s": [
+        3
+      ],
+      "capzero_g": [
+        17,
+        4177
+      ],
+      "phases": []
+    },
+    {
+      "p": 142031,
+      "S": 5918,
+      "G": 71015,
+      "hs": 2,
+      "hg": 35,
+      "capzero_s": [
+        2,
+        11,
+        269
+      ],
+      "capzero_g": [
+        7,
+        2029
+      ],
+      "phases": []
+    },
+    {
+      "p": 142039,
+      "S": 17755,
+      "G": 23673,
+      "hs": 5,
+      "hg": 13,
+      "capzero_s": [
+        53,
+        67
+      ],
+      "capzero_g": [
+        3,
+        13
+      ],
+      "phases": []
+    },
+    {
+      "p": 142067,
+      "S": 11839,
+      "G": 71033,
+      "hs": 1,
+      "hg": 1,
+      "capzero_s": [],
+      "capzero_g": [
+        251
+      ],
+      "phases": []
+    },
+    {
+      "p": 142099,
+      "S": 35525,
+      "G": 23683,
+      "hs": 175,
+      "hg": 1,
+      "capzero_s": [
+        7,
+        29
+      ],
+      "capzero_g": [
+        11,
+        2153
+      ],
+      "phases": []
+    },
+    {
+      "p": 142111,
+      "S": 17764,
+      "G": 7895,
+      "hs": 4,
+      "hg": 5,
+      "capzero_s": [
+        2,
+        4441
+      ],
+      "capzero_g": [],
+      "phases": []
+    },
+    {
+      "p": 142123,
+      "S": 35531,
+      "G": 23687,
+      "hs": 1,
+      "hg": 1,
+      "capzero_s": [],
+      "capzero_g": [],
+      "phases": []
+    },
+    {
+      "p": 142151,
+      "S": 5923,
+      "G": 71075,
+      "hs": 1,
+      "hg": 25,
+      "capzero_s": [],
+      "capzero_g": [],
+      "phases": []
+    },
+    {
+      "p": 142159,
+      "S": 8885,
+      "G": 23693,
+      "hs": 5,
+      "hg": 1,
+      "capzero_s": [
+        1777
+      ],
+      "capzero_g": [
+        19,
+        29,
+        43
+      ],
+      "phases": []
+    },
+    {
+      "p": 142183,
+      "S": 17773,
+      "G": 7899,
+      "hs": 7,
+      "hg": 1,
+      "capzero_s": [
+        7
+      ],
+      "capzero_g": [
+        3,
+        2633
+      ],
+      "phases": []
+    },
+    {
+      "p": 142211,
+      "S": 11851,
+      "G": 71105,
+      "hs": 7,
+      "hg": 5,
+      "capzero_s": [
+        7,
+        1693
+      ],
+      "capzero_g": [
+        14221
+      ],
+      "phases": []
+    },
+    {
+      "p": 142223,
+      "S": 5926,
+      "G": 71111,
+      "hs": 2,
+      "hg": 17,
+      "capzero_s": [
+        2
+      ],
+      "capzero_g": [
+        17,
+        47,
+        89
+      ],
+      "phases": []
+    },
+    {
+      "p": 142231,
+      "S": 17779,
+      "G": 23705,
+      "hs": 1,
+      "hg": 5,
+      "capzero_s": [
+        23
+      ],
+      "capzero_g": [
+        11,
+        431
+      ],
+      "phases": []
+    },
+    {
+      "p": 142271,
+      "S": 2964,
+      "G": 71135,
+      "hs": 52,
+      "hg": 5,
+      "capzero_s": [
+        2,
+        3,
+        13,
+        19
+      ],
+      "capzero_g": [
+        41
+      ],
+      "phases": []
+    },
+    {
+      "p": 142319,
+      "S": 5930,
+      "G": 71159,
+      "hs": 10,
+      "hg": 1,
+      "capzero_s": [
+        2,
+        593
+      ],
+      "capzero_g": [
+        11,
+        6469
+      ],
+      "phases": []
+    },
+    {
+      "p": 142327,
+      "S": 17791,
+      "G": 23721,
+      "hs": 1,
+      "hg": 1,
+      "capzero_s": [],
+      "capzero_g": [
+        3
+      ],
+      "phases": []
+    },
+    {
+      "p": 142391,
+      "S": 5933,
+      "G": 71195,
+      "hs": 17,
+      "hg": 5,
+      "capzero_s": [
+        17,
+        349
+      ],
+      "capzero_g": [
+        29,
+        491
+      ],
+      "phases": []
+    },
+    {
+      "p": 142403,
+      "S": 11867,
+      "G": 71201,
+      "hs": 1,
+      "hg": 13,
+      "capzero_s": [],
+      "capzero_g": [
+        13,
+        5477
+      ],
+      "phases": []
+    },
+    {
+      "p": 142427,
+      "S": 11869,
+      "G": 71213,
+      "hs": 13,
+      "hg": 17,
+      "capzero_s": [
+        11,
+        13,
+        83
+      ],
+      "capzero_g": [
+        17,
+        71
+      ],
+      "phases": []
+    },
+    {
+      "p": 142543,
+      "S": 8909,
+      "G": 23757,
+      "hs": 1,
+      "hg": 1,
+      "capzero_s": [
+        151
+      ],
+      "capzero_g": [
+        3
+      ],
+      "phases": []
+    },
+    {
+      "p": 142547,
+      "S": 11879,
+      "G": 71273,
+      "hs": 7,
+      "hg": 1,
+      "capzero_s": [
+        7,
+        1697
+      ],
+      "capzero_g": [
+        271
+      ],
+      "phases": []
+    },
+    {
+      "p": 142559,
+      "S": 990,
+      "G": 71279,
+      "hs": 10,
+      "hg": 13,
+      "capzero_s": [
+        2,
+        3,
+        11
+      ],
+      "capzero_g": [
+        13
+      ],
+      "phases": []
+    },
+    {
+      "p": 142567,
+      "S": 17821,
+      "G": 23761,
+      "hs": 1,
+      "hg": 1,
+      "capzero_s": [
+        71,
+        251
+      ],
+      "capzero_g": [
+        23761
+      ],
+      "phases": []
+    },
+    {
+      "p": 142591,
+      "S": 17824,
+      "G": 23765,
+      "hs": 4,
+      "hg": 35,
+      "capzero_s": [
+        2,
+        557
+      ],
+      "capzero_g": [
+        7,
+        97
+      ],
+      "phases": []
+    },
+    {
+      "p": 142607,
+      "S": 5942,
+      "G": 71303,
+      "hs": 2,
+      "hg": 1,
+      "capzero_s": [
+        2
+      ],
+      "capzero_g": [
+        113
+      ],
+      "phases": []
+    },
+    {
+      "p": 142619,
+      "S": 11885,
+      "G": 10187,
+      "hs": 5,
+      "hg": 1,
+      "capzero_s": [
+        2377
+      ],
+      "capzero_g": [
+        61
+      ],
+      "phases": []
+    },
+    {
+      "p": 142699,
+      "S": 35675,
+      "G": 23783,
+      "hs": 25,
+      "hg": 17,
+      "capzero_s": [
+        1427
+      ],
+      "capzero_g": [
+        17,
+        1399
+      ],
+      "phases": []
+    },
+    {
+      "p": 142711,
+      "S": 17839,
+      "G": 23785,
+      "hs": 1,
+      "hg": 5,
+      "capzero_s": [],
+      "capzero_g": [
+        67,
+        71
+      ],
+      "phases": []
+    },
+    {
+      "p": 142759,
+      "S": 17845,
+      "G": 7931,
+      "hs": 5,
+      "hg": 7,
+      "capzero_s": [
+        43,
+        83
+      ],
+      "capzero_g": [
+        7,
+        11,
+        103
+      ],
+      "phases": []
+    },
+    {
+      "p": 142771,
+      "S": 35693,
+      "G": 23795,
+      "hs": 7,
+      "hg": 5,
+      "capzero_s": [
+        7,
+        5099
+      ],
+      "capzero_g": [
+        4759
+      ],
+      "phases": []
+    },
+    {
+      "p": 142787,
+      "S": 11899,
+      "G": 71393,
+      "hs": 1,
+      "hg": 7,
+      "capzero_s": [
+        73
+      ],
+      "capzero_g": [
+        7,
+        31,
+        47
+      ],
+      "phases": []
+    },
+    {
+      "p": 142799,
+      "S": 5950,
+      "G": 71399,
+      "hs": 5950,
+      "hg": 1,
+      "capzero_s": [
+        2,
+        7,
+        17
+      ],
+      "capzero_g": [
+        71399
+      ],
+      "phases": []
+    },
+    {
+      "p": 142811,
+      "S": 11901,
+      "G": 71405,
+      "hs": 1,
+      "hg": 5,
+      "capzero_s": [
+        3
+      ],
+      "capzero_g": [
+        14281
+      ],
+      "phases": []
+    },
+    {
+      "p": 142867,
+      "S": 35717,
+      "G": 7937,
+      "hs": 17,
+      "hg": 1,
+      "capzero_s": [
+        11,
+        17,
+        191
+      ],
+      "capzero_g": [
+        7937
+      ],
+      "phases": []
+    },
+    {
+      "p": 142871,
+      "S": 5953,
+      "G": 71435,
+      "hs": 1,
+      "hg": 455,
+      "capzero_s": [
+        5953
+      ],
+      "capzero_g": [
+        7,
+        13,
+        157
+      ],
+      "phases": []
+    },
+    {
+      "p": 142903,
+      "S": 17863,
+      "G": 23817,
+      "hs": 1,
+      "hg": 17,
+      "capzero_s": [],
+      "capzero_g": [
+        3,
+        17,
+        467
+      ],
+      "phases": []
+    },
+    {
+      "p": 142907,
+      "S": 11909,
+      "G": 71453,
+      "hs": 1,
+      "hg": 1,
+      "capzero_s": [
+        11909
+      ],
+      "capzero_g": [
+        71453
+      ],
+      "phases": []
+    },
+    {
+      "p": 142939,
+      "S": 35735,
+      "G": 2647,
+      "hs": 35,
+      "hg": 1,
+      "capzero_s": [
+        7,
+        1021
+      ],
+      "capzero_g": [
+        2647
+      ],
+      "phases": []
+    },
+    {
+      "p": 142963,
+      "S": 35741,
+      "G": 23827,
+      "hs": 1,
+      "hg": 1,
+      "capzero_s": [
+        103
+      ],
+      "capzero_g": [
+        23827
+      ],
+      "phases": []
+    },
+    {
+      "p": 142979,
+      "S": 11915,
+      "G": 71489,
+      "hs": 5,
+      "hg": 1,
+      "capzero_s": [],
+      "capzero_g": [
+        11,
+        67,
+        97
+      ],
+      "phases": []
+    },
+    {
+      "p": 143063,
+      "S": 5961,
+      "G": 71531,
+      "hs": 1,
+      "hg": 1,
+      "capzero_s": [
+        3
+      ],
+      "capzero_g": [
+        233,
+        307
+      ],
+      "phases": []
+    },
+    {
+      "p": 143107,
+      "S": 35777,
+      "G": 23851,
+      "hs": 7,
+      "hg": 17,
+      "capzero_s": [
+        7,
+        19,
+        269
+      ],
+      "capzero_g": [
+        17,
+        23,
+        61
+      ],
+      "phases": []
+    },
+    {
+      "p": 143111,
+      "S": 5963,
+      "G": 71555,
+      "hs": 1,
+      "hg": 5,
+      "capzero_s": [
+        67,
+        89
+      ],
+      "capzero_g": [
+        11,
+        1301
+      ],
+      "phases": []
+    },
+    {
+      "p": 143159,
+      "S": 5965,
+      "G": 71579,
+      "hs": 5,
+      "hg": 1,
+      "capzero_s": [
+        1193
+      ],
+      "capzero_g": [
+        31,
+        2309
+      ],
+      "phases": []
+    },
+    {
+      "p": 143239,
+      "S": 17905,
+      "G": 23873,
+      "hs": 5,
+      "hg": 1,
+      "capzero_s": [
+        3581
+      ],
+      "capzero_g": [
+        23873
+      ],
+      "phases": []
+    },
+    {
+      "p": 143243,
+      "S": 3979,
+      "G": 71621,
+      "hs": 1,
+      "hg": 17,
+      "capzero_s": [
+        23,
+        173
+      ],
+      "capzero_g": [
+        11,
+        17
+      ],
+      "phases": []
+    },
+    {
+      "p": 143263,
+      "S": 17908,
+      "G": 3411,
+      "hs": 4,
+      "hg": 1,
+      "capzero_s": [
+        2,
+        11,
+        37
+      ],
+      "capzero_g": [
+        3,
+        379
+      ],
+      "phases": []
+    },
+    {
+      "p": 143287,
+      "S": 17911,
+      "G": 1837,
+      "hs": 1,
+      "hg": 1,
+      "capzero_s": [],
+      "capzero_g": [
+        11
+      ],
+      "phases": []
+    },
+    {
+      "p": 143483,
+      "S": 11957,
+      "G": 71741,
+      "hs": 1,
+      "hg": 1,
+      "capzero_s": [
+        11,
+        1087
+      ],
+      "capzero_g": [
+        71741
+      ],
+      "phases": []
+    },
+    {
+      "p": 143827,
+      "S": 35957,
+      "G": 23971,
+      "hs": 1,
+      "hg": 1,
+      "capzero_s": [
+        41,
+        877
+      ],
+      "capzero_g": [],
+      "phases": []
+    },
+    {
+      "p": 144203,
+      "S": 12017,
+      "G": 72101,
+      "hs": 1,
+      "hg": 1,
+      "capzero_s": [
+        61,
+        197
+      ],
+      "capzero_g": [
+        72101
+      ],
+      "phases": []
+    },
+    {
+      "p": 144307,
+      "S": 36077,
+      "G": 24051,
+      "hs": 1,
+      "hg": 1,
+      "capzero_s": [
+        43
+      ],
+      "capzero_g": [
+        3,
+        8017
+      ],
+      "phases": []
+    },
+    {
+      "p": 144323,
+      "S": 12027,
+      "G": 72161,
+      "hs": 1,
+      "hg": 1,
+      "capzero_s": [
+        3,
+        19,
+        211
+      ],
+      "capzero_g": [
+        72161
+      ],
+      "phases": []
+    },
+    {
+      "p": 144427,
+      "S": 36107,
+      "G": 24071,
+      "hs": 1,
+      "hg": 1,
+      "capzero_s": [],
+      "capzero_g": [],
+      "phases": []
+    },
+    {
+      "p": 144763,
+      "S": 36191,
+      "G": 24127,
+      "hs": 1,
+      "hg": 1,
+      "capzero_s": [],
+      "capzero_g": [
+        23
+      ],
+      "phases": []
+    },
+    {
+      "p": 144883,
+      "S": 36221,
+      "G": 24147,
+      "hs": 1,
+      "hg": 1,
+      "capzero_s": [
+        29,
+        1249
+      ],
+      "capzero_g": [
+        3
+      ],
+      "phases": []
+    },
+    {
+      "p": 145267,
+      "S": 36317,
+      "G": 24211,
+      "hs": 1,
+      "hg": 1,
+      "capzero_s": [
+        23
+      ],
+      "capzero_g": [
+        11,
+        31,
+        71
+      ],
+      "phases": []
+    },
+    {
+      "p": 145603,
+      "S": 36401,
+      "G": 24267,
+      "hs": 1,
+      "hg": 1,
+      "capzero_s": [
+        89,
+        409
+      ],
+      "capzero_g": [
+        3
+      ],
+      "phases": []
+    },
+    {
+      "p": 145987,
+      "S": 36497,
+      "G": 24331,
+      "hs": 1,
+      "hg": 1,
+      "capzero_s": [
+        36497
+      ],
+      "capzero_g": [
+        29
+      ],
+      "phases": []
+    },
+    {
+      "p": 146323,
+      "S": 36581,
+      "G": 24387,
+      "hs": 1,
+      "hg": 1,
+      "capzero_s": [
+        157,
+        233
+      ],
+      "capzero_g": [
+        3,
+        11
+      ],
+      "phases": []
+    },
+    {
+      "p": 146347,
+      "S": 36587,
+      "G": 24391,
+      "hs": 1,
+      "hg": 1,
+      "capzero_s": [],
+      "capzero_g": [],
+      "phases": []
+    },
+    {
+      "p": 144671,
+      "S": 6028,
+      "G": 72335,
+      "hs": 4,
+      "hg": 85,
+      "capzero_s": [
+        2,
+        11,
+        137
+      ],
+      "capzero_g": [
+        17,
+        23,
+        37
+      ],
+      "phases": []
+    },
+    {
+      "p": 145759,
+      "S": 9110,
+      "G": 24293,
+      "hs": 10,
+      "hg": 17,
+      "capzero_s": [
+        2,
+        911
+      ],
+      "capzero_g": [
+        17,
+        1429
+      ],
+      "phases": []
+    },
+    {
+      "p": 143807,
+      "S": 5992,
+      "G": 5531,
+      "hs": 28,
+      "hg": 1,
+      "capzero_s": [
+        2,
+        7
+      ],
+      "capzero_g": [],
+      "phases": []
+    },
+    {
+      "p": 143879,
+      "S": 545,
+      "G": 71939,
+      "hs": 5,
+      "hg": 7,
+      "capzero_s": [
+        109
+      ],
+      "capzero_g": [
+        7,
+        43,
+        239
+      ],
+      "phases": []
+    },
+    {
+      "p": 145991,
+      "S": 6083,
+      "G": 72995,
+      "hs": 7,
+      "hg": 65,
+      "capzero_s": [
+        7,
+        11,
+        79
+      ],
+      "capzero_g": [
+        13
+      ],
+      "phases": []
+    },
+    {
+      "p": 145471,
+      "S": 4546,
+      "G": 24245,
+      "hs": 2,
+      "hg": 65,
+      "capzero_s": [
+        2,
+        2273
+      ],
+      "capzero_g": [
+        13,
+        373
+      ],
+      "phases": []
+    },
+    {
+      "p": 145963,
+      "S": 36491,
+      "G": 24327,
+      "hs": 91,
+      "hg": 17,
+      "capzero_s": [
+        7,
+        13,
+        401
+      ],
+      "capzero_g": [
+        3,
+        17,
+        53
+      ],
+      "phases": []
+    },
+    {
+      "p": 145391,
+      "S": 3029,
+      "G": 72695,
+      "hs": 13,
+      "hg": 35,
+      "capzero_s": [
+        13,
+        233
+      ],
+      "capzero_g": [
+        7,
+        31,
+        67
+      ],
+      "phases": []
+    },
+    {
+      "p": 143551,
+      "S": 17944,
+      "G": 2175,
+      "hs": 4,
+      "hg": 25,
+      "capzero_s": [
+        2
+      ],
+      "capzero_g": [
+        3,
+        29
+      ],
+      "phases": []
+    },
+    {
+      "p": 144299,
+      "S": 12025,
+      "G": 72149,
+      "hs": 325,
+      "hg": 7,
+      "capzero_s": [
+        13,
+        37
+      ],
+      "capzero_g": [
+        7,
+        11,
+        937
+      ],
+      "phases": []
+    },
+    {
+      "p": 144899,
+      "S": 12075,
+      "G": 72449,
+      "hs": 175,
+      "hg": 13,
+      "capzero_s": [
+        3,
+        7,
+        23
+      ],
+      "capzero_g": [
+        13,
+        5573
+      ],
+      "phases": []
+    },
+    {
+      "p": 143651,
+      "S": 11971,
+      "G": 71825,
+      "hs": 1,
+      "hg": 5525,
+      "capzero_s": [],
+      "capzero_g": [
+        13,
+        17
+      ],
+      "phases": []
+    },
+    {
+      "p": 144847,
+      "S": 18106,
+      "G": 13,
+      "hs": 2,
+      "hg": 13,
+      "capzero_s": [
+        2,
+        11
+      ],
+      "capzero_g": [
+        13
+      ],
+      "phases": []
+    },
+    {
+      "p": 144583,
+      "S": 18073,
+      "G": 24097,
+      "hs": 1,
+      "hg": 1,
+      "capzero_s": [
+        11,
+        31,
+        53
+      ],
+      "capzero_g": [
+        24097
+      ],
+      "phases": []
+    },
+    {
+      "p": 145687,
+      "S": 18211,
+      "G": 24281,
+      "hs": 1,
+      "hg": 1,
+      "capzero_s": [],
+      "capzero_g": [
+        24281
+      ],
+      "phases": []
+    },
+    {
+      "p": 144167,
+      "S": 6007,
+      "G": 72083,
+      "hs": 1,
+      "hg": 1,
+      "capzero_s": [],
+      "capzero_g": [
+        11,
+        6553
+      ],
+      "phases": []
+    },
+    {
+      "p": 144967,
+      "S": 18121,
+      "G": 24161,
+      "hs": 1,
+      "hg": 1,
+      "capzero_s": [
+        18121
+      ],
+      "capzero_g": [
+        37,
+        653
+      ],
+      "phases": []
+    },
+    {
+      "p": 145063,
+      "S": 18133,
+      "G": 24177,
+      "hs": 1,
+      "hg": 1,
+      "capzero_s": [
+        18133
+      ],
+      "capzero_g": [
+        3,
+        8059
+      ],
+      "phases": []
+    },
+    {
+      "p": 145303,
+      "S": 18163,
+      "G": 24217,
+      "hs": 1,
+      "hg": 1,
+      "capzero_s": [
+        41
+      ],
+      "capzero_g": [
+        61,
+        397
+      ],
+      "phases": []
+    },
+    {
+      "p": 146023,
+      "S": 18253,
+      "G": 24337,
+      "hs": 1,
+      "hg": 1,
+      "capzero_s": [
+        18253
+      ],
+      "capzero_g": [
+        24337
+      ],
+      "phases": [
+        {
+          "r": 7614,
+          "phase": 71723651,
+          "gates": true,
+          "capzero": true,
+          "recorded": null
+        }
+      ]
+    },
+    {
+      "p": 144163,
+      "S": 36041,
+      "G": 8009,
+      "hs": 1,
+      "hg": 1,
+      "capzero_s": [
+        23,
+        1567
+      ],
+      "capzero_g": [
+        8009
+      ],
+      "phases": []
+    },
+    {
+      "p": 143687,
+      "S": 5987,
+      "G": 71843,
+      "hs": 1,
+      "hg": 1,
+      "capzero_s": [],
+      "capzero_g": [],
+      "phases": []
+    },
+    {
+      "p": 144407,
+      "S": 6017,
+      "G": 72203,
+      "hs": 1,
+      "hg": 1,
+      "capzero_s": [
+        11,
+        547
+      ],
+      "capzero_g": [
+        103,
+        701
+      ],
+      "phases": [
+        {
+          "r": 3234,
+          "phase": 96864900,
+          "gates": true,
+          "capzero": false,
+          "recorded": null
+        }
+      ]
+    },
+    {
+      "p": 143503,
+      "S": 17938,
+      "G": 23917,
+      "hs": 2,
+      "hg": 1,
+      "capzero_s": [
+        2,
+        8969
+      ],
+      "capzero_g": [
+        23917
+      ],
+      "phases": []
+    },
+    {
+      "p": 145463,
+      "S": 6061,
+      "G": 72731,
+      "hs": 1,
+      "hg": 1,
+      "capzero_s": [
+        11,
+        19,
+        29
+      ],
+      "capzero_g": [
+        257
+      ],
+      "phases": []
+    },
+    {
+      "p": 145423,
+      "S": 9089,
+      "G": 24237,
+      "hs": 1,
+      "hg": 1,
+      "capzero_s": [
+        61
+      ],
+      "capzero_g": [
+        3,
+        2693
+      ],
+      "phases": []
+    },
+    {
+      "p": 145007,
+      "S": 3021,
+      "G": 72503,
+      "hs": 1,
+      "hg": 1,
+      "capzero_s": [
+        3,
+        19,
+        53
+      ],
+      "capzero_g": [],
+      "phases": []
+    },
+    {
+      "p": 145771,
+      "S": 36443,
+      "G": 24295,
+      "hs": 1,
+      "hg": 5,
+      "capzero_s": [
+        11,
+        3313
+      ],
+      "capzero_g": [
+        43,
+        113
+      ],
+      "phases": []
+    },
+    {
+      "p": 145819,
+      "S": 36455,
+      "G": 24303,
+      "hs": 5,
+      "hg": 1,
+      "capzero_s": [
+        23,
+        317
+      ],
+      "capzero_g": [
+        3,
+        8101
+      ],
+      "phases": []
+    },
+    {
+      "p": 146011,
+      "S": 36503,
+      "G": 24335,
+      "hs": 1,
+      "hg": 5,
+      "capzero_s": [
+        173,
+        211
+      ],
+      "capzero_g": [
+        31,
+        157
+      ],
+      "phases": []
+    },
+    {
+      "p": 144659,
+      "S": 12055,
+      "G": 72329,
+      "hs": 5,
+      "hg": 1,
+      "capzero_s": [],
+      "capzero_g": [
+        151,
+        479
+      ],
+      "phases": []
+    },
+    {
+      "p": 144931,
+      "S": 36233,
+      "G": 24155,
+      "hs": 1,
+      "hg": 5,
+      "capzero_s": [
+        19
+      ],
+      "capzero_g": [
+        4831
+      ],
+      "phases": []
+    },
+    {
+      "p": 145259,
+      "S": 12105,
+      "G": 72629,
+      "hs": 5,
+      "hg": 1,
+      "capzero_s": [
+        3,
+        269
+      ],
+      "capzero_g": [
+        1231
+      ],
+      "phases": []
+    }
+  ],
+  "direct": [
+    {
+      "p": 263,
+      "S": 11,
+      "angular_checks": 11,
+      "gates": [
+        8
+      ],
+      "capzero": [
+        8
+      ]
+    },
+    {
+      "p": 41047,
+      "S": 5131,
+      "angular_checks": 733,
+      "gates": [
+        2634
+      ],
+      "capzero": [
+        2634
+      ]
+    },
+    {
+      "p": 64591,
+      "S": 8074,
+      "angular_checks": 4037,
+      "gates": [
+        213
+      ],
+      "capzero": [
+        213
+      ]
+    },
+    {
+      "p": 134039,
+      "S": 5585,
+      "angular_checks": 1117,
+      "gates": [
+        2285
+      ],
+      "capzero": [
+        2285
+      ]
+    },
+    {
+      "p": 91691,
+      "S": 7641,
+      "angular_checks": 7641,
+      "gates": [
+        5300
+      ],
+      "capzero": [
+        5300
+      ]
+    },
+    {
+      "p": 91331,
+      "S": 7611,
+      "angular_checks": 7611,
+      "gates": [
+        316
+      ],
+      "capzero": [
+        316
+      ]
+    },
+    {
+      "p": 90803,
+      "S": 7567,
+      "angular_checks": 1081,
+      "gates": [
+        7471
+      ],
+      "capzero": [
+        7471
+      ]
+    },
+    {
+      "p": 101603,
+      "S": 8467,
+      "angular_checks": 8467,
+      "gates": [
+        3668,
+        5448,
+        6086
+      ],
+      "capzero": [
+        3668,
+        5448,
+        6086
+      ]
+    },
+    {
+      "p": 1031,
+      "S": 43,
+      "angular_checks": 43,
+      "gates": [],
+      "capzero": []
+    },
+    {
+      "p": 2411,
+      "S": 201,
+      "angular_checks": 201,
+      "gates": [],
+      "capzero": []
+    },
+    {
+      "p": 144407,
+      "S": 6017,
+      "angular_checks": 6017,
+      "gates": [
+        3234
+      ],
+      "capzero": []
+    },
+    {
+      "p": 146023,
+      "S": 18253,
+      "angular_checks": 18253,
+      "gates": [
+        7614
+      ],
+      "capzero": [
+        7614
+      ]
+    }
+  ]
+}
