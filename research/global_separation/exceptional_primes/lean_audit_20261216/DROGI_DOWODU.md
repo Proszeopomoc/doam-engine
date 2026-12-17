@@ -115,3 +115,14 @@ Nie dowiedziono tej nierówności globalnie. Nadal trzeba wykluczyć przerwę,
 która osiągnie próg. Po zbudowaniu TernaryOrbit.olean:
     lean -o Joint42.olean Joint42.lean
     lean JointGrowth.lean
+## Wspólna rekurencja i test 65, 107
+Lean wykazuje, że skok zmienia resztę modulo 65, gdyż M(k) jest
+względnie pierwsze z 65 i mnożnik skoku należy do zakresu 1..41.
+Jeżeli r(k) nie spełnia któregoś warunku n%65=19, n%107=73,
+następny skok nastąpi na przejściu j do j+1 przy
+k <= j <= max(k,cut(r(k))). first240 sprawdza k od 0 do 240 włącznie.
+Osobna kontrola skoków w joint_gate_scan.py. Wykluczenie dla wszystkich
+późniejszych kandydatów spełniających oba warunki pozostaje otwarte.
+Po zbudowaniu JointGrowth.olean:
+    lean -o JointPause.olean JointPause.lean
+    lean JointGate.lean
