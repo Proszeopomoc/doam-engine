@@ -1,0 +1,5 @@
+# Reflection hypotheses — 2026-12-17
+
+C=(-627215000,2422521250). Six mod-p reflection successes (p,L,d): (5387,449,209), (38707,9677,16882), (47779,11945,24821), (59083,14771,21329), (70627,17657,15872), (98347,24587,43235). All fail mod p². Five have L=(p+1)/4, first L=(p+1)/12. Finite selected population, no causal inference.
+
+H1 anchor obstruction: observed 42/42 mod p². H2 lift defect: observed 6/6 conditional on mod-p success. H3 period dependence: test L and factors of p+1 against matched controls, not new primes. H4 compatible higher torsion lifts cannot restore a failed mod-p² reflection, by reduction. H5 synchronized axis contact may impose independent phase restriction: open. H6 triple 101603 common algebraic structure: open. H7 zero implies reflection: unsupported, do not assume. Lean module verifies elementary powered-coordinate cancellation and lift product expansion only; full group-power and reduction bridges not formalized. First compile failed, corrected compile PASS 2/2 with unused-variable warning. No new scan.
