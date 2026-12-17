@@ -93,3 +93,23 @@ So any explicit abc with eps~0.1 and log K of order 10^11367
    theorem `baker_abc -> forall n, hard n != 0`.
 3. Survey the status of Baker's conjecture (numerical checks over
    known abc triples, any proven partial explicit forms).
+
+## 7. Why the existing tower route cannot close (added 2026-12-18)
+
+Repo history of the upper bound from external effective abc:
+UPPER_TIGHT 2^(2^(3*2^27960000)) -> CONCRETE_ALPOGE_UPPER
+134*2^(2^174) -> CONCRETE_DIRECT_ABC 2^E, E~1.17e51~2^170.
+In the inspected Alpoge closure (DepthCondition_2) the exponent is
+  E(j) = 2^28*j^2*(j+300)*d^2*K,  d=2^(4j-j/11-2)+1,
+  K=760*(85d+94)*530,
+where j is the least integer with (radical ratio) < 1-1/j.
+  j=9 (rational triple, ratio 619/699=0.886): E ~ 2^169.6
+  j=5 (Gaussian triple, ratio ~0.771, needs number-field form): ~2^119.9
+  j=2 (best conceivable, ratio <1/2):        E ~ 2^81.4
+Closure needs E <= 37767 (~2^15.2), or a lower bound of 2^E, i.e.
+about 10^24 or more exactly computed candidate digits. Neither a
+better triple nor a better j can reach this: the constant structure
+of that proof bottoms out near 2^81. Only an abc with constants of
+a fundamentally smaller order (Baker-type, section 4) closes the
+problem. This is a statement about the size of the published
+constants, not about their correctness.
