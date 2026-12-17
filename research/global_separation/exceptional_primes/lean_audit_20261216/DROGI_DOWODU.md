@@ -43,3 +43,14 @@ Trzy główne twierdzenia nie zależą od native_decide. Dwa przykłady używaj�
 Po zbudowaniu BinaryOrbit.olean w tym samym katalogu:
     lean -o BinaryStep.olean BinaryStep.lean
     lean BinaryDeadline.lean
+## Droga 1 — skoki binarne i reszta modulo 3
+BinaryJump.lean. Każda zmiana ma postać r(k+1)=r(k)+D(k).
+Ponieważ 3 nie dzieli D(k), skok z reszty 1 modulo 3 wymusza
+kolejny skok do kroku deadline(k+1) włącznie. Dla dowodu braku zer
+wystarczy i jest konieczne wykazanie następnego skoku w tym terminie
+po każdym skoku kończącym się na reszcie 1. To kryterium pozostaje otwarte.
+Przykład 20 -> 532 -> 1556 pokazuje wejście w tę klasę i wyjście z niej.
+Przykład używa native_decide, główne twierdzenia go nie używają.
+Po zbudowaniu BinaryStep.olean:
+    lean -o BinaryDeadline.olean BinaryDeadline.lean
+    lean BinaryJump.lean
