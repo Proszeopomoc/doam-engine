@@ -1,0 +1,12 @@
+{
+  "step_congruences_checked": 11772,
+  "base_grid": "c<=8,|d|<=8,0<=m<1500",
+  "base_grid_zeros": [],
+  "window_trials": 3000,
+  "seed": 1,
+  "window_fails": 0,
+  "max_primes_tried": 1,
+  "phase2_window_fails": 0,
+  "phase2_max_primes_tried": 1,
+  "seconds": 12.697
+}
