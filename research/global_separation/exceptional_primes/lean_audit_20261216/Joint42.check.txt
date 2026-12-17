@@ -1,0 +1,7 @@
+'Joint42.global' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Joint42.diagonal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Joint42.first_pause' depends on axioms: [propext, Quot.sound, first_pause._native.native_decide.ax_1_1]
+'Joint42.finite_check' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound,
+ finite_check._native.native_decide.ax_1_1]

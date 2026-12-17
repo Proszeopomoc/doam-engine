@@ -89,3 +89,16 @@ dla 5 i 13. OCO_RESEARCH_SYNTHESIS.md opisuje obserwację addytywną.
 BinaryOrbit.iff_stop i BinaryJump.coherent realizują pokrewną redukcję
 binarną. Ponowne dowodzenie istnienia lub jednoznaczności punktu
 stałego nie rozstrzyga naturalności. Brak dowodu niewymierności t7.
+## Droga 1 — wspólna rekurencja dla 2, 3 i 7
+Joint42.lean, moduł M(k)=48·42^k. r(0)=4, r(k+1)=F(M(k+1),r(k)).
+W każdym kroku wzrasta o jeden wykładnik każdego z trzech czynników.
+Konstrukcja działa bez utożsamiania elementów różnych ciał p-adycznych.
+Obie podstawy do potęgi M(k) wracają do jedynki modulo M(k+1).
+Dla każdego naturalnego n zachodzi hard n=0 wtedy i tylko wtedy,
+gdy r(n+1)=n. Brak zer jest równoważny warunkowi k ≤ r(k) dla każdego k.
+Nierówność pozostaje otwarta. Sama zmiana zapisu nie gwarantuje szybszych obliczeń.
+Pierwsza pauza 37→38 kończy się zmianą 38→39. Sprawdzenie poziomu 200
+daje niezależną dolną granicę 2^1024, słabszą od wyników archiwalnych.
+Tylko dwa testy liczbowe używają native_decide. Główne równoważności
+używają standardowych aksjomatów Lean. Po zbudowaniu TernaryOrbit.olean:
+    lean Joint42.lean
