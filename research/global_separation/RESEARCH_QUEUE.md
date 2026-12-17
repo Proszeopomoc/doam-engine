@@ -103,3 +103,5 @@ OCO_RESEARCH_SYNTHESIS.md records scope, matched benchmarks, formal status and c
 2026-12-16: OCO_COMMON_PHASE.md, exact cyclic reconstruction and uniqueness Lean 2/2 PASS. Equivalent to existing OCO parametrization, no new exclusion. Need independent cross-prime or index constraint.
 
 2026-12-16: JOINT65_INDEX_SPACING.md: two hypothetical zeros m>n imply m-n>=1540*65^n; Lean integer core PASS. Conditional ABC upper + archive lower imply at most one zero; not nonexistence. No scan.
+
+2026-12-17: OCO relative vectors: replay 44 archived phases on 42 primes using coefficient-weighted torsion lifts modulo p^2. All satisfy norm and center identities; S,D both nonzero mod p in 44/44. No matched controls yet, no universal separator. These are angular torsion vectors, not real orbital positions. OCORelativeVectors.lean 3/3 standard axioms PASS, actual unreflected one-step matrix (-25,-60;60,-25); not the torsion phase step. Python report exceptional_primes/oco_relative_vectors_report.json. Next compare matched ordinary phases before interpreting. No new prime scan or CI.
