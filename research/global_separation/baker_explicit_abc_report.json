@@ -1,0 +1,18 @@
+{
+  "triple_exact_checks_even_n": 200,
+  "nmax": 400,
+  "baker_threshold_k_log2": "67.635312",
+  "baker_threshold_n_log2": "68.635312",
+  "baker_gap_positive_on_grid_up_to_k_2^40000": true,
+  "at_lower_bound_k_2^37766": {
+    "ln_gap": "4.754672846e+11368",
+    "omega_term_over_lnN": "0.00057351478"
+  },
+  "eps_ceiling": "0.12924082814",
+  "abc_eps_K_allowed_lnK_at_lower_bound": {
+    "0.05": "2.92820456094e+11368",
+    "0.1": "1.08054305256e+11368",
+    "0.12": "3.41478449213e+11367"
+  },
+  "seconds": 0.144
+}
