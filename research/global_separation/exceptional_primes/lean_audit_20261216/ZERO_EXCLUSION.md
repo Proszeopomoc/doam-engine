@@ -34,3 +34,11 @@ For a zero, n mod 3500640 = 3271924 gives n mod 1871 = 1758 and n mod 67 = 19
 = 80108. Thus 1002857 cannot divide w. No enumeration of the 125357 phases,
 no archive input and no minimality hypothesis. Native computations trust Lean's compiler.
 The formula does not imply a nonhit for every prime.
+
+## Batch exclusion
+Run orbit_batch.py from global_separation with SymPy to reproduce BatchNumbers.lean.
+With ZeroPhase and OrbitFormula built and LEAN_PATH including the audit directory,
+run lean -o BatchNumbers.olean BatchNumbers.lean then lean Batch.lean.
+Lean checks 276 distinct factors, 159 above one million, the product M, both
+periods, the predicted residue and the gcd certificate. SymPy supplies primality
+classification only. The proof does not require primality. The batch is sparse.
