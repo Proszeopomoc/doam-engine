@@ -102,3 +102,16 @@ daje niezależną dolną granicę 2^1024, słabszą od wyników archiwalnych.
 Tylko dwa testy liczbowe używają native_decide. Główne równoważności
 używają standardowych aksjomatów Lean. Po zbudowaniu TernaryOrbit.olean:
     lean Joint42.lean
+## Wspólna rekurencja — skoki i próg dla konkretnego indeksu
+JointGrowth.lean. Przy zmianie r(k+1)=r(k)+d M(k), 1 ≤ d ≤ 41.
+Monotoniczność gwarantuje j ≤ r(j) od k+1 do r(k)+M(k) włącznie.
+Blok 14 potęg obu podstaw daje ograniczenie współrzędnych przez
+czynnik 42^8. Dla C(n)=10+8 floor(n/14) mamy |hard n| < M(C(n))
+oraz n < M(C(n)). Dowód early daje hard n=0 wtedy i tylko wtedy,
+gdy r(C(n)+1)=n. Można wybrać wcześniejszy z tego i starego testu n+1.
+Dla n=1108 daje to 643 zamiast 1109. Liczba poziomów nie jest pomiarem czasu.
+growth_iff: brak zer równoważny k ≤ C(r(k)) dla wszystkich k.
+Nie dowiedziono tej nierówności globalnie. Nadal trzeba wykluczyć przerwę,
+która osiągnie próg. Po zbudowaniu TernaryOrbit.olean:
+    lean -o Joint42.olean Joint42.lean
+    lean JointGrowth.lean
