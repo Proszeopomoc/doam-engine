@@ -42,3 +42,17 @@ run lean -o BatchNumbers.olean BatchNumbers.lean then lean Batch.lean.
 Lean checks 276 distinct factors, 159 above one million, the product M, both
 periods, the predicted residue and the gcd certificate. SymPy supplies primality
 classification only. The proof does not require primality. The batch is sparse.
+
+## Second batch
+Run next_orbit.py in global_separation with SymPy. In the audit directory with
+LEAN_PATH including the current directory and previous dependencies built, run
+lean -o Batch.olean Batch.lean
+lean -o NextNumbers.olean NextNumbers.lean
+lean NextOrbit.lean
+
+L has exactly five factors of 2 counted with multiplicity. For every odd k,
+(8+i)^(L*k) is -1 modulo 193. The previous period cannot be extended by odd
+multipliers alone to cover this prime. Reuse 7 from Batch and lift 32 to 64.
+The new common period 14L yields a second product with 409 additional factors.
+Lean checks disjointness, counts, both returns and gcd exclusion. SymPy selects
+primes. No claim of global coverage or nonhit for arbitrary future products.
