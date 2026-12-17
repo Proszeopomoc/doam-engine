@@ -1,0 +1,33 @@
+# Drugi ciąg rzędu 6. Decyzja z 17 grudnia 2026
+
+Cel to bezwarunkowo ustalić, czy istnieje naturalne n z hard n = 0. Uogólnienia odkładamy.
+
+## Droga 1 — binarna, wybrana do pierwszej próby
+BinaryOrbit.lean definiuje D(k)=4·2^k i r(k)=digit k. Jest to cała reszta.
+Zaczynamy od r(0)=0. Dwie potęgi Gaussa wyznaczają następną resztę.
+Według iff_stop zero w n jest równoważne trwałemu zatrzymaniu na n.
+
+BinaryStep.lean dowodzi, że dla t>0 wartości od r(k) do r(k+t) są równe
+dokładnie wtedy, gdy D(k+t) dzieli hard(r(k)). W szczególności hard(20)
+daje 512 modulo 1024. Dlatego wartość 20 utrzymuje się od kroku 3 do 7
+i zmienia się w kroku 8 na 532 (BinaryOrbit.pause).
+
+Otwarte pozostaje wykazanie, że dla dowolnie późnych k podzielność przez
+D(k+1) zawodzi. Samo kryterium ani skończona seria zmian tego nie dowodzą.
+W dalszej pracy należy szukać ograniczenia długości przerwy bez założenia,
+że hard(r(k)) jest niezerowe. Takie założenie byłoby błędnym kołem.
+
+## Droga 2 — rezerwowa, przez górną granicę
+HardCutoff.lean redukuje przedział n < D(k) do jednego kandydata r(k).
+Potrzebna jest udowodniona granica obejmująca wszystkie ewentualne zera
+i wykluczenie kandydata. Do tej pory nie uzyskaliśmy takiej granicy.
+
+## Odtworzenie
+Lean 4.34.1, PowerShell w tym katalogu z lean na PATH.
+    $env:LEAN_PATH=(Get-Location).Path
+    lean -o ZeroPhase.olean ZeroPhase.lean
+    lean -o OrbitFormula.olean OrbitFormula.lean
+    lean -o BinaryOrbit.olean BinaryOrbit.lean
+    lean BinaryStep.lean
+    lean HardCutoff.lean
+Wyniki audytu nowych twierdzeń są w BinaryStep.check.txt.
