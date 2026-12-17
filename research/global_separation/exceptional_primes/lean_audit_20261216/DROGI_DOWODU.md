@@ -76,3 +76,16 @@ i równania rekurencji. To test dla zadanego n, bez gwarancji przyspieszenia.
 Nie wyklucza wszystkich n. Po zbudowaniu BinaryJump.olean:
     lean -o TernaryOrbit.olean TernaryOrbit.lean
     lean FiniteOrbit.lean
+## Audyt powtórzeń — punkt stały
+Wcześniejsza próba 63e6a95. W GaloisTraceCandidate.lean sprawdzono
+hard_T_contracting, hard_zero_iff_fixed i hard_unique_zero_irrational_iff
+(wiersze 2723–2776). Ostatnie twierdzenie przy założeniach o ciele i zerze
+hardMahlerF daje równoważność niewymierności parametru t7 z brakiem
+naturalnego zera hard. Indeks gamma7=4+48*t7 ma tę samą wymierność.
+Log na PC D:/DOAM_VOJTA_BUILD/oco-contact-GaloisTraceCandidate.check.log
+podaje dla tej równoważności propext, Classical.choice, Quot.sound.
+PROOF_STATUS.md rozróżnia pełną interpolację dla 7 od części jednostkowych
+dla 5 i 13. OCO_RESEARCH_SYNTHESIS.md opisuje obserwację addytywną.
+BinaryOrbit.iff_stop i BinaryJump.coherent realizują pokrewną redukcję
+binarną. Ponowne dowodzenie istnienia lub jednoznaczności punktu
+stałego nie rozstrzyga naturalności. Brak dowodu niewymierności t7.
