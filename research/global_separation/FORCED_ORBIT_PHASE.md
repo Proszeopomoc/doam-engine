@@ -1,0 +1,9 @@
+# Forced phases for the 44 archived selected primes
+
+Baseline 9a9a7f7. Conditional on the original archive and CRT certificate. Put j=5w, n=4+48j. For the least prime p of w, all prime factors of the normalized period T=S*G are smaller than p, so gcd(T,j)=gcd(T,5). All 44 forced residues pass this gcd check, which by itself cannot certify a contact.
+
+A stronger test works for any of the archived primes regardless of minimality. The old modulus L already satisfies 48T|L for every tested T. The forced phase is x=((R-4)/48) mod T. Both A^48 and B^48 have T-th power 1 mod p, checked directly. Writing C(n)=u(n)-n, a zero requires 48j=-(4+C(4+48x)) mod p. All 44 right sides are nonzero. Thus none can divide j, even once. All 46 selected phases give zero on the right, and none matches x. Of the 44 primes, 13 already divide L directly. These are deductions from old data. The separate extension by 31 CRT digits confirms the residues and raises the necessary lower bound to 2^149450. No new prime search.
+
+Example p=101603, T=430132067, x=11811254. The correction plus 4 is 17888 mod p, so j=33495 mod p. The three historical phases remain correct local contacts. They cannot be combined with the archived CRT.
+
+Run python forced_orbit_phase.py and python verify_forced_orbit_phase.py. The independent replay uses scalar second-order recurrences and reconstructs the enlarged modulus. The Lean file ForcedOrbit.lean checks phase, excludePrime and least_gcd with exit 0 and only propext and Quot.sound. Arithmetic bridge only. The finite computation and concrete recurrence link are outside Lean. No conclusion for arbitrary new primes, no global nonvanishing proof.
