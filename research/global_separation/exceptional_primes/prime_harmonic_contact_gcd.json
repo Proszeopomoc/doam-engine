@@ -1,0 +1,2275 @@
+{
+  "scope": "Retrospective fixed harmonic relation and archived full phase j. GCD of two independent lattice basis relations and scalar contact numerator. Modular evaluation avoids enormous second integer. No new prime search, no claim of predicting unknown j or p.",
+  "rows": [
+    {
+      "p": 263,
+      "phase": 1031,
+      "relation": [
+        3,
+        -1
+      ],
+      "second_relation": [
+        2,
+        3
+      ],
+      "I_digits": 87,
+      "II_digits": 109,
+      "lattice_gcd": {
+        "value": "21891331",
+        "digits": 8,
+        "prime_factors": [
+          7,
+          11,
+          23,
+          47,
+          263
+        ],
+        "unfactored": []
+      },
+      "contact_gcd": {
+        "value": "263",
+        "digits": 3,
+        "prime_factors": [
+          263
+        ],
+        "unfactored": []
+      },
+      "combined_gcd": {
+        "value": "263",
+        "digits": 3,
+        "prime_factors": [
+          263
+        ],
+        "unfactored": []
+      },
+      "phase_free": {
+        "determinant": 11,
+        "candidates": [
+          263
+        ],
+        "complete_factorization": true
+      }
+    },
+    {
+      "p": 3659,
+      "phase": 271985,
+      "relation": [
+        15,
+        -1
+      ],
+      "second_relation": [
+        5,
+        20
+      ],
+      "I_digits": 348,
+      "II_digits": 544,
+      "lattice_gcd": {
+        "value": "17969286797",
+        "digits": 11,
+        "prime_factors": [
+          7,
+          11,
+          23,
+          47,
+          59,
+          3659
+        ],
+        "unfactored": []
+      },
+      "contact_gcd": {
+        "value": "3659",
+        "digits": 4,
+        "prime_factors": [
+          3659
+        ],
+        "unfactored": []
+      },
+      "combined_gcd": {
+        "value": "3659",
+        "digits": 4,
+        "prime_factors": [
+          3659
+        ],
+        "unfactored": []
+      },
+      "phase_free": {
+        "determinant": 305,
+        "candidates": [
+          3659
+        ],
+        "complete_factorization": true
+      }
+    },
+    {
+      "p": 5387,
+      "phase": 692490,
+      "relation": [
+        16,
+        1
+      ],
+      "second_relation": [
+        1,
+        -28
+      ],
+      "I_digits": 370,
+      "II_digits": 631,
+      "lattice_gcd": {
+        "value": "448397719",
+        "digits": 9,
+        "prime_factors": [
+          7,
+          11,
+          23,
+          47,
+          5387
+        ],
+        "unfactored": []
+      },
+      "contact_gcd": {
+        "value": "5387",
+        "digits": 4,
+        "prime_factors": [
+          5387
+        ],
+        "unfactored": []
+      },
+      "combined_gcd": {
+        "value": "5387",
+        "digits": 4,
+        "prime_factors": [
+          5387
+        ],
+        "unfactored": []
+      },
+      "phase_free": {
+        "determinant": 449,
+        "candidates": [
+          5387
+        ],
+        "complete_factorization": true
+      }
+    },
+    {
+      "p": 15467,
+      "phase": 6034705,
+      "relation": [
+        17,
+        -11
+      ],
+      "second_relation": [
+        -43,
+        -48
+      ],
+      "I_digits": 610,
+      "II_digits": 1980,
+      "lattice_gcd": {
+        "value": "1287426679",
+        "digits": 10,
+        "prime_factors": [
+          7,
+          11,
+          23,
+          47,
+          15467
+        ],
+        "unfactored": []
+      },
+      "contact_gcd": {
+        "value": "15467",
+        "digits": 5,
+        "prime_factors": [
+          15467
+        ],
+        "unfactored": []
+      },
+      "combined_gcd": {
+        "value": "15467",
+        "digits": 5,
+        "prime_factors": [
+          15467
+        ],
+        "unfactored": []
+      },
+      "phase_free": {
+        "determinant": 1289,
+        "candidates": [
+          15467
+        ],
+        "complete_factorization": true
+      }
+    },
+    {
+      "p": 19463,
+      "phase": 4800303,
+      "relation": [
+        10,
+        19
+      ],
+      "second_relation": [
+        -29,
+        26
+      ],
+      "I_digits": 631,
+      "II_digits": 1197,
+      "lattice_gcd": {
+        "value": "1620041731",
+        "digits": 10,
+        "prime_factors": [
+          7,
+          11,
+          23,
+          47,
+          19463
+        ],
+        "unfactored": []
+      },
+      "contact_gcd": {
+        "value": "19463",
+        "digits": 5,
+        "prime_factors": [
+          19463
+        ],
+        "unfactored": []
+      },
+      "combined_gcd": {
+        "value": "19463",
+        "digits": 5,
+        "prime_factors": [
+          19463
+        ],
+        "unfactored": []
+      },
+      "phase_free": {
+        "determinant": 811,
+        "candidates": [
+          19463
+        ],
+        "complete_factorization": true
+      }
+    },
+    {
+      "p": 33547,
+      "phase": 12036382,
+      "relation": [
+        -33,
+        64
+      ],
+      "second_relation": [
+        -113,
+        -35
+      ],
+      "I_digits": 2111,
+      "II_digits": 3220,
+      "lattice_gcd": {
+        "value": "2792351639",
+        "digits": 10,
+        "prime_factors": [
+          7,
+          11,
+          23,
+          47,
+          33547
+        ],
+        "unfactored": []
+      },
+      "contact_gcd": {
+        "value": "33547",
+        "digits": 5,
+        "prime_factors": [
+          33547
+        ],
+        "unfactored": []
+      },
+      "combined_gcd": {
+        "value": "33547",
+        "digits": 5,
+        "prime_factors": [
+          33547
+        ],
+        "unfactored": []
+      },
+      "phase_free": {
+        "determinant": 8387,
+        "candidates": [
+          33547
+        ],
+        "complete_factorization": true
+      }
+    },
+    {
+      "p": 34843,
+      "phase": 7860382,
+      "relation": [
+        16,
+        -69
+      ],
+      "second_relation": [
+        -123,
+        -14
+      ],
+      "I_digits": 1850,
+      "II_digits": 2981,
+      "lattice_gcd": {
+        "value": "2900226791",
+        "digits": 10,
+        "prime_factors": [
+          7,
+          11,
+          23,
+          47,
+          34843
+        ],
+        "unfactored": []
+      },
+      "contact_gcd": {
+        "value": "34843",
+        "digits": 5,
+        "prime_factors": [
+          34843
+        ],
+        "unfactored": []
+      },
+      "combined_gcd": {
+        "value": "34843",
+        "digits": 5,
+        "prime_factors": [
+          34843
+        ],
+        "unfactored": []
+      },
+      "phase_free": {
+        "determinant": 8711,
+        "candidates": [
+          34843
+        ],
+        "complete_factorization": true
+      }
+    },
+    {
+      "p": 37507,
+      "phase": 27957701,
+      "relation": [
+        21,
+        13
+      ],
+      "second_relation": [
+        -206,
+        319
+      ],
+      "I_digits": 740,
+      "II_digits": 11422,
+      "lattice_gcd": {
+        "value": "3121970159",
+        "digits": 10,
+        "prime_factors": [
+          7,
+          11,
+          23,
+          47,
+          37507
+        ],
+        "unfactored": []
+      },
+      "contact_gcd": {
+        "value": "37507",
+        "digits": 5,
+        "prime_factors": [
+          37507
+        ],
+        "unfactored": []
+      },
+      "combined_gcd": {
+        "value": "37507",
+        "digits": 5,
+        "prime_factors": [
+          37507
+        ],
+        "unfactored": []
+      },
+      "phase_free": {
+        "determinant": 9377,
+        "candidates": [
+          37507
+        ],
+        "complete_factorization": true
+      }
+    },
+    {
+      "p": 38707,
+      "phase": 24109681,
+      "relation": [
+        -13,
+        -10
+      ],
+      "second_relation": [
+        358,
+        -469
+      ],
+      "I_digits": 499,
+      "II_digits": 17991,
+      "lattice_gcd": {
+        "value": "3221854559",
+        "digits": 10,
+        "prime_factors": [
+          7,
+          11,
+          23,
+          47,
+          38707
+        ],
+        "unfactored": []
+      },
+      "contact_gcd": {
+        "value": "38707",
+        "digits": 5,
+        "prime_factors": [
+          38707
+        ],
+        "unfactored": []
+      },
+      "combined_gcd": {
+        "value": "38707",
+        "digits": 5,
+        "prime_factors": [
+          38707
+        ],
+        "unfactored": []
+      },
+      "phase_free": {
+        "determinant": 9677,
+        "candidates": [
+          38707
+        ],
+        "complete_factorization": true
+      }
+    },
+    {
+      "p": 40127,
+      "phase": 12564367,
+      "relation": [
+        -29,
+        -7
+      ],
+      "second_relation": [
+        11,
+        -55
+      ],
+      "I_digits": 784,
+      "II_digits": 1436,
+      "lattice_gcd": {
+        "value": "8573911171133",
+        "digits": 13,
+        "prime_factors": [
+          7,
+          11,
+          23,
+          47,
+          151,
+          40127
+        ],
+        "unfactored": []
+      },
+      "contact_gcd": {
+        "value": "40127",
+        "digits": 5,
+        "prime_factors": [
+          40127
+        ],
+        "unfactored": []
+      },
+      "combined_gcd": {
+        "value": "40127",
+        "digits": 5,
+        "prime_factors": [
+          40127
+        ],
+        "unfactored": []
+      },
+      "phase_free": {
+        "determinant": 1672,
+        "candidates": [
+          40127
+        ],
+        "complete_factorization": true
+      }
+    },
+    {
+      "p": 41047,
+      "phase": 15313538,
+      "relation": [
+        -44,
+        -3
+      ],
+      "second_relation": [
+        9,
+        -116
+      ],
+      "I_digits": 1023,
+      "II_digits": 2720,
+      "lattice_gcd": {
+        "value": "1985061529759",
+        "digits": 13,
+        "prime_factors": [
+          7,
+          11,
+          23,
+          47,
+          83,
+          41047
+        ],
+        "unfactored": []
+      },
+      "contact_gcd": {
+        "value": "41047",
+        "digits": 5,
+        "prime_factors": [
+          41047
+        ],
+        "unfactored": []
+      },
+      "combined_gcd": {
+        "value": "41047",
+        "digits": 5,
+        "prime_factors": [
+          41047
+        ],
+        "unfactored": []
+      },
+      "phase_free": {
+        "determinant": 5131,
+        "candidates": [
+          41047
+        ],
+        "complete_factorization": true
+      }
+    },
+    {
+      "p": 43543,
+      "phase": 12683822,
+      "relation": [
+        11,
+        -47
+      ],
+      "second_relation": [
+        -113,
+        -12
+      ],
+      "I_digits": 1261,
+      "II_digits": 2719,
+      "lattice_gcd": {
+        "value": "3624388691",
+        "digits": 10,
+        "prime_factors": [
+          7,
+          11,
+          23,
+          47,
+          43543
+        ],
+        "unfactored": []
+      },
+      "contact_gcd": {
+        "value": "43543",
+        "digits": 5,
+        "prime_factors": [
+          43543
+        ],
+        "unfactored": []
+      },
+      "combined_gcd": {
+        "value": "43543",
+        "digits": 5,
+        "prime_factors": [
+          43543
+        ],
+        "unfactored": []
+      },
+      "phase_free": {
+        "determinant": 5443,
+        "candidates": [
+          43543
+        ],
+        "complete_factorization": true
+      }
+    },
+    {
+      "p": 47779,
+      "phase": 6679745,
+      "relation": [
+        24,
+        -7
+      ],
+      "second_relation": [
+        143,
+        456
+      ],
+      "I_digits": 674,
+      "II_digits": 13032,
+      "lattice_gcd": {
+        "value": "3976980623",
+        "digits": 10,
+        "prime_factors": [
+          7,
+          11,
+          23,
+          47,
+          47779
+        ],
+        "unfactored": []
+      },
+      "contact_gcd": {
+        "value": "47779",
+        "digits": 5,
+        "prime_factors": [
+          47779
+        ],
+        "unfactored": []
+      },
+      "combined_gcd": {
+        "value": "47779",
+        "digits": 5,
+        "prime_factors": [
+          47779
+        ],
+        "unfactored": []
+      },
+      "phase_free": {
+        "determinant": 11945,
+        "candidates": [
+          47779
+        ],
+        "complete_factorization": true
+      }
+    },
+    {
+      "p": 56087,
+      "phase": 59013475,
+      "relation": [
+        9,
+        -21
+      ],
+      "second_relation": [
+        92,
+        45
+      ],
+      "I_digits": 653,
+      "II_digits": 2981,
+      "lattice_gcd": {
+        "value": "1675996389221",
+        "digits": 13,
+        "prime_factors": [
+          7,
+          11,
+          23,
+          47,
+          359,
+          56087
+        ],
+        "unfactored": []
+      },
+      "contact_gcd": {
+        "value": "56087",
+        "digits": 5,
+        "prime_factors": [
+          56087
+        ],
+        "unfactored": []
+      },
+      "combined_gcd": {
+        "value": "56087",
+        "digits": 5,
+        "prime_factors": [
+          56087
+        ],
+        "unfactored": []
+      },
+      "phase_free": {
+        "determinant": 2337,
+        "candidates": [
+          56087
+        ],
+        "complete_factorization": true
+      }
+    },
+    {
+      "p": 57587,
+      "phase": 40582350,
+      "relation": [
+        32,
+        43
+      ],
+      "second_relation": [
+        61,
+        -68
+      ],
+      "I_digits": 1631,
+      "II_digits": 2807,
+      "lattice_gcd": {
+        "value": "4793369119",
+        "digits": 10,
+        "prime_factors": [
+          7,
+          11,
+          23,
+          47,
+          57587
+        ],
+        "unfactored": []
+      },
+      "contact_gcd": {
+        "value": "57587",
+        "digits": 5,
+        "prime_factors": [
+          57587
+        ],
+        "unfactored": []
+      },
+      "combined_gcd": {
+        "value": "57587",
+        "digits": 5,
+        "prime_factors": [
+          57587
+        ],
+        "unfactored": []
+      },
+      "phase_free": {
+        "determinant": 4799,
+        "candidates": [
+          57587
+        ],
+        "complete_factorization": true
+      }
+    },
+    {
+      "p": 58067,
+      "phase": 103107038,
+      "relation": [
+        15,
+        51
+      ],
+      "second_relation": [
+        -84,
+        37
+      ],
+      "I_digits": 1436,
+      "II_digits": 2632,
+      "lattice_gcd": {
+        "value": "4833322879",
+        "digits": 10,
+        "prime_factors": [
+          7,
+          11,
+          23,
+          47,
+          58067
+        ],
+        "unfactored": []
+      },
+      "contact_gcd": {
+        "value": "58067",
+        "digits": 5,
+        "prime_factors": [
+          58067
+        ],
+        "unfactored": []
+      },
+      "combined_gcd": {
+        "value": "58067",
+        "digits": 5,
+        "prime_factors": [
+          58067
+        ],
+        "unfactored": []
+      },
+      "phase_free": {
+        "determinant": 4839,
+        "candidates": [
+          58067
+        ],
+        "complete_factorization": true
+      }
+    },
+    {
+      "p": 58963,
+      "phase": 21418192,
+      "relation": [
+        -41,
+        37
+      ],
+      "second_relation": [
+        -179,
+        -198
+      ],
+      "I_digits": 1697,
+      "II_digits": 8202,
+      "lattice_gcd": {
+        "value": "4907903231",
+        "digits": 10,
+        "prime_factors": [
+          7,
+          11,
+          23,
+          47,
+          58963
+        ],
+        "unfactored": []
+      },
+      "contact_gcd": {
+        "value": "58963",
+        "digits": 5,
+        "prime_factors": [
+          58963
+        ],
+        "unfactored": []
+      },
+      "combined_gcd": {
+        "value": "58963",
+        "digits": 5,
+        "prime_factors": [
+          58963
+        ],
+        "unfactored": []
+      },
+      "phase_free": {
+        "determinant": 14741,
+        "candidates": [
+          58963
+        ],
+        "complete_factorization": true
+      }
+    },
+    {
+      "p": 59083,
+      "phase": 133105903,
+      "relation": [
+        56,
+        13
+      ],
+      "second_relation": [
+        55,
+        -251
+      ],
+      "I_digits": 1501,
+      "II_digits": 6657,
+      "lattice_gcd": {
+        "value": "4917891671",
+        "digits": 10,
+        "prime_factors": [
+          7,
+          11,
+          23,
+          47,
+          59083
+        ],
+        "unfactored": []
+      },
+      "contact_gcd": {
+        "value": "59083",
+        "digits": 5,
+        "prime_factors": [
+          59083
+        ],
+        "unfactored": []
+      },
+      "combined_gcd": {
+        "value": "59083",
+        "digits": 5,
+        "prime_factors": [
+          59083
+        ],
+        "unfactored": []
+      },
+      "phase_free": {
+        "determinant": 14771,
+        "candidates": [
+          59083
+        ],
+        "complete_factorization": true
+      }
+    },
+    {
+      "p": 61843,
+      "phase": 22075489,
+      "relation": [
+        61,
+        -38
+      ],
+      "second_relation": [
+        -142,
+        -165
+      ],
+      "I_digits": 2154,
+      "II_digits": 6679,
+      "lattice_gcd": {
+        "value": "5147625791",
+        "digits": 10,
+        "prime_factors": [
+          7,
+          11,
+          23,
+          47,
+          61843
+        ],
+        "unfactored": []
+      },
+      "contact_gcd": {
+        "value": "61843",
+        "digits": 5,
+        "prime_factors": [
+          61843
+        ],
+        "unfactored": []
+      },
+      "combined_gcd": {
+        "value": "61843",
+        "digits": 5,
+        "prime_factors": [
+          61843
+        ],
+        "unfactored": []
+      },
+      "phase_free": {
+        "determinant": 15461,
+        "candidates": [
+          61843
+        ],
+        "complete_factorization": true
+      }
+    },
+    {
+      "p": 63703,
+      "phase": 71060300,
+      "relation": [
+        -84,
+        31
+      ],
+      "second_relation": [
+        13,
+        90
+      ],
+      "I_digits": 2502,
+      "II_digits": 2241,
+      "lattice_gcd": {
+        "value": "5302446611",
+        "digits": 10,
+        "prime_factors": [
+          7,
+          11,
+          23,
+          47,
+          63703
+        ],
+        "unfactored": []
+      },
+      "contact_gcd": {
+        "value": "63703",
+        "digits": 5,
+        "prime_factors": [
+          63703
+        ],
+        "unfactored": []
+      },
+      "combined_gcd": {
+        "value": "63703",
+        "digits": 5,
+        "prime_factors": [
+          63703
+        ],
+        "unfactored": []
+      },
+      "phase_free": {
+        "determinant": 7963,
+        "candidates": [
+          63703
+        ],
+        "complete_factorization": true
+      }
+    },
+    {
+      "p": 64591,
+      "phase": 12159657,
+      "relation": [
+        13,
+        -23
+      ],
+      "second_relation": [
+        264,
+        154
+      ],
+      "I_digits": 783,
+      "II_digits": 9094,
+      "lattice_gcd": {
+        "value": "3930119939977",
+        "digits": 13,
+        "prime_factors": [
+          7,
+          11,
+          23,
+          43,
+          47,
+          64591
+        ],
+        "unfactored": []
+      },
+      "contact_gcd": {
+        "value": "64591",
+        "digits": 5,
+        "prime_factors": [
+          64591
+        ],
+        "unfactored": []
+      },
+      "combined_gcd": {
+        "value": "64591",
+        "digits": 5,
+        "prime_factors": [
+          64591
+        ],
+        "unfactored": []
+      },
+      "phase_free": {
+        "determinant": 8074,
+        "candidates": [
+          64591
+        ],
+        "complete_factorization": true
+      }
+    },
+    {
+      "p": 67307,
+      "phase": 107859478,
+      "relation": [
+        33,
+        -10
+      ],
+      "second_relation": [
+        56,
+        153
+      ],
+      "I_digits": 936,
+      "II_digits": 4545,
+      "lattice_gcd": {
+        "value": "5602432759",
+        "digits": 10,
+        "prime_factors": [
+          7,
+          11,
+          23,
+          47,
+          67307
+        ],
+        "unfactored": []
+      },
+      "contact_gcd": {
+        "value": "67307",
+        "digits": 5,
+        "prime_factors": [
+          67307
+        ],
+        "unfactored": []
+      },
+      "combined_gcd": {
+        "value": "67307",
+        "digits": 5,
+        "prime_factors": [
+          67307
+        ],
+        "unfactored": []
+      },
+      "phase_free": {
+        "determinant": 5609,
+        "candidates": [
+          67307
+        ],
+        "complete_factorization": true
+      }
+    },
+    {
+      "p": 70627,
+      "phase": 130082128,
+      "relation": [
+        17,
+        105
+      ],
+      "second_relation": [
+        168,
+        -1
+      ],
+      "I_digits": 2655,
+      "II_digits": 3677,
+      "lattice_gcd": {
+        "value": "5878779599",
+        "digits": 10,
+        "prime_factors": [
+          7,
+          11,
+          23,
+          47,
+          70627
+        ],
+        "unfactored": []
+      },
+      "contact_gcd": {
+        "value": "70627",
+        "digits": 5,
+        "prime_factors": [
+          70627
+        ],
+        "unfactored": []
+      },
+      "combined_gcd": {
+        "value": "70627",
+        "digits": 5,
+        "prime_factors": [
+          70627
+        ],
+        "unfactored": []
+      },
+      "phase_free": {
+        "determinant": 17657,
+        "candidates": [
+          70627
+        ],
+        "complete_factorization": true
+      }
+    },
+    {
+      "p": 71563,
+      "phase": 74549098,
+      "relation": [
+        -133,
+        -16
+      ],
+      "second_relation": [
+        -4,
+        -135
+      ],
+      "I_digits": 3242,
+      "II_digits": 3024,
+      "lattice_gcd": {
+        "value": "5956689431",
+        "digits": 10,
+        "prime_factors": [
+          7,
+          11,
+          23,
+          47,
+          71563
+        ],
+        "unfactored": []
+      },
+      "contact_gcd": {
+        "value": "71563",
+        "digits": 5,
+        "prime_factors": [
+          71563
+        ],
+        "unfactored": []
+      },
+      "combined_gcd": {
+        "value": "71563",
+        "digits": 5,
+        "prime_factors": [
+          71563
+        ],
+        "unfactored": []
+      },
+      "phase_free": {
+        "determinant": 17891,
+        "candidates": [
+          71563
+        ],
+        "complete_factorization": true
+      }
+    },
+    {
+      "p": 73091,
+      "phase": 13686454,
+      "relation": [
+        36,
+        41
+      ],
+      "second_relation": [
+        95,
+        -61
+      ],
+      "I_digits": 1675,
+      "II_digits": 3394,
+      "lattice_gcd": {
+        "value": "6083875567",
+        "digits": 10,
+        "prime_factors": [
+          7,
+          11,
+          23,
+          47,
+          73091
+        ],
+        "unfactored": []
+      },
+      "contact_gcd": {
+        "value": "73091",
+        "digits": 5,
+        "prime_factors": [
+          73091
+        ],
+        "unfactored": []
+      },
+      "combined_gcd": {
+        "value": "73091",
+        "digits": 5,
+        "prime_factors": [
+          73091
+        ],
+        "unfactored": []
+      },
+      "phase_free": {
+        "determinant": 6091,
+        "candidates": [
+          73091
+        ],
+        "complete_factorization": true
+      }
+    },
+    {
+      "p": 75527,
+      "phase": 64186669,
+      "relation": [
+        21,
+        27
+      ],
+      "second_relation": [
+        66,
+        -65
+      ],
+      "I_digits": 1044,
+      "II_digits": 2850,
+      "lattice_gcd": {
+        "value": "6286640899",
+        "digits": 10,
+        "prime_factors": [
+          7,
+          11,
+          23,
+          47,
+          75527
+        ],
+        "unfactored": []
+      },
+      "contact_gcd": {
+        "value": "75527",
+        "digits": 5,
+        "prime_factors": [
+          75527
+        ],
+        "unfactored": []
+      },
+      "combined_gcd": {
+        "value": "75527",
+        "digits": 5,
+        "prime_factors": [
+          75527
+        ],
+        "unfactored": []
+      },
+      "phase_free": {
+        "determinant": 3147,
+        "candidates": [
+          75527
+        ],
+        "complete_factorization": true
+      }
+    },
+    {
+      "p": 76403,
+      "phase": 178315931,
+      "relation": [
+        -10,
+        -69
+      ],
+      "second_relation": [
+        -93,
+        -5
+      ],
+      "I_digits": 1719,
+      "II_digits": 2132,
+      "lattice_gcd": {
+        "value": "6359556511",
+        "digits": 10,
+        "prime_factors": [
+          7,
+          11,
+          23,
+          47,
+          76403
+        ],
+        "unfactored": []
+      },
+      "contact_gcd": {
+        "value": "76403",
+        "digits": 5,
+        "prime_factors": [
+          76403
+        ],
+        "unfactored": []
+      },
+      "combined_gcd": {
+        "value": "76403",
+        "digits": 5,
+        "prime_factors": [
+          76403
+        ],
+        "unfactored": []
+      },
+      "phase_free": {
+        "determinant": 6367,
+        "candidates": [
+          76403
+        ],
+        "complete_factorization": true
+      }
+    },
+    {
+      "p": 84247,
+      "phase": 91743708,
+      "relation": [
+        61,
+        65
+      ],
+      "second_relation": [
+        86,
+        -81
+      ],
+      "I_digits": 2741,
+      "II_digits": 3634,
+      "lattice_gcd": {
+        "value": "7012467539",
+        "digits": 10,
+        "prime_factors": [
+          7,
+          11,
+          23,
+          47,
+          84247
+        ],
+        "unfactored": []
+      },
+      "contact_gcd": {
+        "value": "84247",
+        "digits": 5,
+        "prime_factors": [
+          84247
+        ],
+        "unfactored": []
+      },
+      "combined_gcd": {
+        "value": "84247",
+        "digits": 5,
+        "prime_factors": [
+          84247
+        ],
+        "unfactored": []
+      },
+      "phase_free": {
+        "determinant": 10531,
+        "candidates": [
+          84247
+        ],
+        "complete_factorization": true
+      }
+    },
+    {
+      "p": 85027,
+      "phase": 288086867,
+      "relation": [
+        -7,
+        135
+      ],
+      "second_relation": [
+        -160,
+        49
+      ],
+      "I_digits": 3090,
+      "II_digits": 4547,
+      "lattice_gcd": {
+        "value": "7077392399",
+        "digits": 10,
+        "prime_factors": [
+          7,
+          11,
+          23,
+          47,
+          85027
+        ],
+        "unfactored": []
+      },
+      "contact_gcd": {
+        "value": "85027",
+        "digits": 5,
+        "prime_factors": [
+          85027
+        ],
+        "unfactored": []
+      },
+      "combined_gcd": {
+        "value": "85027",
+        "digits": 5,
+        "prime_factors": [
+          85027
+        ],
+        "unfactored": []
+      },
+      "phase_free": {
+        "determinant": 21257,
+        "candidates": [
+          85027
+        ],
+        "complete_factorization": true
+      }
+    },
+    {
+      "p": 87523,
+      "phase": 310575984,
+      "relation": [
+        2,
+        11
+      ],
+      "second_relation": [
+        1925,
+        -353
+      ],
+      "I_digits": 283,
+      "II_digits": 49558,
+      "lattice_gcd": {
+        "value": "7285151951",
+        "digits": 10,
+        "prime_factors": [
+          7,
+          11,
+          23,
+          47,
+          87523
+        ],
+        "unfactored": []
+      },
+      "contact_gcd": {
+        "value": "1662937",
+        "digits": 7,
+        "prime_factors": [
+          19,
+          87523
+        ],
+        "unfactored": []
+      },
+      "combined_gcd": {
+        "value": "87523",
+        "digits": 5,
+        "prime_factors": [
+          87523
+        ],
+        "unfactored": []
+      },
+      "phase_free": {
+        "determinant": 21881,
+        "candidates": [
+          87523
+        ],
+        "complete_factorization": true
+      }
+    },
+    {
+      "p": 90803,
+      "phase": 135638379,
+      "relation": [
+        54,
+        -5
+      ],
+      "second_relation": [
+        -23,
+        -138
+      ],
+      "I_digits": 1284,
+      "II_digits": 3503,
+      "lattice_gcd": {
+        "value": "1572303287259397",
+        "digits": 16,
+        "prime_factors": [
+          7,
+          11,
+          23,
+          47,
+          751,
+          90803
+        ],
+        "unfactored": []
+      },
+      "contact_gcd": {
+        "value": "90803",
+        "digits": 5,
+        "prime_factors": [
+          90803
+        ],
+        "unfactored": []
+      },
+      "combined_gcd": {
+        "value": "90803",
+        "digits": 5,
+        "prime_factors": [
+          90803
+        ],
+        "unfactored": []
+      },
+      "phase_free": {
+        "determinant": 7567,
+        "candidates": [
+          90803
+        ],
+        "complete_factorization": true
+      }
+    },
+    {
+      "p": 91283,
+      "phase": 121672500,
+      "relation": [
+        -14,
+        43
+      ],
+      "second_relation": [
+        159,
+        55
+      ],
+      "I_digits": 1240,
+      "II_digits": 4656,
+      "lattice_gcd": {
+        "value": "7598123071",
+        "digits": 10,
+        "prime_factors": [
+          7,
+          11,
+          23,
+          47,
+          91283
+        ],
+        "unfactored": []
+      },
+      "contact_gcd": {
+        "value": "91283",
+        "digits": 5,
+        "prime_factors": [
+          91283
+        ],
+        "unfactored": []
+      },
+      "combined_gcd": {
+        "value": "91283",
+        "digits": 5,
+        "prime_factors": [
+          91283
+        ],
+        "unfactored": []
+      },
+      "phase_free": {
+        "determinant": 7607,
+        "candidates": [
+          91283
+        ],
+        "complete_factorization": true
+      }
+    },
+    {
+      "p": 91331,
+      "phase": 220940035,
+      "relation": [
+        66,
+        21
+      ],
+      "second_relation": [
+        1,
+        -115
+      ],
+      "I_digits": 1892,
+      "II_digits": 2524,
+      "lattice_gcd": {
+        "value": "19970765160269",
+        "digits": 14,
+        "prime_factors": [
+          7,
+          11,
+          23,
+          47,
+          71,
+          91331
+        ],
+        "unfactored": []
+      },
+      "contact_gcd": {
+        "value": "91331",
+        "digits": 5,
+        "prime_factors": [
+          91331
+        ],
+        "unfactored": []
+      },
+      "combined_gcd": {
+        "value": "91331",
+        "digits": 5,
+        "prime_factors": [
+          91331
+        ],
+        "unfactored": []
+      },
+      "phase_free": {
+        "determinant": 7611,
+        "candidates": [
+          91331
+        ],
+        "complete_factorization": true
+      }
+    },
+    {
+      "p": 91691,
+      "phase": 217850210,
+      "relation": [
+        17,
+        4
+      ],
+      "second_relation": [
+        104,
+        -425
+      ],
+      "I_digits": 456,
+      "II_digits": 11509,
+      "lattice_gcd": {
+        "value": "10846770874246769",
+        "digits": 17,
+        "prime_factors": [
+          7,
+          11,
+          23,
+          47,
+          71,
+          91691
+        ],
+        "unfactored": []
+      },
+      "contact_gcd": {
+        "value": "91691",
+        "digits": 5,
+        "prime_factors": [
+          91691
+        ],
+        "unfactored": []
+      },
+      "combined_gcd": {
+        "value": "91691",
+        "digits": 5,
+        "prime_factors": [
+          91691
+        ],
+        "unfactored": []
+      },
+      "phase_free": {
+        "determinant": 7641,
+        "candidates": [
+          91691
+        ],
+        "complete_factorization": true
+      }
+    },
+    {
+      "p": 98347,
+      "phase": 352558144,
+      "relation": [
+        13,
+        -85
+      ],
+      "second_relation": [
+        -281,
+        -54
+      ],
+      "I_digits": 2132,
+      "II_digits": 7288,
+      "lattice_gcd": {
+        "value": "9029278490617",
+        "digits": 13,
+        "prime_factors": [
+          7,
+          11,
+          23,
+          47,
+          1103,
+          98347
+        ],
+        "unfactored": []
+      },
+      "contact_gcd": {
+        "value": "98347",
+        "digits": 5,
+        "prime_factors": [
+          98347
+        ],
+        "unfactored": []
+      },
+      "combined_gcd": {
+        "value": "98347",
+        "digits": 5,
+        "prime_factors": [
+          98347
+        ],
+        "unfactored": []
+      },
+      "phase_free": {
+        "determinant": 24587,
+        "candidates": [
+          98347
+        ],
+        "complete_factorization": true
+      }
+    },
+    {
+      "p": 101363,
+      "phase": 136182363,
+      "relation": [
+        41,
+        50
+      ],
+      "second_relation": [
+        -114,
+        67
+      ],
+      "I_digits": 1980,
+      "II_digits": 3938,
+      "lattice_gcd": {
+        "value": "8437152031",
+        "digits": 10,
+        "prime_factors": [
+          7,
+          11,
+          23,
+          47,
+          101363
+        ],
+        "unfactored": []
+      },
+      "contact_gcd": {
+        "value": "101363",
+        "digits": 6,
+        "prime_factors": [
+          101363
+        ],
+        "unfactored": []
+      },
+      "combined_gcd": {
+        "value": "101363",
+        "digits": 6,
+        "prime_factors": [
+          101363
+        ],
+        "unfactored": []
+      },
+      "phase_free": {
+        "determinant": 8447,
+        "candidates": [
+          101363
+        ],
+        "complete_factorization": true
+      }
+    },
+    {
+      "p": 101603,
+      "phase": 426833605,
+      "relation": [
+        53,
+        -7
+      ],
+      "second_relation": [
+        36,
+        155
+      ],
+      "I_digits": 1306,
+      "II_digits": 4155,
+      "lattice_gcd": {
+        "value": "8457128911",
+        "digits": 10,
+        "prime_factors": [
+          7,
+          11,
+          23,
+          47,
+          101603
+        ],
+        "unfactored": []
+      },
+      "contact_gcd": {
+        "value": "101603",
+        "digits": 6,
+        "prime_factors": [
+          101603
+        ],
+        "unfactored": []
+      },
+      "combined_gcd": {
+        "value": "101603",
+        "digits": 6,
+        "prime_factors": [
+          101603
+        ],
+        "unfactored": []
+      },
+      "phase_free": {
+        "determinant": 8467,
+        "candidates": [
+          101603
+        ],
+        "complete_factorization": true
+      }
+    },
+    {
+      "p": 101603,
+      "phase": 283743085,
+      "relation": [
+        53,
+        -7
+      ],
+      "second_relation": [
+        36,
+        155
+      ],
+      "I_digits": 1306,
+      "II_digits": 4155,
+      "lattice_gcd": {
+        "value": "8457128911",
+        "digits": 10,
+        "prime_factors": [
+          7,
+          11,
+          23,
+          47,
+          101603
+        ],
+        "unfactored": []
+      },
+      "contact_gcd": {
+        "value": "101603",
+        "digits": 6,
+        "prime_factors": [
+          101603
+        ],
+        "unfactored": []
+      },
+      "combined_gcd": {
+        "value": "101603",
+        "digits": 6,
+        "prime_factors": [
+          101603
+        ],
+        "unfactored": []
+      },
+      "phase_free": {
+        "determinant": 8467,
+        "candidates": [
+          101603
+        ],
+        "complete_factorization": true
+      }
+    },
+    {
+      "p": 101603,
+      "phase": 342335363,
+      "relation": [
+        53,
+        -7
+      ],
+      "second_relation": [
+        36,
+        155
+      ],
+      "I_digits": 1306,
+      "II_digits": 4155,
+      "lattice_gcd": {
+        "value": "8457128911",
+        "digits": 10,
+        "prime_factors": [
+          7,
+          11,
+          23,
+          47,
+          101603
+        ],
+        "unfactored": []
+      },
+      "contact_gcd": {
+        "value": "101603",
+        "digits": 6,
+        "prime_factors": [
+          101603
+        ],
+        "unfactored": []
+      },
+      "combined_gcd": {
+        "value": "101603",
+        "digits": 6,
+        "prime_factors": [
+          101603
+        ],
+        "unfactored": []
+      },
+      "phase_free": {
+        "determinant": 8467,
+        "candidates": [
+          101603
+        ],
+        "complete_factorization": true
+      }
+    },
+    {
+      "p": 111667,
+      "phase": 389027440,
+      "relation": [
+        82,
+        -11
+      ],
+      "second_relation": [
+        -63,
+        -332
+      ],
+      "I_digits": 2024,
+      "II_digits": 8594,
+      "lattice_gcd": {
+        "value": "9294826079",
+        "digits": 10,
+        "prime_factors": [
+          7,
+          11,
+          23,
+          47,
+          111667
+        ],
+        "unfactored": []
+      },
+      "contact_gcd": {
+        "value": "111667",
+        "digits": 6,
+        "prime_factors": [
+          111667
+        ],
+        "unfactored": []
+      },
+      "combined_gcd": {
+        "value": "111667",
+        "digits": 6,
+        "prime_factors": [
+          111667
+        ],
+        "unfactored": []
+      },
+      "phase_free": {
+        "determinant": 27917,
+        "candidates": [
+          111667
+        ],
+        "complete_factorization": true
+      }
+    },
+    {
+      "p": 134039,
+      "phase": 160956400,
+      "relation": [
+        19,
+        -70
+      ],
+      "second_relation": [
+        -73,
+        -25
+      ],
+      "I_digits": 1937,
+      "II_digits": 2132,
+      "lattice_gcd": {
+        "value": "53765603447017",
+        "digits": 14,
+        "prime_factors": [
+          7,
+          11,
+          23,
+          47,
+          79,
+          134039
+        ],
+        "unfactored": []
+      },
+      "contact_gcd": {
+        "value": "134039",
+        "digits": 6,
+        "prime_factors": [
+          134039
+        ],
+        "unfactored": []
+      },
+      "combined_gcd": {
+        "value": "134039",
+        "digits": 6,
+        "prime_factors": [
+          134039
+        ],
+        "unfactored": []
+      },
+      "phase_free": {
+        "determinant": 5585,
+        "candidates": [
+          134039
+        ],
+        "complete_factorization": true
+      }
+    },
+    {
+      "p": 137363,
+      "phase": 554823816,
+      "relation": [
+        -101,
+        -17
+      ],
+      "second_relation": [
+        -2,
+        113
+      ],
+      "I_digits": 2568,
+      "II_digits": 2502,
+      "lattice_gcd": {
+        "value": "11433684031",
+        "digits": 11,
+        "prime_factors": [
+          7,
+          11,
+          23,
+          47,
+          137363
+        ],
+        "unfactored": []
+      },
+      "contact_gcd": {
+        "value": "4258253",
+        "digits": 7,
+        "prime_factors": [
+          31,
+          137363
+        ],
+        "unfactored": []
+      },
+      "combined_gcd": {
+        "value": "137363",
+        "digits": 6,
+        "prime_factors": [
+          137363
+        ],
+        "unfactored": []
+      },
+      "phase_free": {
+        "determinant": 11447,
+        "candidates": [
+          137363
+        ],
+        "complete_factorization": true
+      }
+    },
+    {
+      "p": 137587,
+      "phase": 325739240,
+      "relation": [
+        -59,
+        123
+      ],
+      "second_relation": [
+        236,
+        91
+      ],
+      "I_digits": 3960,
+      "II_digits": 7114,
+      "lattice_gcd": {
+        "value": "492450152117",
+        "digits": 12,
+        "prime_factors": [
+          7,
+          11,
+          23,
+          43,
+          47,
+          137587
+        ],
+        "unfactored": []
+      },
+      "contact_gcd": {
+        "value": "137587",
+        "digits": 6,
+        "prime_factors": [
+          137587
+        ],
+        "unfactored": []
+      },
+      "combined_gcd": {
+        "value": "137587",
+        "digits": 6,
+        "prime_factors": [
+          137587
+        ],
+        "unfactored": []
+      },
+      "phase_free": {
+        "determinant": 34397,
+        "candidates": [
+          137587
+        ],
+        "complete_factorization": true
+      }
+    },
+    {
+      "p": 139747,
+      "phase": 20039889,
+      "relation": [
+        145,
+        -62
+      ],
+      "second_relation": [
+        56,
+        217
+      ],
+      "I_digits": 4503,
+      "II_digits": 5939,
+      "lattice_gcd": {
+        "value": "1942564213513",
+        "digits": 13,
+        "prime_factors": [
+          7,
+          11,
+          23,
+          47,
+          167,
+          139747
+        ],
+        "unfactored": []
+      },
+      "contact_gcd": {
+        "value": "139747",
+        "digits": 6,
+        "prime_factors": [
+          139747
+        ],
+        "unfactored": []
+      },
+      "combined_gcd": {
+        "value": "139747",
+        "digits": 6,
+        "prime_factors": [
+          139747
+        ],
+        "unfactored": []
+      },
+      "phase_free": {
+        "determinant": 34937,
+        "candidates": [
+          139747
+        ],
+        "complete_factorization": true
+      }
+    },
+    {
+      "p": 140443,
+      "phase": 238488128,
+      "relation": [
+        -41,
+        -114
+      ],
+      "second_relation": [
+        -258,
+        139
+      ],
+      "I_digits": 3372,
+      "II_digits": 8637,
+      "lattice_gcd": {
+        "value": "11690053991",
+        "digits": 11,
+        "prime_factors": [
+          7,
+          11,
+          23,
+          47,
+          140443
+        ],
+        "unfactored": []
+      },
+      "contact_gcd": {
+        "value": "140443",
+        "digits": 6,
+        "prime_factors": [
+          140443
+        ],
+        "unfactored": []
+      },
+      "combined_gcd": {
+        "value": "140443",
+        "digits": 6,
+        "prime_factors": [
+          140443
+        ],
+        "unfactored": []
+      },
+      "phase_free": {
+        "determinant": 35111,
+        "candidates": [
+          140443
+        ],
+        "complete_factorization": true
+      }
+    },
+    {
+      "p": 146023,
+      "phase": 71723651,
+      "relation": [
+        37,
+        8
+      ],
+      "second_relation": [
+        94,
+        -473
+      ],
+      "I_digits": 979,
+      "II_digits": 12336,
+      "lattice_gcd": {
+        "value": "12154516451",
+        "digits": 11,
+        "prime_factors": [
+          7,
+          11,
+          23,
+          47,
+          146023
+        ],
+        "unfactored": []
+      },
+      "contact_gcd": {
+        "value": "146023",
+        "digits": 6,
+        "prime_factors": [
+          146023
+        ],
+        "unfactored": []
+      },
+      "combined_gcd": {
+        "value": "146023",
+        "digits": 6,
+        "prime_factors": [
+          146023
+        ],
+        "unfactored": []
+      },
+      "phase_free": {
+        "determinant": 18253,
+        "candidates": [
+          146023
+        ],
+        "complete_factorization": true
+      }
+    }
+  ],
+  "phase_free_unique": 46,
+  "combined_exact_after_strip": 46
+}
