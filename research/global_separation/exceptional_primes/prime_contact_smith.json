@@ -1,0 +1,53 @@
+{
+  "scope": "Specific recurrence. Contact matrix over Gaussian integers for fixed angular group and scalar order; local Smith valuation test only on three archived primes. Inputs d,u,v,G recovered from known p. No new prime search or claim of global exclusion.",
+  "rows": [
+    {
+      "p": 263,
+      "d": 11,
+      "G": 131,
+      "u": 1,
+      "v": 3,
+      "smith_valuation_hist": {
+        "0": 7,
+        "1": 3,
+        "2": 1,
+        "3": 0
+      },
+      "raw_degree": 1,
+      "expected": 1,
+      "integer_determinant_digits": 7381,
+      "determinant_vp": 5,
+      "determinant_sha256": "39371367958fb43e18648cc8beaf48d50382f00071cb158accbe473a244f6e2f"
+    },
+    {
+      "p": 1031,
+      "d": 43,
+      "G": 515,
+      "u": 1,
+      "v": 4,
+      "smith_valuation_hist": {
+        "0": 15,
+        "1": 28,
+        "2": 0,
+        "3": 0
+      },
+      "raw_degree": 0,
+      "expected": 0
+    },
+    {
+      "p": 2411,
+      "d": 201,
+      "G": 1205,
+      "u": 112,
+      "v": 71,
+      "smith_valuation_hist": {
+        "0": 104,
+        "1": 96,
+        "2": 1,
+        "3": 0
+      },
+      "raw_degree": 1,
+      "expected": 1
+    }
+  ]
+}
