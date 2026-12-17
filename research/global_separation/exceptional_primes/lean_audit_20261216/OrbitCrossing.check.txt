@@ -1,0 +1,1 @@
+'OrbitCrossing.first_negative' does not depend on any axioms
