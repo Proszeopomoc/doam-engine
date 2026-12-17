@@ -31,3 +31,15 @@ Lean 4.34.1, PowerShell w tym katalogu z lean na PATH.
     lean BinaryStep.lean
     lean HardCutoff.lean
 Wyniki audytu nowych twierdzeń są w BinaryStep.check.txt.
+## Droga 1 — próg trwałego zatrzymania
+BinaryDeadline.lean. Dla wartości r=digit k wystarczy sprawdzić stałość
+od kroku k do B=max(k+1,4r+5) włącznie. Jest ona równoważna hard r=0
+oraz stałości na zawsze od k. Dowód korzysta z |hard r| < 80·16^r
+oraz D(4r+5)=128·16^r. Gdy r mod 48 jest różne od 4, zmiana nastąpi
+najpóźniej w kroku B. Krok 8 pokazuje, że test modulo 48 nie zawsze
+rozstrzyga. B zależy od k i r. Nie jest globalną granicą indeksu zera.
+Otwarte: wykluczyć osiągnięcie tego progu dla każdego k.
+Trzy główne twierdzenia nie zależą od native_decide. Dwa przykłady używają tej taktyki.
+Po zbudowaniu BinaryOrbit.olean w tym samym katalogu:
+    lean -o BinaryStep.olean BinaryStep.lean
+    lean BinaryDeadline.lean

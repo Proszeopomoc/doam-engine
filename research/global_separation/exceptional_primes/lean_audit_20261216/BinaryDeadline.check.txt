@@ -1,0 +1,3 @@
+'BinaryOrbit.forced_change' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BinaryOrbit.forever' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BinaryOrbit.finite_test' depends on axioms: [propext, Classical.choice, Quot.sound]
