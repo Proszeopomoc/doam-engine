@@ -1,0 +1,4 @@
+'TernaryOrbit.one_level' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TernaryOrbit.two_levels' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TernaryOrbit.binary_pair' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TernaryOrbit.no_common_return' depends on axioms: [propext, Classical.choice, Quot.sound]

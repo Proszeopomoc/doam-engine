@@ -65,3 +65,14 @@ Otwarte: istnienie niezgodności dla każdego potencjalnego zatrzymania.
 Po zbudowaniu BinaryDeadline.olean:
     lean -o BinaryJump.olean BinaryJump.lean
     lean TernaryOrbit.lean
+## Droga 1 — skończoność orbity przy ustalonym module
+FiniteOrbit.lean. Przy T(j)=8·3^j istnieją powroty (TernaryOrbit.ret3),
+ale dla 8+i nie ma jednego dodatniego wykładnika powrotu na wszystkich
+poziomach. Dowód wykorzystuje wzrost normy kwadratowej potęgi.
+Dla konkretnego n mamy hard n=0 wtedy i tylko wtedy, gdy r(4n+6)=n,
+gdzie r jest pełną resztą trójkową modulo T, a nie cyfrą binarną.
+Wynika to z ograniczenia wartości, zgodności sąsiednich poziomów
+i równania rekurencji. To test dla zadanego n, bez gwarancji przyspieszenia.
+Nie wyklucza wszystkich n. Po zbudowaniu BinaryJump.olean:
+    lean -o TernaryOrbit.olean TernaryOrbit.lean
+    lean FiniteOrbit.lean
