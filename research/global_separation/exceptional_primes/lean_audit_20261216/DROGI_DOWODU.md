@@ -54,3 +54,14 @@ Przykład używa native_decide, główne twierdzenia go nie używają.
 Po zbudowaniu BinaryStep.olean:
     lean -o BinaryDeadline.olean BinaryDeadline.lean
     lean BinaryJump.lean
+## Droga 1 — dodatkowy test potęg trójki
+TernaryOrbit.lean. Przy T(j)=8·3^j obie potęgi Gaussa o wykładniku T(j)
+są równe 1 modulo T(j+1). Dowód przez podnoszenie do sześcianu.
+Od r(0)=4 wyliczamy r(j+1) przez F modulo T(j+1). Każde zero n spełnia
+n mod T(j)=r(j). Niezgodność kandydata binarnego z dowolnym poziomem
+wymusza kolejny skok do deadline(k). Wartość 532 przechodzi poziomy
+3 i 9, odpada modulo 27. Przykłady używają native_decide.
+Otwarte: istnienie niezgodności dla każdego potencjalnego zatrzymania.
+Po zbudowaniu BinaryDeadline.olean:
+    lean -o BinaryJump.olean BinaryJump.lean
+    lean TernaryOrbit.lean
