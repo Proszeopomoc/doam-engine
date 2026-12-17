@@ -1,0 +1,25 @@
+# Quadratic norm compression and absolute Smith height obstruction
+
+2026-12-17, baseline eb8108b. Concrete New Hard only. No new prime search, no fit, no CI. Fixed archived p=263,d=11,u=1,v=3,G=131, P(t)=CA*t+conj(CA)*t^-1+CB*t^3+conj(CB)*t^-3, CA=126242+68544i, CB=-11884+12737i. The scalar order G is odd prime and the angular order d is prime in this chart. Work in Z[i][t]/Phi_11(t). P(z) is real at every complex angular root z (conjugate reciprocal symmetry).
+
+## New upper bound: a quadratic operator instead of a degree G-1 polynomial
+
+For x=P(z), let F_G(x)=(x^G+4^G)/(x+4) denote the homogeneous cyclotomic polynomial Phi_G(-x,4) (including x=-4 by its polynomial extension). Its complex factors are x+4*w, w running over all nontrivial Gth roots of unity. Their squared absolute values equal x^2+16+8*x*Re(w), and their sum equals (G-1)*(x^2+16)-8*x because the real parts sum to -1. By AM-GM,
+|F_G(x)|^2 <= (x^2+16-8*x/(G-1))^(G-1).
+Multiply over the ten primitive angular roots. Write K=G-1 and H(K)=det(multiplication by K*(P^2+16)-8*P in the angular quotient). H is an exact integer polynomial of degree at most 10 (coefficient conjugation permutes angular evaluations). It is positive for K=G-1>=2. Hence for the previous primitive determinant D_G,
+D_G <= floor(H(K)^(K/2)/K^(10*K/2)).
+No coefficients are determined from contact labels; this is the exact determinant of an affine 10x10 matrix pencil. Interpolation at 11 exact integer points reconstructs a polynomial of degree <=10, verified independently at five additional K. Seven synthetic odd-prime scalar orders G=3,5,7,11,13,17,31 are compared with independently expanded primitive block determinants; all seven satisfy the bound. These are chart-level tests, not actual new prime contacts.
+
+At G=131: H(130) has 124 decimal digits; bound has 6628 digits, exactly the decimal length of prior exact determinant. The relative excess (bound-D)/D <= 10641/10^9, about 0.0010641 percent. Old loose norm bound 7162 digits, single collapsed RMS bound 6898 digits, new quadratic norm bound 6628 digits, exact D 6628 digits, exact largest Smith factor 6621 digits. Independent Bareiss and SymPy domain Gaussian determinant agree on H(130); the previous large determinant is read, not recomputed. Python 0.20s (not an equal-task speed benchmark; computes an upper bound rather than exact Smith). Report includes all 11 exact polynomial coefficients and the integer bound. This compresses the HEIGHT computation, not the exact Smith invariant or the prime valuation. In fact H(130) mod 263=186 and gcd(H(130),21891331^2)=1, even though 263^2 divides the exact Smith factor. This is a concrete counterexample to treating the compressed norm as a contact divisibility certificate.
+
+## Lower bound: obstruction to an absolute uniform Smith height bound
+
+For real x define F_0=1 and F_(m+1)=x^2 F_m+4^(2m+1)(4-x). Then (x+4)F_m=x^(2m+1)+4^(2m+1), the polynomial alternating factor including x=-4. Induction proves 2F_m >=4^(2m): multiplication of the induction inequality by x^2 reduces the next step to 4^(2m)*(x-4)^2 >=0. For every odd-prime G=2m+1, the primitive scalar block eigenvalues are thus at least 4^(G-1)/2. Its determinant is at least (4^(G-1)/2)^10. For any nonzero Gaussian scalar annihilator s with integral B satisfying B*M=s I, determinants give det(B)*det(M)=s^10. Since det(B) is a nonzero Gaussian integer, |s|>=|det(M)|^(1/10)>=4^(G-1)/2. At G=131 the lower bound is 78 digits. Thus even in the fixed angular chart, if G is allowed to vary freely, the magnitude of an integral scalar annihilator cannot have a constant bound independent of G. This is an obstruction to controlling magnitude alone in the enlarged polynomial family; it does not assert that every synthetic G is realizable by an actual prime or that prime-adic valuations are unbounded. It does not rule out a bound on v_p(s) or gcd(s,L^e) from additional arithmetic.
+
+## Trust boundary
+
+Python exact replay PASS. ContactSmithHeight.lean: final LEAN_EXIT=0, 3/3 (odd_factor_identity, odd_factor_lower, scalar_square), only propext, Classical.choice, Quot.sound. First compilation failed due pow_add rewriting the wrong subexpression; repaired. ContactSmithQuadratic.lean scalar AM-GM and sum-bound bridge pending at this checkpoint, not a PASS until exit recorded. Full complex-root factorization, angular determinant diagonalization and global index bridge are mathematical arguments, not yet end-to-end Lean theorems.
+
+New formula depends on angular order/frequencies and scalar order; it is not an independent prime generator, not global zero exclusion, not a bound on the squarefree prime support of j. In particular it cannot be compared directly to the archived n>=2^37767 as an upper bound on n. Next: instead of reducing the magnitude further, restrict the p-primary part of the annihilator using congruence with angular lattice certificates and the actual prime-dependent scalar order. Need independent restriction on possible support or index, not just another height estimate.
+
+Reproduce: python prime_contact_quadratic_norm263.py. Data exceptional_primes/prime_contact_quadratic_norm263.json.
