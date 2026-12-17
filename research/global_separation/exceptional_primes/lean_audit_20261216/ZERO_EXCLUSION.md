@@ -56,3 +56,12 @@ multipliers alone to cover this prime. Reuse 7 from Batch and lift 32 to 64.
 The new common period 14L yields a second product with 409 additional factors.
 Lean checks disjointness, counts, both returns and gcd exclusion. SymPy selects
 primes. No claim of global coverage or nonhit for arbitrary future products.
+
+## Growth schedule
+Build NextOrbit.olean and run lean Growth.lean with the same LEAN_PATH.
+L(k) = 6161168510199743040 * k!. both proves divisibility by p-1 and
+(p-1)(p+1) by stage p-1 for odd p >= 5. test transfers a known phase
+when both return identities are certified. The schedule alone does not
+supply residues or prove those returns. update reduces gcd propagation
+to a single new factor. least identifies the first failing factor under
+the zero assumption. No universal exclusion follows.
