@@ -73,3 +73,13 @@ and both previous gcd exclusions hold. hard n is divisible by P but nonzero.
 The forced smaller residue modulo 250837 fails. A separate derivation via
 31,373,1493,20903,250837 proves P cannot divide w at any actual zero.
 This refutes sufficiency of the listed local checks, not the full recursive test.
+
+## Binary orbit criterion
+With ZeroPhase.olean and OrbitFormula.olean built, run lean BinaryOrbit.lean.
+D(k)=4*2^k. digit is the full least nonnegative representative, starting at 0.
+The two fourth powers equal 1 modulo 8. Squaring lifts the congruence, so
+a zero n forces digit(k)=n mod D(k). Conversely eventual constancy at n
+forces hard n divisible by a modulus larger than its absolute value.
+global_iff and unique use only propext, Classical.choice and Quot.sound.
+The independent pause example uses native_decide. A finite plateau is insufficient.
+Unboundedly late changes remain unproved. No global exclusion is claimed.
