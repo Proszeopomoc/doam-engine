@@ -1,0 +1,11 @@
+# CRT support reduction and dyadic skip
+
+Baseline 9c191b1. Inherit the necessary class n=r mod M from ConcreteArchiveNative.lean (compiler-trusted certificates). Use its residue, not the extra lower bound r+256M. Include primes through 53017 and the full 3587-prime angular order catalog from ed2c167. Recursively include the prime powers in p^2-1 before p. These primes are strictly smaller than p. Use the previous caps plus one digit as requested precisions for the catalog. No correctness of the caps is needed to deduce nondivisibility from the residues. 7 is in the initial modulus.
+
+At each step L=m*a with m the exact power of p in L. All new primes are odd and coprime to 65. For q=m*p, T=(p^2-1)*m divides L. Check both Gaussian bases raised to T equal 1 modulo q. Thus for n=r+L*t the exponential correction C(n)=u(n)-n equals C(r mod T) modulo q. Check m divides r+C. Since a is invertible mod p, t equals digit=(-(r+C)/m)/a mod p. Replace r by r+L*digit and L by L*p. The invariant 0<=r<L persists. No index enumeration or evaluation of b at enormous precision is needed.
+
+6187 added primes, 7732 digits. Final R and L both 148944 bits. Every zero would have n>=R>=2^148943. The dyadic witness t=floor(log2 n) from JOINT65_DYADIC_WITNESS must satisfy t>=148943, skipping 111176 additional blocks. This extends an existing CRT method. It gives no universal cutoff.
+
+Write n=4+240*w, j=5*w. The final residue satisfies gcd((R-4)/240,L/240)=1 and (R-4)/240>2^148935. Thus w>2^148935 is coprime to every prime through 53017 and every catalog prime. Conditional on the exact order catalog completeness, the low component is exactly 5 and every prime dividing w has S>2048. The size inequality applies to the whole w. No claim of global exclusion.
+
+Run python joint65_support_jump.py then python verify_joint65_support_jump.py. The second script checks the final residue directly using left-to-right powering, trial division and modulus reconstruction, ignoring intermediate digits. First replay missed 7 in the coverage assertion, fixed by checking the initial prime separately. Both scripts passed. SupportJump.lean verified four conditional arithmetic lemmas with standard axioms only, exit 0 after correcting the direction of a divisibility equivalence. No integrated Lean proof of the modular data, period checks or recurrence bridge.
