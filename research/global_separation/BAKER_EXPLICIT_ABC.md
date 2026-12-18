@@ -2,9 +2,10 @@
 
 Scope: New Hard order-6 only,
 u(n)=n+68 Re((8+i)^n)+2 Re((4+i)(-4+7i)^n).
-Status: CONDITIONAL mathematical result plus exact/high-precision
-checks. Not Lean-formalized. Depends on the archived lower bound
-(native_decide, compiler-trusted). No new scans; original unchanged.
+Status: CONDITIONAL mathematical result. Update 2026-12-18: the
+implication from an abc bound to the absence of zeros is now
+Lean-checked with standard axioms only and WITHOUT the archived lower
+bound; see section 8 and baker_conditional/. No new scans; original unchanged.
 
 ## 1. Hypothesis
 
@@ -113,3 +114,17 @@ of that proof bottoms out near 2^81. Only an abc with constants of
 a fundamentally smaller order (Baker-type, section 4) closes the
 problem. This is a statement about the size of the published
 constants, not about their correctness.
+
+## 8. Lean formalization (added 2026-12-18)
+
+baker_conditional/BakerConditional.lean proves, with standard axioms only,
+
+  AbcTenNinths rad (2^257) -> forall n, hard n != 0,
+
+where AbcTenNinths means c^9 < rad(abc)^10 for coprime a+b=c, c >= 4^(2^257).
+The range n < 2^257 is excluded by a kernel computation of the binary
+digits (LowerBound257.lean, digit 255 != digit 256), so neither the
+archived 2^37767 bound nor native_decide is used. Baker's explicit abc
+implies AbcTenNinths(2^257): for such c, log log N >= 177.77 and Robin's
+bound give (log N)^w/w! <= N^0.0456 < N^(1/9)/1.2 (baker_conditional/README.md).
+That last step is a short paper argument, not formalized.
