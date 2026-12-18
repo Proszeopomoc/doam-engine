@@ -128,3 +128,7 @@ archived 2^37767 bound nor native_decide is used. Baker's explicit abc
 implies AbcTenNinths(2^257): for such c, log log N >= 177.77 and Robin's
 bound give (log N)^w/w! <= N^0.0456 < N^(1/9)/1.2 (baker_conditional/README.md).
 That last step is a short paper argument, not formalized.
+
+## Publication
+
+Published: aiXiv:2612.07002, https://aixiv.online/abs/2612.07002 (18 Dec 2026). Public code: https://github.com/Proszeopomoc/skolem-order6-lean/tree/new-hard-baker-conditional

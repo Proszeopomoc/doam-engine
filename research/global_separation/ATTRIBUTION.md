@@ -35,3 +35,9 @@ It will be refined after reviewing the ChatGPT conversation export.
 
 ## Author's own ideas and hints (to be filled in by the author)
 - ...
+
+## Publication
+
+Published: aiXiv:2612.07002, https://aixiv.online/abs/2612.07002 (18 Dec 2026). Public code: https://github.com/Proszeopomoc/skolem-order6-lean/tree/new-hard-baker-conditional
+
+The AI-use statement on aiXiv says: interactive conversations, no unattended agent; ChatGPT for the earlier methods and first Lean proofs; Claude for the Baker+Robin step, the new Lean files and the draft. It can be revised with `aixiv edit 2612.07002 --ai-statement ...` once the ChatGPT export is reviewed.
